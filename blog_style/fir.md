@@ -20,7 +20,137 @@ If that sounds fine, you’re good.
 
 ---
 
-## 1) Why FIR filters matter (4 minutes)
+## 1) Motivation — the practical reason we filter (5 minutes)
+
+You filter signals for one simple reason:
+
+> **Because noise and unwanted components make you take the wrong action or measurement.**
+
+Raw signals often look “kind of okay” to the eye, but they fail the moment you try to **use** them:
+
+* a peak detector fires at the wrong times
+* a classifier/feature extractor becomes unstable
+* a control loop jitters
+* a resampler/downsampler creates aliasing artifacts
+* a listener hears a constant tone that shouldn’t be there
+
+Filtering is how you **separate what you want from what you don’t** so the next step (detection, measurement, compression, ML, control, resampling) behaves reliably.
+
+### A concrete example: microphone hum
+
+Say you recorded speech, but there’s a steady 50/60 Hz mains hum.
+
+Even if the speech is intelligible, that hum causes problems:
+
+* It’s **always present**, so it steals dynamic range (your signal is “wasting” amplitude on garbage).
+* It creates a **tonal artifact** listeners notice immediately.
+* It can confuse later processing:
+    * noise gates open/close incorrectly
+    * speech features (energy in low bands) get biased
+    * compressors react to the hum and “pump” the audio
+
+What a filter gives you is not “cleaner math.” It gives you **a recording that behaves correctly** when you listen to it or process it.
+
+### The general pattern (the mental model)
+
+Most signals are a *mix* of different “speed” components:
+
+* Slow changes = trends, drift, baseline
+* Medium changes = the “main content” you often care about
+* Fast changes = noise, harsh edges, high‑frequency artifacts
+
+A **filter** is a tool that lets you *choose* which speeds you keep.
+
+### What you get immediately from filtering
+
+* **Cleaner plots** and easier debugging
+* **More reliable features** (peak detection, heart rate, ML features)
+* **Better audio** (less hiss/rumble, less hum)
+* **Fewer artifacts** in resampling/downsampling
+
+<!-- Visual intuition: "clean" vs "dirty" signal (self-contained SVG, no external downloads needed). -->
+
+<figure>
+  <figcaption><b>Clean vs dirty signal.</b> Same underlying waveform; the “dirty” version has extra high‑frequency noise riding on top, which can trigger false peaks and unstable features.</figcaption>
+
+  <svg viewBox="0 0 820 260" width="100%" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Two plots: clean signal and dirty signal with high frequency noise">
+    <!-- Note: we use inline styles (instead of CSS classes) to avoid markdown/CSS linters flagging “unused selectors”. -->
+
+    <!-- Panel backgrounds -->
+    <rect x="10" y="10" width="390" height="240" rx="10" style="fill:#ffffff;stroke:#dadce0" />
+    <rect x="420" y="10" width="390" height="240" rx="10" style="fill:#ffffff;stroke:#dadce0" />
+
+    <!-- Titles -->
+    <text x="25" y="35" style="font:14px sans-serif;fill:#202124">Clean signal (what you want)</text>
+    <text x="435" y="35" style="font:14px sans-serif;fill:#202124">Dirty signal (clean + noise)</text>
+
+    <!-- Simple axes + light grid (left) -->
+    <line x1="35" y1="215" x2="385" y2="215" style="stroke:#9aa0a6;stroke-width:1" />
+    <line x1="35" y1="55"  x2="35"  y2="215" style="stroke:#9aa0a6;stroke-width:1" />
+    <line x1="35" y1="135" x2="385" y2="135" style="stroke:#e6e6e6;stroke-width:1" />
+
+    <!-- Simple axes + light grid (right) -->
+    <line x1="445" y1="215" x2="795" y2="215" style="stroke:#9aa0a6;stroke-width:1" />
+    <line x1="445" y1="55"  x2="445"  y2="215" style="stroke:#9aa0a6;stroke-width:1" />
+    <line x1="445" y1="135" x2="795" y2="135" style="stroke:#e6e6e6;stroke-width:1" />
+
+    <!-- Labels -->
+    <text x="300" y="235" style="font:12px sans-serif;fill:#3c4043">time →</text>
+    <text x="710" y="235" style="font:12px sans-serif;fill:#3c4043">time →</text>
+
+    <!-- Clean waveform -->
+    <path d="M35 135
+      C 55 85, 85 85, 105 135
+      C 125 185, 155 185, 175 135
+      C 195 85, 225 85, 245 135
+      C 265 185, 295 185, 315 135
+      C 335 85, 365 85, 385 135" style="stroke:#1a73e8;stroke-width:2.5;fill:none" />
+
+    <!-- Dirty waveform: same shape but with jagged high-freq noise -->
+    <path d="M445 135
+      L455 120 L465 145 L475 110 L485 155 L495 118 L505 150
+      L515 135 L525 165 L535 125 L545 175 L555 140 L565 180
+      L575 145 L585 170 L595 135 L605 155 L615 120 L625 150
+      L635 135 L645 105 L655 145 L665 95  L675 150 L685 110
+      L695 135 L705 160 L715 120 L725 175 L735 135 L745 185
+      L755 140 L765 165 L775 125 L785 150 L795 135" style="stroke:#d93025;stroke-width:2.5;fill:none" />
+
+    <!-- Small legend hint -->
+    <circle cx="60" cy="55" r="5" fill="#1a73e8" />
+    <text x="72" y="59" style="font:12px sans-serif;fill:#3c4043">low-frequency content</text>
+
+    <circle cx="470" cy="55" r="5" fill="#d93025" />
+    <text x="482" y="59" style="font:12px sans-serif;fill:#3c4043">low-frequency + high-frequency noise</text>
+  </svg>
+</figure>
+
+### Two main families of digital filters (read this once)
+
+In practice, you’ll see **two big filter families**:
+
+1. **FIR (Finite Impulse Response)** — *no feedback*.
+    * Pros: always stable, can be linear-phase (great for preserving waveform shape)
+    * Cons: can require more “taps” (more CPU + more delay)
+
+2. **IIR (Infinite Impulse Response)** — *uses feedback*.
+    * Pros: can get sharp filtering with fewer coefficients (efficient)
+    * Cons: phase distortion is common; stability/design needs more care
+
+**Where this post fits:** this tutorial is the **FIR** track. In the next tutorial we’ll cover the **IIR** track (biquads/Butterworth/Chebyshev) and when to prefer it.
+
+### Stop & Try (1 minute)
+
+Pick one signal you’ve worked with (audio, IMU, ECG, vibration, network metrics). Answer:
+
+1. What’s the *one* thing that makes it hard to use? (noise? drift? hum? spikes?)
+2. What downstream step is suffering? (peak detection? ML features? listening quality? resampling?)
+3. If you could remove *one* “speed range” of junk (very slow / medium / very fast), which would it be?
+
+Keep that answer in mind—we’ll design an FIR filter for exactly that kind of job.
+
+---
+
+## 2) Why FIR filters matter (4 minutes)
 
 FIR stands for **Finite Impulse Response**. In practice, that means:
 
@@ -28,27 +158,60 @@ FIR stands for **Finite Impulse Response**. In practice, that means:
 * FIR filters are **always stable** (huge practical win).
 * You can design FIR filters with **linear phase**, meaning they preserve waveform shape (timing alignment across frequencies).
 
-So FIR shows up in:
+### The real reason FIR shows up everywhere
 
-* **Audio**: crossovers, linear-phase EQ (especially offline/mastering), loudspeaker correction
-* **Communications**: pulse shaping, matched filtering
-* **Sensors**: smoothing with predictable behavior
-* **Medical/science**: preserving signal morphology (ECG/EEG analysis)
-* **Anti-aliasing / resampling**: the “gold standard” approach is often FIR-based
+In real systems, engineers pick FIR when they need one (or more) of these guarantees:
+
+1. **Predictable behavior** (no “surprises”)
+    * No feedback means no risk of oscillation or instability from filter design mistakes.
+
+2. **Waveform shape matters** (linear phase)
+    * If you care about peak timing, pulse shape, or the *look* of the waveform, linear-phase FIR keeps those shapes intact (at the cost of delay).
+
+3. **Resampling/anti-aliasing needs strong stopband control**
+    * When you change sample rate, any leftover high-frequency content folds into your signal as aliasing. FIR designs are a go-to because you can push the stopband down reliably.
+
+### Where FIR wins (with practical “why”)
+
+* **Audio (EQ, crossovers, loudspeaker correction)**
+    * **Why FIR:** linear phase = the tone changes but the waveform timing stays aligned.
+    * Practical win: if you split audio into bands (crossover) and sum them back, FIR can avoid phase mismatch that causes cancellations/bumps.
+    * Practical win: in offline processing/mastering, latency isn’t a big deal, so you can “spend taps” to get very clean filtering.
+    * **Failure mode if you ignore phase:** crossovers/EQ can create **comb filtering** (hollow/phasey sound) or dips/peaks when bands recombine.
+
+* **Communications (matched filtering, pulse shaping)**
+    * **Why FIR:** communication signals are built from known pulse shapes. FIR matched filters maximize SNR for that pulse.
+    * Practical win: pulse shaping FIRs reduce **intersymbol interference** (symbols bleeding into each other), which directly reduces bit errors.
+    * **Failure mode without proper shaping/filtering:** symbols smear into neighbors → **eye diagram closes** → higher BER (more dropped packets / retries).
+
+* **Sensors (smoothing, feature extraction)**
+    * **Why FIR:** stable, predictable smoothing with a known delay.
+    * Practical win: if you’re detecting peaks/events (steps, impacts, heart beats), linear-phase FIR avoids shifting different frequency components by different amounts, which can move peak locations.
+    * **Failure mode with phase distortion / inconsistent delay:** event timing drifts (peaks “walk”), so thresholds and peak detectors become unreliable.
+
+* **Medical/science (ECG/EEG morphology preservation)**
+    * **Why FIR:** when clinicians/scientists care about waveform morphology (shape), linear phase helps preserve that shape.
+    * Practical win: you can remove noise without “warping” the key features you measure.
+    * **Failure mode if the filter warps shape:** peak widths/intervals change → wrong measurements (e.g., shifted fiducial points) and misleading visuals.
+
+* **Anti-aliasing / resampling (sample-rate conversion)**
+    * **Why FIR:** strong and controllable stopband attenuation.
+    * Practical win: fewer aliasing artifacts after downsampling; better sound/measurements with less “folded junk.”
+    * **Failure mode if you downsample without enough filtering:** high-frequency content folds into lower bands → “mystery tones” in audio or fake low-frequency structure in sensor data.
 
 **Big idea:**
 FIR = safer and shape-preserving, but usually needs **more computation** (more “taps”) than IIR for the same sharpness.
 
 ---
 
-## 2) The tiny bit of theory you actually need (7 minutes)
+## 3) The tiny bit of theory you actually need (7 minutes)
 
-### 2.1 FIR vs IIR in one paragraph
+### 3.1 FIR vs IIR in one paragraph
 
 * **IIR** uses feedback → efficient, can be sharp at low order, but can distort phase and must be designed carefully.
 * **FIR** uses no feedback → always stable, can be linear-phase, but may need many taps for sharp transitions.
 
-### 2.2 What “taps” mean (in plain words)
+### 3.2 What “taps” mean (in plain words)
 
 An FIR filter is like a weighted moving average:
 
@@ -64,7 +227,7 @@ More taps usually means:
 * Better stopband rejection
 * But more CPU cost and more delay
 
-### 2.3 Linear phase (why it’s a big deal)
+### 3.3 Linear phase (why it’s a big deal)
 
 If your FIR is designed as linear-phase, it tends to:
 
@@ -78,7 +241,7 @@ Did “taps” as “weights of a moving average” make sense without equations
 
 ---
 
-## 3) FIR filter types you’ll actually design (5 minutes)
+## 4) FIR filter types you’ll actually design (5 minutes)
 
 Most FIR designs fit into:
 
@@ -92,7 +255,7 @@ A “notch” FIR can be done, but for a super-narrow notch, it may require many
 
 ---
 
-## 4) The practical FIR design workflow (the “recipe”) (12 minutes)
+## 5) The practical FIR design workflow (the “recipe”) (12 minutes)
 
 This is the core of the class.
 
@@ -187,7 +350,7 @@ Expected thinking:
 
 ---
 
-## 5) A minimal code demo (Python) to teach live (8 minutes)
+## 6) A minimal code demo (Python) to teach live (8 minutes)
 
 This shows a practical FIR low-pass using a window method and safe application.
 
@@ -228,7 +391,7 @@ Could a non-math learner understand “weights + sliding average”? If not, say
 
 ---
 
-## 6) The 8 most common FIR mistakes (and quick fixes) (7 minutes)
+## 7) The 8 most common FIR mistakes (and quick fixes) (7 minutes)
 
 ### Mistake 1: Ignoring sampling rate
 
@@ -280,7 +443,7 @@ A filter that looks good on paper may remove important features.
 
 ---
 
-## 7) Application modules (pick 3–4) (10–12 minutes)
+## 8) Application modules (pick 3–4) (10–12 minutes)
 
 ### Module A — Smoothing sensors (low-pass FIR)
 
@@ -347,7 +510,7 @@ If learners can answer, they’re designing like engineers without math.
 
 ---
 
-## 8) Quick practical cheat sheet (4 minutes)
+## 9) Quick practical cheat sheet (4 minutes)
 
 ### Default starter settings (good for many classes)
 
@@ -372,7 +535,7 @@ If learners can answer, they’re designing like engineers without math.
 
 ---
 
-## 9) Wrap-up: what learners should remember (2 minutes)
+## 10) Wrap-up: what learners should remember (2 minutes)
 
 1. FIR filters are stable and can preserve waveform shape (linear phase).
 2. “Taps” control sharpness, noise rejection, **and** delay.
