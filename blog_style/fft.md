@@ -61,6 +61,44 @@ When you run an FFT on a chunk of samples, you get **bins**:
 * Each bin corresponds to a **frequency** (like 0 Hz, 10 Hz, 20 Hz… depending on settings).
 * Each bin has a **strength** (magnitude) and often a **phase** (timing offset).
 
+Here’s a mental model you can keep in your head:
+
+```
+Time chunk x[n]  ──FFT──>  bins k = 0..N/2
+
+bin k (at frequency fk) contains:
+  - magnitude |X[k]|  = “how much of fk is present?” (peak height)
+  - phase     ∠X[k]   = “where that wave is in its cycle at the start of the chunk?”
+```
+
+#### Strength (magnitude): “how loud is this frequency?”
+
+* If you plot a spectrum, **magnitude** is basically the **height of the bar/peak** at that frequency.
+* Big magnitude at (say) 60 Hz often means “there’s a strong 60 Hz repeating pattern.”
+* In audio, magnitude relates to perceived loudness of a tone. In vibration, it relates to how strongly the machine is shaking at that rate.
+
+#### Phase: “how shifted in time is that frequency ingredient?”
+
+Phase is easier to understand if you imagine the *same* sine wave starting at different points.
+
+```
+Same frequency, different phase (time shift)
+
+phase ~ 0°:      sin wave starts at 0 going up   :  /\  /\  /\
+phase ~ 90°:     starts near its peak            :  \_/\_/\_/
+phase ~ 180°:    starts inverted                 :  \/  \/  \/
+```
+
+Practical notes (no heavy math required):
+
+* **Magnitude tells you “what frequencies exist.”**
+* **Phase tells you “how those frequencies line up in time.”**
+* Phase matters a lot when you care about **timing / alignment**, for example:
+  * combining signals from multiple microphones/sensors,
+  * estimating delay (time-of-flight),
+  * reconstructing a waveform accurately from frequency components.
+* For many “find the peaks” tasks (hum detection, dominant RPM frequency), you can focus on magnitude first.
+
 **Most beginners focus on magnitude first** because it answers “what frequencies are present?”
 
 ### 2.3 Sampling rate sets the ceiling (Nyquist)
@@ -95,6 +133,125 @@ So far we used only `fs/2` and `fs/N`. Would a non-math reader still be okay? If
 
 ---
 
+## 2.5 Spectral leakage (why peaks “smear” in real FFTs)
+
+Spectral leakage is the **#1 reason** your FFT plot doesn’t look like a clean textbook picture.
+
+#### What it is (an analogy you can picture)
+
+Imagine the FFT as a **rack of tuning forks** (or piano keys).
+
+* Each FFT bin is one “key” at a specific frequency.
+* The FFT’s job is to answer: **“If I try to explain this chunk using these fixed keys, how much of each key do I need?”**
+
+Now the important part:
+
+* If your signal contains a tone that is **exactly** one of those keys, it matches that bin extremely well → you get **one tall spike**.
+* If your signal contains a tone that does **not** land exactly on the FFT’s frequency grid, the FFT still has to explain it using the **nearest available bins**.
+  That means the “best explanation” uses a **mix of nearby bins**, so the energy shows up as a **main peak plus smaller neighbors**.
+
+A concrete picture you can imagine:
+
+* Suppose your settings make bin spacing `fs/N = 1 Hz`.
+  That means the FFT has bins at 49 Hz, 50 Hz, 51 Hz, 52 Hz, ...
+* If the real tone is **50.0 Hz**, it lines up perfectly → mostly one bin.
+* If the real tone is **50.3 Hz**, there is **no 50.3 Hz bin**.
+  The FFT can’t place a spike at “50.3” because it only reports energy at the bin frequencies.
+  Instead, the result spreads into the closest bins (50 Hz, 51 Hz, and a few neighbors).
+
+> Want the exact way to compute the nearest bin index from `fs`, `N`, and `f0`? Jump to **“(Optional) Which bin is the “closest” one? (tiny formula box)”** below.
+
+That spreading across neighbors is **spectral leakage**.
+
+A second mental picture (time-domain):
+
+* You’re taking a **short photo** of a repeating wave.
+* If the wave doesn’t “end nicely” at the photo boundary, the start and end don’t connect smoothly.
+* That mismatch behaves like an extra sharp edge, and sharp edges create extra frequency content.
+
+So leakage is not “random noise.” It’s a predictable artifact of:
+
+1) using a **finite chunk**, and
+2) the tone not lining up perfectly with the FFT’s bin grid.
+
+#### Why it happens (the “hard cut” problem)
+
+An FFT doesn’t analyze an infinite signal. It analyzes a **finite window of N samples**.
+That means we’re effectively taking your infinite/continuous signal and doing a “hard cut”:
+
+* If the waveform doesn’t land smoothly at the boundaries,
+* the chunk has a **discontinuity** at the start/end,
+* and sharp discontinuities create **lots of extra frequencies**.
+
+Two common situations:
+
+1) **Coherent sampling (best case)**: the chunk contains an integer number of cycles
+2) **Non-coherent sampling (common case)**: it contains a fractional number of cycles
+
+#### How it looks in the spectrum
+
+```
+Case A: tone lands exactly on an FFT bin (best case)
+Magnitude
+  |
+  |        |
+  |        |
+  |________|____________________ frequency
+           f0
+
+Case B: tone is between bins (common case)
+Magnitude
+  |
+  |      |\
+  |     |  \
+  |_____|____\____\____\________ frequency
+        f0   (energy smeared into neighbors)
+```
+
+#### How to reduce leakage (practical knobs)
+
+* **Window the chunk** (most common fix):
+  * A Hann window is a great default.
+  * Intuition: instead of a “hard cut,” you gently fade the chunk in/out so the edges don’t create sharp jumps.
+* **Use a longer chunk (bigger N)**:
+  * Improves frequency resolution (`fs/N`) and can make peaks easier to separate.
+  * Doesn’t eliminate leakage by itself, but often makes the picture less confusing.
+* **If you own the experiment, try coherent sampling**:
+  * Choose `N` (or the capture duration) so important tones complete an integer number of cycles inside the chunk.
+* **Don’t confuse zero-padding with fixing leakage**:
+  * Zero-padding makes the curve look smoother (more plotted points), but it doesn’t remove leakage energy.
+
+If you want to see leakage in action over time (instead of one snapshot), jump to the **spectrogram / STFT** idea later.
+
+#### (Optional) Which bin is the “closest” one? (tiny formula box)
+
+The FFT doesn’t let you place energy at *any* frequency you want. It reports at a fixed grid of bin frequencies.
+
+For an `N`-point FFT with sampling rate `fs`:
+
+* Bin spacing:
+  * `Δf = fs / N`
+* Bin `k` corresponds to frequency:
+  * `f_k = k * fs / N`  (for `k = 0, 1, ..., N-1`)
+  * For real signals, we usually look at `k = 0..N/2` (0 to Nyquist).
+
+If the “real” tone is at frequency `f0`, the bin index it lines up with (not necessarily an integer) is:
+
+* `k0 = f0 / Δf = f0 * N / fs`
+
+The nearest actual FFT bin is then:
+
+* `k_nearest = round(k0)`
+
+And the two bins it sits between are:
+
+* `k_left = floor(k0)`
+* `k_right = ceil(k0)`
+
+So in the earlier example with `Δf = 1 Hz` and `f0 = 50.3 Hz`, you get `k0 = 50.3`, meaning it’s between bins 50 and 51—exactly why energy shows up in both (and more via leakage).
+
+---
+
 ## 3) The practical FFT “recipe” (10 minutes)
 
 This is the part learners bookmark.
@@ -121,6 +278,8 @@ A **window** smoothly tapers the chunk edges so your FFT behaves better.
 Common beginner-friendly choice:
 
 * **Hann window** (often a great default)
+
+> If you want a clearer intuition for *why* windowing helps, see **2.5 Spectral leakage**.
 
 ### Step D — Run FFT
 
@@ -224,6 +383,8 @@ That region is not meaningful for sampled data.
 Leakage makes peaks wider and confusing.
 
 **Fix:** default to Hann unless you know why not.
+
+> (Background) This is the classic **spectral leakage** effect—see **2.5**.
 
 ### Mistake 4: Confusing “bin index” with “frequency”
 
