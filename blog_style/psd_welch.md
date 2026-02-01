@@ -32,6 +32,8 @@ But in real data, FFT plots often look:
 * **Inconsistent** from one time segment to another
 * Hard to compare quantitatively
 
+![Raw FFT Periodogram (Gray) vs Welch PSD (Red)](images/noisy_fft_vs_welch.png)
+
 That’s because:
 
 * Real signals are noisy
@@ -40,12 +42,82 @@ That’s because:
 
 **Key motivation for PSD:**
 
-> We want a spectrum that tells us **how power is distributed across frequencies**, not just “what peaks appear in one snapshot.”
+> We want a spectrum that tells us **how power is typically distributed across frequencies**, not just “what peaks happened to show up in this one FFT window.”
 
-PSD gives you:
+### Why a single FFT snapshot can mislead you (concrete + numeric example)
 
-* A **statistical view** of frequency content
-* Something you can **average, compare, and integrate**
+Imagine your signal contains:
+
+* a real, steady **tone at 60 Hz** (like mains hum), and
+* broadband **random noise** (sensor noise, microphone hiss, etc.).
+
+Now take **three different 1‑second chunks** of the same recording and compute an FFT magnitude (or a single periodogram) for each chunk.
+
+Here’s the key idea in one line:
+
+> What you measure at “60 Hz” in one chunk is **tone + that chunk’s random noise contribution near 60 Hz**.
+
+#### Tiny numeric toy example (shows the “wiggle” immediately)
+
+Assume the *true* tone contributes a fixed power of **10 units** at 60 Hz.
+Noise is random, so in each 1‑second chunk it might contribute something like **+3**, **−2**, or **+1** units near 60 Hz (the sign here is just intuition for “adds/subtracts”; the important part is that it changes chunk-to-chunk).
+
+So the spectrum estimate at 60 Hz might look like:
+
+* Chunk A: measured(60 Hz) ≈ 10 + 3 = **13**
+* Chunk B: measured(60 Hz) ≈ 10 − 2 = **8**
+* Chunk C: measured(60 Hz) ≈ 10 + 1 = **11**
+
+Same underlying signal. Same real tone. Different FFT snapshot → different peak height.
+
+The same randomness creates **spurious spikes** elsewhere:
+
+* Chunk A might show a “peak” at 47 Hz,
+* Chunk B might show one at 52 Hz,
+* Chunk C might show one at 18 Hz,
+
+…even though there is no real tone at those frequencies.
+
+So a single FFT answers a fragile question:
+
+> “What does the spectrum look like in *this* one chunk?”
+
+But for most engineering decisions you actually want:
+
+> “What’s the *repeatable* frequency content of the process that generated this signal?”
+
+### What PSD changes (and why it becomes stable)
+
+A PSD estimate (especially Welch) does this:
+
+1. take many chunks,
+2. compute a spectrum for each,
+3. then **average** them.
+
+Averaging doesn’t magically remove noise from the signal.
+It removes the **randomness of the estimate**.
+
+Result:
+
+* The true, repeatable components (like a real 60 Hz tone) stay visible.
+* The “one-off” random spikes tend to cancel out.
+* The noise floor becomes a stable baseline you can measure.
+
+### What “average / compare / integrate” means (in practice)
+
+* **Average:**
+  * If you compute the PSD again tomorrow (same sensor, similar conditions), you get a very similar curve.
+  * That’s what “repeatable” means here.
+
+* **Compare:**
+  * You can compare two conditions quantitatively.
+  * Example: after adding shielding, did the **60 Hz band** drop by 10 dB? Did the **high-frequency noise floor** drop?
+
+* **Integrate:**
+  * PSD is “power per Hz.” If you take the **area under the curve** in a band, you get **total power in that band**.
+  * Example: integrate 49–61 Hz → one number that measures hum severity.
+
+This is why PSD is the standard tool for measurement, monitoring, and diagnostics: it gives you a spectrum that’s stable enough to turn into decisions.
 
 ---
 
@@ -310,6 +382,8 @@ Common examples:
 ### 7.3 Practical bandpower code
 
 ```python
+import numpy as np
+
 def bandpower(freqs, psd, f_low, f_high):
     """
     Compute bandpower by integrating PSD over [f_low, f_high].
