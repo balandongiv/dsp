@@ -1,11 +1,16 @@
 \chapter{Sampling Theorem and Anti-Aliasing Filters}
 % Usefull resource
-% https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)/10%3A_Sampling_and_Reconstruction/10.02%3A_Sampling_Theorem
-% https://www.geeksforgeeks.org/electronics-engineering/nyquist-sampling-theorem/
-%  https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html
-% https://www.mathworks.com/discovery/nyquist-theorem.html
-% https://www.allaboutcircuits.com/technical-articles/nyquist-shannon-theorem-understanding-sampled-systems/
-%  https://www.geeksforgeeks.org/electrical-engineering/sampling-in-digital-communication/
+\href{https://eng.libretexts.org/Bookshelves/Electrical_Engineering/Signal_Processing_and_Modeling/Signals_and_Systems_(Baraniuk_et_al.)/10%3A_Sampling_and_Reconstruction/10.02%3A_Sampling_Theorem}{Bookshelves}
+
+\href{https://www.geeksforgeeks.org/electronics-engineering/nyquist-sampling-theorem/}{text}
+
+\href{https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html}{text}
+
+\href{https://www.mathworks.com/discovery/nyquist-theorem.html}{text}
+
+\href{https://www.allaboutcircuits.com/technical-articles/nyquist-shannon-theorem-understanding-sampled-systems/}{text}
+
+\href{https://www.geeksforgeeks.org/electrical-engineering/sampling-in-digital-communication/}{geeksforgeeks} 
 
 \chapter{Sampling Theorem and Anti-Aliasing Filters}
 
@@ -18,10 +23,12 @@
 \paragraph{What this chapter is (and is not).}
 This chapter is a practitioner guide to \emph{choosing sampling rates and designing anti-aliasing for industrial measurements}.
 We avoid proofs and reconstruction derivations; instead we focus on:
-(i) assumptions you must verify,
-(ii) tunable parameters you must choose,
-(iii) how you validate that your choice worked,
-(iv) what can go wrong and how to detect it early.
+\begin {itemize}
+\item  assumptions you must verify,
+\item  tunable parameters you must choose,
+\item  how you validate that your choice worked,
+\item  what can go wrong and how to detect it early.
+\end{itemize}
 
 \paragraph{Signal-chain framing (industrial instrumentation).}
 Think in this exact order:
@@ -31,15 +38,20 @@ Think in this exact order:
 
 \paragraph{Black-box contract.}
 \textbf{Inputs you must have (or estimate):}
-(i) raw samples $x[n]$ and original sample rate $f_s$,
-(ii) the \emph{feature band} you care about (e.g., 0--5 kHz envelope band),
-(iii) likely interference (EMI tones, switching noise, ultrasonic content),
-(iv) constraints: CPU, storage, latency, and whether processing is offline or real-time.
+\begin{itemize}
+  \item raw samples $x[n]$ and original sample rate $f_s$,
+\item the \emph{feature band} you care about (e.g., 0--5 kHz envelope band),
+\item likely interference (EMI tones, switching noise, ultrasonic content),
+\item constraints: CPU, storage, latency, and whether processing is offline or real-time.
+\end{itemize}
 
 \textbf{Outputs you must produce:}
-(i) chosen target sample rate $f_s'$,
-(ii) anti-alias filter specification (passband/stopband edges, attenuation, ripple, latency),
-(iii) a validation artifact set: (a) before/after PSD, (b) filter response, (c) at least one metric.
+\begin{itemize}
+  \item chosen target sample rate $f_s'$,
+  \item anti-alias filter specification (passband/stopband edges, attenuation, ripple, latency),
+  \item a validation artifact set: (a) before/after PSD, (b) filter response, (c) at least one metric.
+\end{itemize}
+
 
 \paragraph{Minimum evidence checklist (what you show a reviewer).}
 \begin{itemize}
@@ -48,7 +60,7 @@ Think in this exact order:
   \item A PSD of the resampled signal showing no unexpected new low-frequency content.
   \item A metric such as alias-energy ratio or in-band SNR improvement.
 \end{itemize}
-
+For time being, just ignore what is the PSD,we will discuss in detail about it later.
 \paragraph{What can go wrong (and how to detect it).}
 \begin{itemize}
   \item \textbf{Front-end bandwidth confusion:} your ADC sample rate is high, but the analog path bandwidth is too low, causing amplitude/phase distortion.
@@ -79,6 +91,27 @@ This chapter aims to equip you with the ability to:
 
 \section{Industrial context}
 
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=0.7\textwidth]{/workspaces/dsp/writing/topic2/image/continous_signal.png}
+    \caption{Signal chain from sensor to features, showing where sampling and anti-alias filtering occur.}
+    \label{fig:sampling_chain}
+\end{figure}
+
+\begin{figure}
+    \centering
+    \includegraphics[width=0.7\textwidth]{/workspaces/dsp/writing/topic2/image/discrete_signal.png}
+    \caption{Illustration of aliasing: high-frequency components fold into low frequencies when sampled below Nyquist rate.}
+    \label{fig:aliasing}
+\end{figure}
+
+Modern technology as we know it would not exist without analog-to-digital conversion and digital-to-analog conversion. In fact, these operations have become so commonplace that it sounds like a truism to say that an analog signal can be converted to digital and back to analog without any significant loss of information.
+
+But how do we know that this is indeed the case? Why is sampling a non-destructive operation, when it appears to discard so much signal behavior that we observe between the individual samples?
+
+How on earth can we start with a signal that looks like this see \cite{fig:sampling} vs \cite{fig:aliasing} and end up with something that looks like this?And then dare to claim that the original signal can be restored with no loss of information?
+
+
 In practice we often need to reduce the sampling rate of a signal to lower data storage or computational cost.  For example, high-frequency acoustic emissions may be recorded at 100\,kHz, but condition monitoring algorithms operate on features derived at 10\,kHz.  Anti-alias filtering ensures that high-frequency noise does not masquerade as low-frequency features after down-sampling.  Without it, aliasing can obscure faults or generate spurious events.
 
 
@@ -105,6 +138,174 @@ Detect by looking for narrow peaks that shift when $f_s$ changes and by measurin
 \subsection{Mini vignette: optical sensing}
 Example: photodiode reading a rotating encoder; sampling too low can produce a false lower speed (aliasing looks like speed drop).
 Detect by comparing with a tachometer reference and checking if spectral peaks mirror around Nyquist.
+
+\section{Nyquist Sampling Theorem}
+% The text below is copy and paste from geeksforgeeks link mentioned above.
+Nyquist Theorem also referred to as the Sampling Theorem is a principle of reproducing a sample rate, that is at least twice the frequency of the original signal. This principle is very important in all analog-to-digital conversion and is applied in digital audio and video to minimize a problem referred to as Aliasing.
+
+In digital communication, signals are representations of information that are transmitted from one point to another in a digital format. Nyquist Sampling is a critical theorem that is used to derive the frequency of the signal to reconstruct without aliasing. Aliasing refers to the distortion or unwanted noise that may destroy a signal's integral value.
+
+\subsection{What is the Nyquist Sampling Theorem?}
+
+It was given by Harry Nyquist Claude, Shannon of Bell Labs first provided the Nyquist-Shannon sampling theorem in the late 1940s. Harry expressed the Nyquist Sampling Theorem which established the principle of using sampling to convert a continuous analog signal to a digital signal. He produced a sample rule that should be followed to determine appropriate sample rates for differing sounds.
+
+The Nyquist theorem, also known as the Nyquist–Shannon sampling theorem, defines the conditions under which a continuous-time signal can be sampled and perfectly reconstructed from its samples, without losing any information. The Nyquist theorem holds that a continuous-time signal can be perfectly reconstructed from its samples if it is sampled at a rate greater than twice its highest frequency components. This is known as the Nyquist rate \href{https://www.mathworks.com/discovery/nyquist-theorem.html}{Natlab}.
+
+
+It states that to reconstruct a continuous analog signal from its sampled version accurately, the sampling rate must be at least twice the highest frequency present in the signal. This ensures that there are enough samples taken per unit of time to capture all the details of the original waveform without introducing aliasing, which can cause distortion or artifacts in the reconstructed signal.
+
+The Formula for Nyquist Sampling Theorem can be given as
+
+% f
+% s
+% >
+% =
+% 2
+% f
+% m
+% f 
+% s
+% ​
+%  >=2f 
+% m
+% ​
+ 
+
+
+
+% Where,
+
+% f
+% s
+% f 
+% s
+% ​
+%   refers to frequency signal
+
+% f
+% m
+% f 
+% m
+% ​
+%   refers to max frequency
+
+The Theorem is important in the various fields such as audio and image processing, where analog signals are commonly converted into digital form. By understanding the concept of Nyquist sampling theorem, we can determine the appropriate sampling rates to ensure the accuracy of the digital representation of analog signals.
+
+\subsection{How Nyquist Sampling Theorem Works?}
+
+The Nyquist Sampling Theorem explains the relationship between the sample rate and the frequency of the measured signal. It is used to suggest that the sampling rate must be twice the highest frequency in the signal. It is used to reconstruct any signal from samples. A sample is basically the number of times an analog signal is measured per value of time (typically seconds).
+\begin{itemize}
+  \item Relationship Between Sampling Rate and Signal Frequency: T he Theorem States that Sampling rate(fs) should be greater than or equal to the twice the highest frequency component(fm) in the signal.
+ \item Preventing Aliasing: When the Sampling rate is double the highest frequency of the signal, Aliasing can be avoided. Aliasing occurs when the high frequency parts of the signal occurs in the lower frequency, causing distortion.
+ \item Reconstruction of Signals: The Nyquist theorem tells us that if we sample a signal at a rate higher than twice its highest frequency, we can reconstruct the original analog signal from these samples. This is done using methods like interpolation and reconstruction algorithms, ensuring we don't lose important information from the original signal.
+ \item Concept of Sampling: Sampling is simply capturing the strength of an analog signal at specific moments in time. These captured strengths, or samples, create a digital version of the original signal. So, by taking enough samples, we can accurately represent the analog signal in digital form.
+\end{itemize}
+
+\subsection{Example}
+
+
+For example, If we were to store sound like music in a CD, the audio signal must be sampled at a rate of at least 40,000 Hz to reproduce the 20,000 Hz signal.
+
+The sampling rate must be at least twice the highest frequency in the signal. 
+
+
+
+Let 
+
+
+
+Original frequency be 20,000 Hz
+
+
+
+Since fs >= 2fm 
+
+
+
+The reproduced sample rate must be 40,000 Hz.
+\section{Show good example as in \href{https://www.allaboutcircuits.com/technical-articles/nyquist-shannon-theorem-understanding-sampled-systems/L}{text}}
+
+
+If we apply the sampling theorem to a sinusoid of frequency fSIGNAL, we must sample the waveform at fSAMPLE ≥ 2fSIGNAL if we want to enable perfect reconstruction. Another way to say this is that we need at least two samples per sinusoid cycle. Let’s first try to understand this requirement by thinking in the time domain.
+
+In the following plot, the sinusoid is sampled at a frequency that is much higher than the signal frequency.
+To better visualize what this sampling procedure has given us, we can plot the sample values and then connect them with straight lines. The straight-line approximation shown in the next plot looks exactly like the original signal: the sampling frequency is very high relative to the signal frequency, and consequently the line segments are not noticeably different from the corresponding curved sinusoid segments.
+As we reduce the sampling frequency, the appearance of the straight-line approximation diverges from the original.
+At fSAMPLE = 5fSIGNAL, the discrete-time waveform is no longer a pleasing representation of the continuous-time waveform. However, notice that we can still clearly identify the frequency of the discrete-time waveform. The cyclic nature of the signal has not been lost.
+
+\subsection{The Threshold: Two Samples per Cycle}
+
+Idea is from \href{https://www.allaboutcircuits.com/technical-articles/nyquist-shannon-theorem-understanding-sampled-systems/L}{text}
+
+
+The data points produced by sampling will continue to retain the cyclic nature of the analog signal as we decrease the number of samples per cycle below five. However, eventually we reach a point at which frequency information is corrupted. Consider the following plot:
+
+ With fSAMPLE = 2fSIGNAL, the sinusoidal shape is completely gone. Nevertheless, the triangle wave created by the sampled data points has not altered the fundamental cyclical nature of the sinusoid. The frequency of the triangle wave is identical to the frequency of the original signal.
+
+However, as soon as we reduce the sampling frequency to the point at which there are fewer than two samples per cycle, this statement can no longer be made. Two samples per cycle, for the highest frequency in the original waveform, is therefore a critically important threshold in mixed-signal systems, and the corresponding sampling frequency is called the Nyquist rate:
+The next two plots demonstrate the loss of cyclical equivalency that occurs when the sampling frequency drops below the Nyquist rate.
+
+
+At fSAMPLE = 1.9fSIGNAL, the discrete-time waveform has acquired fundamentally new cyclical behavior. Full repetition of the sampled pattern requires more than one sinusoid cycle.
+
+However, the effect of insufficient sampling frequency is somewhat difficult to interpret when we have 1.9 samples per cycle. The next plot makes the situation more clear.
+
+If you knew nothing about a sinusoid and performed an analysis using the discrete-time waveform resulting from sampling at 1.1fSIGNAL, you would form seriously erroneous ideas about the frequency of the original signal. Furthermore, if all you have is the discrete data, it is impossible to know that frequency characteristics have been corrupted. Sampling has created a new frequency that was not present in the original signal, but you don’t know that this frequency was not present.
+
+The bottom line is this: When we sample at frequencies below the Nyquist rate, information is permanently lost, and the original signal cannot be perfectly reconstructed.
+
+ 
+\section{Aliasing in Nyquist Theorem}
+
+Aliasing in Nyquist Theorem is simply referred to as the unnatural disturbance that may occur during when the signals are reconstructed from one form to another. It may be referred to as the unwanted frequencies in an audio recording or strange patterns in an image or information that is necessarily lost during analog to digital conversion. Jitter noise in audio may be regarded as Aliasing. To fix the problem of aliasing, Nyquist derived this theorem.
+
+Aliasing causes different signals to become indistinguishable from each other after sampling. When a signal is sampled below the Nyquist rate, high-frequency components are “folded” back into lower frequencies, creating inaccurate data in the reconstructed digital signal. This can result in distortion, loss of important details, and the appearance of artifacts that were not present in the original signal. These issues can degrade audio quality, distort images, and corrupt measurements in engineering applications \href{https://www.mathworks.com/discovery/nyquist-theorem.html}{mathworks}.
+
+\subsection{Disadvantages of Aliasing}
+  \begin{itemize}
+    \item It leads to noise, which can disrupt a signal.
+\item It leads to distortion and pixelation of of any signal.
+\item It disrupts data signal transmission.
+\item It can lead to degrade the quality of the signal which can lead to loss of data.
+\item It can interfere with the accurate detection of signals, leading to missed or false detections.
+\item It can cause misinterpretation of the signal
+    \end
+
+    \subsection{Characteristics of Nyquist Sampling Theorem}
+The Nyquist–Shannon sampling theorem is an essential principle for digital signals to avoid a type of distortion known as Aliasing.
+Sampling is a process of converting a signal into a sequence of digital values.
+Aliasing can be prevented with a variety of anti-aliasing tools, such as low-pass filters that filter out high frequencies.
+The Sampling Theorem states that a signal can be exactly reproduced if it is sampled at a frequency F, where F is greater than twice the maximum frequency in the signal.
+It is also known as the Nyquist-Shannon theorem or the Whittaker-Nyquist-Shannon sampling theorem.
+The sampling theorem is critical to prevent aliasing in a waveform.
+
+\subsection{Filter Design with MATLAB: Preventing Aliasing with the Nyquist Theorem}
+
+Aliasing is a fundamental challenge in digital signal processing—once it occurs, it cannot be reversed. To prevent aliasing, it’s essential to understand the Nyquist theorem.
+
+An anti-aliasing filter is a low-pass filter applied to a signal before it is sampled for digital processing. The filter’s main purpose is to remove frequency components that are higher than half the sampling rate. By attenuating or eliminating these high-frequency components, the anti-aliasing filter ensures the sampled signal does not contain frequencies that would be misrepresented as lower frequencies after sampling.
+
+In practical systems anti-aliasing filters are typically implemented as analog electronic circuits, or as digital filters during resampling. You can design filters, such as anti-aliasing filters, in MATLAB.
+
+
+\subsection{ Applications of Nyquist Sampling Theorem}
+
+The Nyquist theorem is the cornerstone of digital signal processing. This principle enables reliable reconstruction, manipulation, and analysis of real-world signals using digital systems, forming the basis for technologies such as audio and video recording, communications systems, and medical imaging. Without the Nyquist theorem, the transition from analog to digital processing would be prone to errors, such as aliasing.
+
+\begin{itemize}
+  \item Sampling Rate: It is used to provide the minimum sampling rate for signal reconstruction.
+\item  In Audio: It is used to capture analog or simple audio from digital mediums.
+\item Digital Transmission: It is used to provide accurate digital data transmission in digital mediums.
+\item Image Sampling: It is quite helpful in image sampling by measuring the twice of original size of Image.
+\item Reducing Aliasing in Audio Signals: It can successfully reproduce audio signals without aliasing.
+\item FM Radio Signals: It is used to sample FM radio signals by the nyquist formula.
+\item Data Compression: It can reduce the size of data without content or information loss.
+\item Medical Imaging: It is majorly used in medical instruments such as MRI (Magnetic Resonance Imaging) and CT Scans (Computed Tomography), The Nyquist theorem is used to play an important role in finding the sampling rate of the original signal.
+
+\end{itemize}
+
+
+In conclusion, Nyquist Sampling Theorem is used to determine the sampling level without aliasing in Digital Communication. It is very important to reproduce any signal without noise, and used in various fields such as Audio and Digital transmission, Radio Signals and FM radio signals. It is mainly used to prevent distortion in Digital audio communication.
 
 
 \section{Core concepts}
@@ -537,3 +738,8 @@ The Week\,2 demonstration script samples a synthetic vibration signal at high an
   \item Sampling theorem statement and aliasing condition 【874713969011553†L160-L166】.
   \item Rule of thumb for FIR filter order from Harris 【351596994309255†L169-L186】.
 \end{itemize}
+
+
+
+Conclusion
+We’ve covered the Shannon sampling theorem and the Nyquist rate, and we tried to gain some insight into these concepts by looking at the effect of sampling in the time domain. In the next article, we’ll explore this topic from the perspective of the frequency domain.
