@@ -43,6 +43,57 @@ IIR filters are efficient, but because they use **feedback**, they must be desig
 
 ---
 
+## 1.5) Why not just use FIR for everything? (the motivation for IIR) (4 minutes)
+
+FIR filters are a great default because they’re stable and can preserve waveform shape (linear phase).
+
+But in real systems, FIR hits **practical limits** fast—especially when you need **sharp** filtering *and* you care about real-time performance.
+
+### The 3 common “pain points” with FIR
+
+1. **Too many taps for sharp specs**
+   * If you want a narrow transition band (very sharp cutoff) or a deep stopband, FIR often needs **hundreds or thousands** of taps.
+
+2. **Latency becomes unacceptable**
+   * Linear-phase FIR has delay roughly proportional to tap count.
+   * That delay can break:
+     * real-time control loops (extra delay can destabilize)
+     * live audio (latency feels “disconnected”)
+     * interactive systems (AR/VR, musical instruments)
+
+3. **CPU / power / memory cost gets real**
+   * Each tap is a multiply-add per sample.
+   * On small devices (wearables, microcontrollers), long FIR filters can be too expensive.
+
+### What IIR gives you instead
+
+IIR uses feedback, which lets you get **similar frequency selectivity** with a **much lower order** (fewer coefficients), which usually means:
+
+* less computation
+* less delay
+* easier real-time deployment
+
+**Tradeoff:** because feedback can ring or become unstable, we design IIR carefully and implement it safely (usually as biquads/SOS).
+
+### A concrete “switch to IIR” example
+
+You’re sampling an IMU at **200 Hz** and want to low-pass at **10 Hz**, but you need the filtered result with minimal lag for control.
+
+* An FIR that’s “clean enough” might require a long filter → noticeable lag.
+* A 2nd–4th order IIR (Butterworth) often gives you a useful smoothing effect with much less delay and compute.
+
+### Stop & Try (1 minute)
+
+Think of one filter you’ve used (or need). Circle the constraint that hurts you most:
+
+* **I can’t afford latency**
+* **I can’t afford CPU/power**
+* **I need a very sharp cutoff / narrow notch**
+
+If you circled any of those, that’s your motivation to learn IIR.
+
+---
+
 ## 2) The tiny bit of theory you actually need (7 minutes)
 
 ### 2.1 What “IIR” really means (in plain words)
@@ -175,11 +226,11 @@ Translate that into:
 
 ### Step C — Start conservative
 
-Pick:
+Use a safe starting point:
 
-* Butterworth
-* modest order (e.g., 2–4)
-* realistic cutoff
+- Butterworth
+- modest order (e.g., 2–4)
+- realistic cutoff
 
 Then evaluate. Don’t over-engineer the first attempt.
 
