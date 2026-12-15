@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_07/Student_Notebook.ipynb",
+  "sha256": "c4b4f5ba5a60fdb3133cc987ad78bcdccbd4b9ad3dec10ec9acaea26f2a6d457",
+  "runtime_seconds": 1.277,
+  "peak_rss_mib": 191.78,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.76247,
+      "status": "PASS",
+      "stdout": "NumPy/SciPy: 2.3.5 1.17.0\n",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.10556,
+      "status": "PASS",
+      "stdout": "MIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs Hz / samples / amplitude unit: 16000.0 160000 normalised digital full scale\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00181,
+      "status": "PASS",
+      "stdout": "Reference ridge maximum error (Hz): 3.6374999999999886\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.00844,
+      "status": "PASS",
+      "stdout": "L,H / window ms / hop ms / bin Hz / frames: 256 128 16.0 8.0 62.5 1249\nL,H / window ms / hop ms / bin Hz / frames: 2048 1024 128.0 64.0 7.8125 155\n",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.39183,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 10,
+      "runtime_seconds": 0.00471,
+      "status": "PASS",
+      "stdout": "Frames / window ms / hop ms / bin Hz: 1249 16.0 8.0 62.5\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_07_Student_Notebook_cell03_fig1.png",
+    "Week_07_Student_Notebook_cell08_fig1.png"
+  ]
+}

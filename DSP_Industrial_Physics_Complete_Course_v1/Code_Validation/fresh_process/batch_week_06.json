@@ -1,0 +1,18 @@
+[
+  {
+    "week": 6,
+    "role": "Lecturer",
+    "returncode": 0,
+    "stdout": "{\"status\": \"PASS\", \"mode\": \"fresh Python process; IPython cell execution; no Jupyter transport\", \"file\": \"/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_06/Lecturer_Notebook.ipynb\", \"sha256\": \"1a58acc558d0aedf8b1a67d1095dc560aec0145929039d9da957eff6d84f6f61\", \"runtime_seconds\": 1.32, \"peak_rss_mib\": 175.72}\n",
+    "stderr": "",
+    "elapsed_seconds": 3.214
+  },
+  {
+    "week": 6,
+    "role": "Student",
+    "returncode": 0,
+    "stdout": "{\"status\": \"PASS\", \"mode\": \"fresh Python process; IPython cell execution; no Jupyter transport\", \"file\": \"/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_06/Student_Notebook.ipynb\", \"sha256\": \"36ae78e99f0857d4653b68e00ca5c75feb17c4394b85829e2c3ee76ee62573a4\", \"runtime_seconds\": 1.344, \"peak_rss_mib\": 175.84}\n",
+    "stderr": "",
+    "elapsed_seconds": 3.286
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_04/Lecturer_Notebook.ipynb",
+  "sha256": "72561cf6d20567d00203cfc40d32f8cfa9831c122d1e4e7f223eb750a505cd31",
+  "runtime_seconds": 2.112,
+  "peak_rss_mib": 238.11,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.18812,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.20112,
+      "status": "PASS",
+      "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nUnit: native amplitude | fs: 64000.0 Hz | samples: 256001 | duration: 4.000015625 s\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00286,
+      "status": "PASS",
+      "stdout": "Reference [2,4] V: mean, raw RMS, SD_0 = 3.0 3.1622776601683795 1.0\nfirst third {'mean': np.float64(-0.01943227367148213), 'raw_rms': np.float64(0.4040824961371913), 'centred_rms': np.float64(0.40361497794856405), 'peak': np.float64(4.162597653499085), 'raw_crest': np.float64(10.301356018365686)} | amplitudes in native amplitude ; crest dimensionless\nmiddle third {'mean': np.float64(-0.017442948432234723), 'raw_rms': np.float64(0.40862081150048), 'centred_rms': np.float64(0.40824834493393997), 'peak': np.float64(4.391479489285325), 'raw_crest': np.float64(10.747077402052895)} | amplitudes in native amplitude ; crest dimensionless\nfinal third {'mean': np.float64(-0.01965151355646298), 'raw_rms': np.float64(0.4071879043563232), 'centred_rms': np.float64(0.4067134217960287), 'peak': np.float64(4.928588863930368), 'raw_crest': np.float64(12.103966771118632)} | amplitudes in native amplitude ; crest dimensionless\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.5849,
+      "status": "PASS",
+      "stdout": "Window: 1280 samples = 0.02 s; first end: 0.019984375 s\n",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 1.1334,
+      "status": "PASS",
+      "stdout": "Second window: 6400 samples = 0.1 s; first end: 0.099984375 s\nOutput lengths: 254722 249602\nMax local raw RMS: 0.5133250245910637 0.4488297776113823 native amplitude\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_04_Lecturer_Notebook_cell03_fig1.png",
+    "Week_04_Lecturer_Notebook_cell07_fig1.png",
+    "Week_04_Lecturer_Notebook_cell09_fig1.png"
+  ]
+}

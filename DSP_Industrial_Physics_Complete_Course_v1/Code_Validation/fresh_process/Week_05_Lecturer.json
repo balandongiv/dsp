@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_05/Lecturer_Notebook.ipynb",
+  "sha256": "bf7ae75693a2117e6fa6b989c0e173d3142912dcd3e46773d5d3cc99fe666297",
+  "runtime_seconds": 0.493,
+  "peak_rss_mib": 120.52,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.2007,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.0163,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nSampling rate: 64000.0 Hz; units: native amplitude\nLesson uses nominal sample-index timing; inspect central JSON for original times.\nSamples: 4096 duration convention N/fs: 0.064\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.09717,
+      "status": "PASS",
+      "stdout": "Full: [0. 1. 1. 1. 0. 0.] valid: [1. 1.]\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.1739,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.00305,
+      "status": "PASS",
+      "stdout": "Reference peak (V): 0.3333333333333333 centroid shift (samples): 4.0\nReference shift (ms): 4.0\nMeasured model centroid delay (ms): 0.0625\nMeasured full-history windows: 4088\nControlled constant startup (V): [2. 4. 6. 6. 6.]\n",
+      "stderr": ""
+    },
+    {
+      "cell": 11,
+      "runtime_seconds": 0.00047,
+      "status": "PASS",
+      "stdout": "Core assertions passed. Preserve original data and document all processing.\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_05_Lecturer_Notebook_cell05_fig1.png",
+    "Week_05_Lecturer_Notebook_cell07_fig1.png"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_02/Student_Notebook.ipynb",
+  "sha256": "1cbe7e2df6e22e56dd95242548b3019de93df7fb47c47b52d3e959c9a4531fb8",
+  "runtime_seconds": 1.255,
+  "peak_rss_mib": 170.85,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.71823,
+      "status": "PASS",
+      "stdout": "Versions 2.3.5 1.17.0\n",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.00198,
+      "status": "PASS",
+      "stdout": "Interval s, Nyquist Hz, alias magnitude Hz: 0.005 100.0 20.0\nEquality error: 1.1324274851176597e-13\n",
+      "stderr": ""
+    },
+    {
+      "cell": 4,
+      "runtime_seconds": 0.18946,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 6,
+      "runtime_seconds": 0.01611,
+      "status": "PASS",
+      "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nOriginal fs, unit, subset N: 64000.0 native amplitude 32000\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.3263,
+      "status": "PASS",
+      "stdout": "New fs Hz, Nyquist Hz: 8000.0 4000.0\nCentral max absolute difference 2.472937601876357 native amplitude\n",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.00127,
+      "status": "PASS",
+      "stdout": "Predicted alias Hz, equality error: 80.0 1.8079981956020674e-13\n180 Hz tone points/cycle at 500 Hz: 2.7777777777777777\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_02_Student_Notebook_cell04_fig1.png",
+    "Week_02_Student_Notebook_cell07_fig1.png"
+  ]
+}

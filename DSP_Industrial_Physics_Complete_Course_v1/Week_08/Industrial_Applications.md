@@ -1,0 +1,20 @@
+# B. Relevance to Industrial Physics
+An industrial physicist connects sensor dynamics and operating conditions to localised activity, and explains what a time-frequency plot can and cannot establish. The benefit of CWT here is a scale-dependent view of transient oscillations; costs include redundant data, wavelet-dependent amplitude conventions and boundary limitations. It is not a replacement for calibration or fault confirmation.
+
+| Application / evidence classification | Physics, measured signal and instrument | Information, collaborators and decision | Measurement limits |
+|---|---|---|---|
+| **Primary: Paderborn local vibration activity; measured research example** | Healthy bearing test-rig vibration from housing accelerometer; native numeric amplitude, calibration unverified, fs64k | Locate relatively brief oscillatory activity; mechanical/condition-monitoring engineer may request matched repetitions and operating context | Healthy label does not label every event. Largest observed absolute sample is only a deterministic selection anchor, not a known impact or defect. Need sensor calibration, tachometer/geometry and independent confirmation for diagnosis. |
+| Acoustic emission during manufacturing; proposed educational scenario | Short acoustic/emission sensor voltage bursts caused by possible contact/fracture/plastic deformation, V only with acquisition calibration | Multiscale localisation could guide an instrumentation/process engineer to synchronised process logs | No dataset supplied here; not claimed as a documented factory deployment. Burst cannot establish crack formation without sensor bandwidth, coupling, background and labelled tests. |
+| Renewable-energy switching transient; proposed educational scenario | Calibrated oscilloscope voltage/current waveform, V/A, during converter operation | Energy/power-electronics engineer compares local oscillation timing and operating transitions | CWT cannot identify cause from colour alone. Need probe transfer function, isolation, adequate sample rate and switching log. Slow PV monitoring records do not support kHz transient claims. |
+
+The research producer documents the bearing measurement apparatus; this course's chosen CWT analysis is an educational application to those measurements, not a claim that the producer used our exact method. Additional industrial scenarios are plausible applications with explicit measurement requirements, not verified adoption claims.
+
+# C. Elective links (conditional on actual syllabi)
+| Elective | Strength and prior knowledge if taught | DSP contribution / integration / coordination |
+|---|---|---|
+| Noise and Vibration | Direct; resonance and mechanical excitation | Localise measured short oscillations across bands; complement mechanical explanations with time/scale evidence. Possible overlap: transient terminology; DSP owns representation/parameter limits, elective owns mechanics. No compulsory elective prerequisite. |
+| Electroacoustics | Direct; transducers, acoustic bursts and bandwidth | Choose multiscale analysis for a calibrated acoustic trace; distinguish uncalibrated coefficient colours from pressure/power. Complement; coordinate sensor/level terminology. |
+| Renewable Energy | Supporting; inverter/switching-system operation | A high-rate voltage/current waveform can be analysed near operating changes; complements system physics. Proposed scenario only; no new circuit analysis. |
+| Solar Technology Systems | Supporting; converter-associated transients if taught | Apply only with suitable waveform acquisition, not low-rate irradiance/power series. Complement, no assumed earlier course. |
+| Communication Electronics | Supporting; changing carriers and bursts | Recognise localised content and multiscale limitations; avoid re-teaching modulation. Coordinate if time-frequency displays already appear there. |
+| Microcontrollers | Supporting; finite memory and sample acquisition | Interpret cost of scales×samples; choose a short record. Complement embedded constraints, no wavelet implementation/hardware programming. |

@@ -1,0 +1,45 @@
+{
+  "dataset": "Individual Household Electric Power Consumption (UCI), attributed first-10080-row subset",
+  "producer": "Georges Hebrail and Alice Berard",
+  "source_url": "https://archive.ics.uci.edu/dataset/235/individual+household+electric+power+consumption",
+  "download_url": "https://archive.ics.uci.edu/static/public/235/individual+household+electric+power+consumption.zip",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Hebrail, G. & Berard, A. (2006). Individual Household Electric Power Consumption [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C58K54.",
+  "original_archive_sha256": "9f84b46ade8a2d8e1286ec4b2b6c2987a45a755c59f263be3b3b3d10dfbda3ff",
+  "original_member": "household_power_consumption.txt",
+  "prepared_file": "household_week.csv",
+  "prepared_sha256": "7160fdcb23d46b746cb1b008fd2c8a6892df2ffb5854e26b94503afdfc98e447",
+  "transformation": "First 10080 original rows (one seven-day duration) selected; date/time parsed to ISO text, global active power duplicated as generic value and power_kw; voltage/current selected. Missing ? values retained as NaN; no filtering/interpolation/aggregation.",
+  "sample_count": 10080,
+  "recording_interval_s": 60,
+  "time_start": "2006-12-16 17:24:00",
+  "time_end": "2006-12-23 17:23:00",
+  "time_zone": "Not stated by original source; naive local timestamps retained, no UTC conversion.",
+  "value_unit": "kW, minute-averaged active power",
+  "units": {
+    "value": "kW",
+    "power_kw": "kW",
+    "voltage_v": "V",
+    "current_a": "A"
+  },
+  "missing_per_column": {
+    "timestamp": 0,
+    "value": 2,
+    "power_kw": 2,
+    "voltage_v": 2,
+    "current_a": 2
+  },
+  "authenticity": "Measured household electricity consumption in Sceaux, France; domestic measurement, not a PV system or industrial plant.",
+  "sensor": "Meter/submeter measurements described by producer; exact model/calibration not established.",
+  "limitations": [
+    "Minute averages cannot reveal 50/60Hz waveform harmonics or rapid electrical transients.",
+    "Subset covers only first week and may not exhibit all seasonal/gap behaviours.",
+    "Dataset-level missing values known; check selected-window missingness before teaching gaps."
+  ],
+  "validation": "HTTP download succeeded; zip and pandas parsing succeeded; 10080 records, timestamps monotonic and 60-second spacing checked.",
+  "prepared_utc": "2026-10-14T22:46:54.274404+00:00",
+  "python_version": "3.12.14",
+  "numpy_version": "2.3.5",
+  "scipy_version": "1.17.0"
+}

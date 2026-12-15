@@ -1,0 +1,3 @@
+# Instructor-only acquisition/parsing dependencies; students use prepared files.
+libarchive-c==5.3
+# Also install ../Code_Validation/requirements.txt. System libarchive is required.

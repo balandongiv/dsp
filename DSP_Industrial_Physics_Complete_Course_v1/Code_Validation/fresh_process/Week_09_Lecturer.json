@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_09/Lecturer_Notebook.ipynb",
+  "sha256": "faf074967aab46a3f7832304ffce3a4c1860d17f4af55ce8eae4804e91a066c6",
+  "runtime_seconds": 1.237,
+  "peak_rss_mib": 192.35,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.75869,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt native amplitude 64000.0 Hz 256001 samples\n",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.14628,
+      "status": "PASS",
+      "stdout": "Pass min/max dB: -0.001821082093578927 0.016840034401611602 | stop max dB: -54.691236918844865\nDelay: 50 samples = 0.78125 ms\nCutoff gain dB: -6.006533449190414\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.07442,
+      "status": "PASS",
+      "stdout": "Impulse symmetry, known delay and two-tone steady-state tests PASS\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.24824,
+      "status": "PASS",
+      "stdout": "Original/output RMS: 0.4066348138297611 0.139144855559749 native amplitude\n",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.00763,
+      "status": "PASS",
+      "stdout": "Trial pass range: -0.026425932404835973 0.00264196560903895 dB\nTrial stop max: -60.59344070159031 dB; delay: 1.5625 ms\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_09_Lecturer_Notebook_cell03_fig1.png",
+    "Week_09_Lecturer_Notebook_cell05_fig1.png",
+    "Week_09_Lecturer_Notebook_cell07_fig1.png"
+  ]
+}

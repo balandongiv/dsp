@@ -1,0 +1,72 @@
+{
+  "Week_01": {
+    "Lesson_Plan.md": "49fb6f347a3f76208f2815abd0503e92293a62920cf9f1bde989dddc42fbc035",
+    "Theory_and_Equations.md": "524b6695697b034905d586d7b1496dcdf2601d58979688916fe89b1bdf3856f2",
+    "Student_Notebook.ipynb": "8735fa5850d778cf7fa91e8b24b84ed1d113eccc38b5aafd0dae497352b90700"
+  },
+  "Week_02": {
+    "Lesson_Plan.md": "27ca119e1e38ea7842bf69245fc8559f27a016ec42dcfb757ab828f04ee7c52a",
+    "Theory_and_Equations.md": "825bbd55f8703f803c1c2ec016e721e4f0c6d9340107540736c0fdccf8fb362f",
+    "Student_Notebook.ipynb": "1cbe7e2df6e22e56dd95242548b3019de93df7fb47c47b52d3e959c9a4531fb8"
+  },
+  "Week_03": {
+    "Lesson_Plan.md": "168f53812d06ccb5254d8c663927d0f4eedfbdd49d631944a9454477a16f6b36",
+    "Theory_and_Equations.md": "e18eb9240f4d6ebd2dd8947d8c97fdecc5913b22f64ca05b1acc460dae3280ad",
+    "Student_Notebook.ipynb": "29cd09c31a05f52788c3e37c252d4772f52b943d83716f79c6d7aec95fdd1709"
+  },
+  "Week_04": {
+    "Lesson_Plan.md": "99da714ab8f50c997a7fcbdf7ab089c11c524c641c2d1a317491fe3594f86c60",
+    "Theory_and_Equations.md": "75e4229249e03af66f1ee33592ca429f079c05e82e1cd36509b16379fc257d94",
+    "Student_Notebook.ipynb": "cac66f577e7ef972207ae3e0cd5a454140bfef44c81988ab910cb9f35709ba3c"
+  },
+  "Week_05": {
+    "Lesson_Plan.md": "b9fc4316a077bc40fee8193b4f91cff553051ba0c072ac75c4d6306434a8c6f2",
+    "Theory_and_Equations.md": "a8ccbc029f90c3a5bff2180cbdcb0cdc22c08d4053cc3a52249a3964499ac432",
+    "Student_Notebook.ipynb": "53adcdb1e7ba7d3509419c65e7bd13d816fdc97b9674a2d90c568bd296d19cc2"
+  },
+  "Week_06": {
+    "Lesson_Plan.md": "0925a616de8632558c17bf01fefca7783db1fff4b34afeeb22c0dd609d35a9f5",
+    "Theory_and_Equations.md": "05a14780b55c8b3aaff26998978f1f176458e0ff19ebcfb31004f14fd09d7dd3",
+    "Student_Notebook.ipynb": "36ae78e99f0857d4653b68e00ca5c75feb17c4394b85829e2c3ee76ee62573a4"
+  },
+  "Week_07": {
+    "Lesson_Plan.md": "3519de44928f2211017689064789c009ad4a1921962bfb73d221effd7e24f5a9",
+    "Theory_and_Equations.md": "6e885a784eb9b998e088dfa2d0e1cd28962ff0566f365978c1c8928989a6bdbf",
+    "Student_Notebook.ipynb": "c4b4f5ba5a60fdb3133cc987ad78bcdccbd4b9ad3dec10ec9acaea26f2a6d457"
+  },
+  "Week_08": {
+    "Lesson_Plan.md": "e3fece414a608e2043bef2105c34f7c1af125b97c44918d2eb28d60c817eb841",
+    "Theory_and_Equations.md": "19e6ed5afc831293c77dccd8d688f5bf4eb79c4eadf85692083f4e66af791e03",
+    "Student_Notebook.ipynb": "44bacf7b7957f56cd9f6b3d461181a6588555d81a560eef33f29e4a0515ea901"
+  },
+  "Week_09": {
+    "Lesson_Plan.md": "4148892fce197dbd2236cd066b9c2836793330f8e9fc9820046b94ab82305fbb",
+    "Theory_and_Equations.md": "867c48a92906446b0c54385bcfc827476d9aceb92d5bd811bf79d2db4edf71cb",
+    "Student_Notebook.ipynb": "dfd6d9392806170ba0155635de1369905640738ef3a15b88519d043e56bd074f"
+  },
+  "Week_10": {
+    "Lesson_Plan.md": "bdd608d6cb8a29d7a0e4c87b3fed7be8db4b9a6100857d6a5c9e24cf9bf096e3",
+    "Theory_and_Equations.md": "1e3e2bbae252bd823dacf26ed731f65bd2f87302ad1f15b625e6d9b79404b205",
+    "Student_Notebook.ipynb": "aa6d06b068475a9e620f752c8b98772b92f2062e27fb29621641d30eedc041ab"
+  },
+  "Week_11": {
+    "Lesson_Plan.md": "5f7d92e8ba231963eca6f052591c38be521067c3507d17817314a024d9c45237",
+    "Theory_and_Equations.md": "58f4f1a6757f5b164d7109a3e1a6c79996e9e0d63b7bbf6b292c2f0ac7378905",
+    "Student_Notebook.ipynb": "3572ce03736b9613687f006f769860f532b78a703debc30c1c5cf4d9e0b7182d"
+  },
+  "Week_12": {
+    "Lesson_Plan.md": "aef70ae00a014cad70796e82ed4149756fe42ff2599034aca0ff844abed63c4d",
+    "Theory_and_Equations.md": "18fefe4328eec691c59b7a2b03964b63df588ad00969ecb08aa5abf191dcbaf0",
+    "Student_Notebook.ipynb": "242d4de6815ba97675e654102b79dfe6ffb57d260af4583b2cbf20dc4d094b3a"
+  },
+  "Week_13": {
+    "Lesson_Plan.md": "51507ef45eaa89f2f429d2d7322470493fc5976162d5dba19bb587ba75dabf21",
+    "Theory_and_Equations.md": "d597ccbb9e687de9f661345c8efb4293ee3f09265b694be64b47edbc4356caa3",
+    "Student_Notebook.ipynb": "29d8ba15833be72ac2ae4568d6287ffbe86155b0472cc6c4220d790d0ff12463"
+  },
+  "Week_14": {
+    "Lesson_Plan.md": "6d8ead55d2249ea7ebe256432b3a0f61d6ad87a187ad6135b22b2a1847d77dab",
+    "Theory_and_Equations.md": "a9b31554751ac9e1eebf133b0edbe9796c51c8788e9ad31ecc625c983abd08c0",
+    "Student_Notebook.ipynb": "53668010ad04e80bc571b3419a23c47d32d71589a090335a51f06d1541678efa"
+  }
+}

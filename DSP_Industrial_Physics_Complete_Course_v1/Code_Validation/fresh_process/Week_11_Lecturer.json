@@ -1,0 +1,63 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_11/Lecturer_Notebook.ipynb",
+  "sha256": "8ca886be49586d9a9936ecb6c3d515a61429d468c4f358c9f996be4808c716af",
+  "runtime_seconds": 0.905,
+  "peak_rss_mib": 165.3,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.67712,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.00156,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 4,
+      "runtime_seconds": 0.00257,
+      "status": "PASS",
+      "stdout": "Known nonperiodic sign reference passed\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00765,
+      "status": "PASS",
+      "stdout": "MIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs /Hz: 16000.0 unit: normalised digital full scale\nMeasured source; y below is constructed, not a second sensor recording.\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.00794,
+      "status": "PASS",
+      "stdout": "Peak lag /sample: -64 delay of y relative x /ms: 4.0\nPeak score: 0.9999999999980745 zero-lag score: -0.0359077611585802\n",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.20243,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 10,
+      "runtime_seconds": 0.00306,
+      "status": "PASS",
+      "stdout": "Restricted peak lag: -16 true constructed lag is excluded\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_11_Lecturer_Notebook_cell08_fig1.png",
+    "Week_11_Lecturer_Notebook_cell08_fig2.png"
+  ]
+}

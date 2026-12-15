@@ -1,0 +1,32 @@
+{
+  "dataset": "MIMII public1.0 teaching subset",
+  "producer": "Hitachi, Ltd.",
+  "attribution": "Purohit et al. (2019), MIMII Dataset: Sound Dataset for Malfunctioning Industrial Machine Investigation and Inspection. https://doi.org/10.5281/zenodo.3384388",
+  "source_url": "https://zenodo.org/records/3384388",
+  "download_url": "https://zenodo.org/records/3384388/files/6_dB_valve.zip",
+  "original_member": "valve/id_00/abnormal/00000001.wav",
+  "original_member_sha256": "efe20143608495b97261a3ed7e69b4018fd9f2939267c1f955e559db9f6f31a6",
+  "prepared_sha256": "aa376f51c1cd22c9ac9cb2271f450da2b046cd46e5adbac335e8f7dd6eb256c6",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "prepared_utc": "2026-10-14T22:50:15.863068+00:00",
+  "sample_rate_hz": 16000,
+  "sample_count": 160000,
+  "original_shape": [
+    160000,
+    8
+  ],
+  "original_dtype": "int16",
+  "unit": "normalised digital full scale; not calibrated sound pressure",
+  "sensor": "eight-channel microphone array; channel0 selected for x",
+  "condition": "valve, model id00, abnormal labelled recording, factory-background mixture at archive SNR condition6dB",
+  "transformation": "Original8-channel int16 array retained as channels_int16; x selects channel0 and divides by32768; t is sample-relative n/fs, not clock timestamp; no denoising or resampling.",
+  "authenticity": "Measured machine sound and measured factory-background sound mixed to construct noise condition; not untouched field monitoring.",
+  "validation": "Partial HTTP206 archive reads, Python zipfile member decompression with CRC check, scipy wavfile read;16000Hz,int16,160000x8 verified.",
+  "limitations": [
+    "No pressure calibration: no Pa,dB SPL or acoustic power claims.",
+    "No clean machine reference: unchanged-file SNR improvement cannot be measured.",
+    "No time-delay geometry or propagation claim.",
+    "Do not infer a particular machine fault solely from a label or feature threshold."
+  ]
+}

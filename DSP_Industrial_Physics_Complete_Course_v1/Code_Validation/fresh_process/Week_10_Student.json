@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_10/Student_Notebook.ipynb",
+  "sha256": "aa6d06b068475a9e620f752c8b98772b92f2062e27fb29621641d30eedc041ab",
+  "runtime_seconds": 1.403,
+  "peak_rss_mib": 188.36,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.78771,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt 64000.0 Hz; native amplitude\nNominal sample-index time; original export timestamps retained centrally.\n",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.02318,
+      "status": "PASS",
+      "stdout": "Order: 6 Wn Hz: 2236.5609513204154 SOS: 3 max pole radius: 0.9451286938275922\nIIR pass loss dB: 1.000000000000056 stop attenuation dB: 42.77839143762896\nFIR pass loss dB: 0.0018210820935914659 stop attenuation dB: 54.69123691884481\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.25722,
+      "status": "PASS",
+      "stdout": "Passband IIR delay ms: 0.2738377807152156 0.45514731604384906\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.32044,
+      "status": "PASS",
+      "stdout": "Controlled peak indices: 640 660 690\n",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.01257,
+      "status": "PASS",
+      "stdout": "Modified stop requirement: 50.0 dB; order: 7 Wn: 2201.151022589878\nModified stop attenuation: 50.885933725447934 dB\nRecheck delay/transients before selecting the changed design; order alone is insufficient.\n",
+      "stderr": ""
+    },
+    {
+      "cell": 11,
+      "runtime_seconds": 0.00045,
+      "status": "PASS",
+      "stdout": "Magnitude, pole, causality, DC impulse sum and decayed-tail assertions passed.\nRetain original measured data. No machine fault or calibrated acceleration is inferred.\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_10_Student_Notebook_cell05_fig1.png",
+    "Week_10_Student_Notebook_cell07_fig1.png"
+  ]
+}

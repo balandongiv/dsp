@@ -1,0 +1,41 @@
+{
+  "check_utc": "2026-10-14T22:41:49.265061+00:00",
+  "url": "https://engineering.case.edu/sites/default/files/97.mat",
+  "final_url": "https://engineering.case.edu/sites/default/files/97.mat",
+  "http_status": 200,
+  "bytes": 3903344,
+  "sha256": "16bf48babcf1c7ac224bc1a81cd9eafdb27e42d5cf559761907e067e8eeadf3c",
+  "variables": {
+    "X097_DE_time": {
+      "shape": [
+        243938,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "X097_FE_time": {
+      "shape": [
+        243938,
+        1
+      ],
+      "dtype": "float64"
+    },
+    "X097RPM": {
+      "shape": [
+        1,
+        1
+      ],
+      "dtype": "uint16"
+    }
+  },
+  "python_version": "3.12.14",
+  "scipy_version": "1.17.0",
+  "result": "DOWNLOAD_AND_MATLAB_PARSE_SUCCEEDED",
+  "limitations": [
+    "Sampling frequency was not verified.",
+    "Physical amplitude units and calibration were not verified.",
+    "Licence and redistribution permission were not verified.",
+    "No fault diagnostic validity or classroom notebook readiness established.",
+    "Binary was inspected in memory; dataset binary is not redistributed."
+  ]
+}

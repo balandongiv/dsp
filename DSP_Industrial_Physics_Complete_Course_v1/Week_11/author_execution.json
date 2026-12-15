@@ -1,0 +1,20 @@
+[
+  {
+    "notebook": "Student_Notebook.ipynb",
+    "sha256": "5402ae21efac34e509ee671a74d6f6ae473e3fa79189cbd9995cf736772e7db2",
+    "seconds": 1.372154634000026,
+    "returncode": 0,
+    "stdout": "Known nonperiodic sign reference passed\nMIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs /Hz: 16000.0 unit: normalised digital full scale\nMeasured source; y below is constructed, not a second sensor recording.\nPeak lag /sample: -64 delay of y relative x /ms: 4.0\nPeak score: 0.9999999999980747 zero-lag score: -0.0359077611585802\nRestricted peak lag: -16 true constructed lag is excluded\n",
+    "stderr": "",
+    "method": "fresh Python process, sequential code cells; not a Jupyter kernel"
+  },
+  {
+    "notebook": "Lecturer_Notebook.ipynb",
+    "sha256": "16b27a342ac0be1cc314949bd7175a8187dae9d5143bf611ff67ad6f82713c31",
+    "seconds": 1.4240631830000439,
+    "returncode": 0,
+    "stdout": "Known nonperiodic sign reference passed\nMIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs /Hz: 16000.0 unit: normalised digital full scale\nMeasured source; y below is constructed, not a second sensor recording.\nPeak lag /sample: -64 delay of y relative x /ms: 4.0\nPeak score: 0.9999999999980747 zero-lag score: -0.0359077611585802\nRestricted peak lag: -16 true constructed lag is excluded\n",
+    "stderr": "",
+    "method": "fresh Python process, sequential code cells; not a Jupyter kernel"
+  }
+]

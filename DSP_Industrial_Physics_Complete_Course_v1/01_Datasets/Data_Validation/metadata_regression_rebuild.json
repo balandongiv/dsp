@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "stdout": "paderborn_healthy_2 256001\npaderborn_healthy_3 256087\npaderborn_healthy 256001\npaderborn_damaged_3 256003\npaderborn_damaged_2 256095\npaderborn_damaged 256000\n",
+  "stderr": "",
+  "records": [
+    {
+      "file": "paderborn_healthy.json",
+      "state": "healthy",
+      "authenticity": "Experimental instrumented test rig; healthy bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    },
+    {
+      "file": "paderborn_damaged_3.json",
+      "state": "damaged",
+      "authenticity": "Experimental instrumented test rig; KA01 artificially damaged bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    },
+    {
+      "file": "paderborn_damaged.json",
+      "state": "damaged",
+      "authenticity": "Experimental instrumented test rig; KA01 artificially damaged bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    },
+    {
+      "file": "paderborn_healthy_3.json",
+      "state": "healthy",
+      "authenticity": "Experimental instrumented test rig; healthy bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    },
+    {
+      "file": "paderborn_healthy_2.json",
+      "state": "healthy",
+      "authenticity": "Experimental instrumented test rig; healthy bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    },
+    {
+      "file": "paderborn_damaged_2.json",
+      "state": "damaged",
+      "authenticity": "Experimental instrumented test rig; KA01 artificially damaged bearing state; not an in-service factory diagnosis.",
+      "all_arrays_identical_to_delivered": true
+    }
+  ]
+}

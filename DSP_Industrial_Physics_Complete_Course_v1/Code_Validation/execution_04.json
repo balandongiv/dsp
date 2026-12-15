@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "pywt": "1.8.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "results": [
+    {
+      "week": 4,
+      "role": "Lecturer",
+      "file": "Week_04/Lecturer_Notebook.ipynb",
+      "started_utc": "2026-10-14T22:49:04.784640+00:00",
+      "sha256": "246685f2b03b0be0ec3d7210b2775c57b841fc43ee0e629352c44a5c7592d22f",
+      "status": "FAIL",
+      "error": "Traceback (most recent call last):\n  File \"/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Code_Validation/execute_notebooks.py\", line 31, in <module>\n    client.execute()\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_core/utils/__init__.py\", line 165, in wrapped\n    return loop.run_until_complete(inner)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py\", line 691, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 693, in async_execute\n    async with self.async_setup_kernel(**kwargs):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py\", line 210, in __aenter__\n    return await anext(self.gen)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 651, in async_setup_kernel\n    await self.async_start_new_kernel_client()\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 566, in async_start_new_kernel_client\n    await ensure_async(self.kc.wait_for_ready(timeout=self.startup_timeout))\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_core/utils/__init__.py\", line 214, in ensure_async\n    result = await obj\n             ^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_client/client.py\", line 207, in _async_wait_for_ready\n    raise RuntimeError(msg)\nRuntimeError: Kernel died before replying to kernel_info\n",
+      "runtime_seconds": 2.016
+    },
+    {
+      "week": 4,
+      "role": "Student",
+      "file": "Week_04/Student_Notebook.ipynb",
+      "started_utc": "2026-10-14T22:49:06.801352+00:00",
+      "sha256": "53f67732fbdec6354074984f12e662c85c07a510570c847d7d17eb9035089ccb",
+      "status": "FAIL",
+      "error": "Traceback (most recent call last):\n  File \"/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Code_Validation/execute_notebooks.py\", line 31, in <module>\n    client.execute()\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_core/utils/__init__.py\", line 165, in wrapped\n    return loop.run_until_complete(inner)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py\", line 691, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 693, in async_execute\n    async with self.async_setup_kernel(**kwargs):\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/contextlib.py\", line 210, in __aenter__\n    return await anext(self.gen)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 651, in async_setup_kernel\n    await self.async_start_new_kernel_client()\n  File \"/root/.local/lib/python3.12/site-packages/nbclient/client.py\", line 566, in async_start_new_kernel_client\n    await ensure_async(self.kc.wait_for_ready(timeout=self.startup_timeout))\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_core/utils/__init__.py\", line 214, in ensure_async\n    result = await obj\n             ^^^^^^^^^\n  File \"/root/.local/lib/python3.12/site-packages/jupyter_client/client.py\", line 207, in _async_wait_for_ready\n    raise RuntimeError(msg)\nRuntimeError: Kernel died before replying to kernel_info\n",
+      "runtime_seconds": 2.021
+    }
+  ]
+}

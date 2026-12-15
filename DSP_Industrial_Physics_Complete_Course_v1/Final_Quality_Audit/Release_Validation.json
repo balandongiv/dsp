@@ -1,0 +1,235 @@
+{
+  "version": "1.0",
+  "weeks": 14,
+  "notebooks": 28,
+  "code_cells": 162,
+  "contact_minutes": 1680,
+  "status": "ALL_FINAL_NOTEBOOK_CODE_PASS",
+  "execution_mode": "fresh notebook-specific Python/IPython process; Jupyter transport not validated",
+  "records": [
+    {
+      "week": 1,
+      "role": "Student",
+      "sha256": "8735fa5850d778cf7fa91e8b24b84ed1d113eccc38b5aafd0dae497352b90700",
+      "runtime_seconds": 0.491,
+      "peak_rss_mib": 160.19,
+      "status": "PASS"
+    },
+    {
+      "week": 1,
+      "role": "Lecturer",
+      "sha256": "afc2738abb39023b309379ed3113df085527ef706a41dd451a75715a65dc465d",
+      "runtime_seconds": 0.48,
+      "peak_rss_mib": 160.3,
+      "status": "PASS"
+    },
+    {
+      "week": 2,
+      "role": "Student",
+      "sha256": "1cbe7e2df6e22e56dd95242548b3019de93df7fb47c47b52d3e959c9a4531fb8",
+      "runtime_seconds": 1.255,
+      "peak_rss_mib": 170.85,
+      "status": "PASS"
+    },
+    {
+      "week": 2,
+      "role": "Lecturer",
+      "sha256": "84bd933d69bb6d035c46cf245e89d93940acca6b56c70b06a42501f123fec7b1",
+      "runtime_seconds": 1.157,
+      "peak_rss_mib": 170.82,
+      "status": "PASS"
+    },
+    {
+      "week": 3,
+      "role": "Student",
+      "sha256": "29cd09c31a05f52788c3e37c252d4772f52b943d83716f79c6d7aec95fdd1709",
+      "runtime_seconds": 0.518,
+      "peak_rss_mib": 123.83,
+      "status": "PASS"
+    },
+    {
+      "week": 3,
+      "role": "Lecturer",
+      "sha256": "cb95b0f32e12ca2ece8624812007607bf328e68f175b5b8451fe695ee925d156",
+      "runtime_seconds": 0.53,
+      "peak_rss_mib": 123.91,
+      "status": "PASS"
+    },
+    {
+      "week": 4,
+      "role": "Student",
+      "sha256": "cac66f577e7ef972207ae3e0cd5a454140bfef44c81988ab910cb9f35709ba3c",
+      "runtime_seconds": 2.099,
+      "peak_rss_mib": 238.08,
+      "status": "PASS"
+    },
+    {
+      "week": 4,
+      "role": "Lecturer",
+      "sha256": "72561cf6d20567d00203cfc40d32f8cfa9831c122d1e4e7f223eb750a505cd31",
+      "runtime_seconds": 2.112,
+      "peak_rss_mib": 238.11,
+      "status": "PASS"
+    },
+    {
+      "week": 5,
+      "role": "Student",
+      "sha256": "53adcdb1e7ba7d3509419c65e7bd13d816fdc97b9674a2d90c568bd296d19cc2",
+      "runtime_seconds": 0.477,
+      "peak_rss_mib": 120.53,
+      "status": "PASS"
+    },
+    {
+      "week": 5,
+      "role": "Lecturer",
+      "sha256": "bf7ae75693a2117e6fa6b989c0e173d3142912dcd3e46773d5d3cc99fe666297",
+      "runtime_seconds": 0.493,
+      "peak_rss_mib": 120.52,
+      "status": "PASS"
+    },
+    {
+      "week": 6,
+      "role": "Student",
+      "sha256": "36ae78e99f0857d4653b68e00ca5c75feb17c4394b85829e2c3ee76ee62573a4",
+      "runtime_seconds": 1.344,
+      "peak_rss_mib": 175.84,
+      "status": "PASS"
+    },
+    {
+      "week": 6,
+      "role": "Lecturer",
+      "sha256": "1a58acc558d0aedf8b1a67d1095dc560aec0145929039d9da957eff6d84f6f61",
+      "runtime_seconds": 1.32,
+      "peak_rss_mib": 175.72,
+      "status": "PASS"
+    },
+    {
+      "week": 7,
+      "role": "Student",
+      "sha256": "c4b4f5ba5a60fdb3133cc987ad78bcdccbd4b9ad3dec10ec9acaea26f2a6d457",
+      "runtime_seconds": 1.277,
+      "peak_rss_mib": 191.78,
+      "status": "PASS"
+    },
+    {
+      "week": 7,
+      "role": "Lecturer",
+      "sha256": "fe7e563f679dde08e1169b1611a9f02ee4aea73b45f9b76f22a9a17bb22da501",
+      "runtime_seconds": 1.225,
+      "peak_rss_mib": 192.09,
+      "status": "PASS"
+    },
+    {
+      "week": 8,
+      "role": "Student",
+      "sha256": "44bacf7b7957f56cd9f6b3d461181a6588555d81a560eef33f29e4a0515ea901",
+      "runtime_seconds": 0.838,
+      "peak_rss_mib": 170.32,
+      "status": "PASS"
+    },
+    {
+      "week": 8,
+      "role": "Lecturer",
+      "sha256": "939fd111df1586ee1ed9251c56d578e74e7c82cbc63b61d43daf6237d6d58de1",
+      "runtime_seconds": 0.932,
+      "peak_rss_mib": 170.93,
+      "status": "PASS"
+    },
+    {
+      "week": 9,
+      "role": "Student",
+      "sha256": "dfd6d9392806170ba0155635de1369905640738ef3a15b88519d043e56bd074f",
+      "runtime_seconds": 1.241,
+      "peak_rss_mib": 192.19,
+      "status": "PASS"
+    },
+    {
+      "week": 9,
+      "role": "Lecturer",
+      "sha256": "faf074967aab46a3f7832304ffce3a4c1860d17f4af55ce8eae4804e91a066c6",
+      "runtime_seconds": 1.237,
+      "peak_rss_mib": 192.35,
+      "status": "PASS"
+    },
+    {
+      "week": 10,
+      "role": "Student",
+      "sha256": "aa6d06b068475a9e620f752c8b98772b92f2062e27fb29621641d30eedc041ab",
+      "runtime_seconds": 1.403,
+      "peak_rss_mib": 188.36,
+      "status": "PASS"
+    },
+    {
+      "week": 10,
+      "role": "Lecturer",
+      "sha256": "48f4e5f93077d0b84b33e0d2e6dc410770792609ad4ab5a46f69d5401e5e67ee",
+      "runtime_seconds": 1.295,
+      "peak_rss_mib": 188.41,
+      "status": "PASS"
+    },
+    {
+      "week": 11,
+      "role": "Student",
+      "sha256": "3572ce03736b9613687f006f769860f532b78a703debc30c1c5cf4d9e0b7182d",
+      "runtime_seconds": 0.94,
+      "peak_rss_mib": 165.36,
+      "status": "PASS"
+    },
+    {
+      "week": 11,
+      "role": "Lecturer",
+      "sha256": "8ca886be49586d9a9936ecb6c3d515a61429d468c4f358c9f996be4808c716af",
+      "runtime_seconds": 0.905,
+      "peak_rss_mib": 165.3,
+      "status": "PASS"
+    },
+    {
+      "week": 12,
+      "role": "Student",
+      "sha256": "242d4de6815ba97675e654102b79dfe6ffb57d260af4583b2cbf20dc4d094b3a",
+      "runtime_seconds": 0.5,
+      "peak_rss_mib": 120.52,
+      "status": "PASS"
+    },
+    {
+      "week": 12,
+      "role": "Lecturer",
+      "sha256": "de0e3a26d462862f5a74fce315e3974f8b746bcc4e84b0334a2648285cf46c91",
+      "runtime_seconds": 0.452,
+      "peak_rss_mib": 120.44,
+      "status": "PASS"
+    },
+    {
+      "week": 13,
+      "role": "Student",
+      "sha256": "29d8ba15833be72ac2ae4568d6287ffbe86155b0472cc6c4220d790d0ff12463",
+      "runtime_seconds": 0.553,
+      "peak_rss_mib": 136.87,
+      "status": "PASS"
+    },
+    {
+      "week": 13,
+      "role": "Lecturer",
+      "sha256": "ccdace4ae6217cf11ae7c53e11b0854ca41bc6f9e8ab7f80f7a7bf2c687659e9",
+      "runtime_seconds": 0.518,
+      "peak_rss_mib": 136.94,
+      "status": "PASS"
+    },
+    {
+      "week": 14,
+      "role": "Student",
+      "sha256": "53668010ad04e80bc571b3419a23c47d32d71589a090335a51f06d1541678efa",
+      "runtime_seconds": 1.272,
+      "peak_rss_mib": 172.71,
+      "status": "PASS"
+    },
+    {
+      "week": 14,
+      "role": "Lecturer",
+      "sha256": "ed72b0456ba754f77e437bca9d10a337120ad6284f65b95150350200b0da8006",
+      "runtime_seconds": 1.281,
+      "peak_rss_mib": 172.82,
+      "status": "PASS"
+    }
+  ]
+}

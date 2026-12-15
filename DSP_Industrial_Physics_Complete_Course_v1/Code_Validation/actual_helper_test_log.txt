@@ -1,0 +1,11 @@
+test_correlation_actual_overlap_energy_and_swap (__main__.ActualLessonHelpers.test_correlation_actual_overlap_energy_and_swap) ... ok
+test_features_actual_mad_and_no_drop_leak (__main__.ActualLessonHelpers.test_features_actual_mad_and_no_drop_leak) ... ok
+test_fft_padding_and_odd_scaling (__main__.ActualLessonHelpers.test_fft_padding_and_odd_scaling) ... ok
+test_local_rms_complete_windows (__main__.ActualLessonHelpers.test_local_rms_complete_windows) ... ok
+test_quantise_invalid_and_negative_range (__main__.ActualLessonHelpers.test_quantise_invalid_and_negative_range) ... ok
+test_stft_helper_density_integral_and_frame_counts (__main__.ActualLessonHelpers.test_stft_helper_density_integral_and_frame_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.012s
+
+OK

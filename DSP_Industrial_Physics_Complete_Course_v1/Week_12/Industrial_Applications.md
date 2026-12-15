@@ -1,0 +1,22 @@
+# B. Relevance and application evidence — Week 12
+Industrial physicists connect sensor behaviour, sampling support and physical operating states to engineering decisions. Time-index quality is essential when interpreting demand, thermal drift or performance changes; a plausible curve cannot repair unknown calibration or missing operating metadata. The benefit of this lesson is a defensible monitoring summary; its limitation is no validated forecasting, diagnosis or field trial.
+
+| Classification/application | Physical problem, signal and sensor | DSP contribution and decision | Limits and collaboration |
+|---|---|---|---|
+| **Primary: authentic research/measurement dataset, domestic energy transfer case** | Time-varying aggregate household active power; meter/submeter producer record, minute-averaged kW; sensor model/calibration not established. | Validate timestamps and complete-window trailing mean; locate sustained demand and request operating context before deciding when to investigate. | Not an industrial plant, no appliance labels or PV channel. Collaborate with electrical/process engineers on a later industrial transfer, not claim the present data prove industrial performance. |
+| Proposed educational industrial scenario, not verified deployment | Thermal conditioning of a manufacturing chamber; calibrated thermocouple temperature in °C every minute, equipment schedule supplied in scenario. | Same timestamp/coverage workflow distinguishes an apparent temperature drift from missing shutdown data; advise instrumentation/process engineers whether stable-state comparison is supported. | Sensor lag, location, calibration and setpoint changes confound interpretation. DSP alone cannot diagnose insulation failure. |
+| Proposed educational renewable-energy scenario, not measured in this dataset | PV inverter slow active-power telemetry in kW at one-minute intervals, alongside irradiance W/m² and panel temperature °C. | Align clocks and summarise sustained changes before comparing like operating states with solar/energy-system engineers. | Cloud cover, curtailment and temperature must be known before claiming degradation. Cannot inspect switching ripple or grid harmonics with minute averages. |
+
+Only the first case is executed in class. The other two are transfer questions; no claim of documented industrial deployment is made for these specific scenarios. Producer evidence supports the household case, not the hypothetical chamber or solar cases. The source is Hebrail & Berard, UCI Individual Household Electric Power Consumption, https://doi.org/10.24432/C58K54.
+
+## C. Elective relationship and coordination
+Actual elective outlines have not been inspected: all prior-knowledge links are conditional, not assumed prerequisites.
+
+| Elective | Strength and existing knowledge if taught | New DSP contribution / coordination class | Integration example |
+|---|---|---|---|
+| Solar Technology Systems | Direct methodological transfer: PV output and irradiance dependence. | Complement: timestamp-quality, window support and operating-state matching. Possible overlap: if performance trending already taught, coordinate definitions and have DSP own gap handling. | Given genuine PV telemetry later, compare equal irradiance/temperature regimes; current household data are not relabelled PV. |
+| Renewable Energy | Direct methodological transfer: variable production and load, energy versus power. | Complement: causal summaries and completeness rules. Possible overlap: demand analysis; energy physics remains elective ownership. | Defend a complete-hour power average before comparing renewable generation and demand. |
+| Microcontrollers | Supporting: sensor polling and logging if already taught. | Complement: missing timestamps and sample-clock consequences; hardware programming remains elective ownership. | Identify logger reboot gaps before trend analysis, request firmware timestamps without rewriting firmware. |
+| Noise and Vibration | Supporting only for slow condition indicators, not raw vibration waveform analysis. | Complement: longitudinal trend of already computed RMS features; W4 owns RMS. | Inspect a timestamped vibration-feature history with operating speed metadata in a future scenario. |
+| Communication Electronics | Weak here; telemetry framing is incidental. | No compulsory connection claimed. | None required. |
+| Electroacoustics | Weak for primary energy case; acoustic-level histories would be a separate application. | No compulsory connection claimed. | None required. |

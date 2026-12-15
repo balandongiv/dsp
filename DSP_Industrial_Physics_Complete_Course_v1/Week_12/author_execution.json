@@ -1,0 +1,24 @@
+[
+  {
+    "notebook": "Lecturer_Notebook.ipynb",
+    "code_cells": 5,
+    "status": "AUTHOR_CODE_CELLS_EXECUTED",
+    "runtime_seconds": 0.2429335260001153,
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "stdout": "UCI Individual Household Electric Power Consumption; domestic energy, not PV or industrial-plant measurements kW\nrows 10080 missing measurements 2\nstep seconds: {60.0: 10079}\nmissing positions after alignment: 2\nactual missing measurement timestamps: [Timestamp('2006-12-21 11:23:00'), Timestamp('2006-12-21 11:24:00')]\nvalid summaries 9960 endpoint descriptive slope kW/hour 0.004101\nACF segment 2006-12-16 17:24:00 2006-12-17 05:23:00 r[1],r[10],r[60] [0.68298937 0.55031483 0.22163205]\nReference checks: boundary support, missingness, ACF convention PASS\n"
+  },
+  {
+    "notebook": "Student_Notebook.ipynb",
+    "code_cells": 5,
+    "status": "AUTHOR_CODE_CELLS_EXECUTED",
+    "runtime_seconds": 0.2769978460000857,
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "stdout": "UCI Individual Household Electric Power Consumption; domestic energy, not PV or industrial-plant measurements kW\nrows 10080 missing measurements 2\nstep seconds: {60.0: 10079}\nmissing positions after alignment: 2\nactual missing measurement timestamps: [Timestamp('2006-12-21 11:23:00'), Timestamp('2006-12-21 11:24:00')]\nvalid summaries 9960 endpoint descriptive slope kW/hour 0.004101\nACF segment 2006-12-16 17:24:00 2006-12-17 05:23:00 r[1],r[10],r[60] [0.68298937 0.55031483 0.22163205]\nReference checks: boundary support, missingness, ACF convention PASS\n"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "records": [
+    {
+      "file": "paderborn_healthy.json",
+      "samples": 256001,
+      "nominal_duration_s": 4.000015625,
+      "elapsed_original_s": 3.999998716828959
+    },
+    {
+      "file": "paderborn_damaged_3.json",
+      "samples": 256003,
+      "nominal_duration_s": 4.000046875,
+      "elapsed_original_s": 3.999996150472059
+    },
+    {
+      "file": "paderborn_damaged.json",
+      "samples": 256000,
+      "nominal_duration_s": 4.0,
+      "elapsed_original_s": 3.999991873218791
+    },
+    {
+      "file": "paderborn_healthy_3.json",
+      "samples": 256087,
+      "nominal_duration_s": 4.001359375,
+      "elapsed_original_s": 3.9999935841447964
+    },
+    {
+      "file": "paderborn_healthy_2.json",
+      "samples": 256001,
+      "nominal_duration_s": 4.000015625,
+      "elapsed_original_s": 3.99999957227632
+    },
+    {
+      "file": "paderborn_damaged_2.json",
+      "samples": 256095,
+      "nominal_duration_s": 4.001484375,
+      "elapsed_original_s": 3.9999965781973854
+    }
+  ]
+}

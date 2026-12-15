@@ -1,0 +1,15 @@
+PASS code cells in separate Python process/Agg; 1.402 s, 5 code cells. Not fresh Jupyter kernel: sockets blocked.
+Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt native amplitude 64000.0 Hz 256001 samples
+Pass min/max dB: -0.001821082093578927 0.016840034401611602 | stop max dB: -54.691236918844865
+Delay: 50 samples = 0.78125 ms
+Cutoff gain dB: -6.006533449190414
+Impulse symmetry, known delay and two-tone steady-state tests PASS
+Original/output RMS: 0.4066348138297611 0.139144855559749 native amplitude
+Trial pass range: -0.026425932404835973 0.00264196560903895 dB
+Trial stop max: -60.59344070159031 dB; delay: 1.5625 ms
+
+Python 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+NumPy 2.3.5
+Matplotlib 3.10.8
+
+SciPy 1.17.0

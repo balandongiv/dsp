@@ -1,0 +1,18 @@
+[
+  {
+    "file": "Lecturer_Notebook.ipynb",
+    "seconds": 1.379,
+    "exit_code": 0,
+    "stdout": "Reference checks: 50 Hz, 2 V peak; DC/Nyquist/odd scaling; 2 V\u00b2 mean square PASS\nPaderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt | native amplitude | nominal fs: 64000.0\nAcquired N: 64000 FFT grid (Hz): 1.0 Welch segment grid (Hz): 4.0\n",
+    "stderr": "",
+    "mode": "fresh process all code cells sequentially; Agg"
+  },
+  {
+    "file": "Student_Notebook.ipynb",
+    "seconds": 1.227,
+    "exit_code": 0,
+    "stdout": "Reference checks: 50 Hz, 2 V peak; DC/Nyquist/odd scaling; 2 V\u00b2 mean square PASS\nPaderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt | native amplitude | nominal fs: 64000.0\nAcquired N: 64000 FFT grid (Hz): 1.0 Welch segment grid (Hz): 4.0\n",
+    "stderr": "",
+    "mode": "fresh process all code cells sequentially; Agg"
+  }
+]

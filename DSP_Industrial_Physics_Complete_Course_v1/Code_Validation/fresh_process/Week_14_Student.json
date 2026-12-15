@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_14/Student_Notebook.ipynb",
+  "sha256": "53668010ad04e80bc571b3419a23c47d32d71589a090335a51f06d1541678efa",
+  "runtime_seconds": 1.272,
+  "peak_rss_mib": 172.71,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.80062,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nAbsolute physical calibration is unverified; do not report m/s\u00b2, g, A, Pa or dB SPL from these values.\nSamples 64000 rate 64000.0 Hz; original has unknown measurement noise\n",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.00664,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00893,
+      "status": "PASS",
+      "stdout": "                        RMSE       RMS  peak_retention  local_peak_retention  local_shift_us  fixed_peak_score   flag\nmethod                                                                                                               \nOriginal reference  0.000000  0.402575        1.000000              1.000000           0.000         10.350663   True\nContaminated        0.144067  0.427382        1.292006              1.000000           0.000         13.373121   True\nFIR aligned         0.372820  0.146212        0.280814              0.161191          93.750          2.906609  False\nMedian 3            0.357245  0.218179        0.520528              0.445748          15.625          5.387809  False\nMedian 7            0.362846  0.140277        0.399560              0.338710         859.375          4.135712  False\n",
+      "stderr": ""
+    },
+    {
+      "cell": 6,
+      "runtime_seconds": 0.34382,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.10633,
+      "status": "PASS",
+      "stdout": "Known useful impulse: median3/7 peak retained 0.0 0.0\nFIR causal peak sample 550 versus original500; amplitude 0.10939739049561686\nMedian event timing undefined because the event is erased.\n",
+      "stderr": ""
+    },
+    {
+      "cell": 10,
+      "runtime_seconds": 0.00381,
+      "status": "PASS",
+      "stdout": "Window 7 RMSE 0.36284578804435114 fixed flag False\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_14_Student_Notebook_cell06_fig1.png",
+    "Week_14_Student_Notebook_cell08_fig1.png"
+  ]
+}

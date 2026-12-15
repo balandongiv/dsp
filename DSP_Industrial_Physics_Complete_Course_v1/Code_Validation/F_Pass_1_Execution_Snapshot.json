@@ -1,0 +1,1068 @@
+[
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_01/Lecturer_Notebook.ipynb",
+    "sha256": "179ad7b07ce0bdf92fa984f10e22da2b566b26efe7056066b43085456e6d408b",
+    "runtime_seconds": 0.493,
+    "peak_rss_mib": 143.77,
+    "cells": [
+      {
+        "cell": 2,
+        "runtime_seconds": 0.14403,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.01542,
+        "status": "PASS",
+        "stdout": "Source: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nSamples: 256001 Rate (Hz): 64000.0 Unit: native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.00243,
+        "status": "PASS",
+        "stdout": "First/last sample times (s): 0.0 4.0\nN/fs bin-duration convention (s): 4.000015625\nNominal clock used; original exported timestamps have small step variations.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.32865,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00139,
+        "status": "PASS",
+        "stdout": "Reference checks passed; last sample: 0.005 s\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_01_Lecturer_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_01/Student_Notebook.ipynb",
+    "sha256": "afdd6ea8b42b6a580be91b9f51574b2ab8de07bfdfef35e849f98064a5fc53b3",
+    "runtime_seconds": 0.505,
+    "peak_rss_mib": 143.81,
+    "cells": [
+      {
+        "cell": 2,
+        "runtime_seconds": 0.13114,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.01609,
+        "status": "PASS",
+        "stdout": "Source: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nSamples: 256001 Rate (Hz): 64000.0 Unit: native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.0024,
+        "status": "PASS",
+        "stdout": "First/last sample times (s): 0.0 4.0\nN/fs bin-duration convention (s): 4.000015625\nNominal clock used; original exported timestamps have small step variations.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.35195,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00143,
+        "status": "PASS",
+        "stdout": "Reference checks passed; last sample: 0.005 s\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_01_Student_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_02/Lecturer_Notebook.ipynb",
+    "sha256": "f964629b6c143230702f3fe44a7e22b6f0f6fdc45278263fe7d7b1613a7898ea",
+    "runtime_seconds": 1.02,
+    "peak_rss_mib": 154.62,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.66001,
+        "status": "PASS",
+        "stdout": "Versions 2.3.5 1.17.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.00149,
+        "status": "PASS",
+        "stdout": "Interval s, Nyquist Hz, alias magnitude Hz: 0.005 100.0 20.0\nEquality error: 1.1324274851176597e-13\n",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.16874,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.016,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nOriginal fs, unit, subset N: 64000.0 native amplitude 32000\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.17016,
+        "status": "PASS",
+        "stdout": "New fs Hz, Nyquist Hz: 8000.0 4000.0\nCentral max absolute difference 2.472937601876357 native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.0014,
+        "status": "PASS",
+        "stdout": "Predicted alias Hz, equality error: 80.0 1.8079981956020674e-13\n180 Hz tone points/cycle at 500 Hz: 2.7777777777777777\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_02_Lecturer_Notebook_cell04_fig1.png",
+      "Week_02_Lecturer_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_02/Student_Notebook.ipynb",
+    "sha256": "9befbcd2d7035b5aa172c2c78dc162a88bf1dea8ae562245f0538e43f1cfdd4f",
+    "runtime_seconds": 1.011,
+    "peak_rss_mib": 154.56,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.66103,
+        "status": "PASS",
+        "stdout": "Versions 2.3.5 1.17.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.00152,
+        "status": "PASS",
+        "stdout": "Interval s, Nyquist Hz, alias magnitude Hz: 0.005 100.0 20.0\nEquality error: 1.1324274851176597e-13\n",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.16145,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.01752,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nOriginal fs, unit, subset N: 64000.0 native amplitude 32000\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.16634,
+        "status": "PASS",
+        "stdout": "New fs Hz, Nyquist Hz: 8000.0 4000.0\nCentral max absolute difference 2.472937601876357 native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.00124,
+        "status": "PASS",
+        "stdout": "Predicted alias Hz, equality error: 80.0 1.8079981956020674e-13\n180 Hz tone points/cycle at 500 Hz: 2.7777777777777777\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_02_Student_Notebook_cell04_fig1.png",
+      "Week_02_Student_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_03/Lecturer_Notebook.ipynb",
+    "sha256": "8280f8b78535bdc5e90af22d20500d5c1fc314e58108c65de6f2e8e839c4d244",
+    "runtime_seconds": 0.511,
+    "peak_rss_mib": 107.46,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.12287,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.00249,
+        "status": "PASS",
+        "stdout": "Reference bin, overload and half-step tests passed\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00132,
+        "status": "PASS",
+        "stdout": "12 bits, 0\u201340 V: step=9.765625000 mV; overload=50 samples\n16 bits, 0\u201340 V: step=0.610351562 mV; overload=50 samples\n12 bits, 0\u201350 V: step=12.207031250 mV; overload=0 samples\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.26534,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.00131,
+        "status": "PASS",
+        "stdout": "Step (mV): 78.125 ; overloaded samples: 0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.11588,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nRate (Hz): 64000.0 ; amplitude unit: native amplitude ; N: 256001\nAdded ideal step in native units: 0.6776809687904256\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_03_Lecturer_Notebook_cell06_fig1.png",
+      "Week_03_Lecturer_Notebook_cell10_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_03/Student_Notebook.ipynb",
+    "sha256": "5f236923e1d0057d5ed6027c44c2deef1ee556f5a43c816e0bf6456748f926cb",
+    "runtime_seconds": 0.551,
+    "peak_rss_mib": 107.41,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.13419,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.00211,
+        "status": "PASS",
+        "stdout": "Reference bin, overload and half-step tests passed\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00169,
+        "status": "PASS",
+        "stdout": "12 bits, 0\u201340 V: step=9.765625000 mV; overload=50 samples\n16 bits, 0\u201340 V: step=0.610351562 mV; overload=50 samples\n12 bits, 0\u201350 V: step=12.207031250 mV; overload=0 samples\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.25584,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.00135,
+        "status": "PASS",
+        "stdout": "Step (mV): 78.125 ; overloaded samples: 0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.15394,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nRate (Hz): 64000.0 ; amplitude unit: native amplitude ; N: 256001\nAdded ideal step in native units: 0.6776809687904256\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_03_Student_Notebook_cell06_fig1.png",
+      "Week_03_Student_Notebook_cell10_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_04/Lecturer_Notebook.ipynb",
+    "sha256": "9e314e3ad900ad93a6dd0afcc4727d2bae1c075dda7d294afadf2cc9caf3b0dd",
+    "runtime_seconds": 2.224,
+    "peak_rss_mib": 221.75,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.13287,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.21524,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nUnit: native amplitude | fs: 64000.0 Hz | samples: 256001 | duration: 4.000015625 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00318,
+        "status": "PASS",
+        "stdout": "Reference [2,4] V: mean, raw RMS, SD_0 = 3.0 3.1622776601683795 1.0\nfirst third {'mean': np.float64(-0.01943227367148213), 'raw_rms': np.float64(0.4040824961371913), 'centred_rms': np.float64(0.40361497794856405), 'peak': np.float64(4.162597653499085), 'raw_crest': np.float64(10.301356018365686)} | amplitudes in native amplitude ; crest dimensionless\nmiddle third {'mean': np.float64(-0.017442948432234723), 'raw_rms': np.float64(0.40862081150048), 'centred_rms': np.float64(0.40824834493393997), 'peak': np.float64(4.391479489285325), 'raw_crest': np.float64(10.747077402052895)} | amplitudes in native amplitude ; crest dimensionless\nfinal third {'mean': np.float64(-0.01965151355646298), 'raw_rms': np.float64(0.4071879043563232), 'centred_rms': np.float64(0.4067134217960287), 'peak': np.float64(4.928588863930368), 'raw_crest': np.float64(12.103966771118632)} | amplitudes in native amplitude ; crest dimensionless\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.67887,
+        "status": "PASS",
+        "stdout": "Window: 1280 samples = 0.02 s; first end: 0.019984375 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 1.19237,
+        "status": "PASS",
+        "stdout": "Second window: 6400 samples = 0.1 s; first end: 0.099984375 s\nOutput lengths: 254722 249602\nMax local raw RMS: 0.5133250245910637 0.4488297776113823 native amplitude\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_04_Lecturer_Notebook_cell03_fig1.png",
+      "Week_04_Lecturer_Notebook_cell07_fig1.png",
+      "Week_04_Lecturer_Notebook_cell09_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_04/Student_Notebook.ipynb",
+    "sha256": "267d0c9db08be1ecf80aaeffecd8d9f6bc730abf28c3456f0921c3de60237589",
+    "runtime_seconds": 2.075,
+    "peak_rss_mib": 221.74,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.11997,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.19831,
+        "status": "PASS",
+        "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nUnit: native amplitude | fs: 64000.0 Hz | samples: 256001 | duration: 4.000015625 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00352,
+        "status": "PASS",
+        "stdout": "Reference [2,4] V: mean, raw RMS, SD_0 = 3.0 3.1622776601683795 1.0\nfirst third {'mean': np.float64(-0.01943227367148213), 'raw_rms': np.float64(0.4040824961371913), 'centred_rms': np.float64(0.40361497794856405), 'peak': np.float64(4.162597653499085), 'raw_crest': np.float64(10.301356018365686)} | amplitudes in native amplitude ; crest dimensionless\nmiddle third {'mean': np.float64(-0.017442948432234723), 'raw_rms': np.float64(0.40862081150048), 'centred_rms': np.float64(0.40824834493393997), 'peak': np.float64(4.391479489285325), 'raw_crest': np.float64(10.747077402052895)} | amplitudes in native amplitude ; crest dimensionless\nfinal third {'mean': np.float64(-0.01965151355646298), 'raw_rms': np.float64(0.4071879043563232), 'centred_rms': np.float64(0.4067134217960287), 'peak': np.float64(4.928588863930368), 'raw_crest': np.float64(12.103966771118632)} | amplitudes in native amplitude ; crest dimensionless\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.61026,
+        "status": "PASS",
+        "stdout": "Window: 1280 samples = 0.02 s; first end: 0.019984375 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 1.14083,
+        "status": "PASS",
+        "stdout": "Second window: 6400 samples = 0.1 s; first end: 0.099984375 s\nOutput lengths: 254722 249602\nMax local raw RMS: 0.5133250245910637 0.4488297776113823 native amplitude\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_04_Student_Notebook_cell03_fig1.png",
+      "Week_04_Student_Notebook_cell07_fig1.png",
+      "Week_04_Student_Notebook_cell09_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_05/Lecturer_Notebook.ipynb",
+    "sha256": "042d71ba1f83bb6ef3bcabc651546781aaa2a7fed3db3363af577716e6672e71",
+    "runtime_seconds": 0.434,
+    "peak_rss_mib": 104.1,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.11702,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.01579,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nSampling rate: 64000.0 Hz; units: native amplitude\nLesson uses nominal sample-index timing; inspect central JSON for original times.\nSamples: 4096 duration convention N/fs: 0.064\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.09709,
+        "status": "PASS",
+        "stdout": "Full: [0. 1. 1. 1. 0. 0.] valid: [1. 1.]\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.20041,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.002,
+        "status": "PASS",
+        "stdout": "Reference peak (V): 0.3333333333333333 centroid shift (samples): 4.0\nReference shift (ms): 4.0\nMeasured model centroid delay (ms): 0.0625\nMeasured full-history windows: 4088\nControlled constant startup (V): [2. 4. 6. 6. 6.]\n",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00047,
+        "status": "PASS",
+        "stdout": "Core assertions passed. Preserve original data and document all processing.\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_05_Lecturer_Notebook_cell05_fig1.png",
+      "Week_05_Lecturer_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_05/Student_Notebook.ipynb",
+    "sha256": "669468142818fa894b6fda534a31fff072d7b3ffa86eb7c96044cc3b13471ea0",
+    "runtime_seconds": 0.5,
+    "peak_rss_mib": 104.11,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.12979,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.01609,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nSampling rate: 64000.0 Hz; units: native amplitude\nLesson uses nominal sample-index timing; inspect central JSON for original times.\nSamples: 4096 duration convention N/fs: 0.064\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.11733,
+        "status": "PASS",
+        "stdout": "Full: [0. 1. 1. 1. 0. 0.] valid: [1. 1.]\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.23261,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.0025,
+        "status": "PASS",
+        "stdout": "Reference peak (V): 0.3333333333333333 centroid shift (samples): 4.0\nReference shift (ms): 4.0\nMeasured model centroid delay (ms): 0.0625\nMeasured full-history windows: 4088\nControlled constant startup (V): [2. 4. 6. 6. 6.]\n",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00047,
+        "status": "PASS",
+        "stdout": "Core assertions passed. Preserve original data and document all processing.\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_05_Student_Notebook_cell05_fig1.png",
+      "Week_05_Student_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_06/Lecturer_Notebook.ipynb",
+    "sha256": "8120b8f8d26db8052fac9a1ee4f626d9a0011e6312504509b208c323bd20a815",
+    "runtime_seconds": 1.27,
+    "peak_rss_mib": 157.06,
+    "cells": [
+      {
+        "cell": 2,
+        "runtime_seconds": 0.70326,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.00095,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00288,
+        "status": "PASS",
+        "stdout": "Reference checks: 50 Hz, 2 V peak; DC/Nyquist/odd scaling; 2 V\u00b2 mean square PASS\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.17247,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.3884,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt | native amplitude | nominal fs: 64000.0\nAcquired N: 64000 FFT grid (Hz): 1.0 Welch segment grid (Hz): 4.0\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_06_Lecturer_Notebook_cell07_fig1.png",
+      "Week_06_Lecturer_Notebook_cell09_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_06/Student_Notebook.ipynb",
+    "sha256": "69735b0ce77e1bc856331be6052c96edfeeb11088845acef8b413427671d6739",
+    "runtime_seconds": 1.213,
+    "peak_rss_mib": 157.18,
+    "cells": [
+      {
+        "cell": 2,
+        "runtime_seconds": 0.67427,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 4,
+        "runtime_seconds": 0.00107,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00275,
+        "status": "PASS",
+        "stdout": "Reference checks: 50 Hz, 2 V peak; DC/Nyquist/odd scaling; 2 V\u00b2 mean square PASS\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.17039,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.36274,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt | native amplitude | nominal fs: 64000.0\nAcquired N: 64000 FFT grid (Hz): 1.0 Welch segment grid (Hz): 4.0\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_06_Student_Notebook_cell07_fig1.png",
+      "Week_06_Student_Notebook_cell09_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_07/Lecturer_Notebook.ipynb",
+    "sha256": "61dcd8c9290205fd8a87433b5a1b8bcd2b1777dbfe74afc1e3f589660d514744",
+    "runtime_seconds": 1.054,
+    "peak_rss_mib": 187.16,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.6513,
+        "status": "PASS",
+        "stdout": "NumPy/SciPy: 2.3.5 1.17.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.10384,
+        "status": "PASS",
+        "stdout": "MIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs Hz / samples / amplitude unit: 16000.0 160000 normalised digital full scale\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.00189,
+        "status": "PASS",
+        "stdout": "Reference ridge maximum error (Hz): 3.6374999999999886\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.0085,
+        "status": "PASS",
+        "stdout": "L,H / window ms / hop ms / bin Hz / frames: 256 128 16.0 8.0 62.5 1249\nL,H / window ms / hop ms / bin Hz / frames: 2048 1024 128.0 64.0 7.8125 155\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.28221,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.00457,
+        "status": "PASS",
+        "stdout": "Frames / window ms / hop ms / bin Hz: 1249 16.0 8.0 62.5\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_07_Lecturer_Notebook_cell03_fig1.png",
+      "Week_07_Lecturer_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_07/Student_Notebook.ipynb",
+    "sha256": "53353767ab71729272d4d7ea2302966e3496405783b0a77f42431a6b2638e18d",
+    "runtime_seconds": 1.077,
+    "peak_rss_mib": 187.1,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.68143,
+        "status": "PASS",
+        "stdout": "NumPy/SciPy: 2.3.5 1.17.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.10022,
+        "status": "PASS",
+        "stdout": "MIMII public 1.0, Hitachi; measured valve audio with mixed factory background; mimii_valve_normal\nfs Hz / samples / amplitude unit: 16000.0 160000 normalised digital full scale\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.0018,
+        "status": "PASS",
+        "stdout": "Reference ridge maximum error (Hz): 3.6374999999999886\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.00852,
+        "status": "PASS",
+        "stdout": "L,H / window ms / hop ms / bin Hz / frames: 256 128 16.0 8.0 62.5 1249\nL,H / window ms / hop ms / bin Hz / frames: 2048 1024 128.0 64.0 7.8125 155\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.27862,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.00446,
+        "status": "PASS",
+        "stdout": "Frames / window ms / hop ms / bin Hz: 1249 16.0 8.0 62.5\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_07_Student_Notebook_cell03_fig1.png",
+      "Week_07_Student_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_08/Lecturer_Notebook.ipynb",
+    "sha256": "5abb4890cc22915eb756a5f0e9d8af78d41cf067760e1f8875086c558ec7b250",
+    "runtime_seconds": 0.842,
+    "peak_rss_mib": 153.84,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.1305,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.23436,
+        "status": "PASS",
+        "stdout": "Known-tone peak 99.69 Hz; burst peak 0.5495 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.01687,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nNative unit: native amplitude\nWindow start in source (s): 3.594953125 ; nominal fs: 64000.0\nLargest sample is selection anchor ONLY, not a labelled impact\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.01793,
+        "status": "PASS",
+        "stdout": "Scales range: 8.0 64.0 ; common margin (ms): 8.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.42879,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.01145,
+        "status": "PASS",
+        "stdout": "New maximum scale: 32.0 ; common margin (ms): 4.0\nArray shape scales \u00d7 samples: (40, 4096)\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_08_Lecturer_Notebook_cell03_fig1.png",
+      "Week_08_Lecturer_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_08/Student_Notebook.ipynb",
+    "sha256": "8bd4b62bcf0d80cf13f8ad380ca8b07d83a87f52978b059004584a4911cb20b4",
+    "runtime_seconds": 0.805,
+    "peak_rss_mib": 153.93,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.12221,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.21204,
+        "status": "PASS",
+        "stdout": "Known-tone peak 99.69 Hz; burst peak 0.5495 s\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.01559,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nNative unit: native amplitude\nWindow start in source (s): 3.594953125 ; nominal fs: 64000.0\nLargest sample is selection anchor ONLY, not a labelled impact\n",
+        "stderr": ""
+      },
+      {
+        "cell": 6,
+        "runtime_seconds": 0.01885,
+        "status": "PASS",
+        "stdout": "Scales range: 8.0 64.0 ; common margin (ms): 8.0\n",
+        "stderr": ""
+      },
+      {
+        "cell": 8,
+        "runtime_seconds": 0.42357,
+        "status": "PASS",
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "cell": 10,
+        "runtime_seconds": 0.01086,
+        "status": "PASS",
+        "stdout": "New maximum scale: 32.0 ; common margin (ms): 4.0\nArray shape scales \u00d7 samples: (40, 4096)\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_08_Student_Notebook_cell03_fig1.png",
+      "Week_08_Student_Notebook_cell08_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_09/Lecturer_Notebook.ipynb",
+    "sha256": "0e9a5bb4a0f806c4e29cfa438bea183d952dbeb71d28bc643e9fd5ca136ea7bc",
+    "runtime_seconds": 1.055,
+    "peak_rss_mib": 179.36,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.71885,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt native amplitude 64000.0 Hz 256001 samples\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.1493,
+        "status": "PASS",
+        "stdout": "Pass min/max dB: -0.001821082093578927 0.016840034401611602 | stop max dB: -54.691236918844865\nDelay: 50 samples = 0.78125 ms\nCutoff gain dB: -6.006533449190414\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.07755,
+        "status": "PASS",
+        "stdout": "Impulse symmetry, known delay and two-tone steady-state tests PASS\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.1005,
+        "status": "PASS",
+        "stdout": "Original/output RMS: 0.4066348138297611 0.139144855559749 native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.00696,
+        "status": "PASS",
+        "stdout": "Trial pass range: -0.026425932404835973 0.00264196560903895 dB\nTrial stop max: -60.59344070159031 dB; delay: 1.5625 ms\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_09_Lecturer_Notebook_cell03_fig1.png",
+      "Week_09_Lecturer_Notebook_cell05_fig1.png",
+      "Week_09_Lecturer_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_09/Student_Notebook.ipynb",
+    "sha256": "643162e7e8edc3cbfbfd79041ec964dddd42a398883352004dc38f961f6e6fee",
+    "runtime_seconds": 1.003,
+    "peak_rss_mib": 178.42,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.69175,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt native amplitude 64000.0 Hz 256001 samples\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.13344,
+        "status": "PASS",
+        "stdout": "Pass min/max dB: -0.001821082093578927 0.016840034401611602 | stop max dB: -54.691236918844865\nDelay: 50 samples = 0.78125 ms\nCutoff gain dB: -6.006533449190414\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.06937,
+        "status": "PASS",
+        "stdout": "Impulse symmetry, known delay and two-tone steady-state tests PASS\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.09908,
+        "status": "PASS",
+        "stdout": "Original/output RMS: 0.4066348138297611 0.139144855559749 native amplitude\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.00708,
+        "status": "PASS",
+        "stdout": "Trial pass range: -0.026425932404835973 0.00264196560903895 dB\nTrial stop max: -60.59344070159031 dB; delay: 1.5625 ms\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_09_Student_Notebook_cell03_fig1.png",
+      "Week_09_Student_Notebook_cell05_fig1.png",
+      "Week_09_Student_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_10/Lecturer_Notebook.ipynb",
+    "sha256": "64e99f553d1d628e83c8f0a9d677f83bfab58362107c4212c883c987b13eb748",
+    "runtime_seconds": 1.169,
+    "peak_rss_mib": 172.12,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.71142,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt 64000.0 Hz; native amplitude\nNominal sample-index time; original export timestamps retained centrally.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.02179,
+        "status": "PASS",
+        "stdout": "Order: 6 Wn Hz: 2236.5609513204154 SOS: 3 max pole radius: 0.9451286938275922\nIIR pass loss dB: 1.000000000000056 stop attenuation dB: 42.77839143762896\nFIR pass loss dB: 0.0018210820935914659 stop attenuation dB: 54.69123691884481\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.23131,
+        "status": "PASS",
+        "stdout": "Passband IIR delay ms: 0.2738377807152156 0.45514731604384906\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.19023,
+        "status": "PASS",
+        "stdout": "Controlled peak indices: 640 660 690\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.01221,
+        "status": "PASS",
+        "stdout": "Modified stop requirement: 50.0 dB; order: 7 Wn: 2201.151022589878\nModified stop attenuation: 50.885933725447934 dB\nRecheck delay/transients before selecting the changed design; order alone is insufficient.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00049,
+        "status": "PASS",
+        "stdout": "Magnitude, pole, causality, DC impulse sum and decayed-tail assertions passed.\nRetain original measured data. No machine fault or calibrated acceleration is inferred.\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_10_Lecturer_Notebook_cell05_fig1.png",
+      "Week_10_Lecturer_Notebook_cell07_fig1.png"
+    ]
+  },
+  {
+    "status": "PASS",
+    "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+    "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_10/Student_Notebook.ipynb",
+    "sha256": "3e07c67c3c60f4eeb5122ab54f95c0f201b2b1f6e084630fe9d1deb30eb86229",
+    "runtime_seconds": 1.153,
+    "peak_rss_mib": 172.09,
+    "cells": [
+      {
+        "cell": 1,
+        "runtime_seconds": 0.66733,
+        "status": "PASS",
+        "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt 64000.0 Hz; native amplitude\nNominal sample-index time; original export timestamps retained centrally.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 3,
+        "runtime_seconds": 0.02348,
+        "status": "PASS",
+        "stdout": "Order: 6 Wn Hz: 2236.5609513204154 SOS: 3 max pole radius: 0.9451286938275922\nIIR pass loss dB: 1.000000000000056 stop attenuation dB: 42.77839143762896\nFIR pass loss dB: 0.0018210820935914659 stop attenuation dB: 54.69123691884481\n",
+        "stderr": ""
+      },
+      {
+        "cell": 5,
+        "runtime_seconds": 0.23751,
+        "status": "PASS",
+        "stdout": "Passband IIR delay ms: 0.2738377807152156 0.45514731604384906\n",
+        "stderr": ""
+      },
+      {
+        "cell": 7,
+        "runtime_seconds": 0.20901,
+        "status": "PASS",
+        "stdout": "Controlled peak indices: 640 660 690\n",
+        "stderr": ""
+      },
+      {
+        "cell": 9,
+        "runtime_seconds": 0.01324,
+        "status": "PASS",
+        "stdout": "Modified stop requirement: 50.0 dB; order: 7 Wn: 2201.151022589878\nModified stop attenuation: 50.885933725447934 dB\nRecheck delay/transients before selecting the changed design; order alone is insufficient.\n",
+        "stderr": ""
+      },
+      {
+        "cell": 11,
+        "runtime_seconds": 0.00047,
+        "status": "PASS",
+        "stdout": "Magnitude, pole, causality, DC impulse sum and decayed-tail assertions passed.\nRetain original measured data. No machine fault or calibrated acceleration is inferred.\n",
+        "stderr": ""
+      }
+    ],
+    "figures": [
+      "Week_10_Student_Notebook_cell05_fig1.png",
+      "Week_10_Student_Notebook_cell07_fig1.png"
+    ]
+  }
+]

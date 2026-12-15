@@ -1,0 +1,22 @@
+# TOPIC_BOUNDARIES — delivery v1.0, approved scope with reviewed implementation
+| Author | Owns / minimum useful scope | Explicit exclusions and handoff |
+|---|---|---|
+| B1, W1 | Measurement chain, analogue versus digital, sampled arrays, calibration/units, DSP question-to-decision workflow; plot a measured segment | No formal sampling theorem, ADC equations or FFT tutorial; W2 owns sampling |
+| B2, W2 | fs, Ts, Nyquist conditions, aliasing, analogue antialias filter purpose, duration versus sample count | No digital filter design; simple controlled tones clarify irrecoverable ambiguity; W3 owns amplitude quantisation |
+| B3, W3 | ADC full-scale interval, bit depth, quantisation step, clipping, ideal quantisation uncertainty and effective measurement limitations | No converter circuit design or extensive ENOB testing; W4 owns measured noise summaries |
+| B4, W4 | Mean, standard deviation, RMS, peak/crest factor; noise versus useful variation; brief rolling-RMS preview | No trend/seasonal modelling, autocorrelation, FFT or spectral colour taxonomy; W12 owns longitudinal analysis |
+| B5, W5 | Discrete LTI assumption, impulse response, direct finite convolution, causality and boundaries; moving average as a physical response | No convolution proof, z-transform or filter-design cookbook; W9 owns FIR specifications |
+| B6, W6 | DFT/FFT magnitude and phase meaning, one-sided amplitude scaling, record length, leakage, one window and introductory Welch PSD | No STFT, CWT, cepstrum, advanced estimators or FFT algorithm derivation; W7 owns nonstationarity |
+| B7, W7 | STFT spectrogram, window duration/hop, time–frequency tradeoff, consistent colour units/limits | No CWT or reassignment, inverse STFT or overlap-add proofs; W8 adds scale-dependent localisation |
+| B8, W8 | CWT using one family, scale to pseudo-frequency, scalogram, boundary regions; compare localisation with a provided W7 result | No DWT decomposition, wavelet denoising, admissibility proofs or family survey |
+| B9, W9 | One window-designed FIR, pass/stop specification, magnitude response, linear phase and delay; causal output | No optimiser survey or IIR design; W10 compares same measurement specification |
+| B10, W10 | Butterworth IIR in second-order sections, order/selectivity, stability interpretation, phase and transient effects | No pole-placement algebra, bilinear derivation, elliptic/Chebyshev survey; offline forward–backward result only a supporting caution |
+| B11, W11 | Cross-correlation with declared argument/lag convention; synchronisation, delay ambiguity, edge/normalisation choices | No causal inference or system identification; W12 may use an already supplied autocorrelation plot |
+| B12, W12 | Time-index validation, gaps/irregularity, fixed-duration rolling summaries, operating trends; one supporting autocorrelation diagnostic | No ARIMA, forecasting, stationarity tests, interpolation survey or repeated descriptive-statistics lecture |
+| B13, W13 | Select a compact feature set (e.g. RMS and crest factor), robust baseline threshold, contextual anomalies and false alarms | No supervised ML, clustering, classifier survey or denoising tutorial; W14 asks whether cleaning retains these useful indicators |
+| B14, W14 | Evaluate an existing linear filter against median filtering for specified contamination; reference-based error and useful transient retention | No repeat filter design, wavelet shrinkage, adaptive/Kalman methods or unreferenced claims of SNR improvement |
+
+Ownership means first full explanation. Later weeks may use a short retrieval prompt and a new decision question, but must not repeat the earlier lecture or identical code task. Reusing a measurement is encouraged only when the physical question, transformation or interpretation advances. Exact operationalisation and notebook time remain subject to lesson-level review.
+
+## Final core-work priorities
+W6 endpoint/test machinery is supplied and one duration change is core; second Welch comparison is supplied/stretch. W8 scale conversion and one interior annotated region are core. W12 timestamp/coverage and30/60minute trailing summaries are core; ACF is a supplied five-minute interpretation and slope arithmetic supporting only. W14 reference-relative RMSE and local excursion retention are primary; timing/global/flag columns support discussion. Reference assertions still execute but their code internals are not extra student algorithms. These priorities resolve J major-load findings without extending120minutes.

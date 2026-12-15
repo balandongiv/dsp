@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_13/Student_Notebook.ipynb",
+  "sha256": "29d8ba15833be72ac2ae4568d6287ffbe86155b0472cc6c4220d790d0ff12463",
+  "runtime_seconds": 0.553,
+  "peak_rss_mib": 136.87,
+  "cells": [
+    {
+      "cell": 2,
+      "runtime_seconds": 0.29131,
+      "status": "PASS",
+      "stdout": "healthy 256001 64000.0 native amplitude K001 healthy, N15_M07_F10 operating condition\nhealthy_2 256001 64000.0 native amplitude K001 healthy, N15_M07_F10 operating condition\nhealthy_3 256087 64000.0 native amplitude K001 healthy, N15_M07_F10 operating condition\ndamaged 256000 64000.0 native amplitude KA01 artificially damaged outer ring bearing, N15_M07_F10 operating condition\ndamaged_2 256095 64000.0 native amplitude KA01 artificially damaged outer ring bearing, N15_M07_F10 operating condition\ndamaged_3 256003 64000.0 native amplitude KA01 artificially damaged outer ring bearing, N15_M07_F10 operating condition\n",
+      "stderr": ""
+    },
+    {
+      "cell": 4,
+      "runtime_seconds": 0.0088,
+      "status": "PASS",
+      "stdout": "healthy shape (16, 2) trailing samples dropped 1\nhealthy_2 shape (16, 2) trailing samples dropped 1\nhealthy_3 shape (16, 2) trailing samples dropped 87\ndamaged shape (16, 2) trailing samples dropped 0\ndamaged_2 shape (16, 2) trailing samples dropped 95\ndamaged_3 shape (16, 2) trailing samples dropped 3\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00206,
+      "status": "PASS",
+      "stdout": "Controlled score/threshold/zero-MAD tests passed\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.00119,
+      "status": "PASS",
+      "stdout": "Baseline medians [0.40531025 9.87620743] raw MAD [0.00400423 0.8197928 ]\nCalibration counts {3.0: 7, 4.0: 5, 6.0: 0} selected q 6.0\n",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.00416,
+      "status": "PASS",
+      "stdout": "   record      role  windows  flags  RMS_median  crest_median\n  healthy       fit       16      0    0.405310      9.876207\nhealthy_2 threshold       16      0    0.397826      9.563835\nhealthy_3  held-out       16      0    0.403527     10.087808\n  damaged  held-out       16     16    0.538386      6.903480\ndamaged_2  held-out       16     16    0.532059      6.928154\ndamaged_3  held-out       16     16    0.538200      7.075656\nHeld-out labelled-normal: 0 / 16\nOne normal run only; no independent-window or population guarantee\n",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.24314,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 11,
+      "runtime_seconds": 0.00116,
+      "status": "PASS",
+      "stdout": "Exploratory held-out normal flags 4 / 16\nFrozen rule remains q = 6.0\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_13_Student_Notebook_cell09_fig1.png"
+  ]
+}

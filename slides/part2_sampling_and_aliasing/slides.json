@@ -10,256 +10,224 @@
       "focus": "Sampling, Sampling Frequency & Aliasing",
       "slide_id": "sld01_sampling_sampling_frequency_aliasing",
       "slide_fp": "9f2090",
-      "file": "slides/sld01_sampling_sampling_frequency_aliasing.html",
-      "fragment": "slides/slide-01.html"
+      "file": "slides/sld1_sampling_sampling_frequency_9f20.html"
     },
     {
       "slide": 2,
       "focus": "Why Should I Learn Sampling & Aliasing? (Real-World Uses)",
       "slide_id": "sld02_why_should_i_learn_sampling_aliasing",
       "slide_fp": "3e37c8",
-      "file": "slides/sld02_why_should_i_learn_sampling_aliasing.html",
-      "fragment": "slides/slide-02.html"
+      "file": "slides/sld2_sampling_aliasing_3e37.html"
     },
     {
       "slide": 3,
       "focus": "The Blinking-Eye Bird Mystery: 20 Hz vs. 180 Hz!",
       "slide_id": "sld03_the_blinking_eye_bird_mystery_20",
       "slide_fp": "104e26",
-      "file": "slides/sld03_the_blinking_eye_bird_mystery_20.html",
-      "fragment": "slides/slide-03.html"
+      "file": "slides/sld3_blinking_eye_bird_104e.html"
     },
     {
       "slide": 4,
       "focus": "Motor Housing Vibration: Separating the Hum, the Rattle & the ADC Output",
       "slide_id": "sld04_motor_housing_vibration_separating_the_hum",
       "slide_fp": "dcf174",
-      "file": "slides/sld04_motor_housing_vibration_separating_the_hum.html",
-      "fragment": "slides/slide-04.html"
+      "file": "slides/sld4_motor_housing_vibration_dcf1.html"
     },
     {
       "slide": 5,
       "focus": "Audio & Acoustic Capture: How Slow Clocks Invent Fake Rumble",
       "slide_id": "sld05_audio_acoustic_capture_how_slow_clocks",
       "slide_fp": "700a0a",
-      "file": "slides/sld05_audio_acoustic_capture_how_slow_clocks.html",
-      "fragment": "slides/slide-05.html"
+      "file": "slides/sld5_audio_acoustic_capture_700a.html"
     },
     {
       "slide": 6,
       "focus": "Solar PV Inverter Ripple: Fast Switching vs. Slow Energy Loggers",
       "slide_id": "sld06_solar_pv_inverter_ripple_fast_switching",
       "slide_fp": "958648",
-      "file": "slides/sld06_solar_pv_inverter_ripple_fast_switching.html",
-      "fragment": "slides/slide-06.html"
+      "file": "slides/sld6_solar_pv_inverter_9586.html"
     },
     {
       "slide": 7,
       "focus": "Spinning Wheels & MCUs: The Wagon-Wheel Illusion!",
       "slide_id": "sld07_spinning_wheels_mcus_the_wagon_wheel",
       "slide_fp": "96ec8d",
-      "file": "slides/sld07_spinning_wheels_mcus_the_wagon_wheel.html",
-      "fragment": "slides/slide-07.html"
+      "file": "slides/sld7_spinning_wheels_mcus_96ec.html"
     },
     {
       "slide": 8,
       "focus": "The 4-Stage Acquisition Chain (Where Does Protection Belong?)",
       "slide_id": "sld08_the_4_stage_acquisition_chain_where",
       "slide_fp": "7ef580",
-      "file": "slides/sld08_the_4_stage_acquisition_chain_where.html",
-      "fragment": "slides/slide-08.html"
+      "file": "slides/sld8_4_stage_acquisition_7ef5.html"
     },
     {
       "slide": 9,
       "focus": "Quick Refresher: Frequency ( f ) vs. Period ( T )",
       "slide_id": "sld09_quick_refresher_frequency_f_vs_period",
       "slide_fp": "d88487",
-      "file": "slides/sld09_quick_refresher_frequency_f_vs_period.html",
-      "fragment": "slides/slide-09.html"
+      "file": "slides/sld9_quick_refresher_frequency_d884.html"
     },
     {
       "slide": 10,
       "focus": "Sampling Frequency ( f s ) & Sampling Interval ( T s )",
       "slide_id": "sld10_sampling_frequency_f_s_sampling_interval",
       "slide_fp": "7d88ea",
-      "file": "slides/sld10_sampling_frequency_f_s_sampling_interval.html",
-      "fragment": "slides/slide-10.html"
+      "file": "slides/sld10_sampling_frequency_f_7d88.html"
     },
     {
       "slide": 11,
       "focus": "How Many Numbers Get Stored? Sample Count N = f s · D",
       "slide_id": "sld11_how_many_numbers_get_stored_sample",
       "slide_fp": "94bea2",
-      "file": "slides/sld11_how_many_numbers_get_stored_sample.html",
-      "fragment": "slides/slide-11.html"
+      "file": "slides/sld11_many_numbers_get_94be.html"
     },
     {
       "slide": 12,
       "focus": "Does Recording Longer Fix a Too-Slow Sample Rate?",
       "slide_id": "sld12_does_recording_longer_fix_a_too",
       "slide_fp": "6e0f1e",
-      "file": "slides/sld12_does_recording_longer_fix_a_too.html",
-      "fragment": "slides/slide-12.html"
+      "file": "slides/sld12_recording_longer_fix_6e0f.html"
     },
     {
       "slide": 13,
       "focus": "The Nyquist Frequency ( f N = f s / 2 ): Your Speed Limit!",
       "slide_id": "sld13_the_nyquist_frequency_f_n_f",
       "slide_fp": "67491c",
-      "file": "slides/sld13_the_nyquist_frequency_f_n_f.html",
-      "fragment": "slides/slide-13.html"
+      "file": "slides/sld13_nyquist_frequency_f_6749.html"
     },
     {
       "slide": 14,
       "focus": "Why Strictly f s > 2B ? (The Zero-Crossing Trap!)",
       "slide_id": "sld14_why_strictly_f_s_2b_the",
       "slide_fp": "21759a",
-      "file": "slides/sld14_why_strictly_f_s_2b_the.html",
-      "fragment": "slides/slide-14.html"
+      "file": "slides/sld14_strictly_f_s_2175.html"
     },
     {
       "slide": 15,
       "focus": "Band Limitation & Why Real Filters Need Transition Room",
       "slide_id": "sld15_band_limitation_why_real_filters_need",
       "slide_fp": "1153ab",
-      "file": "slides/sld15_band_limitation_why_real_filters_need.html",
-      "fragment": "slides/slide-15.html"
+      "file": "slides/sld15_band_limitation_real_1153.html"
     },
     {
       "slide": 16,
       "focus": "Quick Check: Intervals, Sample Count & Nyquist",
       "slide_id": "sld16_quick_check_intervals_sample_count_nyquist",
       "slide_fp": "3d64fb",
-      "file": "slides/sld16_quick_check_intervals_sample_count_nyquist.html",
-      "fragment": "slides/slide-16.html"
+      "file": "slides/sld16_quick_check_intervals_3d64.html"
     },
     {
       "slide": 17,
       "focus": "What Is Aliasing? (The Imposter Frequency!)",
       "slide_id": "sld17_what_is_aliasing_the_imposter_frequency",
       "slide_fp": "a4a63d",
-      "file": "slides/sld17_what_is_aliasing_the_imposter_frequency.html",
-      "fragment": "slides/slide-17.html"
+      "file": "slides/sld17_aliasing_imposter_frequency_a4a6.html"
     },
     {
       "slide": 18,
       "focus": "Why Do 180 Hz and 20 Hz Give Identical Numbers at f s = 200 Hz ?",
       "slide_id": "sld18_why_do_180_hz_and_20",
       "slide_fp": "296040",
-      "file": "slides/sld18_why_do_180_hz_and_20.html",
-      "fragment": "slides/slide-18.html"
+      "file": "slides/sld18_180_hz_20_2960.html"
     },
     {
       "slide": 19,
       "focus": "Predicting Any Alias: The Accordion Folding Rule!",
       "slide_id": "sld19_predicting_any_alias_the_accordion_folding",
       "slide_fp": "a50297",
-      "file": "slides/sld19_predicting_any_alias_the_accordion_folding.html",
-      "fragment": "slides/slide-19.html"
+      "file": "slides/sld19_predicting_any_alias_a502.html"
     },
     {
       "slide": 20,
       "focus": "3 Classic Aliasing Calculations (Step by Step)",
       "slide_id": "sld20_3_classic_aliasing_calculations_step_by",
       "slide_fp": "1d597c",
-      "file": "slides/sld20_3_classic_aliasing_calculations_step_by.html",
-      "fragment": "slides/slide-20.html"
+      "file": "slides/sld20_3_classic_aliasing_1d59.html"
     },
     {
       "slide": 21,
       "focus": "Irreversible Ambiguity: Why Software CANNOT Undo ADC Aliasing!",
       "slide_id": "sld21_irreversible_ambiguity_why_software_cannot_undo",
       "slide_fp": "cf7939",
-      "file": "slides/sld21_irreversible_ambiguity_why_software_cannot_undo.html",
-      "fragment": "slides/slide-21.html"
+      "file": "slides/sld21_irreversible_ambiguity_software_cf79.html"
     },
     {
       "slide": 22,
       "focus": "Reducing an Existing Recording's Rate (Downsampling)",
       "slide_id": "sld22_reducing_an_existing_recording_s_rate",
       "slide_fp": "122957",
-      "file": "slides/sld22_reducing_an_existing_recording_s_rate.html",
-      "fragment": "slides/slide-22.html"
+      "file": "slides/sld22_reducing_existing_recording_1229.html"
     },
     {
       "slide": 23,
       "focus": "The Analogue Antialias Filter: Bouncer at the Door!",
       "slide_id": "sld23_the_analogue_antialias_filter_bouncer_at",
       "slide_fp": "457f5b",
-      "file": "slides/sld23_the_analogue_antialias_filter_bouncer_at.html",
-      "fragment": "slides/slide-23.html"
+      "file": "slides/sld23_analogue_antialias_filter_457f.html"
     },
     {
       "slide": 24,
       "focus": "Motor Vibration Spec: 800 Hz vs. 1000 Hz vs. 5000 Hz",
       "slide_id": "sld24_motor_vibration_spec_800_hz_vs",
       "slide_fp": "4f1aab",
-      "file": "slides/sld24_motor_vibration_spec_800_hz_vs.html",
-      "fragment": "slides/slide-24.html"
+      "file": "slides/sld24_motor_vibration_spec_4f1a.html"
     },
     {
       "slide": 25,
       "focus": "Motor Housing Oscillation: Acquisition vs. Fault Diagnosis",
       "slide_id": "sld25_motor_housing_oscillation_acquisition_vs_fault",
       "slide_fp": "8253da",
-      "file": "slides/sld25_motor_housing_oscillation_acquisition_vs_fault.html",
-      "fragment": "slides/slide-25.html"
+      "file": "slides/sld25_motor_housing_oscillation_8253.html"
     },
     {
       "slide": 26,
       "focus": "Solar PV Inverter Ripple & Dynamic Acoustic Acquisition",
       "slide_id": "sld26_solar_pv_inverter_ripple_dynamic_acoustic",
       "slide_fp": "d21cec",
-      "file": "slides/sld26_solar_pv_inverter_ripple_dynamic_acoustic.html",
-      "fragment": "slides/slide-26.html"
+      "file": "slides/sld26_solar_pv_inverter_d21c.html"
     },
     {
       "slide": 27,
       "focus": "You Are the Industrial Physicist: Make the Call!",
       "slide_id": "sld27_you_are_the_industrial_physicist_make",
       "slide_fp": "ab9964",
-      "file": "slides/sld27_you_are_the_industrial_physicist_make.html",
-      "fragment": "slides/slide-27.html"
+      "file": "slides/sld27_industrial_physicist_make_ab99.html"
     },
     {
       "slide": 28,
       "focus": "How Week 2 Connects to Your Elective Subjects",
       "slide_id": "sld28_how_week_2_connects_to_your",
       "slide_fp": "3324c1",
-      "file": "slides/sld28_how_week_2_connects_to_your.html",
-      "fragment": "slides/slide-28.html"
+      "file": "slides/sld28_week_2_connects_3324.html"
     },
     {
       "slide": 29,
       "focus": "5 Common Sampling Misconceptions — Busted!",
       "slide_id": "sld29_5_common_sampling_misconceptions_busted",
       "slide_fp": "d7a8ba",
-      "file": "slides/sld29_5_common_sampling_misconceptions_busted.html",
-      "fragment": "slides/slide-29.html"
+      "file": "slides/sld29_5_common_sampling_d7a8.html"
     },
     {
       "slide": 30,
       "focus": "Exam-Ready Master Cheat Sheet (Formulas & Units)",
       "slide_id": "sld30_exam_ready_master_cheat_sheet_formulas",
       "slide_fp": "145721",
-      "file": "slides/sld30_exam_ready_master_cheat_sheet_formulas.html",
-      "fragment": "slides/slide-30.html"
+      "file": "slides/sld30_exam_ready_master_1457.html"
     },
     {
       "slide": 31,
       "focus": "In-Class Exit Ticket: 3 Rapid Prompts (Include Units!)",
       "slide_id": "sld31_in_class_exit_ticket_3_rapid",
       "slide_fp": "2ffead",
-      "file": "slides/sld31_in_class_exit_ticket_3_rapid.html",
-      "fragment": "slides/slide-31.html"
+      "file": "slides/sld31_class_exit_ticket_2ffe.html"
     },
     {
       "slide": 32,
       "focus": "Final Mastery Quiz (CLOs 1, 2 & 4)",
       "slide_id": "sld32_final_mastery_quiz_clos_1_2",
       "slide_fp": "3c2e0a",
-      "file": "slides/sld32_final_mastery_quiz_clos_1_2.html",
-      "fragment": "slides/slide-32.html"
+      "file": "slides/sld32_final_mastery_quiz_3c2e.html"
     }
   ]
 }

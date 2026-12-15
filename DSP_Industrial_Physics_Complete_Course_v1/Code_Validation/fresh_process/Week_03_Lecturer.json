@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_03/Lecturer_Notebook.ipynb",
+  "sha256": "cb95b0f32e12ca2ece8624812007607bf328e68f175b5b8451fe695ee925d156",
+  "runtime_seconds": 0.53,
+  "peak_rss_mib": 123.91,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.19694,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.00271,
+      "status": "PASS",
+      "stdout": "Reference bin, overload and half-step tests passed\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00136,
+      "status": "PASS",
+      "stdout": "12 bits, 0\u201340 V: step=9.765625000 mV; overload=50 samples\n16 bits, 0\u201340 V: step=0.610351562 mV; overload=50 samples\n12 bits, 0\u201350 V: step=12.207031250 mV; overload=0 samples\n",
+      "stderr": ""
+    },
+    {
+      "cell": 6,
+      "runtime_seconds": 0.20893,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.00132,
+      "status": "PASS",
+      "stdout": "Step (mV): 78.125 ; overloaded samples: 0\n",
+      "stderr": ""
+    },
+    {
+      "cell": 10,
+      "runtime_seconds": 0.11695,
+      "status": "PASS",
+      "stdout": "Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nRate (Hz): 64000.0 ; amplitude unit: native amplitude ; N: 256001\nAdded ideal step in native units: 0.6776809687904256\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_03_Lecturer_Notebook_cell06_fig1.png",
+    "Week_03_Lecturer_Notebook_cell10_fig1.png"
+  ]
+}

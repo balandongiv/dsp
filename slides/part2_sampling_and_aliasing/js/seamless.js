@@ -57,7 +57,7 @@ home.addEventListener('click',()=>requestAnimationFrame(()=>{
 let active=0,scheduled=false,navigationPending=false,navigationTarget=0;
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const setHash=(n,push=false)=>{
- const hash=`#/slide/${n}`;
+ const hash=window.SLIDE_DATA&&SLIDE_DATA[n-1]?'#/s/'+encodeURIComponent(SLIDE_DATA[n-1].slide_fp):`#/slide/${n}`;
  if(location.hash!==hash)history[push?'pushState':'replaceState'](null,'',hash);
 };
 const updateProgress=()=>{
@@ -127,10 +127,10 @@ artNav.addEventListener('click',e=>{
  e.preventDefault();e.stopImmediatePropagation();scrollToSlide(active+(button===headerNext?1:-1));
 },true);
 toc.addEventListener('click',e=>{
- const link=e.target.closest('a[href^="#/slide/"]');if(!link)return;
+ const link=e.target.closest('a[href^="#/slide/"], a[href^="#/s/"]');if(!link)return;
  e.preventDefault();e.stopImmediatePropagation();
  toc.hidden=true;home.setAttribute('aria-expanded','false');
- scrollToSlide(Number(link.hash.match(/\d+$/)?.[0]));
+ scrollToSlide(link.hash.startsWith('#/s/')?SLIDE_DATA.findIndex(s=>s.slide_fp===decodeURIComponent(link.hash.slice(4)))+1:Number(link.hash.match(/\d+$/)?.[0]));
 },true);
 document.addEventListener('keydown',e=>{
  const t=e.target instanceof Element?e.target:null;

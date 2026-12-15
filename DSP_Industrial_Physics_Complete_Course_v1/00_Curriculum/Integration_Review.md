@@ -1,0 +1,6 @@
+# Final curriculum integration review
+All14actual packages and both notebook editions were inspected byC in two substantive passes. All11Cfindings were closed against actual revisions. Read C_Pass_1.md/C_Pass_2.md for file/cell evidence. The seven overlap pairs have distinct educational decisions, not duplicate explanations/exercises. Actual dataset/representation choices are now in CURRICULUM_MAP.md; its historical baseline is retained inHistory.
+
+W4describes a finite waveform; W12checks timestamps/coverage and slow evolution. W6is global frequency content; W7fixed-window localisation; W8scale-dependent localisation. W9/10share a specification to expose different latency/stability/phase tradeoffs. W11intersignal delay differs from W12within-signal persistence. W14evaluates existing linear filtering againstmedian without redesigning filters, and transfers W13fixed-reference discipline without pretending the optional criterion is identical.
+
+The root updated every current mapping to name MIMII/Paderborn/UCI actual uses and retained their units/provenance limits. Remaining uncertainty is empirical student learning/time and local deployment, not an identified missing prerequisite or unjustified duplicate topic.

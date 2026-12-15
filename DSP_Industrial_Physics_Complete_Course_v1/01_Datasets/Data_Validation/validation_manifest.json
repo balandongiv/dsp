@@ -1,0 +1,259 @@
+{
+  "executed_utc": "2026-10-14T23:02:12.295817+00:00",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "runtime_s": 0.21658159499997964,
+  "results": [
+    {
+      "file": "mimii_valve_abnormal.npz",
+      "bytes": 2435493,
+      "sha256": "bdbb86d18f99ebba3eb3a5d1e5996e442e6e029d8a39f22ddf96b736377a93ac",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "mimii_valve_abnormal_2.npz",
+      "bytes": 2292119,
+      "sha256": "aa376f51c1cd22c9ac9cb2271f450da2b046cd46e5adbac335e8f7dd6eb256c6",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "mimii_valve_abnormal_3.npz",
+      "bytes": 2343440,
+      "sha256": "d2ac3dc91e3c73b76a56ece5963baecbcf0cdc888cd71f47cf088dac67d006e4",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "mimii_valve_normal.npz",
+      "bytes": 2306043,
+      "sha256": "6b1fe844fe20b69090b67af7a44dbf427ff90283b0686faf888c9650651b2eb5",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "mimii_valve_normal_2.npz",
+      "bytes": 2412945,
+      "sha256": "d0acb0b92cc71c0368e534ecbed9641a6178705774618dbfb106d06013111797",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "mimii_valve_normal_3.npz",
+      "bytes": 2417738,
+      "sha256": "f01c80d306ee2b7bebd38a8d4e2ffc7492bf38fe246213939125d5e1420f650d",
+      "shape": [
+        160000
+      ],
+      "nominal_fs_hz": 16000.0,
+      "time_span_rate_hz": 16000.0,
+      "unit": "normalised digital full scale",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "channels_int16",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_damaged.npz",
+      "bytes": 3767746,
+      "sha256": "70db8d1fc63b48dba6c0dc253fbc4ccc7df97dc997395f659467d4f9d55a1997",
+      "shape": [
+        256000
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 63999.8800282556,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_damaged_2.npz",
+      "bytes": 3759207,
+      "sha256": "e8fd3faf877fa7a03fd2813efe16ff675e9c87d8f0473c28af435385c3e6d8cb",
+      "shape": [
+        256095
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 64023.55476899177,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_damaged_3.npz",
+      "bytes": 3772149,
+      "sha256": "aa55e1d5dc951cb05c465d24a716e74114c81dea968a7be84f4ad13f7eaa2b7e",
+      "shape": [
+        256003
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 64000.56159298752,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_healthy.npz",
+      "bytes": 3730254,
+      "sha256": "1e8297169511c24050530eac14c853395e968a0d91bd8c4d95fdec3bb25b796d",
+      "shape": [
+        256001
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 64000.02053074324,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_healthy_2.npz",
+      "bytes": 3728788,
+      "sha256": "f9c0c62182ad26d0138928471da7a058bb90cc6f43a537f8b550a46118f1e2d6",
+      "shape": [
+        256001
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 64000.00684357961,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "paderborn_healthy_3.npz",
+      "bytes": 3718231,
+      "sha256": "558ceb618ed449a99ecf479844d943534650cae67c7024e27e815c1bfb8d697f",
+      "shape": [
+        256087
+      ],
+      "nominal_fs_hz": 64000.0,
+      "time_span_rate_hz": 64021.60268833319,
+      "unit": "native amplitude (calibration unverified)",
+      "status": "PASS",
+      "arrays": [
+        "x",
+        "current_1",
+        "current_2",
+        "t",
+        "fs",
+        "unit"
+      ]
+    },
+    {
+      "file": "household_week.csv",
+      "bytes": 430994,
+      "sha256": "7160fdcb23d46b746cb1b008fd2c8a6892df2ffb5854e26b94503afdfc98e447",
+      "rows": 10080,
+      "missing_per_column": {
+        "timestamp": 0,
+        "value": 2,
+        "power_kw": 2,
+        "voltage_v": 2,
+        "current_a": 2
+      },
+      "status": "PASS"
+    }
+  ],
+  "scope": "Prepared dataset retrieval/parsing/reload evidence only; not notebook execution or physical calibration approval."
+}

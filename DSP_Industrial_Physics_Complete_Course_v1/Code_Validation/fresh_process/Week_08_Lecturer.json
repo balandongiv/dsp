@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_08/Lecturer_Notebook.ipynb",
+  "sha256": "939fd111df1586ee1ed9251c56d578e74e7c82cbc63b61d43daf6237d6d58de1",
+  "runtime_seconds": 0.932,
+  "peak_rss_mib": 170.93,
+  "cells": [
+    {
+      "cell": 1,
+      "runtime_seconds": 0.21294,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 3,
+      "runtime_seconds": 0.20111,
+      "status": "PASS",
+      "stdout": "Known-tone peak 99.69 Hz; burst peak 0.5495 s\n",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.01737,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt\nNative unit: native amplitude\nWindow start in source (s): 3.594953125 ; nominal fs: 64000.0\nLargest sample is selection anchor ONLY, not a labelled impact\n",
+      "stderr": ""
+    },
+    {
+      "cell": 6,
+      "runtime_seconds": 0.01751,
+      "status": "PASS",
+      "stdout": "Scales range: 8.0 64.0 ; common margin (ms): 8.0\n",
+      "stderr": ""
+    },
+    {
+      "cell": 8,
+      "runtime_seconds": 0.4693,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 10,
+      "runtime_seconds": 0.01134,
+      "status": "PASS",
+      "stdout": "New maximum scale: 32.0 ; common margin (ms): 4.0\nArray shape scales \u00d7 samples: (40, 4096)\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_08_Lecturer_Notebook_cell03_fig1.png",
+    "Week_08_Lecturer_Notebook_cell08_fig1.png"
+  ]
+}

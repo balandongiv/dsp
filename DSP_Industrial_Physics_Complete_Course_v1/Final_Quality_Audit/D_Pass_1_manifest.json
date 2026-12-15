@@ -1,0 +1,282 @@
+[
+  {
+    "file": "Week_01/Lesson_Plan.md",
+    "sha256": "fb7496fe3408d4a93351e8649e4161be4d3b972030b46beacc8973c1f2760eff"
+  },
+  {
+    "file": "Week_01/Industrial_Applications.md",
+    "sha256": "92dfaf627f40e8b69845414045c19432926ce0410c1937ae8a2f4c235bf4d8f0"
+  },
+  {
+    "file": "Week_01/Lecturer_Notes.md",
+    "sha256": "7ec9c710186b1c2d6ea6380e55440b328a773cddf15ccd016a54e0b46c5e3279"
+  },
+  {
+    "file": "Week_01/Lecturer_Notebook.ipynb",
+    "sha256": "179ad7b07ce0bdf92fa984f10e22da2b566b26efe7056066b43085456e6d408b"
+  },
+  {
+    "file": "Week_01/Student_Notebook.ipynb",
+    "sha256": "afdd6ea8b42b6a580be91b9f51574b2ab8de07bfdfef35e849f98064a5fc53b3"
+  },
+  {
+    "file": "Week_02/Lesson_Plan.md",
+    "sha256": "486b135f86f1cb3720da0a7f1ebb87f6d28f1eb0a77005ff142228772df8697e"
+  },
+  {
+    "file": "Week_02/Industrial_Applications.md",
+    "sha256": "04e2cdd2e1a5b84ced666ef5cd15c11674ab228f02b7e840113128ee9ceff4e2"
+  },
+  {
+    "file": "Week_02/Lecturer_Notes.md",
+    "sha256": "4d9c9621b3ec3edf89c980d6df202a9ee2cb48acaf014e754d109695fd9255f8"
+  },
+  {
+    "file": "Week_02/Lecturer_Notebook.ipynb",
+    "sha256": "f964629b6c143230702f3fe44a7e22b6f0f6fdc45278263fe7d7b1613a7898ea"
+  },
+  {
+    "file": "Week_02/Student_Notebook.ipynb",
+    "sha256": "9befbcd2d7035b5aa172c2c78dc162a88bf1dea8ae562245f0538e43f1cfdd4f"
+  },
+  {
+    "file": "Week_03/Lesson_Plan.md",
+    "sha256": "f57ee008117de16eceb33f32aa28f310ecce83c6f85f4960d9b49ccf6a9d0106"
+  },
+  {
+    "file": "Week_03/Industrial_Applications.md",
+    "sha256": "2eea1f4f1b883df96e55ca7389df30ec37af1d545b152269a4a9dde743e02065"
+  },
+  {
+    "file": "Week_03/Lecturer_Notes.md",
+    "sha256": "66d725cdc082cfc9f7642630b900f2598b469851875362f7a463d6868784b1f7"
+  },
+  {
+    "file": "Week_03/Lecturer_Notebook.ipynb",
+    "sha256": "8280f8b78535bdc5e90af22d20500d5c1fc314e58108c65de6f2e8e839c4d244"
+  },
+  {
+    "file": "Week_03/Student_Notebook.ipynb",
+    "sha256": "5f236923e1d0057d5ed6027c44c2deef1ee556f5a43c816e0bf6456748f926cb"
+  },
+  {
+    "file": "Week_04/Lesson_Plan.md",
+    "sha256": "f6fa444978ad723521b568c8045d87e6a05771902d55f144608183a457f7ab09"
+  },
+  {
+    "file": "Week_04/Industrial_Applications.md",
+    "sha256": "92ccb4c83a6c9f8de8d10711db7b7bfd0fbdbff03b3eeffe4178576c2adc7e55"
+  },
+  {
+    "file": "Week_04/Lecturer_Notes.md",
+    "sha256": "3e387fb7982531121a18b77b949f5dbf73000b92acb4b52a1d0b57167b988e56"
+  },
+  {
+    "file": "Week_04/Lecturer_Notebook.ipynb",
+    "sha256": "9e314e3ad900ad93a6dd0afcc4727d2bae1c075dda7d294afadf2cc9caf3b0dd"
+  },
+  {
+    "file": "Week_04/Student_Notebook.ipynb",
+    "sha256": "267d0c9db08be1ecf80aaeffecd8d9f6bc730abf28c3456f0921c3de60237589"
+  },
+  {
+    "file": "Week_05/Lesson_Plan.md",
+    "sha256": "a22dcf83c1ed534d5b141fd82df57672cf81bf0fc7187d9e193e494fd83d78f4"
+  },
+  {
+    "file": "Week_05/Industrial_Applications.md",
+    "sha256": "943c77785c807e895bb8c379439bc79a4b80ac7d345f1050228f58e1c039e40c"
+  },
+  {
+    "file": "Week_05/Lecturer_Notes.md",
+    "sha256": "c6b9f3d493a6ac5bea40afbdf2e113de3644809b44e513a7f52ad597360de9ad"
+  },
+  {
+    "file": "Week_05/Lecturer_Notebook.ipynb",
+    "sha256": "042d71ba1f83bb6ef3bcabc651546781aaa2a7fed3db3363af577716e6672e71"
+  },
+  {
+    "file": "Week_05/Student_Notebook.ipynb",
+    "sha256": "669468142818fa894b6fda534a31fff072d7b3ffa86eb7c96044cc3b13471ea0"
+  },
+  {
+    "file": "Week_06/Lesson_Plan.md",
+    "sha256": "ff0969aa4281799abcdb6fed94bb7f1d8617b743708e1588e26d7950d5897330"
+  },
+  {
+    "file": "Week_06/Industrial_Applications.md",
+    "sha256": "67ba6c4ed9a806b09041ece12312ed706de918b30c36428956af16ba8a1b406b"
+  },
+  {
+    "file": "Week_06/Lecturer_Notes.md",
+    "sha256": "a2bf1595cae5ec3940083f1f3c5ced38f7d91d3d32f002bae3eced54ef2196b8"
+  },
+  {
+    "file": "Week_06/Lecturer_Notebook.ipynb",
+    "sha256": "92a4ac8b90501547cbf90baf470a2ba024e88bf992c908779bcafd4a0b7c159e"
+  },
+  {
+    "file": "Week_06/Student_Notebook.ipynb",
+    "sha256": "56aa7f4cfdbc4a26e3b8519ec5308d062708effab3ff1ba551e1b31dea2968aa"
+  },
+  {
+    "file": "Week_07/Lesson_Plan.md",
+    "sha256": "d3290a7e6f7ef27acb113ed6233d1321017f9f0e766e3c8fe1c882048423e90d"
+  },
+  {
+    "file": "Week_07/Industrial_Applications.md",
+    "sha256": "381171cf7bd9d55f6accf60003a7392a2a9ca9267a1891e2d2f534709e72ffb9"
+  },
+  {
+    "file": "Week_07/Lecturer_Notes.md",
+    "sha256": "6e25293e85a285702cc50a0749026b134f5b6a705b242b20b7b8f2ded2287af6"
+  },
+  {
+    "file": "Week_07/Lecturer_Notebook.ipynb",
+    "sha256": "61dcd8c9290205fd8a87433b5a1b8bcd2b1777dbfe74afc1e3f589660d514744"
+  },
+  {
+    "file": "Week_07/Student_Notebook.ipynb",
+    "sha256": "53353767ab71729272d4d7ea2302966e3496405783b0a77f42431a6b2638e18d"
+  },
+  {
+    "file": "Week_08/Lesson_Plan.md",
+    "sha256": "4e2213e68f039a1e429376d53b037c845dfcfb4b66b092027946387368480165"
+  },
+  {
+    "file": "Week_08/Industrial_Applications.md",
+    "sha256": "14663edb905d4cb57470c0d842aa9f22c3cf3c767c679d9d38a08fdb370164ff"
+  },
+  {
+    "file": "Week_08/Lecturer_Notes.md",
+    "sha256": "2a1a4d324ac927bd0a3a8ddf2bef7362086c4f71a11dbf4c86e13d779d800fee"
+  },
+  {
+    "file": "Week_08/Lecturer_Notebook.ipynb",
+    "sha256": "5abb4890cc22915eb756a5f0e9d8af78d41cf067760e1f8875086c558ec7b250"
+  },
+  {
+    "file": "Week_08/Student_Notebook.ipynb",
+    "sha256": "8bd4b62bcf0d80cf13f8ad380ca8b07d83a87f52978b059004584a4911cb20b4"
+  },
+  {
+    "file": "Week_09/Lesson_Plan.md",
+    "sha256": "42056e5c438b86cb21e3675bd6ec37934348163fe0f26825e0a836629fca3e37"
+  },
+  {
+    "file": "Week_09/Industrial_Applications.md",
+    "sha256": "89121605fcb4462f9998ecea4168769a3d8e1353436485821db4c30660d4f334"
+  },
+  {
+    "file": "Week_09/Lecturer_Notes.md",
+    "sha256": "935e29e0e48f7aff5438d91559af3acfa4bc6a19229bd6fb4a47eb0d2e9244fc"
+  },
+  {
+    "file": "Week_09/Lecturer_Notebook.ipynb",
+    "sha256": "0e9a5bb4a0f806c4e29cfa438bea183d952dbeb71d28bc643e9fd5ca136ea7bc"
+  },
+  {
+    "file": "Week_09/Student_Notebook.ipynb",
+    "sha256": "643162e7e8edc3cbfbfd79041ec964dddd42a398883352004dc38f961f6e6fee"
+  },
+  {
+    "file": "Week_10/Lesson_Plan.md",
+    "sha256": "58355a7c8ec96ebcab8b87ad6893faa6e466b99685bc531e45644a4bdd3b1cc9"
+  },
+  {
+    "file": "Week_10/Industrial_Applications.md",
+    "sha256": "4f02c439a968cdcb3fe0f1d828f78b1488fa05dfae78c3d1e689aad965f6240d"
+  },
+  {
+    "file": "Week_10/Lecturer_Notes.md",
+    "sha256": "56bebcae6cc8f7cc0d4fd22ab51d019cccd35f8cb6bc4607a214bd737ae6493f"
+  },
+  {
+    "file": "Week_10/Lecturer_Notebook.ipynb",
+    "sha256": "64e99f553d1d628e83c8f0a9d677f83bfab58362107c4212c883c987b13eb748"
+  },
+  {
+    "file": "Week_10/Student_Notebook.ipynb",
+    "sha256": "3e07c67c3c60f4eeb5122ab54f95c0f201b2b1f6e084630fe9d1deb30eb86229"
+  },
+  {
+    "file": "Week_11/Lesson_Plan.md",
+    "sha256": "39c437407cadef920a7638c7793d0f7c1f46d26be9838f6d5829c3f3cbe8a739"
+  },
+  {
+    "file": "Week_11/Industrial_Applications.md",
+    "sha256": "0671ac0d295a8f291507edeb5d7fb0d7f6a8e393794cf94ccfc5595c22ecc035"
+  },
+  {
+    "file": "Week_11/Lecturer_Notes.md",
+    "sha256": "39f489457c3bee0d8906cbd928c5e84aabedb0e49399b0c5e805fd82c2fe796e"
+  },
+  {
+    "file": "Week_11/Lecturer_Notebook.ipynb",
+    "sha256": "5a4880341825142ef1c652198edacccc8d2ba5ec1302bcf06f9cd0b9354a7a10"
+  },
+  {
+    "file": "Week_11/Student_Notebook.ipynb",
+    "sha256": "3d20eb448b0140ab7b28b0ba058c8924e5e8f1eb9414cd1bca14d8e0ef84bd9e"
+  },
+  {
+    "file": "Week_12/Lesson_Plan.md",
+    "sha256": "32b49acc150f6c09dcfd21652a4f2284021dbcf75179f8d0e58d5d2834dbcc5f"
+  },
+  {
+    "file": "Week_12/Industrial_Applications.md",
+    "sha256": "3400143b1cbe81cdd9573a86ccae31a13e7d39bc010c796c5e4f3188054025f6"
+  },
+  {
+    "file": "Week_12/Lecturer_Notes.md",
+    "sha256": "17ae08e828e7b3dbeb458579356a01ef971270666f65033c3b7108db5cbe6547"
+  },
+  {
+    "file": "Week_12/Lecturer_Notebook.ipynb",
+    "sha256": "c10cb35d77911e47f34a774f7e78afbb04b6313862e08de5b37d3fa03722c47a"
+  },
+  {
+    "file": "Week_12/Student_Notebook.ipynb",
+    "sha256": "1f74b07929eb6241e810f3e6620ff772c524383fb35a94b7f0d65d30348bc32a"
+  },
+  {
+    "file": "Week_13/Lesson_Plan.md",
+    "sha256": "15a42d2aad5cd18d5518a26079827187cb73ac3b5aab2112c3bcd2af00c7c802"
+  },
+  {
+    "file": "Week_13/Industrial_Applications.md",
+    "sha256": "778dbb8c0370fe03a746b22ce1f10726c8254c75b31bfea4d01aba982857409b"
+  },
+  {
+    "file": "Week_13/Lecturer_Notes.md",
+    "sha256": "d106c83cf0ad8ccc78cd878d91e3eccc7587a763fcb4b575c888c5140c68162f"
+  },
+  {
+    "file": "Week_13/Lecturer_Notebook.ipynb",
+    "sha256": "ae3644823e42339eb6245ff36f3d930f0ce652302700f38fcfeca8be8d045455"
+  },
+  {
+    "file": "Week_13/Student_Notebook.ipynb",
+    "sha256": "795aace500cf49493e31873b8a20b6a1ecd39b0e26895161c999f5de16646800"
+  },
+  {
+    "file": "Week_14/Lesson_Plan.md",
+    "sha256": "70381b108370fe3fffdac8fafd95784c685d3ae2172d39b9137f69775050d1f9"
+  },
+  {
+    "file": "Week_14/Industrial_Applications.md",
+    "sha256": "04217782113660e0e8181656f5522f44cde90c67b2c107a3f2f37c11e8dd53a6"
+  },
+  {
+    "file": "Week_14/Lecturer_Notes.md",
+    "sha256": "c6a81db4326f2d137c5e0ef0ccff33825cc3890aefe74b1eab79458e01e3d75b"
+  },
+  {
+    "file": "Week_14/Lecturer_Notebook.ipynb",
+    "sha256": "09d701efdec121cee849537d752587e77448620803b43e1d6b1b475a0cb04bf7"
+  },
+  {
+    "file": "Week_14/Student_Notebook.ipynb",
+    "sha256": "ab87811ba571eb51aa51844694691d9c0963e55b9cab7d1d1dffca16e12d7606"
+  }
+]

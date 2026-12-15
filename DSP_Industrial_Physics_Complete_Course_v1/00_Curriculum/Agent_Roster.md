@@ -1,0 +1,6 @@
+# Actual role assignments and independence
+LeadA: root coordinator/integrator. Weekly rolesB1–B5 were distinct workers; after completing those weeks the same five workers servedB6–B10 in successive batches because of the runtime concurrency cap. B11–B14 used distinct additional workers. Each week retained one primary author. This is14weekly authorship assignments, not a claim of14simultaneous independent workers.
+
+C integration, D physics, G mathematics, I assessment used Phase1specialists reviewing actual new lessons. H student and J time-design used additional specialist workers. F was a separate independent code reviewer; final exact-source refresh was performed by the lead after F's independent all28execution to avoid blocking packaging during worker capacity resets. E prepared data; the same worker servedK, explicitly disclosing that source-production independence limitation. K located its own metadata-generator defect; the lead rebuilt6records independently in staging and compared all arrays.
+
+No weekly author approved their own lesson as an independent specialist review. Source/K role overlap and headless-versus-Jupyter execution limitations remain disclosed. The review log records actual changes and rechecks, rather than treating parallel work or author self-tests as approval.

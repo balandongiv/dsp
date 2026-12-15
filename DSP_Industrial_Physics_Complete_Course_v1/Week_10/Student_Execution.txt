@@ -1,0 +1,12 @@
+Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt 64000.0 Hz; native amplitude
+Nominal sample-index time; original export timestamps retained centrally.
+Order: 6 Wn Hz: 2236.5609513204154 SOS: 3 max pole radius: 0.9451286938275922
+IIR pass loss dB: 1.000000000000056 stop attenuation dB: 42.77839143762896
+FIR pass loss dB: 0.0018210820935914659 stop attenuation dB: 54.69123691884481
+Passband IIR delay ms: 0.2738377807152156 0.45514731604384906
+Controlled peak indices: 640 660 690
+Modified stop requirement: 50.0 dB; order: 7 Wn: 2201.151022589878
+Modified stop attenuation: 50.885933725447934 dB
+Recheck delay/transients before selecting the changed design; order alone is insufficient.
+Magnitude, pole, causality, DC impulse sum and decayed-tail assertions passed.
+Retain original measured data. No machine fault or calibrated acceleration is inferred.

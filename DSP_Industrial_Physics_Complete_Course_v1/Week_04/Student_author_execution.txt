@@ -1,0 +1,15 @@
+PASS code cells in separate Python process/Agg; 1.652 s, 5 code cells. Not fresh Jupyter kernel: sockets blocked.
+Provenance: Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt
+Unit: native amplitude (calibration unverified) | fs: 64000.0 Hz | samples: 256001 | duration: 4.000015625 s
+Reference [2,4] V: mean, raw RMS, SD_0 = 3.0 3.1622776601683795 1.0
+first third {'mean': np.float64(-0.01943227367148213), 'raw_rms': np.float64(0.4040824961371913), 'centred_rms': np.float64(0.40361497794856405), 'peak': np.float64(4.162597653499085), 'raw_crest': np.float64(10.301356018365686)} | amplitudes in native amplitude (calibration unverified) ; crest dimensionless
+middle third {'mean': np.float64(-0.017442948432234723), 'raw_rms': np.float64(0.40862081150048), 'centred_rms': np.float64(0.40824834493393997), 'peak': np.float64(4.391479489285325), 'raw_crest': np.float64(10.747077402052895)} | amplitudes in native amplitude (calibration unverified) ; crest dimensionless
+final third {'mean': np.float64(-0.01965151355646298), 'raw_rms': np.float64(0.4071879043563232), 'centred_rms': np.float64(0.4067134217960287), 'peak': np.float64(4.928588863930368), 'raw_crest': np.float64(12.103966771118632)} | amplitudes in native amplitude (calibration unverified) ; crest dimensionless
+Window: 1280 samples = 0.02 s; first end: 0.019984375 s
+Second window: 6400 samples = 0.1 s; first end: 0.099984375 s
+Output lengths: 254722 249602
+Max local raw RMS: 0.5133250245910637 0.4488297776113823 native amplitude (calibration unverified)
+
+Python 3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]
+NumPy 2.3.5
+Matplotlib 3.10.8

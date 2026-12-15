@@ -1,0 +1,282 @@
+[
+  {
+    "file": "Week_01/Theory_and_Equations.md",
+    "sha256": "524b6695697b034905d586d7b1496dcdf2601d58979688916fe89b1bdf3856f2"
+  },
+  {
+    "file": "Week_01/Lecturer_Notes.md",
+    "sha256": "7ec9c710186b1c2d6ea6380e55440b328a773cddf15ccd016a54e0b46c5e3279"
+  },
+  {
+    "file": "Week_01/Assessment_and_Answers.md",
+    "sha256": "1baba8e75400cf0486ab40b085ea02b9d229bc2a592d29b508a610215bd07d6e"
+  },
+  {
+    "file": "Week_01/Lecturer_Notebook.ipynb",
+    "sha256": "179ad7b07ce0bdf92fa984f10e22da2b566b26efe7056066b43085456e6d408b"
+  },
+  {
+    "file": "Week_01/Student_Notebook.ipynb",
+    "sha256": "afdd6ea8b42b6a580be91b9f51574b2ab8de07bfdfef35e849f98064a5fc53b3"
+  },
+  {
+    "file": "Week_02/Theory_and_Equations.md",
+    "sha256": "825bbd55f8703f803c1c2ec016e721e4f0c6d9340107540736c0fdccf8fb362f"
+  },
+  {
+    "file": "Week_02/Lecturer_Notes.md",
+    "sha256": "4d9c9621b3ec3edf89c980d6df202a9ee2cb48acaf014e754d109695fd9255f8"
+  },
+  {
+    "file": "Week_02/Assessment_and_Answers.md",
+    "sha256": "efbae54776c6cd288380b590be3220de7dea24f9b6d3d5a3e35234efae130e2e"
+  },
+  {
+    "file": "Week_02/Lecturer_Notebook.ipynb",
+    "sha256": "f964629b6c143230702f3fe44a7e22b6f0f6fdc45278263fe7d7b1613a7898ea"
+  },
+  {
+    "file": "Week_02/Student_Notebook.ipynb",
+    "sha256": "9befbcd2d7035b5aa172c2c78dc162a88bf1dea8ae562245f0538e43f1cfdd4f"
+  },
+  {
+    "file": "Week_03/Theory_and_Equations.md",
+    "sha256": "e18eb9240f4d6ebd2dd8947d8c97fdecc5913b22f64ca05b1acc460dae3280ad"
+  },
+  {
+    "file": "Week_03/Lecturer_Notes.md",
+    "sha256": "58f6e93810172a399b0e4bf4ffec1e3b18b057e76d3c0ffa30d7ae3fb0d93347"
+  },
+  {
+    "file": "Week_03/Assessment_and_Answers.md",
+    "sha256": "57c2b0b41257a4c1aee5285037312e92a40747cb43dfffdd8974b753b3b906b7"
+  },
+  {
+    "file": "Week_03/Lecturer_Notebook.ipynb",
+    "sha256": "6741c57651ea7e70006d0b5de18761cb01a412d1309362dbd8e318feb243c7aa"
+  },
+  {
+    "file": "Week_03/Student_Notebook.ipynb",
+    "sha256": "032fab05ae291737097a4727b182f15d2275b960bc877f1a652dc732c3bea667"
+  },
+  {
+    "file": "Week_04/Theory_and_Equations.md",
+    "sha256": "75e4229249e03af66f1ee33592ca429f079c05e82e1cd36509b16379fc257d94"
+  },
+  {
+    "file": "Week_04/Lecturer_Notes.md",
+    "sha256": "3e387fb7982531121a18b77b949f5dbf73000b92acb4b52a1d0b57167b988e56"
+  },
+  {
+    "file": "Week_04/Assessment_and_Answers.md",
+    "sha256": "8907a6114691968d049bdbd9c1e53e4f2f7e15dec26993e232799d9debb1335b"
+  },
+  {
+    "file": "Week_04/Lecturer_Notebook.ipynb",
+    "sha256": "9e314e3ad900ad93a6dd0afcc4727d2bae1c075dda7d294afadf2cc9caf3b0dd"
+  },
+  {
+    "file": "Week_04/Student_Notebook.ipynb",
+    "sha256": "267d0c9db08be1ecf80aaeffecd8d9f6bc730abf28c3456f0921c3de60237589"
+  },
+  {
+    "file": "Week_05/Theory_and_Equations.md",
+    "sha256": "a8ccbc029f90c3a5bff2180cbdcb0cdc22c08d4053cc3a52249a3964499ac432"
+  },
+  {
+    "file": "Week_05/Lecturer_Notes.md",
+    "sha256": "9e051f94a5d6072a4053ebabe3b71ba29835735dc0e01b99abb84659b94beac2"
+  },
+  {
+    "file": "Week_05/Assessment_and_Answers.md",
+    "sha256": "2eedf4ced98e9860c653b80298f5f3e300c98f2bf38c7045db644bfd33085c7e"
+  },
+  {
+    "file": "Week_05/Lecturer_Notebook.ipynb",
+    "sha256": "af88271e715a9e83c53953e3347234daf99255f8dd62c681bafc69d0ad57e579"
+  },
+  {
+    "file": "Week_05/Student_Notebook.ipynb",
+    "sha256": "be1dc17d1a6dd7a76793a91063d1faa494f3318783ff74c27892f3af65d6ebe9"
+  },
+  {
+    "file": "Week_06/Theory_and_Equations.md",
+    "sha256": "05a14780b55c8b3aaff26998978f1f176458e0ff19ebcfb31004f14fd09d7dd3"
+  },
+  {
+    "file": "Week_06/Lecturer_Notes.md",
+    "sha256": "60d1af4c46149f3653b1b6e339871b3f9042150f88c2719e25fa6721562a104a"
+  },
+  {
+    "file": "Week_06/Assessment_and_Answers.md",
+    "sha256": "a6ba65a7fe1ebd5866958e7b161fedafa6b7bfa1928b953bd143521b93afe538"
+  },
+  {
+    "file": "Week_06/Lecturer_Notebook.ipynb",
+    "sha256": "1a58acc558d0aedf8b1a67d1095dc560aec0145929039d9da957eff6d84f6f61"
+  },
+  {
+    "file": "Week_06/Student_Notebook.ipynb",
+    "sha256": "36ae78e99f0857d4653b68e00ca5c75feb17c4394b85829e2c3ee76ee62573a4"
+  },
+  {
+    "file": "Week_07/Theory_and_Equations.md",
+    "sha256": "6e885a784eb9b998e088dfa2d0e1cd28962ff0566f365978c1c8928989a6bdbf"
+  },
+  {
+    "file": "Week_07/Lecturer_Notes.md",
+    "sha256": "6e25293e85a285702cc50a0749026b134f5b6a705b242b20b7b8f2ded2287af6"
+  },
+  {
+    "file": "Week_07/Assessment_and_Answers.md",
+    "sha256": "9c90d08d7b1ba9e87dba35e693e111d3ab1504e8a233585c6eb49b9946f7b050"
+  },
+  {
+    "file": "Week_07/Lecturer_Notebook.ipynb",
+    "sha256": "61dcd8c9290205fd8a87433b5a1b8bcd2b1777dbfe74afc1e3f589660d514744"
+  },
+  {
+    "file": "Week_07/Student_Notebook.ipynb",
+    "sha256": "53353767ab71729272d4d7ea2302966e3496405783b0a77f42431a6b2638e18d"
+  },
+  {
+    "file": "Week_08/Theory_and_Equations.md",
+    "sha256": "19e6ed5afc831293c77dccd8d688f5bf4eb79c4eadf85692083f4e66af791e03"
+  },
+  {
+    "file": "Week_08/Lecturer_Notes.md",
+    "sha256": "8905d3f9f785f7cb60ed1df54047700c442f3d565d4bd209b5b14f45c30f45cf"
+  },
+  {
+    "file": "Week_08/Assessment_and_Answers.md",
+    "sha256": "d5820e727c0d593bbacc5febc9172234170244877394dd7e5603e52de70ba479"
+  },
+  {
+    "file": "Week_08/Lecturer_Notebook.ipynb",
+    "sha256": "2968926fed09db8110296c3f7f933cc9192d6f5c21004a17a15dd6a655a154f2"
+  },
+  {
+    "file": "Week_08/Student_Notebook.ipynb",
+    "sha256": "42306d13a959353a583bb2c3b5b55f78fe43ee1b9527a700baf60f90c7bf44b6"
+  },
+  {
+    "file": "Week_09/Theory_and_Equations.md",
+    "sha256": "867c48a92906446b0c54385bcfc827476d9aceb92d5bd811bf79d2db4edf71cb"
+  },
+  {
+    "file": "Week_09/Lecturer_Notes.md",
+    "sha256": "935e29e0e48f7aff5438d91559af3acfa4bc6a19229bd6fb4a47eb0d2e9244fc"
+  },
+  {
+    "file": "Week_09/Assessment_and_Answers.md",
+    "sha256": "662a12a974382bd7417e9e88692e86fcabe4737d284cc5122c17d2b200f60045"
+  },
+  {
+    "file": "Week_09/Lecturer_Notebook.ipynb",
+    "sha256": "0e9a5bb4a0f806c4e29cfa438bea183d952dbeb71d28bc643e9fd5ca136ea7bc"
+  },
+  {
+    "file": "Week_09/Student_Notebook.ipynb",
+    "sha256": "643162e7e8edc3cbfbfd79041ec964dddd42a398883352004dc38f961f6e6fee"
+  },
+  {
+    "file": "Week_10/Theory_and_Equations.md",
+    "sha256": "1e3e2bbae252bd823dacf26ed731f65bd2f87302ad1f15b625e6d9b79404b205"
+  },
+  {
+    "file": "Week_10/Lecturer_Notes.md",
+    "sha256": "5206761439d10bb6e3bd035bfcd88f20d7e6adcc1d65e92a623a35026b188b6b"
+  },
+  {
+    "file": "Week_10/Assessment_and_Answers.md",
+    "sha256": "17dbc56d4cfd4902068914c21d2aad9c2568e2befb698cba717d14b0af1a1b9a"
+  },
+  {
+    "file": "Week_10/Lecturer_Notebook.ipynb",
+    "sha256": "a9bdc2f9df9bc6f94a535634f0be9f2219d8e76c8adec421b5c177ccc89ecfde"
+  },
+  {
+    "file": "Week_10/Student_Notebook.ipynb",
+    "sha256": "0433d9277aa35edf29ecdf644c9d0a8af99b5c46183d02aa508a6ba4afc0d258"
+  },
+  {
+    "file": "Week_11/Theory_and_Equations.md",
+    "sha256": "58f4f1a6757f5b164d7109a3e1a6c79996e9e0d63b7bbf6b292c2f0ac7378905"
+  },
+  {
+    "file": "Week_11/Lecturer_Notes.md",
+    "sha256": "3defbaa973f23ab695282aeb74b5a182b04124ed498ca3016f1ad430188ea368"
+  },
+  {
+    "file": "Week_11/Assessment_and_Answers.md",
+    "sha256": "8f2bba24dc751ef9c1473573e49abbf6873f5c50f754d2505bd2c67a8e767970"
+  },
+  {
+    "file": "Week_11/Lecturer_Notebook.ipynb",
+    "sha256": "8ca886be49586d9a9936ecb6c3d515a61429d468c4f358c9f996be4808c716af"
+  },
+  {
+    "file": "Week_11/Student_Notebook.ipynb",
+    "sha256": "3572ce03736b9613687f006f769860f532b78a703debc30c1c5cf4d9e0b7182d"
+  },
+  {
+    "file": "Week_12/Theory_and_Equations.md",
+    "sha256": "18fefe4328eec691c59b7a2b03964b63df588ad00969ecb08aa5abf191dcbaf0"
+  },
+  {
+    "file": "Week_12/Lecturer_Notes.md",
+    "sha256": "3ef862f15cda27b5af92252c8298c0d43de39f519f595025d454d669f2514312"
+  },
+  {
+    "file": "Week_12/Assessment_and_Answers.md",
+    "sha256": "62264198414ab9ab10e811feeadb7fe297c8ee976b39bdc936e6e3220eb1dabc"
+  },
+  {
+    "file": "Week_12/Lecturer_Notebook.ipynb",
+    "sha256": "b8585702b13d8fdf9491686c6b113409dd7d2df2ae1c52b386a886c7d7c6179e"
+  },
+  {
+    "file": "Week_12/Student_Notebook.ipynb",
+    "sha256": "afc7cc9549d55c79960b227babca9476d7618cd352fce0c58209b7551ae6e506"
+  },
+  {
+    "file": "Week_13/Theory_and_Equations.md",
+    "sha256": "d597ccbb9e687de9f661345c8efb4293ee3f09265b694be64b47edbc4356caa3"
+  },
+  {
+    "file": "Week_13/Lecturer_Notes.md",
+    "sha256": "d106c83cf0ad8ccc78cd878d91e3eccc7587a763fcb4b575c888c5140c68162f"
+  },
+  {
+    "file": "Week_13/Assessment_and_Answers.md",
+    "sha256": "1c2652d498a4ad3a7780e4d6fb7c0bf788a2d03bc708dcd75606182fa9de4461"
+  },
+  {
+    "file": "Week_13/Lecturer_Notebook.ipynb",
+    "sha256": "ae3644823e42339eb6245ff36f3d930f0ce652302700f38fcfeca8be8d045455"
+  },
+  {
+    "file": "Week_13/Student_Notebook.ipynb",
+    "sha256": "795aace500cf49493e31873b8a20b6a1ecd39b0e26895161c999f5de16646800"
+  },
+  {
+    "file": "Week_14/Theory_and_Equations.md",
+    "sha256": "a9b31554751ac9e1eebf133b0edbe9796c51c8788e9ad31ecc625c983abd08c0"
+  },
+  {
+    "file": "Week_14/Lecturer_Notes.md",
+    "sha256": "001eae49434232cafba50ee70198be2a1126c9ce881fa71caed9fe8dbabecd9b"
+  },
+  {
+    "file": "Week_14/Assessment_and_Answers.md",
+    "sha256": "bb86559ecac5301f8902e1a172aa3145387983d4add4439e2af5e005e9676638"
+  },
+  {
+    "file": "Week_14/Lecturer_Notebook.ipynb",
+    "sha256": "fc54f865149f3884fbfddcdf6dcc2ad5fe3bff3ebfc47d9fc7622ac18718a249"
+  },
+  {
+    "file": "Week_14/Student_Notebook.ipynb",
+    "sha256": "7045bb6c62f2fec72c53645b5df6313489bf487d8b3c7b6f1b12442e1d4e3f93"
+  }
+]

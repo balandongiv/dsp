@@ -1524,7 +1524,7 @@ dspStage.innerHTML='<div class="dsp_lesson__topics">'+SLIDE_HTML.join('')+'</div
 
 ;(()=>{
  const titles=SLIDE_DATA.map(s=>s.focus);
- const frame=LectureFrame.mount({labels:titles});
+ const frame=LectureFrame.mount({labels:titles,fingerprints:SLIDE_DATA.map(s=>s.slide_fp)});
  const name=document.title;
  window.SeamlessApp={total:titles.length,titles,
  captureInitialPreviews(){return Array.from(slides,s=>{

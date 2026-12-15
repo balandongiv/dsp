@@ -1,0 +1,11 @@
+Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt
+Sampling rate: 64000.0 Hz; units: native amplitude (calibration unverified)
+Lesson uses nominal sample-index timing; inspect central JSON for original times.
+Samples: 4096 duration convention N/fs: 0.064
+Full: [0. 1. 1. 1. 0. 0.] valid: [1. 1.]
+Reference peak (V): 0.3333333333333333 centroid shift (samples): 4.0
+Reference shift (ms): 4.0
+Measured model centroid delay (ms): 0.0625
+Measured full-history windows: 4088
+Controlled constant startup (V): [2. 4. 6. 6. 6.]
+Core assertions passed. Preserve original data and document all processing.

@@ -1,0 +1,13 @@
+# Final outstanding issues and release boundary — v1.0
+No unresolved critical/major mathematical, scientific, teaching-code, duplication, prerequisite or planned120-minute issue is identified after specialist rechecks. All findings in C/D/F/G/H/I/J/K reports are closed; historical Pass1 findings are retained as history, not open defects.
+
+|Remaining limitation|Evidence/status|Required next action / effect|
+|---|---|---|
+|Live Jupyter interactive transport|TCP and IPC startup denied by environment socket permissions; NOT VALIDATED. All 28code sequences independently pass fresh Python/IPython processes and exact final hashes match.|Lecturer/IT: run kernel-based runner on classroom machines before distributing as a fully production-tested Jupyter environment. This is a local deployment gate, not a hidden code pass.|
+|Fully isolated/clean student installation|Exact main versions pinned and Notebook7.6.3installed/CLI verified here; no clean OS/venv install matrix completed.|Lecturer/IT: test required computer image. Current results prove this runtime, not everyWindows/macOS/Linux configuration.|
+|Full acquisition-wrapper clean rebuild|Component retrieval/parsing succeeded;13 prepared files validated;6-record metadata generator independently rebuilt in staging. Full wrapper from empty cache NOT EXECUTED.|Instructor-only optional rebuild: preserve exact folder name, install libarchive dependencies and verify hashes. Prepared offline data are already usable without it.|
+|Actual novice comprehension/time|H/J two-pass diagnostic reviews and exact120-minute plans completed; no real-student pilot performed.|Run a teaching pilot; monitor checkpoints, revise depth if learners need more time, preserve120-minute ceiling.|
+|Institutional elective/assessment context|Only six elective titles supplied; mapping conditional. Formal weights are recommended, credit/workload and policy unknown.|Programme team confirms outlines/order, assessment rules, independent-study hours and permitted assistance before formal assessment.|
+|Measurement calibration/generalisation|Paderborn native amplitude uncalibrated; MIMII digital fullscale/mixedbackground; UCI domesticminuteaverages. Matched recordings are not independent machines.|Keep stated units and restrictions. No SI acceleration, SPL, fault-causality, field-performance or population-risk claims beyond evidence. This is a deliberate lesson boundary.|
+
+Lead decision: **course content/review package complete; approved as a teaching-pilot candidate subject to local deployment checks. No unconditional production-readiness claim.** No further user approval is needed to finish the already authorised package; future institutional adoption is the programme's decision.

@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "mode": "fresh Python process; IPython cell execution; no Jupyter transport",
+  "file": "/workspace/scratch/ac0371ea7a88/DSP_Industrial_Physics/Week_06/Student_Notebook.ipynb",
+  "sha256": "36ae78e99f0857d4653b68e00ca5c75feb17c4394b85829e2c3ee76ee62573a4",
+  "runtime_seconds": 1.344,
+  "peak_rss_mib": 175.84,
+  "cells": [
+    {
+      "cell": 2,
+      "runtime_seconds": 0.74384,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 4,
+      "runtime_seconds": 0.00105,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 5,
+      "runtime_seconds": 0.00288,
+      "status": "PASS",
+      "stdout": "Reference checks: 50 Hz, 2 V peak; DC/Nyquist/odd scaling; 2 V\u00b2 mean square PASS\n",
+      "stderr": ""
+    },
+    {
+      "cell": 7,
+      "runtime_seconds": 0.16731,
+      "status": "PASS",
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "cell": 9,
+      "runtime_seconds": 0.42652,
+      "status": "PASS",
+      "stdout": "Paderborn KAt Bearing DataCenter teaching subset; paderborn_healthy; attributed teaching excerpt | native amplitude | nominal fs: 64000.0\nAcquired N: 64000 FFT grid (Hz): 1.0 Welch segment grid (Hz): 4.0\n",
+      "stderr": ""
+    }
+  ],
+  "figures": [
+    "Week_06_Student_Notebook_cell07_fig1.png",
+    "Week_06_Student_Notebook_cell09_fig1.png"
+  ]
+}
