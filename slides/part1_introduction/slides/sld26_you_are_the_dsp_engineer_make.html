@@ -1,0 +1,43 @@
+<section class="dsp_lesson__topic" data-topic="402180">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between; overflow-y:auto;">
+      <div class="dsp_lesson__analogy" style="margin-bottom:8px;"><strong>Click the best engineering answer for each real-world scenario below:</strong></div>
+      <div class="knowledge_check__questions">
+        <div class="knowledge_check__scenario">
+          <h4>1. Precision Medical Filter Across 10,000 Devices</h4>
+          <p>Every hospital unit must behave identically over 10 years with zero temperature drift. Choose:</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',false)">Analog RC Circuit</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',true)">Digital DSP Filter</button>
+          </div>
+          <div id="fb-s1" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>2. Creating a 3-Sample Audio Echo</h4>
+          <p>You want to delay your voice sequence <em>x[n]</em> by 3 samples to the RIGHT. Write:</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',true)">x[n &minus; 3]</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',false)">x[n + 3]</button>
+          </div>
+          <div id="fb-s2" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>3. Turning a Formula ON Only for n &ge; 0</h4>
+          <p>Which elementary sequence multiplies <em>(0.8)<sup>n</sup></em> so it is 0 for all <em>n &lt; 0</em>?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',false)">Unit Impulse &delta;[n]</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',true)">Unit Step u[n]</button>
+          </div>
+          <div id="fb-s3" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>4. Energy vs. Power of a Forever 50 Hz Hum</h4>
+          <p>A steady periodic 50 Hz sinusoid runs forever. How do we quantify its strength?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',false)">Finite Energy E</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',true)">Average Power P</button>
+          </div>
+          <div id="fb-s4" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>

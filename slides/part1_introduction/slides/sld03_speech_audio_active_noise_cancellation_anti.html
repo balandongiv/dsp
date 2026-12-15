@@ -1,0 +1,38 @@
+<section class="dsp_lesson__topic" data-topic="d80d5f">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.85fr 1.55fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> If airplane noise pushes your eardrum <strong>+5</strong>, your headphone's DSP chip instantly generates an upside-down <strong>&minus;5</strong> wave ("anti-noise"). Add them together: <strong>+5 + (&minus;5) = 0 (Silence!)</strong></div>
+        <ul class="dsp_lesson__observations">
+          <li><strong class="dsp_lesson__warning_term">Track 1 — Cabin Engine Noise:</strong> Unwanted roar entering the earcup.</li>
+          <li><strong class="dsp_lesson__concept">Track 2 — DSP Anti-Noise:</strong> Exact inverted wave created by the headphone chip.</li>
+          <li class="dsp_lesson__reading" id="app1DynMix"></li>
+          <li class="dsp_lesson__effect" id="app1DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> AirPods, Bose, and Sony ANC headphones run this digital subtraction tens of thousands of times every second!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="app1Badge">ANC: 0%</div>
+          <button class="experiment__increment" onclick="changeVal('app1Anc',-25,updateApp1)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Anti-Noise Strength</span><span>0% (OFF) &rarr; 100% (Full Cancel)</span></label><input type="range" id="app1Anc" min="0" max="100" step="25" value="0" oninput="updateApp1()"></div>
+          <button class="experiment__increment" onclick="changeVal('app1Anc',25,updateApp1)">+</button>
+          <button class="experiment__action experiment__action--primary" id="app1PlayBtn" onclick="togglePlay('a1')">Pause</button>
+          <button class="experiment__action experiment__action--details" onclick="openModal('audio')">&#9432; Details</button>
+        </div>
+        <div class="experiment__speed">
+          <div class="experiment__speed_value" id="a1SpdBadge">0.6&times;</div>
+          <div class="experiment__parameter"><label><span>Animation Speed</span><span>0.1&times; &rarr; 1.5&times;</span></label><input type="range" id="a1Spd" min="0.1" max="1.5" step="0.2" value="0.6" oninput="syncSpd('a1Spd','a1SpdBadge')"></div>
+        </div>
+        <div class="signal_tracks__controls">
+          <span class="signal_tracks__label">Tracks:</span>
+          <button class="signal_tracks__toggle signal_tracks__toggle--interference" id="a1T0" onclick="toggleTr('a1',0)">T1: Noise</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--selected" id="a1T1" onclick="toggleTr('a1',1)">T2: Anti-Noise</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--input" id="a1T2" onclick="toggleTr('a1',2)">T3: What Ear Hears</button>
+          <button class="signal_tracks__toggle" id="a1Ov" onclick="toggleOv('a1')">Overlay 1+2</button>
+        </div>
+        <div class="equation__statement" style="min-height:44px; padding:5px 11px;"><div class="equation__label">Digital Wave Cancellation Formula</div><div class="equation__expression" id="app1EqMain"></div><div class="equation__explanation" id="app1EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasApp1"></canvas></div>
+        <div class="experiment__caption" id="app1Caption"></div>
+      </div>
+    </div>
+  </section>

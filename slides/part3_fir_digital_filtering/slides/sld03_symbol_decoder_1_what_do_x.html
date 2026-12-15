@@ -1,0 +1,27 @@
+<section class="dsp_lesson__topic" data-topic="594c31">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Imagine cups with numbers riding past you on a conveyor belt, one cup every second!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong><em>n</em></strong> = the current clock tick ("right now").</li>
+          <li><strong><em>x[n]</em></strong> = the number on the cup right in front of you <strong>NOW</strong>.</li>
+          <li><strong><em>x[n&minus;k]</em></strong> = the cup that passed you <strong>k ticks ago</strong>.</li>
+          <li class="dsp_lesson__reading" id="p3DynWindow"></li>
+          <li class="dsp_lesson__effect" id="p3DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Why learn this?</strong> Every DSP book, Python script, and audio chip uses <em>x[n&minus;k]</em> to mean "past sample".</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p3Badge">N = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p3N',-1,updateP3)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Cups in memory window (<em>N</em>)</span><span>1 &rarr; 6</span></label><input type="range" id="p3N" min="1" max="6" value="1" oninput="updateP3()"></div>
+          <button class="experiment__increment" onclick="changeVal('p3N',1,updateP3)">+</button>
+          <button class="experiment__action experiment__action--primary" id="p3PlayBtn" onclick="toggleP3()">Pause</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Cups Currently Inside Memory</div><div class="equation__expression" id="p3EqMain"></div><div class="equation__explanation" id="p3EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP3"></canvas></div>
+        <div class="experiment__caption" id="p3Caption"></div>
+      </div>
+    </div>
+  </section>

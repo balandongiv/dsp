@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="d88487">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture a kid jumping rope. <strong>Frequency (f)</strong> is how many jumps per second (Hz). <strong>Period (T)</strong> is how long 1 single jump takes (seconds)!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>The Reciprocal Rule:</strong> <span class="dsp_lesson__parameter">f = 1 / T</span> and <span class="dsp_lesson__concept">T = 1 / f</span>.</li>
+          <li><strong>Classic Benchmark:</strong> If 1 cycle takes <strong>0.01 s (10 ms)</strong>, then <em>f = 1 / 0.01 = 100 Hz</em>.</li>
+          <li class="dsp_lesson__reading" id="p5DynCalc"></li>
+          <li class="dsp_lesson__effect" id="p5DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Always Write Units!</strong> In industrial physics, a bare number like "10" is meaningless—specify <strong>10 Hz</strong> (cycles/s) vs. <strong>10 ms</strong> (0.01 s).</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p5Badge">f = 100 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('p5F',-25,updateP5)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Signal Frequency <em>f</em> (Hz)</span><span>25 &rarr; 250 Hz</span></label><input type="range" id="p5F" min="25" max="250" step="25" value="100" oninput="updateP5()"></div>
+          <button class="experiment__increment" onclick="changeVal('p5F',25,updateP5)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Period &harr; Frequency Formula</div><div class="equation__expression" id="p5EqMain"></div><div class="equation__explanation" id="p5EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP5"></canvas></div>
+        <div class="experiment__caption" id="p5Caption"></div>
+      </div>
+    </div>
+  </section>

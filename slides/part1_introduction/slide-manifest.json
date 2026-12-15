@@ -1,0 +1,248 @@
+{
+  "schema": "slide-note-manifest",
+  "version": 2,
+  "deck_id": "part1_introduction",
+  "notes_dir": "notes",
+  "slides": [
+    {
+      "order": 1,
+      "slide_id": "sld01_what_is_dsp_signals_notation_elementary",
+      "fingerprint": "fbf19b",
+      "title": "What is DSP? Signals, Notation & Elementary Sequences",
+      "source": "js/slide-data.js",
+      "note": "notes/sld01_what_is_dsp_signals_notation_elementary_fbf1.md"
+    },
+    {
+      "order": 2,
+      "slide_id": "sld02_why_should_i_learn_dsp_daily",
+      "fingerprint": "afc876",
+      "title": "Why Should I Learn DSP? (Daily Life & Engineering Uses)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld02_why_should_i_learn_dsp_daily_afc8.md"
+    },
+    {
+      "order": 3,
+      "slide_id": "sld03_speech_audio_active_noise_cancellation_anti",
+      "fingerprint": "d80d5f",
+      "title": "Speech & Audio: Active Noise Cancellation (Anti-Noise!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld03_speech_audio_active_noise_cancellation_anti_d80d.md"
+    },
+    {
+      "order": 4,
+      "slide_id": "sld04_medical_dsp_cleaning_50_60_hz",
+      "fingerprint": "da59f0",
+      "title": "Medical DSP: Cleaning 50/60 Hz Power-Line Hum from an ECG",
+      "source": "js/slide-data.js",
+      "note": "notes/sld04_medical_dsp_cleaning_50_60_hz_da59.md"
+    },
+    {
+      "order": 5,
+      "slide_id": "sld05_telecommunications_how_digital_0s_1s_survive",
+      "fingerprint": "239b4a",
+      "title": "Telecommunications: How Digital 0s & 1s Survive Noisy Air",
+      "source": "js/slide-data.js",
+      "note": "notes/sld05_telecommunications_how_digital_0s_1s_survive_239b.md"
+    },
+    {
+      "order": 6,
+      "slide_id": "sld06_radar_dsp_spotting_an_airplane_echo",
+      "fingerprint": "802e68",
+      "title": "Radar DSP: Spotting an Airplane Echo Buried in Static",
+      "source": "js/slide-data.js",
+      "note": "notes/sld06_radar_dsp_spotting_an_airplane_echo_802e.md"
+    },
+    {
+      "order": 7,
+      "slide_id": "sld07_the_complete_dsp_pipeline_analog_digital",
+      "fingerprint": "dbf9a6",
+      "title": "The Complete DSP Pipeline: Analog → Digital → Analog",
+      "source": "js/slide-data.js",
+      "note": "notes/sld07_the_complete_dsp_pipeline_analog_digital_dbf9.md"
+    },
+    {
+      "order": 8,
+      "slide_id": "sld08_digital_vs_analog_processing_why_engineers",
+      "fingerprint": "0f298a",
+      "title": "Digital vs. Analog Processing: Why Engineers Choose DSP",
+      "source": "js/slide-data.js",
+      "note": "notes/sld08_digital_vs_analog_processing_why_engineers_0f29.md"
+    },
+    {
+      "order": 9,
+      "slide_id": "sld09_from_continuous_x_t_to_discrete",
+      "fingerprint": "dc4f97",
+      "title": "From Continuous x(t) to Discrete Sequence x[n]",
+      "source": "js/slide-data.js",
+      "note": "notes/sld09_from_continuous_x_t_to_discrete_dc4f.md"
+    },
+    {
+      "order": 10,
+      "slide_id": "sld10_3_types_of_signals_analog_vs",
+      "fingerprint": "dcb60e",
+      "title": "3 Types of Signals: Analog vs. Discrete-Time vs. Digital",
+      "source": "js/slide-data.js",
+      "note": "notes/sld10_3_types_of_signals_analog_vs_dcb6.md"
+    },
+    {
+      "order": 11,
+      "slide_id": "sld11_deterministic_vs_random_signals",
+      "fingerprint": "1273d5",
+      "title": "Deterministic vs. Random Signals",
+      "source": "js/slide-data.js",
+      "note": "notes/sld11_deterministic_vs_random_signals_1273.md"
+    },
+    {
+      "order": 12,
+      "slide_id": "sld12_periodic_vs_aperiodic_sequences_x_n",
+      "fingerprint": "61eb3a",
+      "title": "Periodic vs. Aperiodic Sequences: x[n + N] = x[n]",
+      "source": "js/slide-data.js",
+      "note": "notes/sld12_periodic_vs_aperiodic_sequences_x_n_61eb.md"
+    },
+    {
+      "order": 13,
+      "slide_id": "sld13_signal_energy_e_adding_up_the",
+      "fingerprint": "a4543b",
+      "title": "Signal Energy ( E ): Adding Up the Squared Heights!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld13_signal_energy_e_adding_up_the_a454.md"
+    },
+    {
+      "order": 14,
+      "slide_id": "sld14_energy_signal_vs_power_signal_finite",
+      "fingerprint": "b3996c",
+      "title": "Energy Signal vs. Power Signal (Finite Pulse vs. Forever Wave)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld14_energy_signal_vs_power_signal_finite_b399.md"
+    },
+    {
+      "order": 15,
+      "slide_id": "sld15_quick_check_pipeline_notation_signal_properties",
+      "fingerprint": "c5be30",
+      "title": "Quick Check: Pipeline, Notation & Signal Properties",
+      "source": "js/slide-data.js",
+      "note": "notes/sld15_quick_check_pipeline_notation_signal_properties_c5be.md"
+    },
+    {
+      "order": 16,
+      "slide_id": "sld16_the_unit_impulse_n_the_single",
+      "fingerprint": "2ee7ae",
+      "title": "The Unit Impulse δ[n] : The Single-Clap Lego Brick!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld16_the_unit_impulse_n_the_single_2ee7.md"
+    },
+    {
+      "order": 17,
+      "slide_id": "sld17_the_unit_step_u_n_the",
+      "fingerprint": "4f5b3d",
+      "title": "The Unit Step u[n] : The \"Light Switch\" Sequence!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld17_the_unit_step_u_n_the_4f5b.md"
+    },
+    {
+      "order": 18,
+      "slide_id": "sld18_real_exponentials_x_n_a_n",
+      "fingerprint": "835898",
+      "title": "Real Exponentials x[n] = a n u[n] : Decay, Growth & Flip-Flop!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld18_real_exponentials_x_n_a_n_8358.md"
+    },
+    {
+      "order": 19,
+      "slide_id": "sld19_complex_exponentials_e_j_0_n",
+      "fingerprint": "5b0961",
+      "title": "Complex Exponentials e jω 0 n : A Spinning Clock Hand!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld19_complex_exponentials_e_j_0_n_5b09.md"
+    },
+    {
+      "order": 20,
+      "slide_id": "sld20_discrete_time_sinusoids_x_n_a",
+      "fingerprint": "e2b8f6",
+      "title": "Discrete-Time Sinusoids: x[n] = A cos(ω 0 n + φ)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld20_discrete_time_sinusoids_x_n_a_e2b8.md"
+    },
+    {
+      "order": 21,
+      "slide_id": "sld21_quick_check_elementary_sequences",
+      "fingerprint": "83a17c",
+      "title": "Quick Check: Elementary Sequences",
+      "source": "js/slide-data.js",
+      "note": "notes/sld21_quick_check_elementary_sequences_83a1.md"
+    },
+    {
+      "order": 22,
+      "slide_id": "sld22_time_shifting_x_n_k_delay",
+      "fingerprint": "f5d7cd",
+      "title": "Time Shifting x[n − k] : Delay (Right) vs. Advance (Left)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld22_time_shifting_x_n_k_delay_f5d7.md"
+    },
+    {
+      "order": 23,
+      "slide_id": "sld23_time_reversal_folding_x_n_playing",
+      "fingerprint": "3575ae",
+      "title": "Time Reversal (Folding) x[−n] : Playing Audio Backwards!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld23_time_reversal_folding_x_n_playing_3575.md"
+    },
+    {
+      "order": 24,
+      "slide_id": "sld24_amplitude_scaling_sequence_addition_the_digital",
+      "fingerprint": "dcde0b",
+      "title": "Amplitude Scaling & Sequence Addition (The Digital Mixer!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld24_amplitude_scaling_sequence_addition_the_digital_dcde.md"
+    },
+    {
+      "order": 25,
+      "slide_id": "sld25_impulse_decomposition_building_any_signal_from",
+      "fingerprint": "9817bc",
+      "title": "Impulse Decomposition: Building ANY Signal from Lego Impulses!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld25_impulse_decomposition_building_any_signal_from_9817.md"
+    },
+    {
+      "order": 26,
+      "slide_id": "sld26_you_are_the_dsp_engineer_make",
+      "fingerprint": "402180",
+      "title": "You Are the DSP Engineer: Make the Call!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld26_you_are_the_dsp_engineer_make_4021.md"
+    },
+    {
+      "order": 27,
+      "slide_id": "sld27_5_common_dsp_beginner_misconceptions_busted",
+      "fingerprint": "5551e8",
+      "title": "5 Common DSP Beginner Misconceptions — Busted!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld27_5_common_dsp_beginner_misconceptions_busted_5551.md"
+    },
+    {
+      "order": 28,
+      "slide_id": "sld28_exam_ready_master_cheat_sheet_week",
+      "fingerprint": "44a65f",
+      "title": "Exam-Ready Master Cheat Sheet (Week 1)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld28_exam_ready_master_cheat_sheet_week_44a6.md"
+    },
+    {
+      "order": 29,
+      "slide_id": "sld29_3_prompt_rapid_exit_ticket",
+      "fingerprint": "867c1c",
+      "title": "3-Prompt Rapid Exit Ticket",
+      "source": "js/slide-data.js",
+      "note": "notes/sld29_3_prompt_rapid_exit_ticket_867c.md"
+    },
+    {
+      "order": 30,
+      "slide_id": "sld30_final_mastery_quiz_week_1_complete",
+      "fingerprint": "0018aa",
+      "title": "Final Mastery Quiz (Week 1 Complete)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld30_final_mastery_quiz_week_1_complete_0018.md"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="003abc">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>The Magic Cancellation:</strong> When you pull out the center delay <strong>e<sup>&minus;j&omega;(M/2)</sup></strong> from a mirror pair, the left tap spins <em>+&theta;</em> and the right tap spins <em>&minus;&theta;</em>—their imaginary parts cancel out completely, leaving a pure <strong>cosine</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Pair Formula:</strong> <em>h[k](e<sup>&minus;j&omega;k</sup> + e<sup>&minus;j&omega;(M&minus;k)</sup>) = e<sup>&minus;j&omega;M/2</sup> &middot; 2h[k]cos(&omega;(M/2 &minus; k))</em>.</li>
+          <li><strong>Result:</strong> <span class="dsp_lesson__result">H(e<sup>j&omega;</sup>) = A(&omega;) &middot; e<sup>&minus;j&omega;(M/2)</sup></span> where <em>A(&omega;)</em> is 100% real!</li>
+          <li class="dsp_lesson__reading" id="p20DynForm"></li>
+          <li class="dsp_lesson__effect" id="p20DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Key Insight:</strong> Because <em>A(&omega;)</em> has no imaginary part, the ONLY phase term is <strong>&minus;&omega;(M/2)</strong>—exact linear phase!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p20Badge">N = 3</div>
+          <button class="experiment__increment" onclick="changeVal('p20N',-1,updateP20)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>2 &rarr; 6</span></label><input type="range" id="p20N" min="2" max="6" value="3" oninput="updateP20()"></div>
+          <button class="experiment__increment" onclick="changeVal('p20N',1,updateP20)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Factored Frequency Response H(e<sup>j&omega;</sup>)</div><div class="equation__expression" id="p20EqMain"></div><div class="equation__explanation" id="p20EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP20"></canvas></div>
+        <div class="experiment__caption" id="p20Caption"></div>
+      </div>
+    </div>
+  </section>

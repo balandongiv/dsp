@@ -1,0 +1,24 @@
+<section class="dsp_lesson__topic" data-topic="b007b9">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__objective"><strong>Explicit Purpose:</strong> Use Type IV for <strong>Full-Band Differentiators</strong> (measuring fast changes all the way up to &omega;=&pi;), <strong>Image Edge Detectors</strong>, <strong>Hilbert Transformers</strong>, and <strong>Highpass Filters</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Magnitude Constraint (Left Knob Locked):</strong> <span class="dsp_lesson__warning_term">H(e<sup>j0</sup>) = 0 ALWAYS</span> (blocks DC/Lowpass), while &omega;=&pi; stays wide open!</li>
+          <li class="dsp_lesson__reading" id="p28DynInfo"></li>
+          <li class="dsp_lesson__effect" id="p28DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Self-driving car cameras detect lane lines and object edges using simple Type IV anti-symmetric filters like <em>h = [1, &minus;1]</em>!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p28Badge">M = 3</div>
+          <button class="experiment__increment" onclick="changeVal('p28M',-2,updateP28)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Odd Order <em>M</em> (Even Length <em>L = M+1</em>)</span><span>1, 3, 5</span></label><input type="range" id="p28M" min="1" max="5" step="2" value="3" oninput="updateP28()"></div>
+          <button class="experiment__increment" onclick="changeVal('p28M',2,updateP28)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Type IV Amplitude Response A(&omega;)</div><div class="equation__expression" id="p28EqMain"></div><div class="equation__explanation" id="p28EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP28"></canvas></div>
+        <div class="experiment__caption" id="p28Caption"></div>
+      </div>
+    </div>
+  </section>

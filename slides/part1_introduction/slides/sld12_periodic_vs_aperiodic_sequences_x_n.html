@@ -1,0 +1,24 @@
+<section class="dsp_lesson__topic" data-topic="61eb3a">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A sequence is <strong>Periodic</strong> if it repeats its exact pattern every <strong>N</strong> integer steps (like days of the week repeating every <em>N = 7</em>). If it never repeats identically, it's <strong>Aperiodic</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Periodicity Rule for <em>cos(&omega;<sub>0</sub> n)</em>:</strong> Periodic ONLY if <span class="dsp_lesson__parameter">&omega;<sub>0</sub> / (2&pi;) = k / N</span> is a <strong>rational fraction</strong>!</li>
+          <li><strong>Plot Twist:</strong> <em>cos(1 &middot; n)</em> is <strong>APERIODIC</strong> because <em>1 / (2&pi;)</em> is irrational—the dots never land on the exact same spots again!</li>
+          <li class="dsp_lesson__reading" id="p12DynChk"></li>
+          <li class="dsp_lesson__effect" id="p12DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Exam Trap:</strong> Every continuous-time cosine <em>cos(&Omega;t)</em> is periodic, but in discrete time <em>cos(&omega;<sub>0</sub>n)</em> requires <em>&omega;<sub>0</sub>/(2&pi;)</em> to be rational!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <button class="experiment__action experiment__action--primary" id="p12B0" onclick="setP12Case(0)">&omega;<sub>0</sub> = &pi;/4 (Periodic N=8)</button>
+          <button class="experiment__action" id="p12B1" onclick="setP12Case(1)">&omega;<sub>0</sub> = &pi;/3 (Periodic N=6)</button>
+          <button class="experiment__action experiment__action--risk" id="p12B2" onclick="setP12Case(2)">&omega;<sub>0</sub> = 1 rad (Aperiodic!)</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Periodicity Test: &omega;<sub>0</sub> / (2&pi;) = Rational?</div><div class="equation__expression" id="p12EqMain"></div><div class="equation__explanation" id="p12EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP12"></canvas></div>
+        <div class="experiment__caption" id="p12Caption"></div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="afc876">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Summary:</strong> DSP is like <strong>Photoshop for waves</strong>—once a microphone, heart monitor, or antenna turns a wave into numbers, math in software can erase noise, shrink files, or spot hidden targets!</div>
+        <div class="applications__examples">
+          <div class="applications__example"><h4>Speech &amp; Audio</h4><p>Active noise-cancelling headphones, MP3/AAC compression, and voice cleanup on calls.</p></div>
+          <div class="applications__example"><h4>Telecommunications</h4><p>Wi-Fi, 4G/5G smartphones packing millions of bits reliably through noisy air.</p></div>
+          <div class="applications__example"><h4>Medical (ECG / EEG)</h4><p>Stripping 50/60 Hz power-line hum from faint heartbeat and brainwave recordings.</p></div>
+          <div class="applications__example"><h4>Radar &amp; Sensing</h4><p>Extracting weak airplane or weather echoes buried deep inside background static.</p></div>
+        </div>
+        <ul class="dsp_lesson__observations" style="margin-bottom:0;"><li class="dsp_lesson__effect" id="p2DynEffect"></li></ul>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p2Badge">DSP: 0%</div>
+          <button class="experiment__increment" onclick="changeVal('p2Clean',-25,updateP2)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Digital Noise-Removal Strength</span><span>0% (Raw Noisy) &rarr; 100% (Clean)</span></label><input type="range" id="p2Clean" min="0" max="100" step="25" value="0" oninput="updateP2()"></div>
+          <button class="experiment__increment" onclick="changeVal('p2Clean',25,updateP2)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Software Processing on Digitized Numbers</div><div class="equation__expression" id="p2EqMain"></div><div class="equation__explanation" id="p2EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP2"></canvas></div>
+        <div class="experiment__caption" id="p2Caption"></div>
+      </div>
+    </div>
+  </section>

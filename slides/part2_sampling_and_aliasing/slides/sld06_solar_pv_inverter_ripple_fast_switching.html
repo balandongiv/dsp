@@ -1,0 +1,43 @@
+<section class="dsp_lesson__topic" data-topic="958648">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.84fr 1.56fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A solar panel's DC voltage drifts slowly as clouds pass (<strong>Track 1</strong>), while the inverter switches on/off rapidly (<strong>Track 2</strong>). A slow 1-minute logger misses the fast ripple completely!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong class="dsp_lesson__result">Track 1 — Cloud Drift:</strong> Slow DC voltage change over time.</li>
+          <li><strong class="dsp_lesson__warning_term">Track 2 — Inverter Ripple:</strong> Fast switching voltage ripple (V).</li>
+          <li><strong class="dsp_lesson__concept">Track 3 — True PV Bus (1 + 2):</strong> Real voltage on the solar DC bus.</li>
+          <li class="dsp_lesson__reading" id="pNew3DynMode"></li>
+          <li class="dsp_lesson__effect" id="pNew3DynLimit"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Power Engineering Rule:</strong> Zero harmonic inference from minute-averaged data! Click <strong>Overlay 3+4</strong> and slide density up to watch the isolated digitizer lock onto the ripple!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count" style="margin-bottom:5px; padding:6px 10px;">
+          <div class="experiment__count_value" id="pNew3Badge">5 dots</div>
+          <button class="experiment__increment" onclick="changeVal('pNew3Pts',-15,updateNew3)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Logger Rate (Slow 1-Min &rarr; Ultra-High-Rate Digitizer)</span><span>5 &rarr; 185 dots</span></label><input type="range" id="pNew3Pts" min="5" max="185" step="15" value="5" oninput="updateNew3()"></div>
+          <button class="experiment__increment" onclick="changeVal('pNew3Pts',15,updateNew3)">+</button>
+          <button class="experiment__action experiment__action--primary" id="pNew3PlayBtn" onclick="toggleNew3()">Pause</button>
+          <button class="experiment__action experiment__action--details" onclick="openDetailModal('pv')">&#9432; Details</button>
+        </div>
+        <div class="experiment__speed" style="margin-bottom:5px;">
+          <div class="experiment__speed_value" id="n3SpdBadge">0.5&times;</div>
+          <button class="experiment__increment" style="width:24px;height:24px;font-size:0.95rem;" onclick="changeVal('n3Spd',-0.2,updateSpd('n3Spd','n3SpdBadge'))">&minus;</button>
+          <div class="experiment__parameter"><label><span>Animation Speed</span><span>0.1&times; &rarr; 1.5&times;</span></label><input type="range" id="n3Spd" min="0.1" max="1.5" step="0.2" value="0.5" oninput="updateSpd('n3Spd','n3SpdBadge')()"></div>
+          <button class="experiment__increment" style="width:24px;height:24px;font-size:0.95rem;" onclick="changeVal('n3Spd',0.2,updateSpd('n3Spd','n3SpdBadge'))">+</button>
+        </div>
+        <div class="signal_tracks__controls">
+          <span class="signal_tracks__label">Tracks:</span>
+          <button class="signal_tracks__toggle signal_tracks__toggle--input" id="n3Tb0" onclick="toggleN3Track(0)">T1: Cloud</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--interference" id="n3Tb1" onclick="toggleN3Track(1)">T2: Ripple</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--selected" id="n3Tb2" onclick="toggleN3Track(2)">T3: PV Bus (1+2)</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--output" id="n3Tb3" onclick="toggleN3Track(3)">T4: Logger</button>
+          <button class="signal_tracks__toggle" id="n3TbAll" onclick="setN3Preset('all')">All 4</button>
+          <button class="signal_tracks__toggle" id="n3TbOv" onclick="setN3Preset('overlay')">Overlay 3+4</button>
+        </div>
+        <div class="equation__statement" style="min-height:44px; padding:5px 11px; margin-bottom:6px;"><div class="equation__label">Solar PV Bus Voltage (V) = Cloud Drift + Inverter Switching Ripple</div><div class="equation__expression" style="font-size:0.98rem;" id="pNew3EqMain"></div><div class="equation__explanation" id="pNew3EqSub"></div></div>
+        <div class="experiment__plot" style="min-height:240px;"><canvas id="canvasNew3"></canvas></div>
+        <div class="experiment__caption" id="pNew3Caption"></div>
+      </div>
+    </div>
+  </section>

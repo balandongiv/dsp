@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="296040">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Clock Trick:</strong> On a clock face, spinning forward by <strong>+11 hours</strong> lands on the <em>exact same spot</em> as spinning backward by <strong>&minus;1 hour</strong>! Cosines work the same way—adding a full circle (<em>2&pi;n</em>) changes nothing!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Step 1:</strong> Write <em>180 = 200 &minus; 20</em>.</li>
+          <li><strong>Step 2:</strong> At sample <em>n</em>: <em>cos(2&pi; &middot; 180 &middot; n / 200) = cos(2&pi;n &minus; 2&pi; &middot; 20 &middot; n / 200)</em>.</li>
+          <li><strong>Step 3:</strong> Drop the full circles <em>2&pi;n</em> and use <em>cos(&minus;&theta;) = cos(&theta;)</em> &rArr; <span class="dsp_lesson__result">cos(2&pi; &middot; 20 &middot; n / 200)</span>!</li>
+          <li class="dsp_lesson__reading" id="p14DynStep"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Math Verdict:</strong> The two sequences aren't just "close"—they are <strong>bit-for-bit identical</strong> at every single sample index <em>n</em>!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p14Badge">n = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p14N',-1,updateP14)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Inspect Sample Index <em>n</em> (0 &rarr; 10)</span><span>0 &rarr; 10</span></label><input type="range" id="p14N" min="0" max="10" step="1" value="1" oninput="updateP14()"></div>
+          <button class="experiment__increment" onclick="changeVal('p14N',1,updateP14)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Numerical Equality at Sample n = <span id="p14NTxt">1</span></div><div class="equation__expression" id="p14EqMain"></div><div class="equation__explanation" id="p14EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP14"></canvas></div>
+        <div class="experiment__caption" id="p14Caption"></div>
+      </div>
+    </div>
+  </section>

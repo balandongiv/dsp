@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="slide-deck-id" content="part1_introduction">
+<meta name="slide-note-schema" content="2">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Week 1: Intro to DSP, Signal Classification &amp; Elementary Sequences — Interactive ELI5 Deck</title>
+<link rel="stylesheet" href="shared/master.css">
+<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="shared/opening.css">
+<link rel="stylesheet" href="shared/slide-note-identity.css">
+<link rel="stylesheet" href="css/seamless.css">
+</head>
+<body>
+<main id="stage" class="lecture-content" aria-label="Lecture slide"></main>
+<div class="dsp_lesson dsp_lesson--controls"><div class="lesson_navigation__progress"><div class="lesson_navigation__completion" id="progressFill"></div></div><div class="engineering_brief__dialog" id="detailModal" onclick="if(event.target===this) closeModal()">
+<div class="engineering_brief__content">
+<div class="engineering_brief__heading">
+<div>
+<span class="dsp_lesson__badge dsp_lesson__badge--concept" id="mTag">Real-World DSP Brief</span>
+<h2 id="mTitle" style="font-size:1.2rem; margin-top:2px;">Details</h2>
+</div>
+<button class="engineering_brief__dismiss" onclick="closeModal()">×</button>
+</div>
+<div class="engineering_brief__section engineering_brief__section--measurement"><h4 style="color:var(--green);">1. What We WANT to Measure / Hear</h4><div id="mWant"></div></div>
+<div class="engineering_brief__section engineering_brief__section--interference"><h4 style="color:var(--red);">2. The Problem / Interference</h4><div id="mAvoid"></div></div>
+<div class="engineering_brief__section engineering_brief__section--solution"><h4 style="color:var(--amber);">3. How DSP Solves It</h4><div id="mGoal"></div></div>
+<div style="display:flex; justify-content:flex-end;"><button class="experiment__action experiment__action--primary" onclick="closeModal()">Got It — Back to Slide</button></div>
+</div>
+</div><div class="lesson_navigation__controls">
+<div style="display:flex; align-items:center; gap:10px;">
+<span style="font-size:0.8rem; color:var(--muted); font-weight:600;">Jump:</span>
+<select class="lesson_navigation__destination" id="jumpSel" onchange="goToSlide(parseInt(this.value,10))"></select>
+</div>
+<div style="display:flex; gap:8px; align-items:center;">
+<span id="slideCounter" style="font-size:0.82rem; color:var(--muted); font-weight:700; margin-right:6px;"></span>
+<button class="experiment__action" onclick="prevSlide()">← Prev</button>
+<button class="experiment__action experiment__action--primary" onclick="nextSlide()">Next →</button>
+</div>
+</div></div>
+<script src="shared/slide-note-identity.js"></script>
+<script src="shared/master.js"></script>
+<script src="js/slide-data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/seamless.js"></script>
+</body></html>

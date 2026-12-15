@@ -1,0 +1,39 @@
+<section class="dsp_lesson__topic" data-topic="96ec8d">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.84fr 1.56fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Watch a car wheel spinning <strong>forward (clockwise)</strong> with a red spoke dot. If your camera/MCU snaps too slowly (24 /sec), the red dot appears slightly <strong>behind</strong> each photo—looking like it spins <strong>BACKWARDS!</strong></div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Fix the Illusion:</strong> Increase the <strong>Camera / MCU Clock</strong> up to <strong>240 /sec</strong>—watch the sampled wheel and Track 2 match the real wheel almost identically!</li>
+          <li class="dsp_lesson__reading" id="pNew4DynSpin"></li>
+          <li class="dsp_lesson__effect" id="pNew4DynLook"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Teaching Tip:</strong> Click <strong>Overlay 1+2</strong> to superimpose the real spoke height wave (blue) directly on top of the sampled MCU dots (yellow/red/green)!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count" style="margin-bottom:5px; padding:6px 10px;">
+          <div class="experiment__count_value" id="pNew4FsBadge">fs = 24 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('pNew4Fs',-24,updateNew4)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Camera / MCU Clock <em>f<sub>s</sub></em></span><span>24 &rarr; 240 /sec</span></label><input type="range" id="pNew4Fs" min="24" max="240" step="24" value="24" oninput="updateNew4()"></div>
+          <button class="experiment__increment" onclick="changeVal('pNew4Fs',24,updateNew4)">+</button>
+          <button class="experiment__action experiment__action--primary" id="pNew4PlayBtn" onclick="toggleNew4()">Pause</button>
+          <button class="experiment__action experiment__action--details" onclick="openDetailModal('wheel')">&#9432; Details</button>
+        </div>
+        <div class="experiment__speed" style="margin-bottom:5px;">
+          <div class="experiment__speed_value" id="pNew4Badge" style="min-width:74px;">22 rev/s</div>
+          <div class="experiment__parameter"><label><span>Wheel Speed <em>f</em> (CW)</span><span>4 &rarr; 26 rev/s</span></label><input type="range" id="pNew4Rps" min="4" max="26" step="2" value="22" oninput="updateNew4()"></div>
+          <div class="experiment__speed_value" id="n4SpdBadge">0.5&times;</div>
+          <div class="experiment__parameter"><label><span>Slow-Mo Speed</span><span>0.1&times; &rarr; 1.5&times;</span></label><input type="range" id="n4Spd" min="0.1" max="1.5" step="0.2" value="0.5" oninput="updateSpd('n4Spd','n4SpdBadge')()"></div>
+        </div>
+        <div class="signal_tracks__controls">
+          <span class="signal_tracks__label">Tracks:</span>
+          <button class="signal_tracks__toggle signal_tracks__toggle--selected" id="n4Tb0" onclick="toggleN4Track(0)">T1: Real Spoke</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--output" id="n4Tb1" onclick="toggleN4Track(1)">T2: Sampled MCU</button>
+          <button class="signal_tracks__toggle" id="n4TbAll" onclick="setN4Preset('both')">Both Stacked</button>
+          <button class="signal_tracks__toggle" id="n4TbOv" onclick="setN4Preset('overlay')">Overlay 1+2</button>
+        </div>
+        <div class="equation__statement" style="min-height:44px; padding:5px 11px; margin-bottom:6px;"><div class="equation__label">Real Wheel Rotation vs. Sampled Video / MCU View</div><div class="equation__expression" style="font-size:0.98rem;" id="pNew4EqMain"></div><div class="equation__explanation" id="pNew4EqSub"></div></div>
+        <div class="experiment__plot" style="min-height:235px;"><canvas id="canvasNew4"></canvas></div>
+        <div class="experiment__caption" id="pNew4Caption"></div>
+      </div>
+    </div>
+  </section>

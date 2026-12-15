@@ -1,0 +1,24 @@
+<section class="dsp_lesson__topic" data-topic="51e1c3">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture the circle's edge as a music dial from <strong>0&deg; (deep bass)</strong> to <strong>180&deg; (high buzz)</strong>. A <span class="dsp_lesson__parameter">Zero (&omicron;)</span> is a <strong>Mute Button</strong> that silences that exact pitch!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Where Zeros Come From:</strong> Values of <em>z</em> where the <strong>top (numerator)</strong> of <em>H(z)</em> equals 0.</li>
+          <li class="dsp_lesson__reading" id="p15DynZeros"></li>
+          <li class="dsp_lesson__effect" id="p15DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> To remove 50 Hz power-line hum from an ECG or guitar amp, engineers place a <strong>Zero (&omicron;)</strong> right at 50 Hz on the circle!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p15Badge">N = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p15N',-1,updateP15)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>1 &rarr; 6</span></label><input type="range" id="p15N" min="1" max="6" value="1" oninput="updateP15()"></div>
+          <button class="experiment__increment" onclick="changeVal('p15N',1,updateP15)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Look ONLY at the Top (Numerator) of H(z)</div><div class="equation__expression" id="p15EqMain"></div><div class="equation__explanation" id="p15EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP15"></canvas></div>
+        <div class="experiment__caption" id="p15Caption"></div>
+      </div>
+    </div>
+  </section>

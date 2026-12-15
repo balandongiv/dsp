@@ -1,0 +1,19 @@
+<section class="dsp_lesson__topic" data-topic="145721">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between;">
+      <table class="dsp_lesson__data">
+        <thead><tr><th>Quantity / Rule</th><th>Formula</th><th>Units / Key Fact</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Sampling Interval</strong></td><td><em>T<sub>s</sub> = 1 / f<sub>s</sub></em></td><td>seconds (s) or ms (10<sup>&minus;3</sup> s)</td></tr>
+          <tr><td><strong>Sample Times</strong></td><td><em>t<sub>n</sub> = n &middot; T<sub>s</sub></em></td><td><em>n = 0, 1, 2, &hellip;, N&minus;1</em></td></tr>
+          <tr><td><strong>Sample Count</strong></td><td><em>N = f<sub>s</sub> &middot; D</em></td><td>samples (<em>f<sub>s</sub></em> in Hz, <em>D</em> in s)</td></tr>
+          <tr><td><strong>Nyquist Frequency</strong></td><td><em>f<sub>N</sub> = f<sub>s</sub> / 2</em></td><td>Hz (upper limit of unique frequencies)</td></tr>
+          <tr><td><strong>Nyquist Criterion</strong></td><td><em>f<sub>s</sub> &gt; 2B</em> (strict!)</td><td>Plus practical transition room for real analogue filter</td></tr>
+          <tr><td><strong>Alias Folding Formula</strong></td><td><em>f<sub>alias</sub> = | f &minus; k &middot; f<sub>s</sub> |</em></td><td>Pick integer <em>k</em> so <em>0 &le; f<sub>alias</sub> &le; f<sub>s</sub>/2</em></td></tr>
+          <tr><td><strong>Antialias Location</strong></td><td>Analogue LPF <strong>before ADC</strong></td><td>And digital prefilter <strong>before</strong> later downsampling</td></tr>
+        </tbody>
+      </table>
+      <div style="display:flex; justify-content:flex-end; margin-top:8px;">
+        <button class="experiment__action experiment__action--primary" onclick="nextSlide()">Try Page <span data-reference="2ffead"></span>: Class Exit Ticket &rarr;</button>
+      </div>
+    </div>
+  </section>

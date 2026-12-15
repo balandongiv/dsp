@@ -1,0 +1,14 @@
+<section class="dsp_lesson__topic" data-topic="d7a8ba">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between;">
+      <table class="dsp_lesson__data">
+        <thead><tr><th>Common Myth</th><th>Scientific Reality</th></tr></thead>
+        <tbody>
+          <tr><td>1. "The smooth drawn line is the real signal."</td><td><strong class="dsp_lesson__result">False!</strong> Only the discrete dots are measured; the line is interpolation.</td></tr>
+          <tr><td>2. "Recording longer fixes aliasing."</td><td><strong class="dsp_lesson__result">False!</strong> Longer duration <em>D</em> adds points, not clock speed <em>f<sub>s</sub></em>.</td></tr>
+          <tr><td>3. "Sampling at f<sub>s</sub> = 2B guarantees recovery."</td><td><strong class="dsp_lesson__result">False!</strong> Strict <em>f<sub>s</sub> &gt; 2B</em> is required (a sine at <em>f<sub>s</sub>/2</em> can hit all zeros!).</td></tr>
+          <tr><td>4. "Python software can undo ADC aliasing."</td><td><strong class="dsp_lesson__result">False!</strong> Aliasing is irreversible; protection must be analogue and <em>before</em> the ADC.</td></tr>
+          <tr><td>5. "A 20 Hz trace proves a motor fault."</td><td><strong class="dsp_lesson__result">False!</strong> Sampling checks data validity—diagnosis needs calibration, mounting, load &amp; high-rate proof.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>

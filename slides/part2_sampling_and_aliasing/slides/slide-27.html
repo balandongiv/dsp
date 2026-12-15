@@ -1,0 +1,44 @@
+<section class="dsp_lesson__topic" data-topic="ab9964">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between; overflow-y:auto;">
+      <div class="dsp_lesson__analogy" style="margin-bottom:8px;"><strong>Click the defensible engineering choice for each real-world scenario below:</strong></div>
+      <div class="knowledge_check__questions">
+        <div class="knowledge_check__scenario">
+          <h4>1. Motor Band 0–400 Hz, 1800 Hz Interference</h4>
+          <p>Which sample rate is <strong>indefensible</strong> even with an ideal analogue filter?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',true)">800 Hz</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',false)">1000 Hz</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',false)">5000 Hz</button>
+          </div>
+          <div id="fb-s1" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>2. Repairing an Already-Aliased CSV File</h4>
+          <p>A technician logged a 180 Hz tone at 200 Hz (no analogue filter). Can Python fix it?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',false)">Yes, with a digital LPF</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',true)">No—ambiguity is irreversible</button>
+          </div>
+          <div id="fb-s2" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>3. Solar PV 1-Minute Energy Logger</h4>
+          <p>Can you measure 10 kHz inverter switching harmonics from 1-minute averages?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',true)">No—need high-rate digitizer</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',false)">Yes, if logged for 30 days</button>
+          </div>
+          <div id="fb-s3" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+        <div class="knowledge_check__scenario">
+          <h4>4. Trace Vanishes After Prefiltered Downsampling</h4>
+          <p>A 20 Hz wiggle disappears when you prefilter before downsampling. What does it prove?</p>
+          <div style="display:flex; gap:6px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',false)">Motor bearing fault cured</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',true)">It was a downsampling alias</button>
+          </div>
+          <div id="fb-s4" style="font-size:0.76rem; min-height:15px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>

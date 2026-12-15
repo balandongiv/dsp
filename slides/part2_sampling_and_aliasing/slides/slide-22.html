@@ -1,0 +1,23 @@
+<section class="dsp_lesson__topic" data-topic="122957">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Suppose you already have a crisp high-rate bearing recording, and you want to shrink it by keeping only every <em>D</em>-th dot (e.g., <code>x[::D]</code>). You are creating a <strong>new, slower Nyquist limit</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Raw Slice (<code>x[::D]</code>):</strong> Drops dots without warning—high frequencies in the original recording fold down as brand-new aliases!</li>
+          <li><strong>Prefiltered Reduction:</strong> Filtering <em>before</em> slicing protects the <strong>new lower rate</strong>, but still CANNOT repair any aliasing that happened at the original ADC!</li>
+          <li class="dsp_lesson__reading" id="p18DynMode"></li>
+          <li class="dsp_lesson__effect" id="p18DynCaution"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Cautious Interpretation:</strong> If a low-frequency wiggle disappears after prefiltered reduction, that proves it was a <em>downsampling alias</em>—it does NOT diagnose a bearing fault!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <button class="experiment__action experiment__action--risk" id="p18BtnRaw" onclick="setP18Mode('raw')">Raw Slice x[::D] (Unprotected)</button>
+          <button class="experiment__action experiment__action--primary" id="p18BtnPre" onclick="setP18Mode('pre')">Prefilter BEFORE Slicing (Protected)</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">High-Rate Signal (1000 Hz) Reduced by Factor D = 5 &rarr; New f<sub>s</sub> = 200 Hz</div><div class="equation__expression" id="p18EqMain"></div><div class="equation__explanation" id="p18EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP18"></canvas></div>
+        <div class="experiment__caption" id="p18Caption"></div>
+      </div>
+    </div>
+  </section>

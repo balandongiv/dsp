@@ -1,0 +1,23 @@
+<section class="dsp_lesson__topic" data-topic="dcde0b">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture a DJ audio mixer with two volume knobs! <strong>Amplitude scaling</strong> turns a track louder, quieter, or upside-down (negative gain). <strong>Sequence addition</strong> blends two tracks sample-by-sample at each matching index <em>n</em>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Scaling (A &middot; x[n]):</strong> Multiplies every stem height by <em>A</em> (vertical stretch—time axis never changes!).</li>
+          <li><strong>Addition (x<sub>1</sub>[n] + x<sub>2</sub>[n]):</strong> Adds heights at matching <em>n</em> only!</li>
+          <li class="dsp_lesson__reading" id="p24DynKnobs"></li>
+          <li class="dsp_lesson__effect" id="p24DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Every music studio track mix, noise canceller, and digital equalizer is built from scaling + shifting + adding sequences!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__parameter"><label><span>Track 1 Gain <em>A</em>: <strong id="p24ATxt" style="color:var(--blue)">1.0</strong></span><span>&minus;1.0 &rarr; 1.5</span></label><input type="range" id="p24A" min="-1" max="1.5" step="0.5" value="1" oninput="updateP24()"></div>
+          <div class="experiment__parameter"><label><span>Track 2 Gain <em>B</em>: <strong id="p24BTxt" style="color:var(--amber)">0.5</strong></span><span>&minus;1.0 &rarr; 1.5</span></label><input type="range" id="p24B" min="-1" max="1.5" step="0.5" value="0.5" oninput="updateP24()"></div>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Sample-by-Sample Digital Mixer</div><div class="equation__expression" id="p24EqMain"></div><div class="equation__explanation" id="p24EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP24"></canvas></div>
+        <div class="experiment__caption" id="p24Caption"></div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,28 @@
+<section class="dsp_lesson__topic" data-topic="0f298a">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__objective"><strong>Core Difference:</strong> Analog circuits process voltages using physical resistors/capacitors (which drift with heat &amp; age). Digital systems run exact math on numbers in software!</div>
+        <table class="dsp_lesson__data" style="margin-bottom:8px;">
+          <thead><tr><th>Feature</th><th>Analog Circuit</th><th>Digital (DSP)</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Reproducibility</strong></td><td>Component tolerances vary</td><td><strong class="dsp_lesson__result">100% identical</strong> every copy</td></tr>
+            <tr><td><strong>Flexibility</strong></td><td>Must re-solder hardware</td><td><strong class="dsp_lesson__result">Update code</strong> in seconds</td></tr>
+            <tr><td><strong>Noise Immunity</strong></td><td>Noise accumulates permanently</td><td><strong class="dsp_lesson__result">Clean 0/1 regeneration</strong></td></tr>
+            <tr><td><strong>Heat / Aging Drift</strong></td><td>Drifts over temp &amp; years</td><td><strong class="dsp_lesson__result">Zero drift</strong> (math never ages!)</td></tr>
+          </tbody>
+        </table>
+        <ul class="dsp_lesson__observations" style="margin-bottom:0;"><li class="dsp_lesson__effect" id="p8DynDrift"></li></ul>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p8Badge">Temp: 25&deg;C</div>
+          <button class="experiment__increment" onclick="changeVal('p8Temp',-15,updateP8)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Room Temperature / Component Aging</span><span>25&deg;C (Fresh) &rarr; 85&deg;C (Hot/Aged)</span></label><input type="range" id="p8Temp" min="25" max="85" step="15" value="25" oninput="updateP8()"></div>
+          <button class="experiment__increment" onclick="changeVal('p8Temp',15,updateP8)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Target Filter Cutoff = 500 Hz • Analog Drift vs. Digital Precision</div><div class="equation__expression" id="p8EqMain"></div><div class="equation__explanation" id="p8EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP8"></canvas></div>
+        <div class="experiment__caption" id="p8Caption"></div>
+      </div>
+    </div>
+  </section>

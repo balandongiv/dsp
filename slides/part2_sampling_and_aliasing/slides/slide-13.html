@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="67491c">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> To see a wave go <strong>UP</strong> and <strong>DOWN</strong>, you need <em>at least</em> 2 snapshots per cycle (1 for the top, 1 for the bottom). So your clock's frequency speed limit is always <strong>half of f<sub>s</sub></strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Nyquist Frequency:</strong> <span class="dsp_lesson__parameter">f<sub>N</sub> = f<sub>s</sub> / 2</span> (also called the folding frequency).</li>
+          <li><strong>Safe Zone vs. Alias Zone:</strong> Real frequencies below <em>f<sub>N</sub></em> are unique; anything above <em>f<sub>N</sub></em> folds back in disguise!</li>
+          <li class="dsp_lesson__reading" id="p9DynCalc"></li>
+          <li class="dsp_lesson__effect" id="p9DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Human hearing reaches ~20 kHz, so CD audio uses <em>f<sub>s</sub> = 44.1 kHz</em> &rArr; <em>f<sub>N</sub> = 22.05 kHz</em>, safely above every audible note!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p9Badge">fs = 400 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('p9Fs',-100,updateP9)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Sampling Rate <em>f<sub>s</sub></em> (Hz)</span><span>200 &rarr; 1200 Hz</span></label><input type="range" id="p9Fs" min="200" max="1200" step="100" value="400" oninput="updateP9()"></div>
+          <button class="experiment__increment" onclick="changeVal('p9Fs',100,updateP9)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Nyquist Speed Limit</div><div class="equation__expression" id="p9EqMain"></div><div class="equation__explanation" id="p9EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP9"></canvas></div>
+        <div class="experiment__caption" id="p9Caption"></div>
+      </div>
+    </div>
+  </section>

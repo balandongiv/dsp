@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="5b0961">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Don't fear the <em>j</em>! <strong>e<sup>j&omega;<sub>0</sub>n</sup></strong> is simply a <strong>clock hand of length 1</strong> that rotates counter-clockwise by angle <strong>&omega;<sub>0</sub></strong> every step <em>n</em>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Euler's Formula:</strong> <span class="dsp_lesson__parameter">e<sup>j&omega;<sub>0</sub>n</sup> = cos(&omega;<sub>0</sub>n) + j &middot; sin(&omega;<sub>0</sub>n)</span>.</li>
+          <li><strong>Two Shadows:</strong> Its horizontal shadow (x-axis) draws a <span class="dsp_lesson__concept">cosine</span>; its vertical shadow (y-axis) draws a <span class="dsp_lesson__result">sine</span>!</li>
+          <li class="dsp_lesson__reading" id="p19DynAng"></li>
+          <li class="dsp_lesson__effect" id="p19DynProj"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Why DSP Loves It:</strong> Multiplying spinning arrows is way easier than messy trig identities—this powers the Fourier Transform &amp; Z-Transform later!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p19Badge">n = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p19N',-1,updateP19)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Step Index <em>n</em> (Rotates 45&deg; = &pi;/4 per step!)</span><span>0 &rarr; 8</span></label><input type="range" id="p19N" min="0" max="8" step="1" value="1" oninput="updateP19()"></div>
+          <button class="experiment__increment" onclick="changeVal('p19N',1,updateP19)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Euler's Spinning Arrow at Step n</div><div class="equation__expression" id="p19EqMain"></div><div class="equation__explanation" id="p19EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP19"></canvas></div>
+        <div class="experiment__caption" id="p19Caption"></div>
+      </div>
+    </div>
+  </section>

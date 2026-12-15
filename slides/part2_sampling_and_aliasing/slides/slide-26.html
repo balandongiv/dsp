@@ -1,0 +1,22 @@
+<section class="dsp_lesson__topic" data-topic="d21cec">
+    <div class="dsp_lesson__comparison">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__objective"><strong>Case 2: Solar PV Inverter Voltage Ripple (V)</strong><br>Rapid switching ripple superposed on slow solar irradiance changes.</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Hardware:</strong> Safety-rated differential voltage probe + isolated digitizer (supplied by qualified lab staff).</li>
+          <li><strong>DSP Action:</strong> Define the desired band and out-of-band protection so fast switching ripple doesn't alias into a fake slow oscillation.</li>
+          <li><strong>Strict Limit:</strong> You can make <strong>zero harmonic inference</strong> from minute-averaged energy logger data!</li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Decision Supported:</strong> Helps power engineers decide whether a separate high-rate digitizer capture is required.</div>
+      </div>
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__objective"><strong>Case 3: Dynamic Acoustic / Vibration Acquisition</strong><br>Sound pressure (Pa) or acceleration varying faster than a logging clock.</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Hardware:</strong> Microphone / accelerometer + dynamic-signal acquisition instrument.</li>
+          <li><strong>DSP Action:</strong> Match measurement bandwidth to the instrument's specified <em>alias-free bandwidth</em>.</li>
+          <li><strong>Strict Limit:</strong> Digital audio counts do <strong>NOT</strong> establish physical sound pressure in Pascals (Pa) without calibration! Sensor saturation and clock drift remain separate checks.</li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Decision Supported:</strong> Electroacoustic engineers &amp; physicists specify the complete calibrated measurement chain.</div>
+      </div>
+    </div>
+  </section>

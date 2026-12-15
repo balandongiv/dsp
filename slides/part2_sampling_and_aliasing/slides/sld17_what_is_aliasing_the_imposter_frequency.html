@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="a4a63d">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> An "alias" is a <strong>fake name</strong>! When a high-frequency vibration exceeds your Nyquist speed limit (<em>f &gt; f<sub>s</sub>/2</em>), it puts on a disguise and shows up in your stored numbers under a <strong>fake low-frequency name</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Fixed Clock:</strong> Keep <em>f<sub>s</sub> = 200 Hz</em> (so speed limit <em>f<sub>N</sub> = 100 Hz</em>).</li>
+          <li><strong>Push f Past 100 Hz &rarr;</strong> Watch the red "measured" wave slow down and masquerade as a completely different low frequency!</li>
+          <li class="dsp_lesson__reading" id="p13DynFreq"></li>
+          <li class="dsp_lesson__effect" id="p13DynStatus"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Film cameras shoot at 24 fps (<em>f<sub>N</sub> = 12 Hz</em>). When a helicopter blade or car spoke spins faster than 12 Hz, it aliases—appearing frozen or spinning slowly backwards!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p13Badge">f = 40 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('p13F',-20,updateP13)">&minus;</button>
+          <div class="experiment__parameter"><label><span>True Physical Frequency <em>f</em> (Clock fixed at f<sub>s</sub> = 200 Hz)</span><span>20 &rarr; 220 Hz</span></label><input type="range" id="p13F" min="20" max="220" step="20" value="40" oninput="updateP13()"></div>
+          <button class="experiment__increment" onclick="changeVal('p13F',20,updateP13)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">True Tone vs. Apparent Measured Tone (f<sub>s</sub> = 200 Hz)</div><div class="equation__expression" id="p13EqMain"></div><div class="equation__explanation" id="p13EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP13"></canvas></div>
+        <div class="experiment__caption" id="p13Caption"></div>
+      </div>
+    </div>
+  </section>

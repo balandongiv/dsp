@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="422f9a">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Same mirror as before, except the right half flips upside-down (negative): <strong>h[n] = &minus;h[M &minus; n]</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Sine Instead of Cosine:</strong> Pairing <em>e<sup>+j&theta;</sup> &minus; e<sup>&minus;j&theta;</sup> = 2j&middot;sin(&theta;)</em> gives a constant <strong>90&deg; (&pi;/2)</strong> phase offset plus linear phase <em>&minus;&omega;M/2</em>!</li>
+          <li><strong>Constant Group Delay Still Holds:</strong> &tau;<sub>g</sub> is STILL exactly <strong>M / 2</strong>!</li>
+          <li class="dsp_lesson__reading" id="p22DynCenter"></li>
+          <li class="dsp_lesson__effect" id="p22DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Anti-symmetric FIR filters are used for <strong>edge detection</strong>, <strong>differentiators</strong> (rate-of-change), and <strong>Hilbert transformers</strong> in radio/5G!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p22Badge">N = 5</div>
+          <button class="experiment__increment" onclick="changeVal('p22N',-1,updateP22)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>2 &rarr; 7</span></label><input type="range" id="p22N" min="2" max="7" value="5" oninput="updateP22()"></div>
+          <button class="experiment__increment" onclick="changeVal('p22N',1,updateP22)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Anti-Symmetric Impulse Response</div><div class="equation__expression" id="p22EqMain"></div><div class="equation__explanation" id="p22EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP22"></canvas></div>
+        <div class="experiment__caption" id="p22Caption"></div>
+      </div>
+    </div>
+  </section>

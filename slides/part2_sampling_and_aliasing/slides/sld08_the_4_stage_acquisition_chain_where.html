@@ -1,0 +1,34 @@
+<section class="dsp_lesson__topic" data-topic="7ef580">
+    <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+      <div class="dsp_lesson__analogy" style="margin-bottom:0;">
+        <strong>ELI5 Analogy:</strong> Turning a physical shake into a Python array is a 4-station relay race. Every station has ONE specific job—and <strong>aliasing protection MUST happen at Station 2, BEFORE the ADC clock!</strong>
+      </div>
+      <div class="signal_chain__acquisition">
+        <div class="signal_chain__component">
+          <span class="dsp_lesson__badge">Stage 1</span>
+          <h3 style="color:#12304f; margin-bottom:2px;">Sensor (Transducer)</h3>
+          <p style="font-size:0.8rem; color:#344e69; line-height:1.4;"><strong>Purpose:</strong> Converts physical reality (motor acceleration m/s², acoustic Pa, PV voltage V) into a continuous analogue electrical voltage.</p>
+          <p style="font-size:0.75rem; color:var(--muted); margin-top:auto;"><em>Needs calibration &amp; proper mounting!</em></p>
+        </div>
+        <div class="signal_chain__component signal_chain__component--protection">
+          <span class="dsp_lesson__badge dsp_lesson__badge--analysis">Stage 2 • PROTECTION!</span>
+          <h3 style="color:#12304f; margin-bottom:2px;">Analogue Conditioning</h3>
+          <p style="font-size:0.8rem; color:#344e69; line-height:1.4;"><strong>Purpose:</strong> Amplifies the signal and runs the <strong>Analogue Antialias Filter</strong> to block high-frequency interference <em>before</em> snapshots are taken.</p>
+          <p style="font-size:0.75rem; color:var(--amber); margin-top:auto;"><em>Only place to stop initial ADC aliasing!</em></p>
+        </div>
+        <div class="signal_chain__component signal_chain__component--converter">
+          <span class="dsp_lesson__badge dsp_lesson__badge--application">Stage 3</span>
+          <h3 style="color:#12304f; margin-bottom:2px;">ADC (Sampler Clock)</h3>
+          <p style="font-size:0.8rem; color:#344e69; line-height:1.4;"><strong>Purpose:</strong> Takes snapshots every <em>T<sub>s</sub> = 1/f<sub>s</sub></em> seconds and rounds amplitude into digital counts (Week 3 covers amplitude resolution).</p>
+          <p style="font-size:0.75rem; color:var(--green); margin-top:auto;"><em>Timing happens here!</em></p>
+        </div>
+        <div class="signal_chain__component signal_chain__component--samples">
+          <span class="dsp_lesson__badge dsp_lesson__badge--concept">Stage 4</span>
+          <h3 style="color:#12304f; margin-bottom:2px;">Digital Array (Software)</h3>
+          <p style="font-size:0.8rem; color:#344e69; line-height:1.4;"><strong>Purpose:</strong> Stores the list of numbers <em>x[0], x[1], &hellip;</em> in memory for plotting, logging, or later digital filtering (Weeks 6 &amp; 9–10).</p>
+          <p style="font-size:0.75rem; color:var(--red); margin-top:auto;"><em>Too late to undo ADC aliasing!</em></p>
+        </div>
+      </div>
+      <div class="dsp_lesson__rationale" style="margin-top:4px;"><strong>Daily Life Link:</strong> In every smartphone mic, oscilloscopes, and industrial DAQ card, an analogue lowpass circuit sits physically wired in front of the ADC chip for this exact reason.</div>
+    </div>
+  </section>

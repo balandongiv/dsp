@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="21759a">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Imagine snapping a photo of a swinging pendulum <em>exactly</em> twice per swing. If your shutter happens to click right as the pendulum crosses the center, every photo shows it sitting still at <strong>0</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>The Trap at Equality (<em>f = f<sub>s</sub>/2</em>):</strong> Sample <em>x(t) = sin(2&pi; (f<sub>s</sub>/2) t + &phi;)</em> at <em>t = n/f<sub>s</sub></em> &rArr; <em>sin(&pi;n + &phi;)</em>.</li>
+          <li><strong>If &phi; = 0&deg;:</strong> <em>sin(&pi;n) = 0, 0, 0, 0&hellip;</em> The entire vibration <strong>completely vanishes</strong>!</li>
+          <li class="dsp_lesson__reading" id="p10DynPhase"></li>
+          <li class="dsp_lesson__warning" id="p10DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Golden Rule:</strong> Never design right at <em>f<sub>s</sub> = 2B</em>! Real signals have unknown phase &phi;, so you need <strong>strictly f<sub>s</sub> &gt; 2B</strong> (plus filter transition room).</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p10Badge">&phi; = 0&deg;</div>
+          <button class="experiment__increment" onclick="changeVal('p10Phi',-15,updateP10)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Unknown Signal Phase &phi; (Signal at exactly f = f<sub>s</sub>/2)</span><span>0&deg; &rarr; 90&deg;</span></label><input type="range" id="p10Phi" min="0" max="90" step="15" value="0" oninput="updateP10()"></div>
+          <button class="experiment__increment" onclick="changeVal('p10Phi',15,updateP10)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Samples at Exactly f = f<sub>s</sub> / 2 (Nyquist Equality)</div><div class="equation__expression" id="p10EqMain"></div><div class="equation__explanation" id="p10EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP10"></canvas></div>
+        <div class="experiment__caption" id="p10Caption"></div>
+      </div>
+    </div>
+  </section>

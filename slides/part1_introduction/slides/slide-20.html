@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="e2b8f6">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> In discrete time, the fastest wave you can ever draw simply flips <strong>+1, &minus;1, +1, &minus;1&hellip;</strong> every step—which happens at <strong>&omega;<sub>0</sub> = &pi;</strong> rad/sample! Pushing <em>&omega;<sub>0</sub></em> past <em>&pi;</em> makes it look slower again!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Amplitude (A):</strong> Peak height of the stems.</li>
+          <li><strong>Digital Frequency (&omega;<sub>0</sub>):</strong> Radians per sample (0 = flat DC; <strong>&pi;</strong> = fastest flip-flop!).</li>
+          <li class="dsp_lesson__reading" id="p20DynFreq"></li>
+          <li class="dsp_lesson__effect" id="p20DynLook"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Preview of Week 2:</strong> Notice how &omega;<sub>0</sub> = 1.75&pi; draws the <em>exact same stems</em> as &omega;<sub>0</sub> = 0.25&pi;—that's discrete-time aliasing!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p20Badge">&omega;0 = 0.25&pi;</div>
+          <button class="experiment__increment" onclick="changeVal('p20W',-0.25,updateP20)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Digital Frequency &omega;<sub>0</sub> (multiples of &pi;)</span><span>0.00&pi; &rarr; 1.75&pi;</span></label><input type="range" id="p20W" min="0" max="1.75" step="0.25" value="0.25" oninput="updateP20()"></div>
+          <button class="experiment__increment" onclick="changeVal('p20W',0.25,updateP20)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Discrete-Time Cosine</div><div class="equation__expression" id="p20EqMain"></div><div class="equation__explanation" id="p20EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP20"></canvas></div>
+        <div class="experiment__caption" id="p20Caption"></div>
+      </div>
+    </div>
+  </section>

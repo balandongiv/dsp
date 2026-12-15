@@ -1,0 +1,58 @@
+<section class="dsp_lesson__topic" data-topic="4c926f">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between; overflow-y:auto;">
+      <div class="knowledge_check__questions" style="grid-template-columns: repeat(3, 1fr); gap:10px;">
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">1. Direct Form for N = 5 taps needs:</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f1',true)">4 delays, 5 mults, 4 adders</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f1',false)">5 delays, 5 mults, 5 adders</button>
+          </div>
+          <div id="fb-f1" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">2. Why is FIR inherently BIBO stable?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f2',true)">Finite h[n] &amp; all poles at z = 0</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f2',false)">Because it uses output feedback</button>
+          </div>
+          <div id="fb-f2" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">3. Symmetric L = 7 (M = 6) group delay?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f3',false)">6 samples</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f3',true)">3 samples (M / 2)</button>
+          </div>
+          <div id="fb-f3" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">4. Which Type CANNOT build a Highpass?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f4',true)">Type II (forced zero at &omega; = &pi;)</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f4',false)">Type I (no forced zeros)</button>
+          </div>
+          <div id="fb-f4" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">5. Switching Rectangular &rarr; Blackman window:</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f5',true)">Quieter stopband (&minus;74 dB), wider transition</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f5',false)">Sharper transition, louder ripples</button>
+          </div>
+          <div id="fb-f5" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.81rem; font-weight:700;">6. Need exact ECG shape preservation?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f6',true)">FIR (exact linear phase!)</button>
+            <button class="knowledge_check__answer" onclick="checkFinal(this,'f6',false)">IIR (nonlinear phase)</button>
+          </div>
+          <div id="fb-f6" style="font-size:0.74rem; margin-top:4px; min-height:14px;"></div>
+        </div>
+      </div>
+      <div style="margin-top:8px; display:flex; justify-content:space-between; align-items:center;">
+        <span style="font-size:0.83rem; color:var(--muted);">Awesome job completing all 40 interactive pages!</span>
+        <button class="experiment__action experiment__action--primary" onclick="goToSlide(0)">&larr; Back to Page <span data-reference="ac5424"></span></button>
+      </div>
+    </div>
+  </section>
