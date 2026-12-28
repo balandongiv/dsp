@@ -1,0 +1,27 @@
+<section class="dsp_lesson__topic" data-topic="36abc8">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:center; gap:18px;">
+      <div class="knowledge_check__questions">
+        <div class="knowledge_check__question">
+          <div style="font-size:0.9rem; font-weight:700;">Q1. Why is an FIR filter ALWAYS BIBO stable?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c1',false)">Because its output is always zero</button>
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c1',true)">Finite non-zero h[n] (&Sigma;|h[n]| &lt; &infin;) and all poles sit at z = 0</button>
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c1',false)">Because it uses strong output feedback</button>
+          </div>
+          <div id="fb-c1" style="font-size:0.8rem; margin-top:8px; min-height:18px;"></div>
+        </div>
+        <div class="knowledge_check__question">
+          <div style="font-size:0.9rem; font-weight:700;">Q2. What does placing a Zero (&omicron;) on the unit circle at 180&deg; (&omega; = &pi;) do?</div>
+          <div class="knowledge_check__choices">
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c2',false)">Makes the filter explode</button>
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c2',false)">Boosts the highest frequency</button>
+            <button class="knowledge_check__answer" onclick="checkQuiz(this,'c2',true)">Mutes the highest frequency (&omega; = &pi;) to zero!</button>
+          </div>
+          <div id="fb-c2" style="font-size:0.8rem; margin-top:8px; min-height:18px;"></div>
+        </div>
+      </div>
+      <div style="display:flex; justify-content:flex-end;">
+        <button class="experiment__action experiment__action--primary" onclick="nextSlide()">Enter Part 3: Linear Phase &amp; Symmetry &rarr;</button>
+      </div>
+    </div>
+  </section>

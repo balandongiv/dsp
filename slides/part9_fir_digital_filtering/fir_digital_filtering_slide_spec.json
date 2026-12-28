@@ -1,0 +1,287 @@
+{
+  "title": "FIR Digital Filtering — Complete 40-Page Interactive ELI5 Deck (v7)",
+  "source_file": "fir_progressive_N_slides-v7.html",
+  "source_slide_count": 40,
+  "slides": [
+    {
+      "slide": 1,
+      "focus": "FIR Digital Filtering: Zero-Confusion Interactive Deck",
+      "slide_id": "sld01_fir_digital_filtering_zero_confusion_interactive",
+      "slide_fp": "ac5424",
+      "file": "slides/sld1_fir_digital_filtering_ac54.html"
+    },
+    {
+      "slide": 2,
+      "focus": "Why Should I Learn FIR Filtering? (Daily Life Uses)",
+      "slide_id": "sld02_why_should_i_learn_fir_filtering",
+      "slide_fp": "e7fddc",
+      "file": "slides/sld2_fir_filtering_e7fd.html"
+    },
+    {
+      "slide": 3,
+      "focus": "Symbol Decoder 1: What Do x[n] and x[n−k] Mean?",
+      "slide_id": "sld03_symbol_decoder_1_what_do_x",
+      "slide_fp": "594c31",
+      "file": "slides/sld3_symbol_decoder_1_594c.html"
+    },
+    {
+      "slide": 4,
+      "focus": "Symbol Decoder 2: What Do b k = 1/N and Σ Mean?",
+      "slide_id": "sld04_symbol_decoder_2_what_do_b",
+      "slide_fp": "230996",
+      "file": "slides/sld4_symbol_decoder_2_2309.html"
+    },
+    {
+      "slide": 5,
+      "focus": "The FIR Difference Equation in Action",
+      "slide_id": "sld05_the_fir_difference_equation_in_action",
+      "slide_fp": "45e680",
+      "file": "slides/sld5_fir_difference_equation_45e6.html"
+    },
+    {
+      "slide": 6,
+      "focus": "Impulse Response h[n] : The Single-Clap Test",
+      "slide_id": "sld06_impulse_response_h_n_the_single",
+      "slide_fp": "a981a6",
+      "file": "slides/sld6_impulse_response_h_a981.html"
+    },
+    {
+      "slide": 7,
+      "focus": "Meet Just ONE Symbol: z −1 = \"Wait 1 Tick\"",
+      "slide_id": "sld07_meet_just_one_symbol_z_1",
+      "slide_fp": "7044fa",
+      "file": "slides/sld7_meet_just_one_7044.html"
+    },
+    {
+      "slide": 8,
+      "focus": "Direct Form Realization: Meet the 3 Building Blocks",
+      "slide_id": "sld08_direct_form_realization_meet_the_3",
+      "slide_fp": "92fea5",
+      "file": "slides/sld8_direct_form_realization_92fe.html"
+    },
+    {
+      "slide": 9,
+      "focus": "Direct Form Realization in Action (Blocks + Live Signal)",
+      "slide_id": "sld09_direct_form_realization_in_action_blocks",
+      "slide_fp": "dee7c1",
+      "file": "slides/sld9_direct_form_realization_dee7.html"
+    },
+    {
+      "slide": 10,
+      "focus": "Pause & Celebrate: You Built a Working FIR Filter!",
+      "slide_id": "sld10_pause_celebrate_you_built_a_working",
+      "slide_fp": "6113ab",
+      "file": "slides/sld10_pause_celebrate_built_6113.html"
+    },
+    {
+      "slide": 11,
+      "focus": "What Does \"BIBO Stable\" Mean? (Safe vs. Exploding!)",
+      "slide_id": "sld11_what_does_bibo_stable_mean_safe",
+      "slide_fp": "4cd830",
+      "file": "slides/sld11_bibo_stable_mean_4cd8.html"
+    },
+    {
+      "slide": 12,
+      "focus": "Why FIR Filters Are Inherently BIBO Stable",
+      "slide_id": "sld12_why_fir_filters_are_inherently_bibo",
+      "slide_fp": "00f36e",
+      "file": "slides/sld12_fir_filters_inherently_00f3.html"
+    },
+    {
+      "slide": 13,
+      "focus": "System Function H(z) : The Filter's Shorthand ID Card",
+      "slide_id": "sld13_system_function_h_z_the_filter",
+      "slide_fp": "999adf",
+      "file": "slides/sld13_system_function_h_999a.html"
+    },
+    {
+      "slide": 14,
+      "focus": "What Is a \"Pole\"? (Stability Proof on the Z-Plane)",
+      "slide_id": "sld14_what_is_a_pole_stability_proof",
+      "slide_fp": "f0a288",
+      "file": "slides/sld14_pole_stability_proof_f0a2.html"
+    },
+    {
+      "slide": 15,
+      "focus": "What Is a \"Zero\"? (The Frequency Noise Muter!)",
+      "slide_id": "sld15_what_is_a_zero_the_frequency",
+      "slide_fp": "51e1c3",
+      "file": "slides/sld15_zero_frequency_51e1.html"
+    },
+    {
+      "slide": 16,
+      "focus": "Quick Check: Stability & System Function H(z)",
+      "slide_id": "sld16_quick_check_stability_system_function_h",
+      "slide_fp": "36abc8",
+      "file": "slides/sld16_quick_check_stability_36ab.html"
+    },
+    {
+      "slide": 17,
+      "focus": "Why Does \"Linear Phase\" Matter? (The Marching Band!)",
+      "slide_id": "sld17_why_does_linear_phase_matter_the",
+      "slide_fp": "7ed6fe",
+      "file": "slides/sld17_linear_phase_matter_7ed6.html"
+    },
+    {
+      "slide": 18,
+      "focus": "Phase & Constant Group Delay: τ g = M / 2",
+      "slide_id": "sld18_phase_constant_group_delay_g_m",
+      "slide_fp": "ebb883",
+      "file": "slides/sld18_phase_constant_group_ebb8.html"
+    },
+    {
+      "slide": 19,
+      "focus": "The Mirror Trick: Symmetric Impulse Response",
+      "slide_id": "sld19_the_mirror_trick_symmetric_impulse_response",
+      "slide_fp": "310e0b",
+      "file": "slides/sld19_mirror_trick_symmetric_310e.html"
+    },
+    {
+      "slide": 20,
+      "focus": "How Mirror Symmetry Yields Exact Linear Phase!",
+      "slide_id": "sld20_how_mirror_symmetry_yields_exact_linear",
+      "slide_fp": "003abc",
+      "file": "slides/sld20_mirror_symmetry_yields_003a.html"
+    },
+    {
+      "slide": 21,
+      "focus": "Bonus Gift of Symmetry: Half the Multipliers!",
+      "slide_id": "sld21_bonus_gift_of_symmetry_half_the",
+      "slide_fp": "8548a5",
+      "file": "slides/sld21_bonus_gift_symmetry_8548.html"
+    },
+    {
+      "slide": 22,
+      "focus": "The Flip-Mirror Trick: Anti-Symmetric h[n]",
+      "slide_id": "sld22_the_flip_mirror_trick_anti_symmetric",
+      "slide_fp": "422f9a",
+      "file": "slides/sld22_flip_mirror_trick_422f.html"
+    },
+    {
+      "slide": 23,
+      "focus": "What Is a \"Magnitude Response Constraint\"? (Locked Equalizer Knobs!)",
+      "slide_id": "sld23_what_is_a_magnitude_response_constraint",
+      "slide_fp": "b466e0",
+      "file": "slides/sld23_magnitude_response_constraint_b466.html"
+    },
+    {
+      "slide": 24,
+      "focus": "The 4 Linear-Phase FIR Types & Their Exact Purpose",
+      "slide_id": "sld24_the_4_linear_phase_fir_types",
+      "slide_fp": "e12dee",
+      "file": "slides/sld24_4_linear_phase_e12d.html"
+    },
+    {
+      "slide": 25,
+      "focus": "Type I: The All-Purpose \"Swiss Army Knife\" Filter",
+      "slide_id": "sld25_type_i_the_all_purpose_swiss",
+      "slide_fp": "bf589d",
+      "file": "slides/sld25_type_all_purpose_bf58.html"
+    },
+    {
+      "slide": 26,
+      "focus": "Type II: Even-Tap Lowpass & Bandpass Specialist",
+      "slide_id": "sld26_type_ii_even_tap_lowpass_bandpass",
+      "slide_fp": "29f719",
+      "file": "slides/sld26_type_ii_even_29f7.html"
+    },
+    {
+      "slide": 27,
+      "focus": "Type III: Mid-Band Differentiator & 90° Phase Shifter",
+      "slide_id": "sld27_type_iii_mid_band_differentiator_90",
+      "slide_fp": "97e27d",
+      "file": "slides/sld27_type_iii_mid_97e2.html"
+    },
+    {
+      "slide": 28,
+      "focus": "Type IV: Full-Band Differentiator, Edge Detector & Highpass",
+      "slide_id": "sld28_type_iv_full_band_differentiator_edge",
+      "slide_fp": "b007b9",
+      "file": "slides/sld28_type_iv_full_b007.html"
+    },
+    {
+      "slide": 29,
+      "focus": "Interactive Lab: Compare All 4 Types & Locked Knobs Live",
+      "slide_id": "sld29_interactive_lab_compare_all_4_types",
+      "slide_fp": "ef849b",
+      "file": "slides/sld29_interactive_lab_compare_ef84.html"
+    },
+    {
+      "slide": 30,
+      "focus": "Linear-Phase FIR Types: Purpose & Constraints Table",
+      "slide_id": "sld30_linear_phase_fir_types_purpose_constraints",
+      "slide_fp": "3982db",
+      "file": "slides/sld30_linear_phase_fir_3982.html"
+    },
+    {
+      "slide": 31,
+      "focus": "Step 1 of Filter Design: The Impossible \"Brick-Wall\" Dream",
+      "slide_id": "sld31_step_1_of_filter_design_the",
+      "slide_fp": "bf94a7",
+      "file": "slides/sld31_step_1_filter_bf94.html"
+    },
+    {
+      "slide": 32,
+      "focus": "Chopping to Length N & The Gibbs Ripples!",
+      "slide_id": "sld32_chopping_to_length_n_the_gibbs",
+      "slide_fp": "12cb80",
+      "file": "slides/sld32_chopping_length_n_12cb.html"
+    },
+    {
+      "slide": 33,
+      "focus": "Softening the Chop: Multiply by a Smooth Window w[n]",
+      "slide_id": "sld33_softening_the_chop_multiply_by_a",
+      "slide_fp": "caf607",
+      "file": "slides/sld33_softening_chop_multiply_caf6.html"
+    },
+    {
+      "slide": 34,
+      "focus": "The Big Trade-Off: Sharp Cliff vs. Quiet Floor!",
+      "slide_id": "sld34_the_big_trade_off_sharp_cliff",
+      "slide_fp": "fb1c34",
+      "file": "slides/sld34_big_trade_off_fb1c.html"
+    },
+    {
+      "slide": 35,
+      "focus": "Worked Example: Hand-Design a 5-Tap Lowpass FIR Filter",
+      "slide_id": "sld35_worked_example_hand_design_a_5",
+      "slide_fp": "47bca3",
+      "file": "slides/sld35_worked_example_hand_47bc.html"
+    },
+    {
+      "slide": 36,
+      "focus": "Windowing Method: Quick Comparison Table",
+      "slide_id": "sld36_windowing_method_quick_comparison_table",
+      "slide_fp": "9c5b86",
+      "file": "slides/sld36_windowing_method_quick_9c5b.html"
+    },
+    {
+      "slide": 37,
+      "focus": "FIR vs. IIR Filters: The Engineering Showdown!",
+      "slide_id": "sld37_fir_vs_iir_filters_the_engineering",
+      "slide_fp": "c19eed",
+      "file": "slides/sld37_fir_iir_filters_c19e.html"
+    },
+    {
+      "slide": 38,
+      "focus": "You Are the Engineer: Choose FIR or IIR!",
+      "slide_id": "sld38_you_are_the_engineer_choose_fir",
+      "slide_fp": "679e02",
+      "file": "slides/sld38_engineer_choose_fir_679e.html"
+    },
+    {
+      "slide": 39,
+      "focus": "Complete Lecture Summary: All 5 Learning Outcomes",
+      "slide_id": "sld39_complete_lecture_summary_all_5_learning",
+      "slide_fp": "0909e4",
+      "file": "slides/sld39_complete_lecture_summary_0909.html"
+    },
+    {
+      "slide": 40,
+      "focus": "Final Mastery Quiz (All 5 Learning Outcomes!)",
+      "slide_id": "sld40_final_mastery_quiz_all_5_learning",
+      "slide_fp": "4c926f",
+      "file": "slides/sld40_final_mastery_quiz_4c92.html"
+    }
+  ]
+}

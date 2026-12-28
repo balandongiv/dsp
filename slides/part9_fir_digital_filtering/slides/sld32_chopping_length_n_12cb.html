@@ -1,0 +1,27 @@
+<section class="dsp_lesson__topic" data-topic="12cb80">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> If you take scissors and abruptly chop off the infinite sinc wave after <strong>N</strong> taps (a <strong>Rectangular Window</strong>), the sharp cut creates wavy <strong>ripples</strong> next to the cliff—called the <strong>Gibbs Phenomenon</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Watch What Happens as You Increase N &rarr;</strong>
+            <br>• The drop-off cliff gets <strong>steeper (narrower transition band)</strong>!
+            <br>• <strong>Surprise!</strong> The ripple height (~9% overshoot, &minus;21 dB stopband) <strong>NEVER shrinks</strong> no matter how big N gets!
+          </li>
+          <li class="dsp_lesson__reading" id="p32DynN"></li>
+          <li class="dsp_lesson__warning" id="p32DynGibbs"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>How to Kill Gibbs Ripples?</strong> Instead of chopping abruptly like scissors, <strong>fade the edges smoothly to zero</strong> using a tapered window! (Next Page!)</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p32Badge">N = 9</div>
+          <button class="experiment__increment" onclick="changeVal('p32N',-4,updateP32)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length <em>N</em> (Odd Type I Taps)</span><span>5 &rarr; 33</span></label><input type="range" id="p32N" min="5" max="33" step="4" value="9" oninput="updateP32()"></div>
+          <button class="experiment__increment" onclick="changeVal('p32N',4,updateP32)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Rectangular Window Truncation (&omega;<sub>c</sub> = 0.5&pi;)</div><div class="equation__expression" id="p32EqMain"></div><div class="equation__explanation" id="p32EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP32"></canvas></div>
+        <div class="experiment__caption" id="p32Caption"></div>
+      </div>
+    </div>
+  </section>

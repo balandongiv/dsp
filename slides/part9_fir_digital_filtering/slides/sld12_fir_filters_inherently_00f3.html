@@ -1,0 +1,26 @@
+<section class="dsp_lesson__topic" data-topic="00f36e">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Proof:</strong> A filter is BIBO stable if and only if the total height of all its clap echoes is finite: <strong>&Sigma; |h[n]| &lt; &infin;</strong>.</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Because FIR Stops After N Taps:</strong> You are only adding <strong>N</strong> finite numbers together!</li>
+          <li><strong>Try to Break It! &rarr;</strong> Slide <strong>N</strong> up to 6 and crank the tap gain up to 3.0. Can you EVER make the sum reach &infin;? <strong>NO!</strong></li>
+          <li class="dsp_lesson__reading" id="p12DynProof"></li>
+          <li class="dsp_lesson__effect" id="p12DynBound"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Exam Gold:</strong> If an input stays below |x[n]| &le; B<sub>x</sub>, then the FIR output can NEVER exceed |y[n]| &le; B<sub>x</sub> &middot; &Sigma;|h[k]| &lt; &infin;.</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p12Badge">N = 3</div>
+          <button class="experiment__increment" onclick="changeVal('p12N',-1,updateP12)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Number of Taps (<em>N</em>)</span><span>1 &rarr; 6</span></label><input type="range" id="p12N" min="1" max="6" value="3" oninput="updateP12()"></div>
+          <button class="experiment__increment" onclick="changeVal('p12N',1,updateP12)">+</button>
+          <div class="experiment__parameter"><label><span>Tap Gain <em>G</em>: <strong id="p12GVal" style="color:var(--amber)">1.0</strong></span><span>0.5 &rarr; 3.0</span></label><input type="range" id="p12G" min="0.5" max="3.0" step="0.5" value="1.0" oninput="updateP12()"></div>
+        </div>
+        <div class="equation__statement"><div class="equation__label">BIBO Stability Sum Check</div><div class="equation__expression" id="p12EqMain"></div><div class="equation__explanation" id="p12EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP12"></canvas></div>
+        <div class="experiment__caption" id="p12Caption"></div>
+      </div>
+    </div>
+  </section>

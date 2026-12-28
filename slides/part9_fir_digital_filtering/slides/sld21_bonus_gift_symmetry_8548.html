@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="8548a5">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Trick:</strong> If <em>h[0] = h[M]</em>, why multiply twice? Just <strong>add</strong> <em>x[n] + x[n&minus;M]</em> first, then multiply by <em>h[0]</em> <strong>once</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Direct Form:</strong> Needs <strong>N</strong> multipliers.</li>
+          <li><strong>Symmetric Folded Form:</strong> Needs only <strong>&lceil;N / 2&rceil;</strong> multipliers—cutting multiplier hardware nearly in half!</li>
+          <li class="dsp_lesson__reading" id="p21DynSave"></li>
+          <li class="dsp_lesson__effect" id="p21DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Multipliers burn the most energy on DSP chips—folding symmetric FIR filters doubles battery efficiency in earbuds and wearables!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p21Badge">N = 5</div>
+          <button class="experiment__increment" onclick="changeVal('p21N',-1,updateP21)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>2 &rarr; 8</span></label><input type="range" id="p21N" min="2" max="8" value="5" oninput="updateP21()"></div>
+          <button class="experiment__increment" onclick="changeVal('p21N',1,updateP21)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Folded Difference Equation</div><div class="equation__expression" id="p21EqMain"></div><div class="equation__explanation" id="p21EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP21"></canvas></div>
+        <div class="experiment__caption" id="p21Caption"></div>
+      </div>
+    </div>
+  </section>

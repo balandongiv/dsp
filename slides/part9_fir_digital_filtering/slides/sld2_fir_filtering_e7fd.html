@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="e7fddc">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>Real-Life Problem:</strong> Every real sensor (heartbeats, microphones, cameras) is messy and shaky. An <strong>FIR filter</strong> cleans the noise while keeping the true wave shape intact!</div>
+        <div class="applications__examples">
+          <div class="applications__example"><h4>Smartwatch Heartbeat (ECG)</h4><p>Removes wrist-movement jitters so doctors see an undistorted heartbeat wave.</p></div>
+          <div class="applications__example"><h4>Phone Calls &amp; Headphones</h4><p>Strips out fan hiss and room buzz so your voice sounds natural and crisp.</p></div>
+          <div class="applications__example"><h4>Phone Camera Blur</h4><p>Portrait blur and photo denoising average neighbor pixels (a 2D FIR filter!).</p></div>
+          <div class="applications__example"><h4>Weather &amp; Stock Trends</h4><p>"7-day moving average" of temperatures or stocks is literally an N = 7 FIR filter!</p></div>
+        </div>
+        <ul class="dsp_lesson__observations" style="margin-bottom:0;"><li class="dsp_lesson__effect" id="p2LifeEffect"></li></ul>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p2Badge">N = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p2N',-1,updateP2)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Smoothing Strength (<em>N</em> samples)</span><span>1 &rarr; 6</span></label><input type="range" id="p2N" min="1" max="6" value="1" oninput="updateP2()"></div>
+          <button class="experiment__increment" onclick="changeVal('p2N',1,updateP2)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Smartwatch Sensor Cleanup</div><div class="equation__expression" id="p2EqMain"></div><div class="equation__explanation" id="p2EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP2"></canvas></div>
+        <div class="experiment__caption" id="p2Caption"></div>
+      </div>
+    </div>
+  </section>
