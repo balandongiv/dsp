@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart compromise</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-smart-compromise */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-smart-compromise" data-topic="1" data-slide-id="smart-compromise" data-slide-title="Smart compromise">
+  <div class="wayfinding-bar"><span>1. Why Kalman Exists</span></div>
+  <h2 class="assertion-headline">Kalman balances model and sensor by trust.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>A smart compromise between what your model predicts and what your sensor says.</p>
+      <p>It tracks how confident to be in each.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Model prediction and sensor reading bell curves combining into a narrower Kalman estimate">
+        <text data-part="weights" x="560" y="54" text-anchor="middle" font-size="34" font-weight="800" fill="#173b65">Model 50% · Sensor 50% (example)</text>
+        <!-- Baseline -->
+        <path d="M60 510H1060" stroke="#475569" stroke-width="5"/>
+        <text x="560" y="576" text-anchor="middle" font-size="30" font-weight="700" fill="#475569">Estimated value</text>
+        <!-- Bell curves -->
+        <path data-part="model-fill" d="" fill="#e7f2ff" opacity="0.55"/>
+        <path data-part="model-line" d="" fill="none" stroke="#075aa6" stroke-width="5.5" stroke-dasharray="14 7"/>
+        <path data-part="sensor-fill" d="" fill="#fff6e9" opacity="0.55"/>
+        <path data-part="sensor-line" d="" fill="none" stroke="#b45309" stroke-width="5.5" stroke-dasharray="6 8"/>
+        <path data-part="fused-fill" d="" fill="#dcfce7" opacity="0.72"/>
+        <path data-part="fused-line" d="" fill="none" stroke="#1b7f4b" stroke-width="7"/>
+        <!-- Mean markers -->
+        <line data-part="m-pin" x1="340" y1="510" x2="340" y2="260" stroke="#075aa6" stroke-width="3" stroke-dasharray="6 6"/>
+        <line data-part="s-pin" x1="780" y1="510" x2="780" y2="260" stroke="#b45309" stroke-width="3" stroke-dasharray="6 6"/>
+        <line data-part="f-pin" x1="560" y1="510" x2="560" y2="140" stroke="#1b7f4b" stroke-width="4"/>
+        <!-- Labels -->
+        <text data-part="m-lbl" x="260" y="210" text-anchor="middle" font-size="32" font-weight="800" fill="#075aa6">Model predicts</text>
+        <text data-part="s-lbl" x="860" y="210" text-anchor="middle" font-size="32" font-weight="800" fill="#92400e">Sensor says</text>
+        <text data-part="f-lbl" x="560" y="122" text-anchor="middle" font-size="34" font-weight="800" fill="#166534">Kalman estimate</text>
+      </svg>
+    </div>
+  </div>
+  <div class="scene-controls"><label for="smart-compromise-trust">Sensor trust</label><input id="smart-compromise-trust" type="range" min="10" max="90" step="5" value="50"><output for="smart-compromise-trust">50%</output></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const bell = (mu, sd, scale) => {
+    let line = '', firstX = 80, lastX = 1040;
+    for (let x = firstX; x <= lastX; x += 8) {
+      const z = (x - mu) / sd;
+      const y = 510 - scale * Math.exp(-0.5 * z * z);
+      line += (x === firstX ? 'M' : 'L') + x + ' ' + y.toFixed(1);
+    }
+    return { line, fill: `${line}L${lastX} 510L${firstX} 510Z` };
+  };
+  Slide.start('smart-compromise', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const trust = +slide.querySelector('input').value / 100;
+      slide.querySelector('output').textContent = `${Math.round(trust * 100)}%`;
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const pM = ramp(0, 1.8), pS = ramp(1.6, 3.4), pF = ramp(3.4, 5.8);
+      // Real variance combination: w_s = v_m / (v_m + v_s) = trust
+      const muM = 340, muS = 780;
+      const vSum = 22000;
+      const vM = trust * vSum, vS = (1 - trust) * vSum;
+      const sdM = Math.sqrt(vM), sdS = Math.sqrt(vS);
+      const muF = muM * (1 - trust) + muS * trust;
+      const sdF = Math.sqrt((vM * vS) / vSum);
+      const hM = Math.min(260, 20000 / sdM) * pM;
+      const hS = Math.min(260, 20000 / sdS) * pS;
+      const hF = Math.min(350, 20000 / sdF) * pF;
+      const bM = bell(muM, sdM, hM), bS = bell(muS, sdS, hS), bF = bell(muF, sdF, hF);
+      q('model-line').setAttribute('d', bM.line); q('model-fill').setAttribute('d', bM.fill);
+      q('sensor-line').setAttribute('d', bS.line); q('sensor-fill').setAttribute('d', bS.fill);
+      q('fused-line').setAttribute('d', bF.line); q('fused-fill').setAttribute('d', bF.fill);
+      q('m-pin').setAttribute('y2', (510 - hM).toFixed(1)); q('m-pin').setAttribute('opacity', pM);
+      q('s-pin').setAttribute('y2', (510 - hS).toFixed(1)); q('s-pin').setAttribute('opacity', pS);
+      q('f-pin').setAttribute('x1', muF.toFixed(1)); q('f-pin').setAttribute('x2', muF.toFixed(1));
+      q('f-pin').setAttribute('y2', (510 - hF).toFixed(1)); q('f-pin').setAttribute('opacity', pF);
+      q('m-lbl').setAttribute('opacity', pM);
+      q('s-lbl').setAttribute('opacity', pS);
+      q('f-lbl').setAttribute('opacity', pF);
+      q('f-lbl').setAttribute('x', Math.min(860, Math.max(260, muF)).toFixed(1));
+      q('weights').textContent = `Model ${Math.round((1 - trust) * 100)}% · Sensor ${Math.round(trust * 100)}% (example)`;
+    },
+  });
+}
+</script>
+</body>
+</html>

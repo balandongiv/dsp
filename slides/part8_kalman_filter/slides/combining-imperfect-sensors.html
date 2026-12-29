@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Combining imperfect sensors</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-combining-imperfect-sensors */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-combining-imperfect-sensors" data-topic="1" data-slide-id="combining-imperfect-sensors" data-slide-title="Combining imperfect sensors">
+  <div class="wayfinding-bar"><span>1. Why Kalman Exists</span></div>
+  <h2 class="assertion-headline">Fusing noisy, drifting, and slow sensors.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>“My accelerometer is noisy, my gyro drifts, and GPS is slow… how do I combine them?”</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Noisy accelerometer, drifting gyro, and slow GPS combine in a Kalman filter into one clean estimate">
+        <!-- Input 1: Accelerometer -->
+        <rect x="20" y="20" width="460" height="175" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="42" y="60" font-size="30" font-weight="700" fill="#173b65">Accelerometer</text>
+        <text x="458" y="60" text-anchor="end" font-size="26" font-weight="700" fill="#991b1b">Noisy</text>
+        <path d="M42 132H458" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="accel" d="" fill="none" stroke="#b3261e" stroke-width="4.5" stroke-linejoin="round"/>
+        <!-- Input 2: Gyro -->
+        <rect x="20" y="220" width="460" height="175" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="42" y="260" font-size="30" font-weight="700" fill="#173b65">Gyroscope</text>
+        <text x="458" y="260" text-anchor="end" font-size="26" font-weight="700" fill="#92400e">Drifts</text>
+        <path d="M42 332H458" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="gyro" d="" fill="none" stroke="#b45309" stroke-width="5.5" stroke-linecap="round"/>
+        <!-- Input 3: GPS -->
+        <rect x="20" y="420" width="460" height="175" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="42" y="460" font-size="30" font-weight="700" fill="#173b65">GPS</text>
+        <text x="458" y="460" text-anchor="end" font-size="26" font-weight="700" fill="#166534">Slow</text>
+        <path d="M42 532H458" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <g data-part="gps"></g>
+        <!-- Flow arrows -->
+        <path d="M480 108C535 108 545 275 590 290" fill="none" stroke="#64748b" stroke-width="5"/>
+        <path d="M480 308H590" fill="none" stroke="#64748b" stroke-width="5"/>
+        <path d="M480 508C535 508 545 340 590 326" fill="none" stroke="#64748b" stroke-width="5"/>
+        <circle data-part="p1" cx="480" cy="108" r="9" fill="#b3261e"/>
+        <circle data-part="p2" cx="480" cy="308" r="9" fill="#b45309"/>
+        <circle data-part="p3" cx="480" cy="508" r="9" fill="#1b7f4b"/>
+        <!-- Kalman box -->
+        <rect x="595" y="232" width="148" height="152" rx="16" fill="#204578"/>
+        <text x="669" y="300" text-anchor="middle" font-size="32" font-weight="800" fill="#fff">Kalman</text>
+        <text x="669" y="342" text-anchor="middle" font-size="26" font-weight="600" fill="#dbeafe">Fusion</text>
+        <path d="M743 308H782M768 294L786 308L768 322" fill="none" stroke="#075aa6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Output panel -->
+        <rect x="795" y="128" width="305" height="360" rx="16" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+        <text x="947" y="176" text-anchor="middle" font-size="32" font-weight="800" fill="#173b65">Clean Estimate</text>
+        <path d="M820 328H1075" stroke="#64748b" stroke-width="3.5" stroke-dasharray="10 8"/>
+        <text x="1075" y="308" text-anchor="end" font-size="24" font-weight="600" fill="#475569">True value</text>
+        <path data-part="fused" d="" fill="none" stroke="#075aa6" stroke-width="7" stroke-linecap="round"/>
+        <text x="947" y="454" text-anchor="middle" font-size="26" font-weight="700" fill="#075aa6">Fast + steady</text>
+        <text x="1100" y="624" text-anchor="end" font-size="24" fill="#475569">Example signals</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 48;
+  const jitter = Array.from({ length: N }, (_, i) => Math.sin(i * 2.7) * 24 + Math.cos(i * 4.3) * 18);
+  Slide.start('combining-imperfect-sensors', {
+    seconds: 9, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 8.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dA = '', dG = '', dF = '';
+      for (let i = 0; i < count; i++) {
+        const u = i / (N - 1), x = 42 + u * 416;
+        const yA = 132 + jitter[i];
+        const yG = 332 - u * u * 54;
+        dA += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + yA.toFixed(1);
+        dG += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + yG.toFixed(1);
+      }
+      q('accel').setAttribute('d', dA);
+      q('gyro').setAttribute('d', dG);
+      // GPS sparse dots (5 updates)
+      const gEl = q('gps');
+      let gpsHtml = '';
+      for (let k = 0; k < 5; k++) {
+        const u = (k + 0.4) / 5;
+        if (u > p) break;
+        const x = 42 + u * 416, y = 532 + ((k % 2 ? -5 : 5));
+        gpsHtml += `<circle cx="${x.toFixed(1)}" cy="${y}" r="9" fill="#1b7f4b"/>`;
+      }
+      gEl.innerHTML = gpsHtml;
+      // Traveling pulses along arrows
+      const m = (t * 0.55) % 1;
+      q('p1').setAttribute('cx', (480 + m * 110).toFixed(1));
+      q('p1').setAttribute('cy', (108 + m * m * 182).toFixed(1));
+      q('p2').setAttribute('cx', (480 + m * 110).toFixed(1));
+      q('p2').setAttribute('cy', '308');
+      q('p3').setAttribute('cx', (480 + m * 110).toFixed(1));
+      q('p3').setAttribute('cy', (508 - m * m * 182).toFixed(1));
+      // Fused output curve
+      const fp = Math.max(0, Math.min(1, (t - 0.8) / 7.6));
+      const fCount = Math.max(2, Math.round(fp * (N - 1)) + 1);
+      for (let i = 0; i < fCount; i++) {
+        const u = i / (N - 1), x = 820 + u * 255;
+        const y = 328 + Math.sin(i * 0.7) * 4;
+        dF += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      q('fused').setAttribute('d', fp > 0 ? dF : '');
+    },
+  });
+}
+</script>
+</body>
+</html>

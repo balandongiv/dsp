@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fusing gyro and accelerometer</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-fusing-gyro-and-accelerometer */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-fusing-gyro-and-accelerometer" data-topic="3" data-slide-id="fusing-gyro-and-accelerometer" data-slide-title="Fusing gyro and accelerometer">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">One sensor is fast; the other is true.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>“One sensor is good at the fast stuff, the other is good at the slow truth.”</p>
+      <p>Gyro predicts fast; accelerometer corrects drift.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Drone angle fusion: gyro predicts fast motion while accelerometer corrects drift to match true angle">
+        <!-- Top fusion strip -->
+        <rect x="20" y="18" width="330" height="120" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="3.5"/>
+        <text x="185" y="66" text-anchor="middle" font-size="30" font-weight="800" fill="#92400e">Gyro → Predict</text>
+        <text x="185" y="108" text-anchor="middle" font-size="25" font-weight="600" fill="#173b65">Tracks fast tilt</text>
+
+        <rect x="374" y="18" width="370" height="120" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+        <g data-part="drone">
+          <line x1="485" y1="86" x2="635" y2="86" stroke="#173b65" stroke-width="10" stroke-linecap="round"/>
+          <rect x="532" y="70" width="56" height="32" rx="9" fill="#075aa6"/>
+          <line x1="464" y1="68" x2="512" y2="68" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+          <line x1="608" y1="68" x2="656" y2="68" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+        </g>
+
+        <rect x="768" y="18" width="332" height="120" rx="14" fill="#dcfce7" stroke="#1b7f4b" stroke-width="3.5"/>
+        <text x="934" y="66" text-anchor="middle" font-size="30" font-weight="800" fill="#166534">Accel → Update</text>
+        <text x="934" y="108" text-anchor="middle" font-size="25" font-weight="600" fill="#173b65">Corrects slow drift</text>
+
+        <!-- Plot area -->
+        <path d="M52 178H96" stroke="#b45309" stroke-width="4" stroke-dasharray="12 6"/>
+        <text x="108" y="188" font-size="26" font-weight="700" fill="#92400e">Gyro drift</text>
+        <circle cx="294" cy="178" r="6" fill="#b3261e"/>
+        <text x="312" y="188" font-size="26" font-weight="700" fill="#991b1b">Accel noise</text>
+        <path d="M510 178H558" stroke="#075aa6" stroke-width="7"/>
+        <text x="570" y="188" font-size="26" font-weight="800" fill="#075aa6">Fused Kalman (example)</text>
+
+        <path d="M80 218V568H1086" fill="none" stroke="#475569" stroke-width="4"/>
+        <text x="583" y="618" text-anchor="middle" font-size="28" font-weight="700" fill="#475569">Time (dashed grey = true angle)</text>
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="gyro" d="" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="12 7" opacity="0.8"/>
+        <g data-part="accel"></g>
+        <path data-part="fused" d="" fill="none" stroke="#075aa6" stroke-width="7.5" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 64;
+  const truth = Array.from({ length: N }, (_, i) => Math.sin((i / (N - 1)) * 2 * Math.PI) * 18);
+  const gyroRate = truth.map((v, i) => (i === 0 ? 0 : truth[i] - truth[i - 1]) + 0.42); // includes bias drift
+  const gyroInt = [];
+  let gAcc = 0;
+  for (let i = 0; i < N; i++) { gAcc += gyroRate[i]; gyroInt.push(gAcc); }
+  const accel = truth.map((v, i) => v + Math.sin(i * 3.9) * 12 + Math.cos(i * 6.2) * 8);
+  // Real 2-state complementary/Kalman fusion (angle + bias estimate)
+  const fused = [];
+  let ang = 0, bias = 0;
+  for (let i = 0; i < N; i++) {
+    const pred = ang + gyroRate[i] - bias;
+    const err = accel[i] - pred;
+    ang = pred + 0.09 * err;
+    bias = bias - 0.015 * err;
+    fused.push(ang);
+  }
+  const sx = (i) => 88 + (i / (N - 1)) * 990;
+  const sy = (deg) => 415 - deg * 4.2;
+  Slide.start('fusing-gyro-and-accelerometer', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dT = '', dG = '', dF = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1);
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dG += (i ? 'L' : 'M') + px + ' ' + sy(gyroInt[i]).toFixed(1);
+        dF += (i ? 'L' : 'M') + px + ' ' + sy(fused[i]).toFixed(1);
+        dots += `<circle cx="${px}" cy="${sy(accel[i]).toFixed(1)}" r="4.5" fill="#b3261e" opacity="0.55"/>`;
+      }
+      q('truth').setAttribute('d', dT);
+      q('gyro').setAttribute('d', dG);
+      q('fused').setAttribute('d', dF);
+      q('accel').innerHTML = dots;
+      q('drone').setAttribute('transform', `rotate(${(-fused[count - 1] * 0.8).toFixed(1)} 560 86)`);
+    },
+  });
+}
+</script>
+</body>
+</html>

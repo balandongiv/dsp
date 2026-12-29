@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingredient 3: Measurements</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-ingredient-measurements */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-ingredient-measurements" data-topic="2" data-slide-id="ingredient-measurements" data-slide-title="Ingredient 3: Measurements">
+  <div class="wayfinding-bar"><span>2. Predict–Update &amp; Inputs</span></div>
+  <h2 class="assertion-headline">Sensors rarely read the full state.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Sensors observe only part of the state—often indirectly or with noise and lag.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Three animated sensor observations: GPS reads position, gyro reads angular rate, thermometer reads noisy lagged temperature">
+        <!-- Row 1: GPS -->
+        <rect x="20" y="18" width="1080" height="184" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="60" font-size="32" font-weight="800" fill="#173b65">GPS</text>
+        <path d="M44 148H520" stroke="#94a3b8" stroke-width="5"/>
+        <g data-part="car">
+          <rect x="70" y="114" width="64" height="30" rx="8" fill="#075aa6"/>
+          <circle cx="84" cy="148" r="8" fill="#0f172a"/><circle cx="120" cy="148" r="8" fill="#0f172a"/>
+        </g>
+        <circle data-part="ping" cx="102" cy="96" r="10" fill="none" stroke="#1b7f4b" stroke-width="4"/>
+        <rect x="556" y="42" width="250" height="136" rx="12" fill="#dcfce7" stroke="#1b7f4b" stroke-width="3"/>
+        <text x="681" y="96" text-anchor="middle" font-size="26" font-weight="700" fill="#166534">Measures</text>
+        <text x="681" y="142" text-anchor="middle" font-size="32" font-weight="800" fill="#0f172a">Position</text>
+        <rect x="826" y="42" width="250" height="136" rx="12" fill="#fff6e9" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+        <text x="951" y="96" text-anchor="middle" font-size="26" font-weight="700" fill="#92400e">Not directly</text>
+        <text x="951" y="142" text-anchor="middle" font-size="32" font-weight="800" fill="#0f172a">Velocity</text>
+
+        <!-- Row 2: Gyro -->
+        <rect x="20" y="220" width="1080" height="184" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="262" font-size="32" font-weight="800" fill="#173b65">Gyro</text>
+        <circle cx="280" cy="316" r="64" fill="#fff" stroke="#cbd5e1" stroke-width="4"/>
+        <g data-part="rotor">
+          <line x1="280" y1="316" x2="280" y2="262" stroke="#075aa6" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="280" cy="316" r="9" fill="#173b65"/>
+        </g>
+        <rect x="556" y="244" width="250" height="136" rx="12" fill="#dcfce7" stroke="#1b7f4b" stroke-width="3"/>
+        <text x="681" y="298" text-anchor="middle" font-size="26" font-weight="700" fill="#166534">Measures</text>
+        <text x="681" y="344" text-anchor="middle" font-size="30" font-weight="800" fill="#0f172a">Angular rate</text>
+        <rect x="826" y="244" width="250" height="136" rx="12" fill="#fff6e9" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+        <text x="951" y="298" text-anchor="middle" font-size="26" font-weight="700" fill="#92400e">Not directly</text>
+        <text x="951" y="344" text-anchor="middle" font-size="32" font-weight="800" fill="#0f172a">Angle</text>
+
+        <!-- Row 3: Thermometer -->
+        <rect x="20" y="422" width="1080" height="184" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="464" font-size="32" font-weight="800" fill="#173b65">Thermometer</text>
+        <path d="M52 572H520" stroke="#94a3b8" stroke-width="3"/>
+        <path data-part="t-true" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="t-meas" d="" fill="none" stroke="#b3261e" stroke-width="5"/>
+        <rect x="556" y="446" width="520" height="136" rx="12" fill="#fef2f2" stroke="#b3261e" stroke-width="3"/>
+        <text x="816" y="500" text-anchor="middle" font-size="26" font-weight="700" fill="#991b1b">Measures temperature, but with</text>
+        <text x="816" y="546" text-anchor="middle" font-size="32" font-weight="800" fill="#0f172a">Noise + thermal lag</text>
+        <text x="1096" y="632" text-anchor="end" font-size="24" fill="#475569">Illustrative sensor examples</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('ingredient-measurements', {
+  seconds: 10, loop: true, still: 4.5,
+  draw(t, slide) {
+    const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+    const u = (t % 10) / 10;
+    // Car motion + GPS ping
+    const cx = 70 + u * 380;
+    q('car').setAttribute('transform', `translate(${(cx - 70).toFixed(1)} 0)`);
+    const pingPhase = (t * 0.8) % 1;
+    q('ping').setAttribute('cx', (cx + 32).toFixed(1));
+    q('ping').setAttribute('r', (8 + pingPhase * 28).toFixed(1));
+    q('ping').setAttribute('opacity', (1 - pingPhase).toFixed(2));
+    // Rotor oscillating smoothly
+    const deg = Math.sin(t * 1.4) * 58;
+    q('rotor').setAttribute('transform', `rotate(${deg.toFixed(1)} 280 316)`);
+    // Thermometer true step vs lagged noisy measurement
+    let dT = '', dM = '';
+    const N = 36, c = Math.max(2, Math.round(u * (N - 1)) + 1);
+    for (let i = 0; i < c; i++) {
+      const f = i / (N - 1), x = 52 + f * 468;
+      const tr = f < 0.3 ? 0 : 1;
+      const lag = f < 0.3 ? 0 : 1 - Math.exp(-(f - 0.3) * 5.2);
+      const yT = 562 - tr * 72;
+      const yM = 562 - lag * 72 + Math.sin(i * 4.3) * 11;
+      dT += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + yT.toFixed(1);
+      dM += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + yM.toFixed(1);
+    }
+    q('t-true').setAttribute('d', dT);
+    q('t-meas').setAttribute('d', dM);
+  },
+});
+</script>
+</body>
+</html>

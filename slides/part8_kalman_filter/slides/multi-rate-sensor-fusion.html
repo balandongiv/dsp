@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-rate IMU and GPS</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-multi-rate-sensor-fusion */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-multi-rate-sensor-fusion" data-topic="5" data-slide-id="multi-rate-sensor-fusion" data-slide-title="Multi-rate IMU and GPS">
+  <div class="wayfinding-bar"><span>5. Diagnostics &amp; Multi-Rate</span></div>
+  <h2 class="assertion-headline">Predict fast; update when sensors arrive.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Keep one prediction loop at the fastest rate (IMU).</p>
+      <p>Whenever GPS arrives, run an update with that sensor’s H and R.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Multi-rate fusion loop predicting on every fast IMU tick and updating with H and R whenever slow GPS packets arrive">
+        <!-- Top event timeline -->
+        <rect x="20" y="18" width="1080" height="206" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="64" font-size="28" font-weight="800" fill="#075aa6">IMU (fast): Predict</text>
+        <line x1="330" y1="54" x2="1066" y2="54" stroke="#cbd5e1" stroke-width="4"/>
+        <g data-part="imu-ticks"></g>
+
+        <text x="44" y="148" font-size="28" font-weight="800" fill="#92400e">GPS (slow): Update (H, R)</text>
+        <line x1="390" y1="138" x2="1066" y2="138" stroke="#cbd5e1" stroke-width="4"/>
+        <g data-part="gps-ticks"></g>
+        <text x="560" y="204" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">Sensors arrive asynchronously in the real world</text>
+
+        <!-- Bottom trajectory + uncertainty ribbon -->
+        <rect x="20" y="246" width="1080" height="374" rx="14" fill="#fff" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="46" y="290" font-size="28" font-weight="800" fill="#173b65">Position estimate &amp; uncertainty (example)</text>
+        <path d="M56 320V568H1066" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="band" d="" fill="#93c5fd" opacity="0.48"/>
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="est" d="" fill="none" stroke="#075aa6" stroke-width="6.5" stroke-linejoin="round"/>
+        <g data-part="gps-dots"></g>
+        <line data-part="cursor" x1="390" y1="24" x2="390" y2="568" stroke="#0f172a" stroke-width="3" stroke-dasharray="6 6" opacity="0.5"/>
+        <text data-part="action" x="1066" y="290" text-anchor="end" font-size="28" font-weight="800" fill="#075aa6">IMU Predict</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 40;
+  const gpsSteps = [6, 14, 23, 31, 38]; // irregular slow arrivals
+  const truth = Array.from({ length: N }, (_, i) => 0.14 + 0.72 * (i / (N - 1)) + Math.sin(i * 0.25) * 0.06);
+  // Simulate fast IMU predict with slight drift + slow GPS update snapping back
+  const est = [], unc = [], gpsVal = {};
+  let x = truth[0], P = 0.002;
+  for (let i = 0; i < N; i++) {
+    const dtStep = i === 0 ? 0 : (truth[i] - truth[i - 1]) + 0.015; // slight IMU drift
+    x = x + dtStep;
+    P = P + 0.0025;
+    if (gpsSteps.includes(i)) {
+      const z = truth[i] + Math.sin(i * 2.1) * 0.02;
+      gpsVal[i] = z;
+      const R = 0.003, K = P / (P + R);
+      x = x + K * (z - x);
+      P = (1 - K) * P;
+    }
+    est.push(x); unc.push(Math.sqrt(P));
+  }
+  const sx = (i) => 70 + (i / (N - 1)) * 980;
+  const sy = (v) => 545 - v * 210;
+  Slide.start('multi-rate-sensor-fusion', {
+    seconds: 10, loop: true, still: 9.2,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      // Event rails (aligned from x=390 to 1050)
+      const rx = (i) => 390 + (i / (N - 1)) * 660;
+      let imuH = '', gpsH = '';
+      for (let i = 0; i < count; i++) {
+        const x = rx(i);
+        imuH += `<rect x="${(x - 3).toFixed(1)}" y="38" width="6" height="32" rx="3" fill="#075aa6"/>`;
+        if (gpsSteps.includes(i)) {
+          gpsH += `<polygon points="${x.toFixed(1)},122 ${(x + 14).toFixed(1)},138 ${x.toFixed(1)},154 ${(x - 14).toFixed(1)},138" fill="#b45309"/>`;
+        }
+      }
+      q('imu-ticks').innerHTML = imuH;
+      q('gps-ticks').innerHTML = gpsH;
+      // Bottom plot
+      let dT = '', dE = '', topB = '', botB = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1), py = sy(est[i]), e = unc[i] * 260;
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dE += (i ? 'L' : 'M') + px + ' ' + py.toFixed(1);
+        topB += (i ? 'L' : 'M') + px + ' ' + (py - e).toFixed(1);
+        botB = `L${px} ${(py + e).toFixed(1)}` + botB;
+        if (gpsSteps.includes(i)) {
+          const gy = sy(gpsVal[i]).toFixed(1);
+          dots += `<polygon points="${px},${(gy - 11).toFixed(1)} ${(parseFloat(px) + 11).toFixed(1)},${gy} ${px},${(parseFloat(gy) + 11).toFixed(1)} ${(parseFloat(px) - 11).toFixed(1)},${gy}" fill="#b45309" stroke="#fff" stroke-width="2"/>`;
+        }
+      }
+      q('band').setAttribute('d', `${topB}${botB}Z`);
+      q('truth').setAttribute('d', dT);
+      q('est').setAttribute('d', dE);
+      q('gps-dots').innerHTML = dots;
+      const last = count - 1;
+      q('cursor').setAttribute('x1', sx(last).toFixed(1)); q('cursor').setAttribute('x2', sx(last).toFixed(1));
+      const isGps = gpsSteps.includes(last);
+      q('action').textContent = isGps ? 'GPS Update (H, R)!' : 'IMU Predict';
+      q('action').setAttribute('fill', isGps ? '#92400e' : '#075aa6');
+    },
+  });
+}
+</script>
+</body>
+</html>

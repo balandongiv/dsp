@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive: sensor dropout</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-adaptive-sensor-dropout */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-adaptive-sensor-dropout" data-topic="3" data-slide-id="adaptive-sensor-dropout" data-slide-title="Adaptive: sensor dropout">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">In a dropout, Kalman coasts on prediction.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>When readings vanish, Kalman coasts on its model while uncertainty widens.</p>
+      <p>Used in robotics, navigation, monitoring, and control.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Kalman filter coasting smoothly across a sensor dropout tunnel while its uncertainty band widens then snaps tight on recovery">
+        <path d="M52 38H96" stroke="#475569" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="108" y="48" font-size="26" font-weight="700" fill="#0f172a">True</text>
+        <circle cx="216" cy="38" r="6.5" fill="#b45309"/>
+        <text x="234" y="48" font-size="26" font-weight="600" fill="#92400e">Sensor</text>
+        <path d="M366 38H414" stroke="#075aa6" stroke-width="6.5"/>
+        <text x="426" y="48" font-size="26" font-weight="700" fill="#075aa6">Kalman + uncertainty band (example)</text>
+        <!-- Dropout band -->
+        <rect x="430" y="76" width="310" height="414" fill="#e2e8f0" opacity="0.75"/>
+        <text x="585" y="114" text-anchor="middle" font-size="28" font-weight="800" fill="#173b65">Sensor dropout</text>
+        <text x="585" y="148" text-anchor="middle" font-size="24" font-weight="600" fill="#475569">Coasting on prediction</text>
+        <!-- Axes -->
+        <path d="M80 76V490H1086" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="band" d="" fill="#93c5fd" opacity="0.48"/>
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <g data-part="dots"></g>
+        <path data-part="kf" d="" fill="none" stroke="#075aa6" stroke-width="6.5"/>
+        <!-- 4 application domain badges -->
+        <rect x="40" y="538" width="215" height="72" rx="12" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+        <text x="147" y="584" text-anchor="middle" font-size="28" font-weight="800" fill="#173b65">Robotics</text>
+        <rect x="275" y="538" width="230" height="72" rx="12" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+        <text x="390" y="584" text-anchor="middle" font-size="28" font-weight="800" fill="#173b65">Navigation</text>
+        <rect x="525" y="538" width="310" height="72" rx="12" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+        <text x="680" y="584" text-anchor="middle" font-size="26" font-weight="800" fill="#173b65">Industrial monitoring</text>
+        <rect x="855" y="538" width="245" height="72" rx="12" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+        <text x="977" y="584" text-anchor="middle" font-size="26" font-weight="800" fill="#173b65">Tracking &amp; control</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 64;
+  const truth = Array.from({ length: N }, (_, i) => 0.18 + 0.65 * (i / (N - 1)));
+  const meas = truth.map((v, i) => v + Math.sin(i * 3.4) * 0.04);
+  // Real predict-only coasting during dropout (i in 22..42)
+  const kf = [], sd = [];
+  let x = 0.18, v = 0.65 / (N - 1), P = 0.002;
+  for (let i = 0; i < N; i++) {
+    const drop = i >= 22 && i <= 42;
+    const xp = x + v, Pp = P + 0.0018;
+    if (drop) {
+      x = xp; P = Pp;
+    } else {
+      const R = 0.004, K = Pp / (Pp + R);
+      x = xp + K * (meas[i] - xp);
+      P = (1 - K) * Pp;
+    }
+    kf.push(x); sd.push(Math.sqrt(P));
+  }
+  const sx = (i) => 88 + (i / (N - 1)) * 990;
+  const sy = (val) => 465 - val * 340;
+  Slide.start('adaptive-sensor-dropout', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dT = '', dK = '', topB = '', botB = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1), py = sy(kf[i]), err = sd[i] * 340 * 1.4;
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dK += (i ? 'L' : 'M') + px + ' ' + py.toFixed(1);
+        topB += (i ? 'L' : 'M') + px + ' ' + (py - err).toFixed(1);
+        botB = `L${px} ${(py + err).toFixed(1)}` + botB;
+        if (i < 22 || i > 42) dots += `<circle cx="${px}" cy="${sy(meas[i]).toFixed(1)}" r="5" fill="#b45309"/>`;
+      }
+      q('band').setAttribute('d', `${topB}${botB}Z`);
+      q('truth').setAttribute('d', dT);
+      q('kf').setAttribute('d', dK);
+      q('dots').innerHTML = dots;
+    },
+  });
+}
+</script>
+</body>
+</html>

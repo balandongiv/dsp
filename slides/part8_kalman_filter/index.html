@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Part 8: Kalman Filtering &amp; Sensor Fusion</title>
+<link rel="stylesheet" href="shared/house.css">
+</head>
+<body>
+<main class="house-stage" aria-label="Lecture slides"></main>
+<!-- COPY UNCHANGED: header and footer art -->
+<template id="house-header-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-header-art" viewBox="0 0 1002 40" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="top-topBlue" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop offset="0%" stop-color="#26367d"/><stop offset="24%" stop-color="#2c4b9d"/><stop offset="70%" stop-color="#3571d5"/><stop offset="100%" stop-color="#3571d5"/></linearGradient></defs><path d="M0 0 H600 L608 10 H0 Z" fill="url(#top-topBlue)"/><path d="M0 0 H600 L608 10" fill="none" stroke="#16374a" stroke-width=".8"/><path d="M612 0 H1002 V39 H878 C868 39 860 35 852 28 L840 15 C836 10 833 9 827 9 H622 Z" fill="#838786"/><path class="number-tab" d="M976 9 H1002 V24 H976 L969 17 Z" fill="#bfc0c0"/></svg></template>
+<template id="house-footer-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-footer-art" viewBox="0 510 1002 42" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="bottom-bottomBlue" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#26367d"/><stop offset="52%" stop-color="#3264c1"/><stop offset="100%" stop-color="#3571d5"/></linearGradient><linearGradient id="bottom-leftTab" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#26367d"/><stop offset="100%" stop-color="#304a9c"/></linearGradient><linearGradient id="bottom-lowerHighlight" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#3571d5"/><stop offset="100%" stop-color="#a1b8e2"/></linearGradient></defs><path d="M0 513 H145 Q158 513 166 524 L193 543 H835 L848 552 H0 Z" fill="url(#bottom-bottomBlue)"/><path d="M0 513 H145 Q156 513 164 522 V552 H0 Z" fill="url(#bottom-leftTab)"/><path d="M193 543 H835 L848 552 H193 Z" fill="url(#bottom-lowerHighlight)" opacity=".2"/><path d="M965 543 H1002 V552 H975 Z" fill="#3571d5"/></svg></template>
+<script src="shared/shell.js"></script>
+<script>
+Deck.start({
+  deck: 'part8-kalman-filter',
+  lead: 'Smoothing, tracking, and combining sensors without heavy math.',
+  topics: [
+    { name: 'Why Kalman Exists', icon: '<path d="M12 72L28 38L44 82L60 40L76 74L92 34L108 66"/><path d="M12 64Q60 44 108 56"/>', points: ['Kalman balances model prediction and sensor readings by trust.', 'Real sensors suffer from noise, bias, drift, dropouts, and lag.'] },
+    { name: 'Predict–Update & Inputs', icon: '<path d="M24 52A38 38 0 0 1 96 46"/><path d="M84 32L98 46L82 58"/><path d="M96 68A38 38 0 0 1 24 74"/><path d="M36 88L22 74L38 62"/>', points: ['The filter loops forever: predict with the model, update with readings.', 'Q controls unmodeled motion; R controls sensor trust.'] },
+    { name: 'Adaptive Smoothing & Fusion', icon: '<path d="M16 32H44L66 60H104"/><path d="M16 88H44L66 60"/><path d="M90 46L104 60L90 74"/>', points: ['One sensor is good at fast changes; the other at slow truth.', 'Kalman adapts to noise spikes, surprises, and dropouts.'] },
+    { name: 'Tuning Playbook', icon: '<path d="M20 34H100M20 60H100M20 86H100"/><circle cx="42" cy="34" r="9"/><circle cx="78" cy="60" r="9"/><circle cx="54" cy="86" r="9"/>', points: ['Estimate R first from stationary noise tests.', 'Set Q from how wrong your model can be and tune with plots.'] },
+    { name: 'Diagnostics & Multi-Rate', icon: '<path d="M14 66H36L48 28L64 92L78 52L88 66H106"/>', points: ['Innovation is the surprise meter: small and random means consistent.', 'Predict at the fastest rate and update whenever a sensor arrives.'] },
+    { name: 'Filter Map & Cheat Sheet', icon: '<path d="M20 30H48V90H98"/><path d="M48 60H98"/><path d="M48 30H98"/>', points: ['Start with the simplest Kalman that fits. Complexity is expensive.', 'Remember: predict + correct, fuse, tune R and Q, check innovation.'] },
+  ],
+  slides: [
+    { id: 'cover', title: 'Cover', file: 'slides/cover.html' },
+    { id: 'combining-imperfect-sensors', title: 'Combining imperfect sensors', topic: 1, file: 'slides/combining-imperfect-sensors.html' },
+    { id: 'moving-average-lag', title: 'Moving average lag', topic: 1, file: 'slides/moving-average-lag.html' },
+    { id: 'real-time-vs-offline', title: 'Real-time vs offline', topic: 1, file: 'slides/real-time-vs-offline.html' },
+    { id: 'smart-compromise', title: 'Smart compromise', topic: 1, file: 'slides/smart-compromise.html' },
+    { id: 'messy-real-world-sensors', title: 'Six sensor imperfections', topic: 1, file: 'slides/messy-real-world-sensors.html' },
+    { id: 'sensors-model-or-middle-path', title: 'The middle path', topic: 1, file: 'slides/sensors-model-or-middle-path.html' },
+    { id: 'predict-then-update-loop', title: 'Predict and update loop', topic: 2, file: 'slides/predict-then-update-loop.html' },
+    { id: 'ingredient-state', title: 'Ingredient 1: State', topic: 2, file: 'slides/ingredient-state.html' },
+    { id: 'ingredient-process-model', title: 'Ingredient 2: Process model', topic: 2, file: 'slides/ingredient-process-model.html' },
+    { id: 'ingredient-measurements', title: 'Ingredient 3: Measurements', topic: 2, file: 'slides/ingredient-measurements.html' },
+    { id: 'uncertainty-knobs-q-and-r', title: 'Ingredient 4: Q and R knobs', topic: 2, file: 'slides/uncertainty-knobs-q-and-r.html' },
+    { id: 'adaptive-noisy-sensor', title: 'Adaptive: noisy sensor', topic: 3, file: 'slides/adaptive-noisy-sensor.html' },
+    { id: 'adaptive-model-surprise', title: 'Adaptive: model surprise', topic: 3, file: 'slides/adaptive-model-surprise.html' },
+    { id: 'adaptive-sensor-dropout', title: 'Adaptive: sensor dropout', topic: 3, file: 'slides/adaptive-sensor-dropout.html' },
+    { id: 'gyro-vs-accelerometer', title: 'Gyro vs accelerometer', topic: 3, file: 'slides/gyro-vs-accelerometer.html' },
+    { id: 'fusing-gyro-and-accelerometer', title: 'Fusing gyro and accelerometer', topic: 3, file: 'slides/fusing-gyro-and-accelerometer.html' },
+    { id: 'factory-cart-case-study', title: 'Stop & Try: factory cart', topic: 3, file: 'slides/factory-cart-case-study.html' },
+    { id: 'tuning-r-and-q', title: 'Estimating R and setting Q', topic: 4, file: 'slides/tuning-r-and-q.html' },
+    { id: 'what-bad-q-and-r-look-like', title: 'Bad R and Q signatures', topic: 4, file: 'slides/what-bad-q-and-r-look-like.html' },
+    { id: 'innovation-surprise-meter', title: 'Innovation: surprise meter', topic: 5, file: 'slides/innovation-surprise-meter.html' },
+    { id: 'common-failure-modes', title: 'Common failure modes', topic: 5, file: 'slides/common-failure-modes.html' },
+    { id: 'multi-rate-sensor-fusion', title: 'Multi-rate IMU and GPS', topic: 5, file: 'slides/multi-rate-sensor-fusion.html' },
+    { id: 'which-kalman-to-use', title: 'Which Kalman to use', topic: 6, file: 'slides/which-kalman-to-use.html' },
+    { id: 'practical-cheat-sheet', title: 'Practical cheat sheet', topic: 6, file: 'slides/practical-cheat-sheet.html' },
+  ],
+});
+</script>
+</body>
+</html>

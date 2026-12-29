@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wavelet Transform, Multiresolution Analysis &amp; Industry Applications</title><link rel="stylesheet" href="shared/house.css">
+<title>Part 11: Wavelet Transform, Multiresolution Analysis &amp; Industry Applications</title><link rel="stylesheet" href="shared/house.css">
 </head>
 <body>
 <main class="house-stage" aria-label="Lecture slides"></main>
@@ -15,7 +15,7 @@ Deck.start({
   lead: 'Start with the limits of fixed windows, learn how wavelets isolate transients, and apply the same ideas to industrial monitoring and AI.',
   sections: [
     {
-      deck: 'part1-wavelet-transform-mra',
+      deck: 'part11-wavelet-transform-mra',
       topics: [
         { name: 'Why STFT falls short', icon: '<rect x="18" y="24" width="84" height="72" rx="8"/><path d="M18 60H48L56 32L64 88L72 60H102"/>', points: ['STFT uses one fixed window for every frequency.', 'Impulses and slow waves need different time scales at once.'] },
         { name: 'Core idea of wavelets', icon: '<path d="M12 60C22 60 28 54 36 30C44 6 52 108 60 60C68 12 76 114 84 90C92 66 98 60 108 60"/>', points: ['Wavelets analyze a signal at multiple time scales simultaneously.', 'A short pulse stretches for slow trends and compresses for fast details.'] },
@@ -41,7 +41,7 @@ Deck.start({
       ],
     },
     {
-      deck: 'part2-wavelets-in-industry',
+      deck: 'part11-wavelets-in-industry',
       topics: [
         { name: 'Predictive maintenance', icon: '<circle cx="60" cy="60" r="42"/><circle cx="60" cy="60" r="18"/><circle cx="60" cy="30" r="5"/><circle cx="90" cy="60" r="5"/><circle cx="60" cy="90" r="5"/><circle cx="30" cy="60" r="5"/>', points: ['Apply small-scale impulse detection to early bearing impacts in noisy vibration.', 'Adapt the analysis scale to track gearbox faults as machine speed changes.'] },
         { name: 'Energy & power grids', icon: '<path d="M68 14L30 66H58L50 106L90 52H62Z"/>', points: ['High-frequency wavelet details catch solar PV DC arcs before fires start.', 'Coarse approximations isolate non-stationary DC bias in utility transformers.'] },

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Practical cheat sheet</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-practical-cheat-sheet */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-practical-cheat-sheet" data-topic="6" data-slide-id="practical-cheat-sheet" data-slide-title="Practical cheat sheet">
+  <div class="wayfinding-bar"><span>6. Filter Map &amp; Cheat Sheet</span></div>
+  <div class="slide-body is-tall">
+    <h2 class="assertion-headline">Five rules keep Kalman filters reliable.</h2>
+    <ul class="item-rows">
+      <li class="anim-step" data-step="1">
+        <span class="card-tag">Core loop</span>
+        <code>predict + correct</code>
+        <span>Balance model prediction and sensor readings by trust</span>
+      </li>
+      <li class="anim-step" data-step="2">
+        <span class="card-tag">Sensor fusion</span>
+        <code>complementary sensors</code>
+        <span>Combine fast short-term dynamics with slow long-term truth</span>
+      </li>
+      <li class="anim-step" data-step="3">
+        <span class="card-tag">Tune R</span>
+        <code>stationary noise test</code>
+        <span>Measure jitter spread while keeping the system steady</span>
+      </li>
+      <li class="anim-step" data-step="4">
+        <span class="card-tag">Tune Q</span>
+        <code>model humility</code>
+        <span>Set from how wrong your model can be</span>
+      </li>
+      <li class="anim-step" data-step="5">
+        <span class="card-tag">Debug</span>
+        <code>innovation + checks</code>
+        <span>Inspect surprise along with timing, units, and bias</span>
+      </li>
+    </ul>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('practical-cheat-sheet');
+</script>
+</body>
+</html>

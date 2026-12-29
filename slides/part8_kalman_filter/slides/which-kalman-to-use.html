@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which Kalman to use</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-which-kalman-to-use */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-which-kalman-to-use" data-topic="6" data-slide-id="which-kalman-to-use" data-slide-title="Which Kalman to use">
+  <div class="wayfinding-bar"><span>6. Filter Map &amp; Cheat Sheet</span></div>
+  <div class="slide-body">
+    <h2 class="assertion-headline">Start with the simplest Kalman that fits.</h2>
+    <ul class="card-row">
+      <li class="anim-step" data-step="1">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M18 96L102 24"/><circle cx="60" cy="60" r="8"/></svg>
+        <strong>Standard KF</strong>
+        <span>Roughly linear: tracking, smoothing, measurement chains</span>
+      </li>
+      <li class="anim-step" data-step="2">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 94Q54 88 104 24"/><path d="M32 82L98 34" stroke="#b45309"/></svg>
+        <strong>EKF</strong>
+        <span>Nonlinear models: angles, bearings, range, trig functions</span>
+      </li>
+      <li class="anim-step" data-step="3">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M16 94Q54 88 104 24"/><circle cx="44" cy="78" r="6"/><circle cx="66" cy="62" r="6"/><circle cx="84" cy="42" r="6"/></svg>
+        <strong>UKF</strong>
+        <span>Nonlinear systems where EKF linearization is fragile</span>
+      </li>
+      <li class="anim-step" data-step="4">
+        <svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="34" cy="44" r="5"/><circle cx="46" cy="34" r="5"/><circle cx="42" cy="56" r="5"/><circle cx="80" cy="76" r="5"/><circle cx="92" cy="68" r="5"/><circle cx="76" cy="88" r="5"/></svg>
+        <strong>Particle</strong>
+        <span>Non-Gaussian noise, ambiguous or multimodal tracking</span>
+      </li>
+    </ul>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('which-kalman-to-use');
+</script>
+</body>
+</html>

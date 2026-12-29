@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bad R and Q signatures</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-what-bad-q-and-r-look-like */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-what-bad-q-and-r-look-like" data-topic="4" data-slide-id="what-bad-q-and-r-look-like" data-slide-title="Bad R and Q signatures">
+  <div class="wayfinding-bar"><span>4. Tuning Playbook</span></div>
+  <h2 class="assertion-headline">Bad R or Q causes jitter, lag, or drift.</h2>
+  <div class="evidence-canvas one-line">
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1660 640" role="img" aria-label="Four synchronized Kalman plots showing R too small jittery, R too large lagging, Q too small sluggish, and Q too large twitchy">
+        <!-- 1: R too small -->
+        <rect x="20" y="14" width="796" height="278" rx="14" fill="#fef2f2" stroke="#fca5a5" stroke-width="3"/>
+        <text x="44" y="56" font-size="32" font-weight="800" fill="#991b1b">R too small (over-trust sensor)</text>
+        <text x="794" y="56" text-anchor="end" font-size="25" font-weight="700" fill="#475569">Follows noise · jittery</text>
+        <path data-part="t1" d="" fill="none" stroke="#475569" stroke-width="3.5" stroke-dasharray="10 7"/>
+        <path data-part="k1" d="" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round"/>
+        <!-- 2: R too large -->
+        <rect x="844" y="14" width="796" height="278" rx="14" fill="#fffbeb" stroke="#fcd34d" stroke-width="3"/>
+        <text x="868" y="56" font-size="32" font-weight="800" fill="#92400e">R too large (under-trust sensor)</text>
+        <text x="1618" y="56" text-anchor="end" font-size="25" font-weight="700" fill="#475569">Ignores sensor · lags</text>
+        <path data-part="t2" d="" fill="none" stroke="#475569" stroke-width="3.5" stroke-dasharray="10 7"/>
+        <path data-part="k2" d="" fill="none" stroke="#b45309" stroke-width="6"/>
+        <!-- 3: Q too small -->
+        <rect x="20" y="310" width="796" height="278" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="3"/>
+        <text x="44" y="352" font-size="32" font-weight="800" fill="#075aa6">Q too small (over-trust model)</text>
+        <text x="794" y="352" text-anchor="end" font-size="25" font-weight="700" fill="#475569">Sluggish · overconfident</text>
+        <path data-part="t3" d="" fill="none" stroke="#475569" stroke-width="3.5" stroke-dasharray="10 7"/>
+        <path data-part="k3" d="" fill="none" stroke="#075aa6" stroke-width="6"/>
+        <!-- 4: Q too large -->
+        <rect x="844" y="310" width="796" height="278" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="3"/>
+        <text x="868" y="352" font-size="32" font-weight="800" fill="#166534">Q too large (under-trust model)</text>
+        <text x="1618" y="352" text-anchor="end" font-size="25" font-weight="700" fill="#475569">Twitchy · over-reactive</text>
+        <path data-part="t4" d="" fill="none" stroke="#475569" stroke-width="3.5" stroke-dasharray="10 7"/>
+        <path data-part="k4" d="" fill="none" stroke="#1b7f4b" stroke-width="5" stroke-linejoin="round"/>
+        <!-- Bottom best practice note -->
+        <text x="830" y="626" text-anchor="middle" font-size="27" font-weight="700" fill="#173b65">Best practice: tune with plots of sensor vs. estimate and innovation (dashed = true, example)</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 56;
+  const truth = Array.from({ length: N }, (_, i) => i < 18 ? 0.2 : i < 30 ? 0.2 + 0.65 * (i - 18) / 12 : 0.85);
+  const meas = truth.map((v, i) => v + Math.sin(i * 3.5) * 0.14 + Math.cos(i * 6.3) * 0.08);
+  const runKF = (Q, R) => {
+    let x = 0.2, P = 0.5;
+    return meas.map((z) => {
+      const Pp = P + Q, K = Pp / (Pp + R);
+      x = x + K * (z - x);
+      P = (1 - K) * Pp;
+      return x;
+    });
+  };
+  const series = [
+    runKF(0.2, 0.02),   // R too small -> jittery
+    runKF(0.05, 18.0),  // R too large -> ignores sensor / lags
+    runKF(0.002, 1.5),  // Q too small -> sluggish / overconfident
+    runKF(8.0, 1.0),    // Q too large -> twitchy / over-reactive
+  ];
+  const boxes = [
+    { x0: 46, y0: 266, w: 740, h: 175 },
+    { x0: 870, y0: 266, w: 740, h: 175 },
+    { x0: 46, y0: 562, w: 740, h: 175 },
+    { x0: 870, y0: 562, w: 740, h: 175 },
+  ];
+  Slide.start('what-bad-q-and-r-look-like', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.0), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      for (let b = 0; b < 4; b++) {
+        const { x0, y0, w, h } = boxes[b];
+        let dT = '', dK = '';
+        for (let i = 0; i < count; i++) {
+          const px = x0 + (i / (N - 1)) * w;
+          const yt = y0 - truth[i] * h;
+          const yk = y0 - Math.max(-0.08, Math.min(1.08, series[b][i])) * h;
+          dT += (i ? 'L' : 'M') + px.toFixed(1) + ' ' + yt.toFixed(1);
+          dK += (i ? 'L' : 'M') + px.toFixed(1) + ' ' + yk.toFixed(1);
+        }
+        q(`t${b + 1}`).setAttribute('d', dT);
+        q(`k${b + 1}`).setAttribute('d', dK);
+      }
+    },
+  });
+}
+</script>
+</body>
+</html>

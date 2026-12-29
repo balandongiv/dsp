@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six sensor imperfections</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-messy-real-world-sensors */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-messy-real-world-sensors" data-topic="1" data-slide-id="messy-real-world-sensors" data-slide-title="Six sensor imperfections">
+  <div class="wayfinding-bar"><span>1. Why Kalman Exists</span></div>
+  <h2 class="assertion-headline">Real-world sensors fail in six ways.</h2>
+  <div class="evidence-canvas one-line">
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1660 640" role="img" aria-label="Six animated mini-plots showing noise, bias, drift, dropouts, latency, and different sampling rates">
+        <!-- 1. Noise -->
+        <rect x="20" y="16" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="60" font-size="34" font-weight="800" fill="#173b65">1. Noise</text>
+        <text x="514" y="60" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Random jitter</text>
+        <path d="M46 196H510" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="p1" d="" fill="none" stroke="#b3261e" stroke-width="5" stroke-linejoin="round"/>
+        <!-- 2. Bias -->
+        <rect x="572" y="16" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="596" y="60" font-size="34" font-weight="800" fill="#173b65">2. Bias</text>
+        <text x="1066" y="60" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Systematic offset</text>
+        <path d="M598 228H1062" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="p2" d="" fill="none" stroke="#b45309" stroke-width="6"/>
+        <path data-part="p2-arr" d="M830 144V222M818 156L830 140L842 156M818 210L830 226L842 210" fill="none" stroke="#991b1b" stroke-width="4"/>
+        <text data-part="p2-lbl" x="850" y="192" font-size="26" font-weight="700" fill="#991b1b">Offset</text>
+        <!-- 3. Drift -->
+        <rect x="1124" y="16" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="1148" y="60" font-size="34" font-weight="800" fill="#173b65">3. Drift</text>
+        <text x="1618" y="60" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Slow changes</text>
+        <path d="M1150 232H1614" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="p3" d="" fill="none" stroke="#075aa6" stroke-width="6" stroke-linecap="round"/>
+        <!-- 4. Dropouts -->
+        <rect x="20" y="324" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="368" font-size="34" font-weight="800" fill="#173b65">4. Dropouts</text>
+        <text x="514" y="368" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Missing data</text>
+        <rect x="220" y="394" width="146" height="190" fill="#fee2e2" opacity="0.7"/>
+        <text x="293" y="498" text-anchor="middle" font-size="26" font-weight="700" fill="#991b1b">Gap</text>
+        <path d="M46 492H510" stroke="#94a3b8" stroke-width="3" stroke-dasharray="10 8"/>
+        <path data-part="p4a" d="" fill="none" stroke="#075aa6" stroke-width="6"/>
+        <path data-part="p4b" d="" fill="none" stroke="#075aa6" stroke-width="6"/>
+        <!-- 5. Latency -->
+        <rect x="572" y="324" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="596" y="368" font-size="34" font-weight="800" fill="#173b65">5. Latency</text>
+        <text x="1066" y="368" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Slow updates</text>
+        <path data-part="p5t" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="p5s" d="" fill="none" stroke="#b45309" stroke-width="6"/>
+        <text data-part="p5-lbl" x="850" y="422" font-size="26" font-weight="700" fill="#92400e">Delayed →</text>
+        <!-- 6. Different rates -->
+        <rect x="1124" y="324" width="516" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="1148" y="368" font-size="34" font-weight="800" fill="#173b65">6. Sampling rates</text>
+        <text x="1618" y="368" text-anchor="end" font-size="26" font-weight="600" fill="#475569">Fast vs slow</text>
+        <text x="1150" y="438" font-size="26" font-weight="700" fill="#075aa6">Fast sensor</text>
+        <line x1="1150" y1="466" x2="1614" y2="466" stroke="#cbd5e1" stroke-width="4"/>
+        <g data-part="p6f"></g>
+        <text x="1150" y="534" font-size="26" font-weight="700" fill="#166534">Slow sensor</text>
+        <line x1="1150" y1="562" x2="1614" y2="562" stroke="#cbd5e1" stroke-width="4"/>
+        <g data-part="p6s"></g>
+        <text x="1640" y="632" text-anchor="end" font-size="24" fill="#475569">Dashed grey = true value (example signals)</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 40;
+  Slide.start('messy-real-world-sensors', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      const prog = (start, dur) => Math.max(0, Math.min(1, (t - start) / dur));
+      // 1. Noise
+      const c1 = Math.max(2, Math.round(prog(0, 4.5) * (N - 1)) + 1);
+      let d1 = '';
+      for (let i = 0; i < c1; i++) {
+        const x = 46 + (i / (N - 1)) * 464, y = 196 + Math.sin(i * 2.9) * 44 + Math.cos(i * 5.3) * 24;
+        d1 += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      q('p1').setAttribute('d', d1);
+      // 2. Bias
+      const p2 = prog(0.8, 4.2), c2 = Math.max(2, Math.round(p2 * (N - 1)) + 1);
+      let d2 = '';
+      for (let i = 0; i < c2; i++) {
+        const x = 598 + (i / (N - 1)) * 464, y = 136 + Math.sin(i * 1.9) * 6;
+        d2 += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      q('p2').setAttribute('d', p2 > 0 ? d2 : '');
+      q('p2-arr').setAttribute('opacity', p2 > 0.55 ? '1' : '0');
+      q('p2-lbl').setAttribute('opacity', p2 > 0.55 ? '1' : '0');
+      // 3. Drift
+      const p3 = prog(1.6, 4.4), c3 = Math.max(2, Math.round(p3 * (N - 1)) + 1);
+      let d3 = '';
+      for (let i = 0; i < c3; i++) {
+        const u = i / (N - 1), x = 1150 + u * 464, y = 232 - u * u * 118;
+        d3 += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      q('p3').setAttribute('d', p3 > 0 ? d3 : '');
+      // 4. Dropouts
+      const p4 = prog(2.4, 4.6), c4 = Math.max(2, Math.round(p4 * (N - 1)) + 1);
+      let d4a = '', d4b = '';
+      for (let i = 0; i < c4; i++) {
+        const u = i / (N - 1), x = 46 + u * 464, y = 492 - Math.sin(u * 6.28) * 36;
+        if (x <= 220) d4a += (d4a ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        else if (x >= 366) d4b += (d4b ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      q('p4a').setAttribute('d', p4 > 0 ? d4a : '');
+      q('p4b').setAttribute('d', p4 > 0 ? d4b : '');
+      // 5. Latency
+      const p5 = prog(3.2, 4.8), c5 = Math.max(2, Math.round(p5 * (N - 1)) + 1);
+      let d5t = '', d5s = '';
+      for (let i = 0; i < c5; i++) {
+        const u = i / (N - 1), x = 598 + u * 464;
+        const yt = 548 - (u < 0.25 ? 0 : u < 0.5 ? (u - 0.25) / 0.25 * 108 : 108);
+        const us = Math.max(0, u - 0.2);
+        const ys = 548 - (us < 0.25 ? 0 : us < 0.5 ? (us - 0.25) / 0.25 * 108 : 108);
+        d5t += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + yt.toFixed(1);
+        d5s += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + ys.toFixed(1);
+      }
+      q('p5t').setAttribute('d', p5 > 0 ? d5t : '');
+      q('p5s').setAttribute('d', p5 > 0 ? d5s : '');
+      q('p5-lbl').setAttribute('opacity', p5 > 0.6 ? '1' : '0');
+      // 6. Sampling rates
+      const p6 = prog(4.0, 5.2);
+      let fTicks = '', sTicks = '';
+      for (let i = 0; i < 20; i++) {
+        const u = i / 19;
+        if (u > p6) break;
+        const x = 1156 + u * 452;
+        fTicks += `<rect x="${(x - 3).toFixed(1)}" y="450" width="6" height="32" rx="3" fill="#075aa6"/>`;
+      }
+      for (let i = 0; i < 4; i++) {
+        const u = i / 3;
+        if (u > p6) break;
+        const x = 1156 + u * 452;
+        sTicks += `<circle cx="${x.toFixed(1)}" cy="562" r="11" fill="#1b7f4b"/>`;
+      }
+      q('p6f').innerHTML = fTicks;
+      q('p6s').innerHTML = sTicks;
+    },
+  });
+}
+</script>
+</body>
+</html>

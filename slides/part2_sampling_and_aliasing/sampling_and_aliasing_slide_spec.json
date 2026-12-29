@@ -1,5 +1,5 @@
 {
-  "title": "Week 2: Sampling, Sampling Frequency & Aliasing — Interactive ELI5 Deck (v7)",
+  "title": "Part 2: Sampling, Sampling Frequency & Aliasing — Interactive ELI5 Deck (v7)",
   "source_file": "sampling_and_aliasing_slides_v7.html",
   "source_slide_count": 32,
   "slides": [
@@ -194,7 +194,7 @@
     },
     {
       "slide": 28,
-      "focus": "How Week 2 Connects to Your Elective Subjects",
+      "focus": "How Part 2 Connects to Your Elective Subjects",
       "slide_id": "sld28_how_week_2_connects_to_your",
       "slide_fp": "3324c1",
       "file": "slides/sld28_week_2_connects_3324.html"

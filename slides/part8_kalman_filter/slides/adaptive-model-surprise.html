@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive: model surprise</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-adaptive-model-surprise */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-adaptive-model-surprise" data-topic="3" data-slide-id="adaptive-model-surprise" data-slide-title="Adaptive: model surprise">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">Surprises push Kalman toward the sensor.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>If the model is surprised by an unexpected jump, Kalman leans more on the sensor to catch up fast.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Sudden unmodeled maneuver surprises the filter so Kalman shifts trust to the sensor while a fixed smoother lags">
+        <path d="M52 38H96" stroke="#475569" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="108" y="48" font-size="26" font-weight="700" fill="#0f172a">True</text>
+        <path d="M220 38H264" stroke="#b45309" stroke-width="5.5" stroke-dasharray="14 6"/>
+        <text x="276" y="48" font-size="26" font-weight="700" fill="#92400e">Fixed smoother</text>
+        <path d="M526 38H570" stroke="#075aa6" stroke-width="6.5"/>
+        <text x="582" y="48" font-size="26" font-weight="700" fill="#075aa6">Adaptive Kalman (example)</text>
+        <!-- Surprise band -->
+        <rect x="430" y="76" width="160" height="404" fill="#fff6e9" opacity="0.85"/>
+        <text x="510" y="112" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e">Surprise!</text>
+        <!-- Axes -->
+        <path d="M80 76V480H1086" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <g data-part="dots"></g>
+        <path data-part="fixed" d="" fill="none" stroke="#b45309" stroke-width="5.5" stroke-dasharray="14 6"/>
+        <path data-part="kf" d="" fill="none" stroke="#075aa6" stroke-width="6.5"/>
+        <!-- Trust meter -->
+        <rect x="80" y="520" width="1006" height="92" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="108" y="576" font-size="28" font-weight="800" fill="#075aa6">Model</text>
+        <text x="1058" y="576" text-anchor="end" font-size="28" font-weight="800" fill="#92400e">Sensor</text>
+        <rect x="234" y="550" width="690" height="32" rx="16" fill="#e2e8f0"/>
+        <rect data-part="bar" x="234" y="550" width="345" height="32" rx="16" fill="#b45309"/>
+        <circle data-part="knob" cx="579" cy="566" r="20" fill="#92400e" stroke="#fff" stroke-width="4"/>
+        <text data-part="mode" x="579" y="542" text-anchor="middle" font-size="24" font-weight="800" fill="#92400e">Steady tracking</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 64;
+  const truth = Array.from({ length: N }, (_, i) => i < 24 ? 0.22 : i < 32 ? 0.22 + 0.62 * (i - 24) / 8 : 0.84);
+  const meas = truth.map((v, i) => v + Math.sin(i * 3.9) * 0.045);
+  // Heavy fixed smoother vs innovation-adaptive Kalman
+  const fixed = [], kf = [], gains = [];
+  let xf = 0.22, x = 0.22, P = 0.05;
+  for (let i = 0; i < N; i++) {
+    xf = xf + 0.10 * (meas[i] - xf);
+    fixed.push(xf);
+    const res = Math.abs(meas[i] - x);
+    const Q = res > 0.14 ? 1.8 : 0.015;
+    const R = 0.08;
+    const Pp = P + Q, K = Pp / (Pp + R);
+    x = x + K * (meas[i] - x);
+    P = (1 - K) * Pp;
+    kf.push(x); gains.push(K);
+  }
+  const sx = (i) => 88 + (i / (N - 1)) * 990;
+  const sy = (val) => 455 - val * 340;
+  Slide.start('adaptive-model-surprise', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dT = '', dF = '', dK = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1);
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dF += (i ? 'L' : 'M') + px + ' ' + sy(fixed[i]).toFixed(1);
+        dK += (i ? 'L' : 'M') + px + ' ' + sy(kf[i]).toFixed(1);
+        if (i % 2 === 0) dots += `<circle cx="${px}" cy="${sy(meas[i]).toFixed(1)}" r="4.5" fill="#64748b" opacity="0.7"/>`;
+      }
+      q('truth').setAttribute('d', dT); q('fixed').setAttribute('d', dF); q('kf').setAttribute('d', dK); q('dots').innerHTML = dots;
+      const curIdx = count - 1, K = gains[curIdx];
+      const pos = 250 + Math.min(1, K) * 650;
+      q('knob').setAttribute('cx', pos.toFixed(1));
+      q('bar').setAttribute('width', Math.max(20, pos - 234).toFixed(1));
+      q('mode').textContent = K > 0.65 ? 'Leaning on sensor (high gain!)' : 'Steady tracking';
+    },
+  });
+}
+</script>
+</body>
+</html>

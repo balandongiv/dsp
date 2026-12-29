@@ -1,5 +1,5 @@
 {
-  "title": "Week 1: Intro to DSP, Signal Classification & Elementary Sequences — Interactive ELI5 Deck",
+  "title": "Part 1: Intro to DSP, Signal Classification & Elementary Sequences — Interactive ELI5 Deck",
   "source_file": "week1_dsp_intro_and_signals.html",
   "source_slide_count": 30,
   "slides": [
@@ -194,7 +194,7 @@
     },
     {
       "slide": 28,
-      "focus": "Exam-Ready Master Cheat Sheet (Week 1)",
+      "focus": "Exam-Ready Master Cheat Sheet (Part 1)",
       "slide_id": "sld28_exam_ready_master_cheat_sheet_week",
       "slide_fp": "44a65f",
       "file": "slides/sld28_exam_ready_master_44a6.html"

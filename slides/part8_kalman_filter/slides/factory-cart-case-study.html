@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stop & Try: factory cart</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-factory-cart-case-study */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-factory-cart-case-study" data-topic="3" data-slide-id="factory-cart-case-study" data-slide-title="Stop & Try: factory cart">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">A factory cart fuses encoder and camera.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Wheel encoder: smooth, but slips sometimes.</p>
+      <p>Marker camera: accurate, but updates slowly.</p>
+      <p>Watch all three Stop &amp; Try questions unfold.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Factory cart moving past a slip zone, marker camera update, and camera dropout zone with answers to three conceptual questions">
+        <!-- Track zones -->
+        <rect x="20" y="20" width="1080" height="270" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <rect x="330" y="54" width="210" height="214" fill="#fff6e9"/>
+        <text x="435" y="88" text-anchor="middle" font-size="25" font-weight="800" fill="#92400e">Wheel slip</text>
+        <rect x="740" y="54" width="320" height="214" fill="#e2e8f0"/>
+        <text x="900" y="88" text-anchor="middle" font-size="25" font-weight="800" fill="#173b65">Camera dropout</text>
+        <!-- Overhead cameras -->
+        <rect x="230" y="34" width="38" height="24" rx="6" fill="#1b7f4b"/>
+        <rect x="610" y="34" width="38" height="24" rx="6" fill="#1b7f4b"/>
+        <polygon data-part="flash" points="629,58 570,224 688,224" fill="#86efac" opacity="0"/>
+        <text x="629" y="88" text-anchor="middle" font-size="24" font-weight="800" fill="#166534">Camera</text>
+        <!-- Floor rail -->
+        <path d="M44 236H1076" stroke="#475569" stroke-width="6"/>
+        <!-- Uncertainty halo around estimate -->
+        <ellipse data-part="unc" cx="120" cy="198" rx="38" ry="44" fill="#93c5fd" opacity="0.48"/>
+        <!-- Encoder-only ghost cart (drifts behind after slip) -->
+        <g data-part="enc-cart" opacity="0.55">
+          <rect x="76" y="168" width="88" height="44" rx="8" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="8 5"/>
+          <text x="120" y="158" text-anchor="middle" font-size="24" font-weight="700" fill="#92400e">Encoder</text>
+        </g>
+        <!-- Kalman fused cart -->
+        <g data-part="kf-cart">
+          <rect x="76" y="172" width="88" height="44" rx="10" fill="#075aa6"/>
+          <circle cx="96" cy="224" r="11" fill="#0f172a"/><circle cx="144" cy="224" r="11" fill="#0f172a"/>
+          <text x="120" y="202" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">Kalman</text>
+        </g>
+        <!-- Three Stop & Try Q&A cards -->
+        <g data-part="qa1">
+          <rect x="20" y="316" width="346" height="296" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="3.5"/>
+          <text x="42" y="362" font-size="26" font-weight="800" fill="#075aa6">1. Short-term motion?</text>
+          <text x="42" y="426" font-size="34" font-weight="800" fill="#173b65">Wheel encoder</text>
+          <text x="42" y="476" font-size="25" font-weight="600" fill="#0f172a">Smooth, fast updates</text>
+          <text x="42" y="512" font-size="25" font-weight="600" fill="#0f172a">between camera frames.</text>
+        </g>
+        <g data-part="qa2">
+          <rect x="387" y="316" width="346" height="296" rx="14" fill="#dcfce7" stroke="#1b7f4b" stroke-width="3.5"/>
+          <text x="409" y="362" font-size="26" font-weight="800" fill="#166534">2. Fix long-term drift?</text>
+          <text x="409" y="426" font-size="34" font-weight="800" fill="#173b65">Marker camera</text>
+          <text x="409" y="476" font-size="25" font-weight="600" fill="#0f172a">Snaps position back</text>
+          <text x="409" y="512" font-size="25" font-weight="600" fill="#0f172a">after wheel slip.</text>
+        </g>
+        <g data-part="qa3">
+          <rect x="754" y="316" width="346" height="296" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="3.5"/>
+          <text x="776" y="362" font-size="26" font-weight="800" fill="#92400e">3. Camera dropout?</text>
+          <text x="776" y="426" font-size="32" font-weight="800" fill="#173b65">Coast on encoder</text>
+          <text x="776" y="476" font-size="25" font-weight="600" fill="#0f172a">Keep moving smoothly</text>
+          <text x="776" y="512" font-size="25" font-weight="600" fill="#0f172a">as uncertainty grows.</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('factory-cart-case-study', {
+  seconds: 12, loop: false,
+  draw(t, slide) {
+    const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+    const p = Math.min(1, t / 11.2);
+    const trueX = 110 + p * 860;
+    // Wheel slip happens around x in [330, 540]: encoder over-counts by 65 px
+    const slip = Math.max(0, Math.min(1, (trueX - 330) / 210)) * 75;
+    const encX = trueX + slip;
+    // Camera at x=629 snaps Kalman estimate back to trueX
+    let kfX, uncR = 36, flashOp = 0;
+    if (trueX < 629) {
+      kfX = encX;
+      uncR = 36 + (slip / 75) * 24;
+    } else if (trueX < 740) {
+      const snap = Math.min(1, (trueX - 629) / 36);
+      kfX = (trueX + 75) * (1 - snap) + trueX * snap;
+      uncR = 28;
+      flashOp = Math.max(0, 0.7 * (1 - (trueX - 629) / 70));
+    } else {
+      // Camera dropout zone: coast on encoder while uncertainty widens
+      const dropP = (trueX - 740) / 230;
+      kfX = trueX;
+      uncR = 28 + dropP * 68;
+    }
+    q('enc-cart').setAttribute('transform', `translate(${(encX - 120).toFixed(1)} 0)`);
+    q('kf-cart').setAttribute('transform', `translate(${(kfX - 120).toFixed(1)} 0)`);
+    q('unc').setAttribute('cx', kfX.toFixed(1));
+    q('unc').setAttribute('rx', uncR.toFixed(1));
+    q('flash').setAttribute('opacity', flashOp.toFixed(2));
+    // Reveal Q&A cards in sync with the three phases
+    q('qa1').setAttribute('opacity', t >= 0.4 ? '1' : '0.25');
+    q('qa2').setAttribute('opacity', t >= 5.5 ? '1' : '0.25');
+    q('qa3').setAttribute('opacity', t >= 8.5 ? '1' : '0.25');
+  },
+});
+</script>
+</body>
+</html>

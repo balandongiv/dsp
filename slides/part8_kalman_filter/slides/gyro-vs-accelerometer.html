@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gyro vs accelerometer</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-gyro-vs-accelerometer */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-gyro-vs-accelerometer" data-topic="3" data-slide-id="gyro-vs-accelerometer" data-slide-title="Gyro vs accelerometer">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">Gyros drift slowly; accelerometers jitter.</h2>
+  <div class="evidence-canvas one-line">
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1660 640" role="img" aria-label="Side by side drone angle comparison: smooth drifting gyroscope versus noisy gravity-referenced accelerometer">
+        <!-- Left card: Gyro -->
+        <rect x="20" y="18" width="795" height="602" rx="16" fill="#fffbeb" stroke="#fcd34d" stroke-width="3.5"/>
+        <text x="50" y="68" font-size="38" font-weight="800" fill="#92400e">Gyroscope alone</text>
+        <text x="786" y="68" text-anchor="end" font-size="26" font-weight="700" fill="#92400e">Drifts long-term</text>
+        <!-- Drone icon left -->
+        <g data-part="drone-g">
+          <line x1="330" y1="158" x2="505" y2="158" stroke="#173b65" stroke-width="10" stroke-linecap="round"/>
+          <rect x="386" y="142" width="64" height="32" rx="10" fill="#b45309"/>
+          <line x1="304" y1="138" x2="360" y2="138" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+          <line x1="476" y1="138" x2="532" y2="138" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <path d="M64 250V530H780" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="g-true" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="g-line" d="" fill="none" stroke="#b45309" stroke-width="6.5"/>
+        <text x="418" y="586" text-anchor="middle" font-size="28" font-weight="700" fill="#173b65">Smooth short-term, wanders away over time</text>
+
+        <!-- Right card: Accelerometer -->
+        <rect x="845" y="18" width="795" height="602" rx="16" fill="#fef2f2" stroke="#fca5a5" stroke-width="3.5"/>
+        <text x="875" y="68" font-size="38" font-weight="800" fill="#991b1b">Accelerometer alone</text>
+        <text x="1612" y="68" text-anchor="end" font-size="26" font-weight="700" fill="#991b1b">Noisy in motion</text>
+        <!-- Drone icon right -->
+        <g data-part="drone-a">
+          <line x1="1155" y1="158" x2="1330" y2="158" stroke="#173b65" stroke-width="10" stroke-linecap="round"/>
+          <rect x="1211" y="142" width="64" height="32" rx="10" fill="#b3261e"/>
+          <line x1="1129" y1="138" x2="1185" y2="138" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+          <line x1="1301" y1="138" x2="1357" y2="138" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+        </g>
+        <path d="M889 250V530H1605" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="a-true" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <path data-part="a-line" d="" fill="none" stroke="#b3261e" stroke-width="4.5" stroke-linejoin="round"/>
+        <text x="1242" y="586" text-anchor="middle" font-size="28" font-weight="700" fill="#173b65">True gravity long-term, shaken during motion</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 60;
+  const truth = Array.from({ length: N }, (_, i) => Math.sin((i / (N - 1)) * 2 * Math.PI) * 18);
+  const gyro = truth.map((v, i) => v + (i / (N - 1)) * 26);
+  const accel = truth.map((v, i) => v + Math.sin(i * 3.8) * 14 + Math.cos(i * 6.4) * 10);
+  const sy = (deg) => 410 - deg * 3.8;
+  Slide.start('gyro-vs-accelerometer', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dGT = '', dG = '', dAT = '', dA = '';
+      for (let i = 0; i < count; i++) {
+        const u = i / (N - 1), xl = 72 + u * 700, xr = 897 + u * 700;
+        dGT += (i ? 'L' : 'M') + xl.toFixed(1) + ' ' + sy(truth[i]).toFixed(1);
+        dG += (i ? 'L' : 'M') + xl.toFixed(1) + ' ' + sy(gyro[i]).toFixed(1);
+        dAT += (i ? 'L' : 'M') + xr.toFixed(1) + ' ' + sy(truth[i]).toFixed(1);
+        dA += (i ? 'L' : 'M') + xr.toFixed(1) + ' ' + sy(accel[i]).toFixed(1);
+      }
+      q('g-true').setAttribute('d', dGT); q('g-line').setAttribute('d', dG);
+      q('a-true').setAttribute('d', dAT); q('a-line').setAttribute('d', dA);
+      const last = count - 1;
+      q('drone-g').setAttribute('transform', `rotate(${(-gyro[last] * 0.7).toFixed(1)} 418 158)`);
+      q('drone-a').setAttribute('transform', `rotate(${(-accel[last] * 0.7).toFixed(1)} 1242 158)`);
+    },
+  });
+}
+</script>
+</body>
+</html>

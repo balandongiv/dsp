@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adaptive: noisy sensor</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-adaptive-noisy-sensor */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-adaptive-noisy-sensor" data-topic="3" data-slide-id="adaptive-noisy-sensor" data-slide-title="Adaptive: noisy sensor">
+  <div class="wayfinding-bar"><span>3. Adaptive Smoothing &amp; Fusion</span></div>
+  <h2 class="assertion-headline">When sensors get noisy, trust the model.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>A moving average always smooths the same way.</p>
+      <p>If the sensor becomes noisy, Kalman leans more on the model.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Sensor noise spike in the middle zone causes moving average to wobble while Kalman shifts trust to the model and stays smooth">
+        <!-- Legend -->
+        <path d="M52 38H96" stroke="#475569" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="108" y="48" font-size="26" font-weight="700" fill="#0f172a">True</text>
+        <path d="M220 38H264" stroke="#b45309" stroke-width="5.5" stroke-dasharray="14 6"/>
+        <text x="276" y="48" font-size="26" font-weight="700" fill="#92400e">Fixed moving avg</text>
+        <path d="M558 38H602" stroke="#075aa6" stroke-width="6.5"/>
+        <text x="614" y="48" font-size="26" font-weight="700" fill="#075aa6">Adaptive Kalman (example)</text>
+        <!-- Noisy zone band -->
+        <rect x="420" y="76" width="320" height="404" fill="#fee2e2" opacity="0.65"/>
+        <text x="580" y="112" text-anchor="middle" font-size="28" font-weight="800" fill="#991b1b">Sensor noise spike</text>
+        <!-- Axes -->
+        <path d="M80 76V480H1086" fill="none" stroke="#475569" stroke-width="4"/>
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <g data-part="dots"></g>
+        <path data-part="ma" d="" fill="none" stroke="#b45309" stroke-width="5.5" stroke-dasharray="14 6"/>
+        <path data-part="kf" d="" fill="none" stroke="#075aa6" stroke-width="6.5"/>
+        <!-- Trust meter -->
+        <rect x="80" y="520" width="1006" height="92" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="108" y="576" font-size="28" font-weight="800" fill="#075aa6">Model</text>
+        <text x="1058" y="576" text-anchor="end" font-size="28" font-weight="800" fill="#92400e">Sensor</text>
+        <rect x="234" y="550" width="690" height="32" rx="16" fill="#e2e8f0"/>
+        <rect data-part="bar" x="234" y="550" width="345" height="32" rx="16" fill="#075aa6"/>
+        <circle data-part="knob" cx="579" cy="566" r="20" fill="#173b65" stroke="#fff" stroke-width="4"/>
+        <text data-part="mode" x="579" y="542" text-anchor="middle" font-size="24" font-weight="800" fill="#173b65">Balanced</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 66;
+  const truth = Array.from({ length: N }, (_, i) => 0.35 + 0.35 * (i / (N - 1)));
+  const meas = truth.map((v, i) => {
+    const noisy = i >= 22 && i <= 43;
+    const amp = noisy ? 0.28 : 0.045;
+    return v + Math.sin(i * 3.1) * amp + Math.cos(i * 5.7) * amp * 0.6;
+  });
+  const ma = meas.map((_, i) => {
+    let s = 0, c = 0;
+    for (let k = Math.max(0, i - 4); k <= i; k++) { s += meas[k]; c++; }
+    return s / c;
+  });
+  // Adaptive Kalman: R rises during noisy zone -> lower gain K -> leans on model
+  const kf = [], gains = [];
+  let x = 0.35, v = 0.35 / (N - 1), P = 0.05;
+  for (let i = 0; i < N; i++) {
+    const noisy = i >= 22 && i <= 43;
+    const R = noisy ? 4.5 : 0.08, Q = 0.008;
+    const xp = x + v, Pp = P + Q;
+    const K = Pp / (Pp + R);
+    x = xp + K * (meas[i] - xp);
+    P = (1 - K) * Pp;
+    kf.push(x); gains.push(K);
+  }
+  const sx = (i) => 88 + (i / (N - 1)) * 990;
+  const sy = (val) => 455 - val * 320;
+  Slide.start('adaptive-noisy-sensor', {
+    seconds: 10, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 9.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dT = '', dM = '', dK = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1);
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dM += (i ? 'L' : 'M') + px + ' ' + sy(ma[i]).toFixed(1);
+        dK += (i ? 'L' : 'M') + px + ' ' + sy(kf[i]).toFixed(1);
+        dots += `<circle cx="${px}" cy="${sy(meas[i]).toFixed(1)}" r="4.5" fill="#991b1b" opacity="0.6"/>`;
+      }
+      q('truth').setAttribute('d', dT); q('ma').setAttribute('d', dM); q('kf').setAttribute('d', dK); q('dots').innerHTML = dots;
+      // Meter position reflects current gain K (left = model, right = sensor)
+      const curIdx = count - 1, K = gains[curIdx];
+      const pos = 250 + Math.min(1, K * 2.2) * 650;
+      q('knob').setAttribute('cx', pos.toFixed(1));
+      q('bar').setAttribute('width', Math.max(20, pos - 234).toFixed(1));
+      q('mode').textContent = curIdx >= 22 && curIdx <= 43 ? 'Leaning on model (low gain)' : 'Balanced trust';
+    },
+  });
+}
+</script>
+</body>
+</html>

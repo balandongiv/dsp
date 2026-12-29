@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real-time vs offline</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-real-time-vs-offline */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-real-time-vs-offline" data-topic="1" data-slide-id="real-time-vs-offline" data-slide-title="Real-time vs offline">
+  <div class="wayfinding-bar"><span>1. Why Kalman Exists</span></div>
+  <h2 class="assertion-headline">Real-time filters cannot wait for data.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>“I need real-time estimates, not just offline filtering.”</p>
+      <p>Kalman updates step-by-step using only past and present data.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Offline filter waiting for future data versus real-time Kalman filter updating live at Now">
+        <!-- Top: Offline -->
+        <rect x="20" y="20" width="1080" height="275" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="48" y="66" font-size="34" font-weight="800" fill="#173b65">Offline filtering</text>
+        <text data-part="off-status" x="1072" y="66" text-anchor="end" font-size="28" font-weight="700" fill="#991b1b">Waits for future samples</text>
+        <rect data-part="off-future" x="500" y="92" width="560" height="175" fill="#fee2e2" opacity="0.65"/>
+        <text data-part="off-future-lbl" x="780" y="190" text-anchor="middle" font-size="30" font-weight="700" fill="#991b1b">Future data (not recorded yet)</text>
+        <path d="M52 220H1060" stroke="#94a3b8" stroke-width="3"/>
+        <path data-part="off-curve" d="" fill="none" stroke="#b45309" stroke-width="6" stroke-dasharray="14 6"/>
+        <line data-part="now-top" x1="120" y1="88" x2="120" y2="275" stroke="#0f172a" stroke-width="4"/>
+        <!-- Bottom: Real-time -->
+        <rect x="20" y="330" width="1080" height="275" rx="16" fill="#f0f9ff" stroke="#075aa6" stroke-width="3.5"/>
+        <text x="48" y="376" font-size="34" font-weight="800" fill="#075aa6">Real-time Kalman filter</text>
+        <text data-part="rt-status" x="1072" y="376" text-anchor="end" font-size="28" font-weight="700" fill="#166534">Updates live on each sample</text>
+        <path d="M52 530H1060" stroke="#94a3b8" stroke-width="3"/>
+        <g data-part="rt-dots"></g>
+        <path data-part="rt-curve" d="" fill="none" stroke="#075aa6" stroke-width="6.5" stroke-linecap="round"/>
+        <line data-part="now-bot" x1="120" y1="398" x2="120" y2="585" stroke="#0f172a" stroke-width="4"/>
+        <circle data-part="rt-head" cx="120" cy="490" r="11" fill="#075aa6" stroke="#fff" stroke-width="3"/>
+        <rect data-part="now-pill" x="76" y="294" width="88" height="36" rx="18" fill="#0f172a"/>
+        <text data-part="now-txt" x="120" y="320" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">NOW</text>
+        <text x="1096" y="630" text-anchor="end" font-size="24" fill="#475569">Example timeline</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 46;
+  const sig = Array.from({ length: N }, (_, i) => Math.sin(i * 0.22) * 48 + Math.cos(i * 0.11) * 20);
+  const noisy = sig.map((v, i) => v + Math.sin(i * 4.1) * 24);
+  Slide.start('real-time-vs-offline', {
+    seconds: 9, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, t / 7.4), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      const xNow = 56 + p * 996;
+      q('now-top').setAttribute('x1', xNow.toFixed(1)); q('now-top').setAttribute('x2', xNow.toFixed(1));
+      q('now-bot').setAttribute('x1', xNow.toFixed(1)); q('now-bot').setAttribute('x2', xNow.toFixed(1));
+      q('now-pill').setAttribute('x', (xNow - 44).toFixed(1)); q('now-txt').setAttribute('x', xNow.toFixed(1));
+      // Future box shrinks until recording ends at t=7.4s
+      const remW = Math.max(0, 1060 - xNow);
+      q('off-future').setAttribute('x', xNow.toFixed(1));
+      q('off-future').setAttribute('width', remW.toFixed(1));
+      q('off-future-lbl').setAttribute('opacity', remW > 360 ? '1' : '0');
+      q('off-future-lbl').setAttribute('x', (xNow + remW / 2).toFixed(1));
+      // Offline trace appears ONLY once recording is complete (t >= 7.4s)
+      const done = t >= 7.4;
+      q('off-status').textContent = done ? 'Runs only after log ends' : 'Waits for future samples';
+      let dOff = '', dRt = '', dots = '';
+      if (done) {
+        const op = Math.min(1, (t - 7.4) / 1.4), oc = Math.max(2, Math.round(op * (N - 1)) + 1);
+        for (let i = 0; i < oc; i++) {
+          const x = 56 + (i / (N - 1)) * 996, y = 185 - sig[i] * 0.9;
+          dOff += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        }
+      }
+      q('off-curve').setAttribute('d', dOff);
+      // Real-time trace updates at every sample up to Now
+      let lastY = 490;
+      for (let i = 0; i < count; i++) {
+        const x = 56 + (i / (N - 1)) * 996, y = 490 - sig[i] * 0.9, yn = 490 - noisy[i] * 0.9;
+        dRt += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        lastY = y;
+        if (i % 2 === 0) dots += `<circle cx="${x.toFixed(1)}" cy="${yn.toFixed(1)}" r="4.5" fill="#64748b" opacity="0.65"/>`;
+      }
+      q('rt-curve').setAttribute('d', dRt);
+      q('rt-dots').innerHTML = dots;
+      q('rt-head').setAttribute('cx', xNow.toFixed(1));
+      q('rt-head').setAttribute('cy', lastY.toFixed(1));
+    },
+  });
+}
+</script>
+</body>
+</html>

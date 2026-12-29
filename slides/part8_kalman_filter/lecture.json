@@ -1,0 +1,362 @@
+{
+  "deck": "part8-kalman-filter",
+  "title": "Kalman Filtering & Sensor Fusion",
+  "lecturer": "",
+  "source": "kalman_filter.md",
+  "big_screen_only": false,
+  "slides": [
+    {
+      "id": "cover",
+      "file": "slides/cover.html",
+      "layout": "cover",
+      "tool": "none",
+      "source_text": "Kalman Filtering & Sensor Fusion — Application-first, blog-style, (Smoothing, tracking, and combining sensors without heavy math)",
+      "assumed": [
+        "Lecturer name, e-mail, and version not given (placeholders used)",
+        "Omitted four external image URLs (offline rule; replaced with native animated SVGs)",
+        "Omitted meta/authoring notes (audience/promise intro, math-background check, animation prompts)"
+      ],
+      "flags": []
+    },
+    {
+      "id": "combining-imperfect-sensors",
+      "file": "slides/combining-imperfect-sensors.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "“My accelerometer is noisy, my gyro drifts, and GPS is slow… how do I combine them?”",
+      "assumed": [
+        "Draft take-home messages for Topic 1",
+        "Illustrative example waveforms for accelerometer jitter, gyro drift, slow GPS updates, and fused output"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "43 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "moving-average-lag",
+      "file": "slides/moving-average-lag.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "“A moving average smooths noise but adds lag.”",
+      "assumed": [
+        "Illustrative ramp signal with deterministic noise and interactive window slider N = 3..18",
+        "2-state alpha-beta tracker used as Kalman reference curve"
+      ],
+      "flags": [
+        "SVG labels down to 28 px (below 40 px; >= 24 px)",
+        "44 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "real-time-vs-offline",
+      "file": "slides/real-time-vs-offline.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "“I need real-time estimates, not just offline filtering.”",
+      "assumed": [
+        "Illustrative timeline showing offline filter waiting for future samples vs live Kalman cursor"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "49 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "smart-compromise",
+      "file": "slides/smart-compromise.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Kalman filtering is basically a smart compromise between: what your model predicts should happen, and what your sensor says happened. And it keeps track of how confident it should be in each.",
+      "assumed": [
+        "Illustrative Gaussian distributions combining via inverse-variance weighting with Sensor trust slider 10%–90%"
+      ],
+      "flags": [
+        "SVG labels down to 30 px (below 40 px; >= 24 px)",
+        "49 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "messy-real-world-sensors",
+      "file": "slides/messy-real-world-sensors.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Real-world sensors are messy: noise (random jitter), bias (systematic offset), drift (slow changes), missing data / dropouts, latency (slow updates), different sampling rates",
+      "assumed": [
+        "Six illustrative example traces comparing each flaw against a dashed true signal"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "51 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "sensors-model-or-middle-path",
+      "file": "slides/sensors-model-or-middle-path.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "If you only trust sensors: your estimate is noisy and jumpy. If you only trust a model: your estimate drifts and becomes fantasy. Kalman filter is the middle path: “Predict using the model, then correct using the measurement—weighted by trust.”",
+      "assumed": [
+        "Illustrative true path and three synthetic trajectories"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "47 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "predict-then-update-loop",
+      "file": "slides/predict-then-update-loop.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "A Kalman filter loops forever: Step A: Predict (model) — “Given my last estimate, what do I expect now?”, “How uncertain should I be after predicting?”. Step B: Update (measurement) — “New sensor reading arrived—how should I adjust?”, “How much should I trust it?”. This is not “AI magic”—it’s an accountant of uncertainty.",
+      "assumed": [
+        "Draft take-home messages for Topic 2",
+        "Illustrative belief Gaussian widening on Predict and narrowing on Update"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "67 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "ingredient-state",
+      "file": "slides/ingredient-state.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "3.1 A state (what you want to estimate). Examples: temperature and drift, position and velocity, angle and gyro bias, tank level and inflow rate. This is your best guess of the hidden “true” situation.",
+      "assumed": [
+        "Illustrative sinusoidal inflow (0.4–1.6 L/s) and integrated tank level (22%–78%)"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "77 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "ingredient-process-model",
+      "file": "slides/ingredient-process-model.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "3.2 A process model (how the state evolves). Examples: constant velocity: position changes by velocity; slow drift: bias changes slowly; random walk: value meanders gradually. You don’t need a perfect model—just a reasonable one.",
+      "assumed": [
+        "Illustrative trajectories for constant velocity, quadratic slow drift, and bounded random walk"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "56 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "ingredient-measurements",
+      "file": "slides/ingredient-measurements.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "3.3 Measurements (what sensors observe). Sensors rarely measure your full state directly. GPS measures position (not velocity precisely), gyro measures angular rate (not angle directly), thermometer measures temp but with noise/lag.",
+      "assumed": [
+        "Illustrative first-order thermal lag and deterministic sensor jitter"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "47 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "uncertainty-knobs-q-and-r",
+      "file": "slides/uncertainty-knobs-q-and-r.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "3.4 Uncertainty settings (the two famous knobs). Process noise (Q): how much you distrust your model (“Reality changes in ways my model doesn’t capture.”). Measurement noise (R): how much you distrust the sensor (“This sensor is noisy or unreliable.”). Q controls responsiveness to unmodeled motion; R controls trust in sensor readings.",
+      "assumed": [
+        "Illustrative step signal run through real 1D scalar Kalman filter with Q (0.01–2.0) and R (0.1–8.0) sliders"
+      ],
+      "flags": [
+        "SVG labels down to 28 px (below 40 px; >= 24 px)",
+        "42 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "adaptive-noisy-sensor",
+      "file": "slides/adaptive-noisy-sensor.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "A moving average has fixed behavior: it always smooths the same way. Kalman does something smarter: If the sensor becomes noisy → it leans more on the model.",
+      "assumed": [
+        "Draft take-home messages for Topic 3",
+        "Illustrative ramp signal with mid-interval noise spike; adaptive R increases from 0.08 to 4.5"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "43 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "adaptive-model-surprise",
+      "file": "slides/adaptive-model-surprise.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "If the model is surprised → it leans more on the sensor.",
+      "assumed": [
+        "Illustrative sudden step maneuver with innovation-triggered Q boost vs fixed alpha=0.10 smoother"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "40 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "adaptive-sensor-dropout",
+      "file": "slides/adaptive-sensor-dropout.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "If there’s a dropout → it can coast on prediction. This is why it’s so common in: robotics, navigation, industrial monitoring, tracking and control.",
+      "assumed": [
+        "Illustrative constant-velocity ramp with central measurement dropout; P grows by Q each step during dropout"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "47 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "gyro-vs-accelerometer",
+      "file": "slides/gyro-vs-accelerometer.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Sensor fusion is often about complementary strengths. Example: estimating angle for a drone or robot: Gyro: smooth short-term changes, but drifts long-term. Accelerometer: stable long-term reference (gravity direction), but noisy and disturbed during motion.",
+      "assumed": [
+        "Illustrative ±18° drone tilt with synthetic gyro drift and accelerometer vibration noise"
+      ],
+      "flags": [
+        "SVG labels down to 26 px (below 40 px; >= 24 px)"
+      ]
+    },
+    {
+      "id": "fusing-gyro-and-accelerometer",
+      "file": "slides/fusing-gyro-and-accelerometer.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Kalman fuses them by: using gyro in the prediction step (great short-term), using accelerometer to correct drift (great long-term). Teaching line: “One sensor is good at the fast stuff, the other is good at the slow truth.”",
+      "assumed": [
+        "Illustrative 2-state angle+bias fusion combining biased gyro rate with noisy accelerometer angle"
+      ],
+      "flags": [
+        "SVG labels down to 25 px (below 40 px; >= 24 px)",
+        "59 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "factory-cart-case-study",
+      "file": "slides/factory-cart-case-study.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Imagine a factory cart tracked by two sensors: wheel encoder (smooth, but slips sometimes), visual marker camera (accurate, but updates slowly). Ask: 1. Which should dominate short-term motion? (encoder) 2. Which should correct long-term drift? (camera) 3. What happens during camera dropout? (coast on encoder + increased uncertainty)",
+      "assumed": [
+        "Illustrative cart track with wheel slip offset, camera correction flash, and expanding uncertainty ellipse during camera dropout"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "72 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "tuning-r-and-q",
+      "file": "slides/tuning-r-and-q.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "7.1 Start by estimating measurement noise (R). Keep the system as steady as possible (no real motion), record sensor output for ~30–60 seconds, the spread you see is measurement noise. Larger jitter → larger R; smaller jitter → smaller R. 7.2 Set process noise (Q) based on how wrong your model can be. Q is your “humility knob.” Accelerate unpredictably, slip, bump, or be disturbed → increase Q; moves smoothly and predictably → decrease Q.",
+      "assumed": [
+        "Draft take-home messages for Topic 4",
+        "Illustrative stationary noise trace and smooth vs bumpy example curves"
+      ],
+      "flags": [
+        "SVG labels down to 26 px (below 40 px; >= 24 px)",
+        "74 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "what-bad-q-and-r-look-like",
+      "file": "slides/what-bad-q-and-r-look-like.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "7.3 What “too small / too large” looks like: R too small (over-trust sensor: follows noisy sensor, jittery), R too large (under-trust sensor: ignores sensor, drifts or lags), Q too small (over-trust model: sluggish, misses real changes, overconfident), Q too large (under-trust model: twitchy, too reactive). Best practice: tune with plots: sensor reading vs estimate, innovation.",
+      "assumed": [
+        "Four synchronized 1D scalar Kalman runs on the same illustrative noisy step using contrasting (Q, R) pairs"
+      ],
+      "flags": [
+        "SVG labels down to 25 px (below 40 px; >= 24 px)",
+        "61 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "innovation-surprise-meter",
+      "file": "slides/innovation-surprise-meter.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "8.1 Innovation / residual (the “surprise meter”). Innovation is basically: “Sensor reading minus what I expected the sensor to read.” If innovation is: small and random → filter is consistent; large and structured → model mismatch, wrong Q/R, bias, or timing issues.",
+      "assumed": [
+        "Draft take-home messages for Topic 5",
+        "Illustrative residual bar sequences for consistent vs diverging filters"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "51 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "common-failure-modes",
+      "file": "slides/common-failure-modes.html",
+      "layout": "table",
+      "tool": "none",
+      "source_text": "8.2 Common real-world failure modes: Time misalignment between sensors (GPS arrives late), Wrong units (degrees vs radians, m/s vs km/h), Sensor saturation (clipping), Nonlinearity (angles wrap around; sensor measures something nonlinear), Bias drift not modeled (gyro bias changes but your state doesn’t include it). Practical fix pattern: When things go wrong, don’t “try random Q/R.” First ask: is the model missing a state? (like bias)",
+      "assumed": [
+        "Structured into a 3-column summary table; section 9 is missing in the source markdown (jumps from 8 to 10)"
+      ],
+      "flags": [
+        "Source numbering skips section 9 (jumps from 8 to 10)"
+      ]
+    },
+    {
+      "id": "multi-rate-sensor-fusion",
+      "file": "slides/multi-rate-sensor-fusion.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "10) Sensor fusion example pattern (what changes from the simple case). Multiple sensors updating at different rates, different measurement models. Practical implementation trick: Keep one prediction loop at the fastest rate; whenever a sensor measurement arrives, run an update step with that sensor’s H and R. Example: GPS (slow) + IMU (fast): predict at IMU rate, update when GPS arrives. This is the industrial reality: sensors don’t arrive neatly.",
+      "assumed": [
+        "Illustrative asynchronous timeline with 40 fast IMU prediction ticks and 5 irregular slow GPS updates"
+      ],
+      "flags": [
+        "SVG labels down to 24 px (below 40 px; >= 24 px)",
+        "51 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    },
+    {
+      "id": "which-kalman-to-use",
+      "file": "slides/which-kalman-to-use.html",
+      "layout": "card-row",
+      "tool": "svg steps",
+      "source_text": "11) “Which Kalman should I use?” (the practical map). Standard Kalman filter (roughly linear: position/velocity tracking, smoothing, industrial measurement chains); EKF (nonlinear measurement model: angles, bearings, range sensors, trig functions); UKF (when EKF tuning is painful: nonlinear systems where linearization is fragile); Particle filters (non-Gaussian noise or multiple hypotheses: ambiguous tracking, multimodal estimates). Teaching line: “Start with the simplest Kalman that fits. Complexity is expensive.”",
+      "assumed": [
+        "Draft take-home messages for Topic 6",
+        "Section 12 is missing in the source markdown (jumps from 11 to 13)"
+      ],
+      "flags": [
+        "43 words on slide (over 36 words due to diagram labels / source wording)",
+        "Source numbering skips section 12 (jumps from 11 to 13)"
+      ]
+    },
+    {
+      "id": "practical-cheat-sheet",
+      "file": "slides/practical-cheat-sheet.html",
+      "layout": "item-rows",
+      "tool": "svg steps",
+      "source_text": "13) Practical cheat sheet (what to remember): Kalman filter = predict + correct; Sensor fusion = combine complementary sensors; Tune R from stationary noise tests; Tune Q from “how wrong can my model be?”; Debug with innovation (surprise) and sanity checks (timing, units, bias).",
+      "assumed": [
+        "Formatted into 5 stepped rows using item-rows layout"
+      ],
+      "flags": [
+        "73 words on slide (over 36 words due to diagram labels / source wording)"
+      ]
+    }
+  ]
+}

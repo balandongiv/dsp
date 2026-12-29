@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ingredient 4: Q and R knobs</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-uncertainty-knobs-q-and-r .scene-controls input[type=range] { width: calc(13 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-uncertainty-knobs-q-and-r .scene-controls input[type=range] { width: auto; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-uncertainty-knobs-q-and-r" data-topic="2" data-slide-id="uncertainty-knobs-q-and-r" data-slide-title="Ingredient 4: Q and R knobs">
+  <div class="wayfinding-bar"><span>2. Predict–Update &amp; Inputs</span></div>
+  <h2 class="assertion-headline">Q distrusts models; R distrusts sensors.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Q controls responsiveness to unmodeled motion.</p>
+      <p>R controls trust in sensor readings.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Interactive 1D Kalman filter plot showing how Q and R sliders change Kalman gain, smoothness, and responsiveness">
+        <!-- Legend + Gain badge -->
+        <path d="M52 40H96" stroke="#475569" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="108" y="50" font-size="28" font-weight="700" fill="#0f172a">True</text>
+        <circle cx="220" cy="40" r="7" fill="#b45309"/>
+        <text x="238" y="50" font-size="28" font-weight="600" fill="#92400e">Noisy sensor</text>
+        <path d="M454 40H504" stroke="#075aa6" stroke-width="6.5"/>
+        <text x="518" y="50" font-size="28" font-weight="700" fill="#075aa6">Kalman</text>
+        <rect x="706" y="14" width="388" height="54" rx="12" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+        <text data-part="gain" x="900" y="50" text-anchor="middle" font-size="28" font-weight="800" fill="#173b65">Gain K = 0.27 (example)</text>
+        <!-- Axes -->
+        <path d="M84 96V530H1086" fill="none" stroke="#475569" stroke-width="4"/>
+        <text x="585" y="584" text-anchor="middle" font-size="28" font-weight="700" fill="#475569">Time step (drag Q and R below)</text>
+        <text x="40" y="315" text-anchor="middle" font-size="28" font-weight="700" fill="#475569" transform="rotate(-90 40 315)">Value</text>
+        <!-- Curves -->
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 7"/>
+        <g data-part="dots"></g>
+        <path data-part="kf" d="" fill="none" stroke="#075aa6" stroke-width="7" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+  <div class="scene-controls">
+    <label for="uncertainty-knobs-q-and-r-q">Q</label>
+    <input id="uncertainty-knobs-q-and-r-q" data-knob="q" type="range" min="0.01" max="2.0" step="0.05" value="0.21">
+    <output data-out="q" for="uncertainty-knobs-q-and-r-q">0.21</output>
+    <label for="uncertainty-knobs-q-and-r-r">R</label>
+    <input id="uncertainty-knobs-q-and-r-r" data-knob="r" type="range" min="0.1" max="8.0" step="0.2" value="1.5">
+    <output data-out="r" for="uncertainty-knobs-q-and-r-r">1.5</output>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 64;
+  const truth = Array.from({ length: N }, (_, i) => i < 20 ? 0.22 : i < 42 ? 0.78 : 0.45);
+  const meas = truth.map((v, i) => v + Math.sin(i * 3.7) * 0.12 + Math.cos(i * 6.1) * 0.08);
+  const sx = (i) => 94 + (i / (N - 1)) * 980;
+  const sy = (v) => 505 - v * 370;
+  Slide.start('uncertainty-knobs-q-and-r', {
+    seconds: 9, loop: false,
+    draw(t, slide) {
+      const Q = +slide.querySelector('[data-knob="q"]').value;
+      const R = +slide.querySelector('[data-knob="r"]').value;
+      slide.querySelector('[data-out="q"]').textContent = Q.toFixed(2);
+      slide.querySelector('[data-out="r"]').textContent = R.toFixed(1);
+      // Real 1D scalar Kalman filter
+      let x = meas[0], P = 1.0, lastK = 0;
+      const est = [];
+      for (let i = 0; i < N; i++) {
+        const Pp = P + Q;
+        const K = Pp / (Pp + R);
+        x = x + K * (meas[i] - x);
+        P = (1 - K) * Pp;
+        lastK = K;
+        est.push(x);
+      }
+      const p = Math.min(1, t / 8.0), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      let dT = '', dK = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1);
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dK += (i ? 'L' : 'M') + px + ' ' + sy(est[i]).toFixed(1);
+        dots += `<circle cx="${px}" cy="${sy(meas[i]).toFixed(1)}" r="5.5" fill="#b45309" opacity="0.72"/>`;
+      }
+      q('truth').setAttribute('d', dT);
+      q('kf').setAttribute('d', dK);
+      q('dots').innerHTML = dots;
+      q('gain').textContent = `Gain K = ${lastK.toFixed(2)} (example)`;
+    },
+  });
+}
+</script>
+</body>
+</html>

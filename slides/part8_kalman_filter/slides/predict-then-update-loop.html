@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Predict and update loop</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-predict-then-update-loop */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-predict-then-update-loop" data-topic="2" data-slide-id="predict-then-update-loop" data-slide-title="Predict and update loop">
+  <div class="wayfinding-bar"><span>2. Predict–Update &amp; Inputs</span></div>
+  <h2 class="assertion-headline">The filter loops: predict, then update.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Step A predicts state and uncertainty.</p>
+      <p>Step B adjusts with the sensor.</p>
+      <p>An accountant of uncertainty.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 640" role="img" aria-label="Predict and update cycle showing uncertainty widening during prediction and shrinking during measurement update">
+        <!-- Left cycle diagram -->
+        <rect data-part="box-a" x="24" y="42" width="386" height="196" rx="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="5"/>
+        <text x="217" y="96" text-anchor="middle" font-size="34" font-weight="800" fill="#075aa6">Step A: Predict</text>
+        <text x="217" y="146" text-anchor="middle" font-size="26" font-weight="600" fill="#173b65">What do I expect now?</text>
+        <text x="217" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#173b65">How uncertain am I?</text>
+        <text x="217" y="220" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">(Model step)</text>
+
+        <rect data-part="box-b" x="24" y="392" width="386" height="196" rx="18" fill="#fff6e9" stroke="#b45309" stroke-width="5"/>
+        <text x="217" y="446" text-anchor="middle" font-size="34" font-weight="800" fill="#92400e">Step B: Update</text>
+        <text x="217" y="496" text-anchor="middle" font-size="26" font-weight="600" fill="#173b65">New reading arrived—adjust</text>
+        <text x="217" y="536" text-anchor="middle" font-size="26" font-weight="600" fill="#173b65">How much should I trust it?</text>
+        <text x="217" y="570" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">(Measurement step)</text>
+
+        <!-- Cycle arrows -->
+        <path d="M350 244V382M334 362L350 386L366 362" fill="none" stroke="#075aa6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M84 386V248M68 268L84 244L100 268" fill="none" stroke="#b45309" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle data-part="token" cx="350" cy="315" r="12" fill="#075aa6"/>
+
+        <!-- Right live uncertainty panel -->
+        <rect x="444" y="24" width="654" height="588" rx="16" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text data-part="phase" x="771" y="80" text-anchor="middle" font-size="36" font-weight="800" fill="#075aa6">1. Predict: move &amp; widen</text>
+        <text data-part="sub" x="771" y="124" text-anchor="middle" font-size="26" font-weight="600" fill="#475569">Uncertainty grows between readings</text>
+        <path d="M476 508H1066" stroke="#475569" stroke-width="4.5"/>
+        <text x="771" y="566" text-anchor="middle" font-size="28" font-weight="700" fill="#475569">Estimated state (example)</text>
+        <!-- Previous ghost curve -->
+        <path data-part="ghost" d="" fill="none" stroke="#94a3b8" stroke-width="3.5" stroke-dasharray="9 7"/>
+        <!-- Sensor reading marker -->
+        <g data-part="meas" opacity="0">
+          <line x1="890" y1="220" x2="890" y2="508" stroke="#b45309" stroke-width="5" stroke-dasharray="10 6"/>
+          <circle cx="890" cy="508" r="11" fill="#b45309"/>
+          <text x="890" y="204" text-anchor="middle" font-size="28" font-weight="800" fill="#92400e">Sensor reading</text>
+        </g>
+        <!-- Active belief curve -->
+        <path data-part="bell-fill" d="" fill="#e7f2ff" opacity="0.72"/>
+        <path data-part="bell-line" d="" fill="none" stroke="#075aa6" stroke-width="7"/>
+        <!-- Spread bracket -->
+        <path data-part="spread" d="" fill="none" stroke="#173b65" stroke-width="4"/>
+        <text data-part="spread-txt" x="771" y="492" text-anchor="middle" font-size="26" font-weight="700" fill="#173b65">Uncertainty</text>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const bell = (mu, sd, h) => {
+    let d = '';
+    for (let x = 480; x <= 1060; x += 6) {
+      const z = (x - mu) / sd, y = 508 - h * Math.exp(-0.5 * z * z);
+      d += (x === 480 ? 'M' : 'L') + x + ' ' + y.toFixed(1);
+    }
+    return { line: d, fill: `${d}L1060 508L480 508Z` };
+  };
+  const ghostD = bell(590, 42, 260).line;
+  Slide.start('predict-then-update-loop', {
+    seconds: 10, loop: true, still: 8.5,
+    draw(t, slide) {
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      const ease = (p) => p * p * (3 - 2 * p);
+      q('ghost').setAttribute('d', ghostD);
+      let mu, sd, h, phase, sub, strokeCol, fillCol, measOp = 0;
+      if (t < 4.5) {
+        // Step A: Predict — moves right & widens
+        const p = ease(Math.min(1, t / 3.8));
+        mu = 590 + p * 180;
+        sd = 42 + p * 48;
+        h = 260 - p * 110;
+        phase = 'Step A: Predict (model)';
+        sub = 'State moves forward; uncertainty widens';
+        strokeCol = '#075aa6'; fillCol = '#e7f2ff';
+        q('box-a').setAttribute('stroke-width', '7'); q('box-b').setAttribute('stroke-width', '3');
+        q('token').setAttribute('cx', '350'); q('token').setAttribute('cy', (248 + p * 134).toFixed(1));
+        q('token').setAttribute('fill', '#075aa6');
+      } else {
+        // Step B: Update — measurement arrives, belief pulls right & narrows
+        const p = ease(Math.min(1, (t - 5.2) / 3.2));
+        measOp = Math.min(1, (t - 4.5) / 0.7);
+        mu = 770 + p * 75;
+        sd = 90 - p * 54;
+        h = 150 + p * 145;
+        phase = 'Step B: Update (measurement)';
+        sub = 'Pulls toward sensor; uncertainty shrinks';
+        strokeCol = '#1b7f4b'; fillCol = '#dcfce7';
+        q('box-a').setAttribute('stroke-width', '3'); q('box-b').setAttribute('stroke-width', '7');
+        q('token').setAttribute('cx', '84'); q('token').setAttribute('cy', (382 - p * 134).toFixed(1));
+        q('token').setAttribute('fill', '#b45309');
+      }
+      const b = bell(mu, sd, h);
+      q('bell-line').setAttribute('d', b.line); q('bell-line').setAttribute('stroke', strokeCol);
+      q('bell-fill').setAttribute('d', b.fill); q('bell-fill').setAttribute('fill', fillCol);
+      q('meas').setAttribute('opacity', measOp.toFixed(2));
+      q('phase').textContent = phase; q('phase').setAttribute('fill', strokeCol);
+      q('sub').textContent = sub;
+      const x1 = mu - sd, x2 = mu + sd, ys = 508 - h * 0.55;
+      q('spread').setAttribute('d', `M${x1.toFixed(1)} ${(ys - 10).toFixed(1)}V${(ys + 10).toFixed(1)}M${x1.toFixed(1)} ${ys.toFixed(1)}H${x2.toFixed(1)}M${x2.toFixed(1)} ${(ys - 10).toFixed(1)}V${(ys + 10).toFixed(1)}`);
+      q('spread-txt').setAttribute('x', mu.toFixed(1));
+      q('spread-txt').setAttribute('y', (ys - 14).toFixed(1));
+      q('spread-txt').textContent = sd > 66 ? 'Wider' : 'Tighter';
+    },
+  });
+}
+</script>
+</body>
+</html>

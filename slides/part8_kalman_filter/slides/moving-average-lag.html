@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moving average lag</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-moving-average-lag */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-moving-average-lag" data-topic="1" data-slide-id="moving-average-lag" data-slide-title="Moving average lag">
+  <div class="wayfinding-bar"><span>1. Why Kalman Exists</span></div>
+  <h2 class="assertion-headline">Moving averages smooth noise but add lag.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>“A moving average smooths noise but adds lag.”</p>
+      <p>A wider window cuts jitter, yet reacts late to real turns.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Comparison of true signal, noisy readings, lagged moving average, and responsive Kalman estimate">
+        <!-- Legend -->
+        <path d="M55 40H105" stroke="#475569" stroke-width="4" stroke-dasharray="10 6"/>
+        <text x="118" y="50" font-size="28" font-weight="700" fill="#0f172a">True</text>
+        <circle cx="242" cy="40" r="7" fill="#64748b"/>
+        <text x="260" y="50" font-size="28" font-weight="600" fill="#475569">Sensor</text>
+        <path d="M405 40H455" stroke="#b45309" stroke-width="6" stroke-dasharray="14 6"/>
+        <text x="468" y="50" font-size="28" font-weight="700" fill="#92400e">Moving avg</text>
+        <path d="M680 40H730" stroke="#075aa6" stroke-width="6"/>
+        <text x="743" y="50" font-size="28" font-weight="700" fill="#075aa6">Kalman (example)</text>
+        <!-- Axes -->
+        <path d="M85 88V532H1080" fill="none" stroke="#475569" stroke-width="4"/>
+        <text x="580" y="586" text-anchor="middle" font-size="30" font-weight="700" fill="#475569">Time (samples)</text>
+        <text x="42" y="315" text-anchor="middle" font-size="30" font-weight="700" fill="#475569" transform="rotate(-90 42 315)">Signal</text>
+        <!-- Plots -->
+        <path data-part="truth" d="" fill="none" stroke="#475569" stroke-width="4" stroke-dasharray="10 8"/>
+        <g data-part="dots"></g>
+        <path data-part="ma" d="" fill="none" stroke="#b45309" stroke-width="6" stroke-dasharray="16 7" stroke-linecap="round"/>
+        <path data-part="kf" d="" fill="none" stroke="#075aa6" stroke-width="6.5" stroke-linecap="round"/>
+        <!-- Dynamic lag bracket -->
+        <g data-part="lag-group">
+          <path data-part="lag-bar" d="" fill="none" stroke="#991b1b" stroke-width="5"/>
+          <rect data-part="lag-bg" x="500" y="245" width="160" height="44" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="2.5"/>
+          <text data-part="lag-text" x="580" y="276" text-anchor="middle" font-size="28" font-weight="800" fill="#991b1b">Lag</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <div class="scene-controls"><label for="moving-average-lag-win">Window N</label><input id="moving-average-lag-win" type="range" min="3" max="18" step="1" value="10"><output for="moving-average-lag-win">10 samples</output></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 70;
+  const truth = Array.from({ length: N }, (_, i) => i < 22 ? 0.2 : i < 36 ? 0.2 + 0.65 * (i - 22) / 14 : 0.85);
+  const meas = truth.map((v, i) => v + (Math.sin(i * 3.1) * 0.08 + Math.cos(i * 5.7) * 0.06));
+  // Real 2-state (position + velocity) alpha-beta / Kalman tracker for responsive ramp tracking
+  const kf = [];
+  let x = 0.2, v = 0;
+  for (let i = 0; i < N; i++) {
+    const xp = x + v;
+    const res = meas[i] - xp;
+    x = xp + 0.42 * res;
+    v = v + 0.12 * res;
+    kf.push(x);
+  }
+  const sx = (i) => 95 + (i / (N - 1)) * 970;
+  const sy = (val) => 505 - val * 370;
+  Slide.start('moving-average-lag', {
+    seconds: 9, loop: false,
+    draw(t, slide) {
+      const win = +slide.querySelector('input').value;
+      slide.querySelector('output').textContent = `${win} samples`;
+      const p = Math.min(1, t / 8.2), count = Math.max(2, Math.round(p * (N - 1)) + 1);
+      const q = (name) => slide.querySelector(`[data-part="${name}"]`);
+      // Compute moving average for current window
+      const ma = meas.map((_, i) => {
+        let s = 0, c = 0;
+        for (let k = Math.max(0, i - win + 1); k <= i; k++) { s += meas[k]; c++; }
+        return s / c;
+      });
+      let dT = '', dM = '', dK = '', dots = '';
+      for (let i = 0; i < count; i++) {
+        const px = sx(i).toFixed(1);
+        dT += (i ? 'L' : 'M') + px + ' ' + sy(truth[i]).toFixed(1);
+        dM += (i ? 'L' : 'M') + px + ' ' + sy(ma[i]).toFixed(1);
+        dK += (i ? 'L' : 'M') + px + ' ' + sy(kf[i]).toFixed(1);
+        if (i % 2 === 0) dots += `<circle cx="${px}" cy="${sy(meas[i]).toFixed(1)}" r="5" fill="#64748b" opacity="0.7"/>`;
+      }
+      q('truth').setAttribute('d', dT);
+      q('ma').setAttribute('d', dM);
+      q('kf').setAttribute('d', dK);
+      q('dots').innerHTML = dots;
+      // Show lag bracket once curve passes the ramp midpoint (value ~0.525)
+      const iT = 29;
+      let iM = ma.findIndex((val, idx) => idx >= 22 && val >= 0.525);
+      if (iM < 0) iM = N - 1;
+      const showLag = count > iM + 2;
+      q('lag-group').setAttribute('opacity', showLag ? '1' : '0');
+      if (showLag) {
+        const x1 = sx(iT), x2 = sx(iM), ym = sy(0.525), xm = (x1 + x2) / 2;
+        q('lag-bar').setAttribute('d', `M${x1.toFixed(1)} ${(ym - 12).toFixed(1)}V${(ym + 12).toFixed(1)}M${x1.toFixed(1)} ${ym.toFixed(1)}H${x2.toFixed(1)}M${x2.toFixed(1)} ${(ym - 12).toFixed(1)}V${(ym + 12).toFixed(1)}`);
+        const boxX = Math.min(890, Math.max(120, xm - 88));
+        q('lag-bg').setAttribute('x', boxX.toFixed(1));
+        q('lag-bg').setAttribute('y', (ym + 22).toFixed(1));
+        q('lag-bg').setAttribute('width', '176');
+        q('lag-text').setAttribute('x', (boxX + 88).toFixed(1));
+        q('lag-text').setAttribute('y', (ym + 54).toFixed(1));
+        q('lag-text').textContent = `Lag: ${Math.max(1, iM - iT)} steps`;
+      }
+    },
+  });
+}
+</script>
+</body>
+</html>

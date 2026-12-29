@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common failure modes</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-common-failure-modes */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-common-failure-modes" data-topic="5" data-slide-id="common-failure-modes" data-slide-title="Common failure modes">
+  <div class="wayfinding-bar"><span>5. Diagnostics &amp; Multi-Rate</span></div>
+  <h2 class="assertion-headline">Check missing states before retuning Q, R.</h2>
+  <div class="evidence-canvas one-line">
+    <div class="evidence-card">
+      <table class="data-table" style="--table-text:1.55">
+        <thead>
+          <tr>
+            <th>Failure mode</th>
+            <th>Real-world symptom</th>
+            <th>Practical fix pattern</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Time misalignment</th>
+            <td>GPS arrives late relative to fast sensors</td>
+            <td>Align timestamps before updating</td>
+          </tr>
+          <tr>
+            <th>Wrong units</th>
+            <td>Degrees vs radians; m/s vs km/h</td>
+            <td>Audit units across sensors and model</td>
+          </tr>
+          <tr>
+            <th>Sensor saturation</th>
+            <td>Readings clip at hardware limits</td>
+            <td>Flag clipping and skip or inflate R</td>
+          </tr>
+          <tr>
+            <th>Nonlinearity</th>
+            <td>Angles wrap around; nonlinear sensor</td>
+            <td>Wrap angles or use EKF / UKF</td>
+          </tr>
+          <tr>
+            <th>Unmodeled bias drift</th>
+            <td>Gyro bias drifts outside the state</td>
+            <td>Ask: is the model missing a state (like bias)?</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('common-failure-modes');
+</script>
+</body>
+</html>

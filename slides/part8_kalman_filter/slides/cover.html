@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-cover .hero-title { font-size: calc(5.8 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-cover .hero-title { font-size: 36px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-cover" data-kind="cover" data-slide-id="cover" data-slide-title="Cover">
+  <div class="slide-backdrop" aria-hidden="true"></div>
+  <div class="free-area hero">
+    <div>
+      <p class="hero-kicker">Application-first guide</p>
+      <h1 class="hero-title">Kalman Filtering &amp; Sensor Fusion</h1>
+      <p class="hero-text">Smoothing, tracking, and combining sensors without heavy math.<br><br><strong>[Lecturer name]</strong><br>[E-mail]<br>Version 1.0.0</p>
+    </div>
+    <svg class="hero-art special-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M12 88L26 52L40 90L54 44L68 82L82 36L96 72L108 42" stroke-width="3.5" opacity=".45"/>
+      <path d="M12 78C32 68 52 62 72 54C88 48 98 46 108 44" stroke-width="6"/>
+      <circle cx="26" cy="52" r="2.6"/><circle cx="54" cy="44" r="2.6"/><circle cx="82" cy="36" r="2.6"/><circle cx="108" cy="44" r="4"/>
+      <path d="M36 22A46 46 0 0 1 88 24" stroke-width="4"/>
+      <path d="M80 18L90 25L79 30" stroke-width="4"/>
+    </svg>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('cover');
+</script>
+</body>
+</html>
