@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="f5d7cd">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> If a movie starts <strong>2 minutes late (delayed)</strong>, the opening scene that used to happen at <em>n = 0</em> now happens at <em>n = +2</em>. Inside the bracket we write <strong>x[n &minus; 2]</strong> because plugging in <em>n = 2</em> gives <em>x[2 &minus; 2] = x[0]</em>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>x[n &minus; k] (k &gt; 0):</strong> <span class="dsp_lesson__result">DELAY</span> — shifts the entire sequence <strong>RIGHT</strong> by <em>k</em> samples.</li>
+          <li><strong>x[n + k] (k &gt; 0):</strong> <span class="dsp_lesson__parameter">ADVANCE</span> — shifts the sequence <strong>LEFT</strong> by <em>k</em> samples.</li>
+          <li class="dsp_lesson__reading" id="p22DynShift"></li>
+          <li class="dsp_lesson__effect" id="p22DynCheck"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Digital audio echo/reverb is literally adding a delayed copy of your voice: <em>y[n] = x[n] + 0.5 x[n &minus; k]</em>!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p22Badge">k = 0</div>
+          <button class="experiment__increment" onclick="changeVal('p22K',-1,updateP22)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Shift Amount <em>k</em> in <em>y[n] = x[n &minus; k]</em></span><span>&minus;3 (Left) &rarr; +4 (Right)</span></label><input type="range" id="p22K" min="-3" max="4" step="1" value="0" oninput="updateP22()"></div>
+          <button class="experiment__increment" onclick="changeVal('p22K',1,updateP22)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Time-Shifted Sequence</div><div class="equation__expression" id="p22EqMain"></div><div class="equation__explanation" id="p22EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP22"></canvas></div>
+        <div class="experiment__caption" id="p22Caption"></div>
+      </div>
+    </div>
+  </section>

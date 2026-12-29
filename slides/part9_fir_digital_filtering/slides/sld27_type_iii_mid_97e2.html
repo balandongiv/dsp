@@ -1,0 +1,24 @@
+<section class="dsp_lesson__topic" data-topic="97e27d">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__objective"><strong>Explicit Purpose:</strong> Use Type III to build <strong>Hilbert Transformers</strong> (exact 90&deg; phase shifters for AM/FM/5G radios) and <strong>Mid-Band Differentiators</strong> with a whole-sample delay!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Magnitude Constraints (BOTH Knobs Locked):</strong> Integer sines hit 0 at BOTH ends &rArr; <span class="dsp_lesson__warning_term">H(e<sup>j0</sup>) = 0 AND H(e<sup>j&pi;</sup>) = 0</span>!</li>
+          <li class="dsp_lesson__reading" id="p27DynInfo"></li>
+          <li class="dsp_lesson__warning" id="p27DynWarn"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Wireless 5G and Wi-Fi receivers need a 90&deg; phase-shifted copy of a mid-band signal (I/Q demodulation)—Type III delivers exact 90&deg; shift + integer delay!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p27Badge">M = 4</div>
+          <button class="experiment__increment" onclick="changeVal('p27M',-2,updateP27)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Even Order <em>M</em> (Odd Length <em>L = M+1</em>)</span><span>2, 4, 6</span></label><input type="range" id="p27M" min="2" max="6" step="2" value="4" oninput="updateP27()"></div>
+          <button class="experiment__increment" onclick="changeVal('p27M',2,updateP27)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Type III Amplitude Response A(&omega;)</div><div class="equation__expression" id="p27EqMain"></div><div class="equation__explanation" id="p27EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP27"></canvas></div>
+        <div class="experiment__caption" id="p27Caption"></div>
+      </div>
+    </div>
+  </section>

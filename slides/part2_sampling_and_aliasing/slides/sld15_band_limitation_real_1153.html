@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="1153ab">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A real car can't stop from 100 km/h to 0 in 1 millimeter—it needs <strong>braking distance</strong>! A real analogue antialias filter can't drop like a vertical brick wall at <em>B = 400 Hz</em>—it needs <strong>transition room</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Ideal vs. Real:</strong> Exact band limitation is an idealized textbook assumption. Real sensors also pick up out-of-band interference.</li>
+          <li><strong>Avoid "Magic Rules":</strong> Don't blindly memorize "always use 10&times;B". Instead, pick <em>f<sub>s</sub></em> based on your desired band <em>B</em>, the interfering tone, and your analogue filter's roll-off slope!</li>
+          <li class="dsp_lesson__reading" id="p11DynRoom"></li>
+          <li class="dsp_lesson__effect" id="p11DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Industrial Physics Link:</strong> Dynamic-signal acquisition instruments (like NI DAQ cards) publish an <em>alias-free bandwidth</em> (typically ~0.40–0.45 f<sub>s</sub>) to leave room for the filter slope.</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p11Badge">fs = 1000 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('p11Fs',-200,updateP11)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Sampling Rate <em>f<sub>s</sub></em> (Desired Band B = 400 Hz)</span><span>800 &rarr; 2400 Hz</span></label><input type="range" id="p11Fs" min="800" max="2400" step="200" value="1000" oninput="updateP11()"></div>
+          <button class="experiment__increment" onclick="changeVal('p11Fs',200,updateP11)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Available Transition Guard Space (f<sub>N</sub> &minus; B)</div><div class="equation__expression" id="p11EqMain"></div><div class="equation__explanation" id="p11EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP11"></canvas></div>
+        <div class="experiment__caption" id="p11Caption"></div>
+      </div>
+    </div>
+  </section>

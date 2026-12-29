@@ -1,0 +1,197 @@
+{
+  "current_milestone": "migration",
+  "slides": {
+    "01": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "02": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "03": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "04": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "05": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "06": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "07": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "08": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "09": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "10": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "11": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "12": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "13": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "14": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "15": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "16": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "17": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "18": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "19": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "20": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "21": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "22": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "23": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "24": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "25": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "26": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "27": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "28": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "29": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "30": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "31": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    },
+    "32": {
+      "implemented": true,
+      "tested": false,
+      "approved": false,
+      "commit": null
+    }
+  }
+}

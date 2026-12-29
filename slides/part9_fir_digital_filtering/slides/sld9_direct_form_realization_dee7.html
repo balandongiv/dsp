@@ -1,0 +1,26 @@
+<section class="dsp_lesson__topic" data-topic="dee7c1">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.9fr 1.5fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>Watch Both Together:</strong> The top draws the <strong>hardware blocks</strong>; the bottom plots the <strong>live noisy-to-clean signal</strong> streaming right out of those blocks!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Tapped Delay Line:</strong> Live numbers shift right through each <em>z<sup>&minus;1</sup></em> box, scale by <em>1/N</em>, and add into <em>y[n]</em>.</li>
+          <li class="dsp_lesson__reading" id="p9DynParts"></li>
+          <li class="dsp_lesson__effect" id="p9DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Chip Design Trade-Off:</strong> Increasing <em>N</em> smooths the green curve more, at the cost of extra silicon area &amp; battery power.</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p9Badge">N = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p9N',-1,()=>updateP9(false))">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>1 &rarr; 6</span></label><input type="range" id="p9N" min="1" max="6" value="1" oninput="updateP9(false)"></div>
+          <button class="experiment__increment" onclick="changeVal('p9N',1,()=>updateP9(false))">+</button>
+          <button class="experiment__action experiment__action--primary" id="p9PlayBtn" onclick="toggleP9()">Pause</button>
+          <button class="experiment__action" onclick="stepP9()">Step +1</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Direct Form Equation for N = <span id="p9EqN">1</span></div><div class="equation__expression" id="p9EqMain"></div><div class="equation__explanation" id="p9EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP9"></canvas></div>
+        <div class="experiment__caption" id="p9Caption"></div>
+      </div>
+    </div>
+  </section>

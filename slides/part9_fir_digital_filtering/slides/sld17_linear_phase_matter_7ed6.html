@@ -1,0 +1,22 @@
+<section class="dsp_lesson__topic" data-topic="7ed6fe">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A signal (like an ECG heartbeat or music) is a marching band of <strong>slow waves (bass drums)</strong> + <strong>fast waves (flutes)</strong>. If BOTH are delayed by the exact same time, the band arrives in perfect formation!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Linear Phase = Equal Time Delay:</strong> All frequencies experience the exact same delay, so the <strong>shape</strong> of the wave is preserved!</li>
+          <li><strong>Nonlinear Phase = Traffic Jam:</strong> Fast waves lag differently than slow waves, scrambling the wave's shape!</li>
+          <li class="dsp_lesson__effect" id="p17Msg"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Doctors diagnose heart attacks from the exact sharp shape of an ECG QRS spike—nonlinear phase (like many IIR filters) can warp it and cause a misdiagnosis!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <button class="experiment__action experiment__action--primary" id="p17LinBtn" onclick="setP17Mode('lin')">Linear Phase (All Frequencies Synced)</button>
+          <button class="experiment__action experiment__action--risk" id="p17NonBtn" onclick="setP17Mode('non')">Nonlinear Phase (Wave Scrambled!)</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Combining Slow Wave (f<sub>1</sub>) + Fast Wave (3f<sub>1</sub>)</div><div class="equation__expression" id="p17EqMain"></div><div class="equation__explanation" id="p17EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP17"></canvas></div>
+        <div class="experiment__caption" id="p17Caption"></div>
+      </div>
+    </div>
+  </section>

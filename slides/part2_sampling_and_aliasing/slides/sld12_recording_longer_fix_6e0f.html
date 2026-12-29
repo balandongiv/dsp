@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="6e0f1e">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> If you blink too slowly to see a fast hummingbird, will standing there blinking slowly for <strong>5 minutes instead of 5 seconds</strong> suddenly let you see its wings? <strong>NO!</strong> You just collect more blurry blinks!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>The Misconception:</strong> "I recorded 10,000 samples, so I can't have aliasing!"</li>
+          <li><strong>The Truth:</strong> Total samples <em>N</em> does NOT stop aliasing—only a fast enough <strong>sample rate f<sub>s</sub></strong> (and antialias filter) does!</li>
+          <li class="dsp_lesson__reading" id="p8DynInfo"></li>
+          <li class="dsp_lesson__warning" id="p8DynVerdict"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Industrial Physics Link:</strong> Logging a solar inverter once per minute for a whole year (525,600 points!) still cannot reveal 100 Hz voltage ripple.</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p8Badge">D = 0.05 s</div>
+          <button class="experiment__increment" onclick="changeVal('p8D',-0.05,updateP8)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Recording Duration <em>D</em> (Fixed slow f<sub>s</sub> = 200 Hz, Signal = 180 Hz)</span><span>0.05 &rarr; 0.25 s</span></label><input type="range" id="p8D" min="0.05" max="0.25" step="0.05" value="0.05" oninput="updateP8()"></div>
+          <button class="experiment__increment" onclick="changeVal('p8D',0.05,updateP8)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Increasing Duration D While Keeping f<sub>s</sub> = 200 Hz</div><div class="equation__expression" id="p8EqMain"></div><div class="equation__explanation" id="p8EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP8"></canvas></div>
+        <div class="experiment__caption" id="p8Caption"></div>
+      </div>
+    </div>
+  </section>

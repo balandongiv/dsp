@@ -1,0 +1,46 @@
+<section class="dsp_lesson__topic" data-topic="679e02">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between; overflow-y:auto;">
+      <div class="dsp_lesson__analogy" style="margin-bottom:10px;"><strong>Think-Pair-Share Activity:</strong> Read each real engineering constraint below and click whether you would choose <strong>FIR</strong> or <strong>IIR</strong>!</div>
+      <div class="knowledge_check__questions">
+        <div class="knowledge_check__scenario">
+          <h4>1. Hospital ECG Heart Monitor</h4>
+          <p>Must remove 50 Hz power-line hum while preserving the <strong>exact QRS heartbeat waveform shape</strong> for doctors. Plenty of CPU power available.</p>
+          <div style="display:flex; gap:8px; margin-top:4px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',true)">Choose FIR</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',false)">Choose IIR</button>
+          </div>
+          <div id="fb-s1" style="font-size:0.77rem; min-height:16px;"></div>
+        </div>
+
+        <div class="knowledge_check__scenario">
+          <h4>2. Tiny Coin-Cell IoT Vibration Sensor</h4>
+          <p>Must run for <strong>5 years on a tiny battery</strong> with a cheap 8-bit chip. Only needs to detect vibration energy—waveform phase shape does NOT matter.</p>
+          <div style="display:flex; gap:8px; margin-top:4px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',false)">Choose FIR</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',true)">Choose IIR</button>
+          </div>
+          <div id="fb-s2" style="font-size:0.77rem; min-height:16px;"></div>
+        </div>
+
+        <div class="knowledge_check__scenario">
+          <h4>3. High-Speed 5G / Radar Pulse Receiver</h4>
+          <p>Must guarantee <strong>zero phase distortion</strong> (constant group delay) and <strong>100% stability</strong> with zero risk of finite-precision limit cycles.</p>
+          <div style="display:flex; gap:8px; margin-top:4px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',true)">Choose FIR</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',false)">Choose IIR</button>
+          </div>
+          <div id="fb-s3" style="font-size:0.77rem; min-height:16px;"></div>
+        </div>
+
+        <div class="knowledge_check__scenario">
+          <h4>4. Ultra-Low-Latency Live Guitar Pedal</h4>
+          <p>Needs a razor-sharp bass cutoff with <strong>minimum time delay (latency)</strong> and minimal memory on a tiny DSP chip; classic analog-style phase is fine.</p>
+          <div style="display:flex; gap:8px; margin-top:4px;">
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',false)">Choose FIR</button>
+            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',true)">Choose IIR</button>
+          </div>
+          <div id="fb-s4" style="font-size:0.77rem; min-height:16px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>

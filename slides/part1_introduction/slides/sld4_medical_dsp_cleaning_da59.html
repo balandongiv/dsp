@@ -1,0 +1,38 @@
+<section class="dsp_lesson__topic" data-topic="da59f0">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.85fr 1.55fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A human heartbeat signal on the skin is tiny (~1 millivolt). Nearby hospital power cables buzz loudly at 50/60 Hz and drown out the heartbeat—until a <strong>digital notch filter</strong> surgically removes just the hum!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong class="dsp_lesson__result">Track 1 — True Heartbeat (ECG):</strong> Sharp QRS heartbeat spikes doctors need to see.</li>
+          <li><strong class="dsp_lesson__warning_term">Track 2 — Raw Electrode Signal:</strong> Heartbeat buried under thick 50/60 Hz power hum.</li>
+          <li class="dsp_lesson__reading" id="app2DynFilt"></li>
+          <li class="dsp_lesson__effect" id="app2DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Medical Impact:</strong> The same DSP principle cleans EEG brainwaves and sharpens MRI/ultrasound medical images!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="app2Badge">Filter: 0%</div>
+          <button class="experiment__increment" onclick="changeVal('app2Filt',-25,updateApp2)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Digital 50/60 Hz Hum Removal</span><span>0% (Raw) &rarr; 100% (Filtered)</span></label><input type="range" id="app2Filt" min="0" max="100" step="25" value="0" oninput="updateApp2()"></div>
+          <button class="experiment__increment" onclick="changeVal('app2Filt',25,updateApp2)">+</button>
+          <button class="experiment__action experiment__action--primary" id="app2PlayBtn" onclick="togglePlay('a2')">Pause</button>
+          <button class="experiment__action experiment__action--details" onclick="openModal('ecg')">&#9432; Details</button>
+        </div>
+        <div class="experiment__speed">
+          <div class="experiment__speed_value" id="a2SpdBadge">0.6&times;</div>
+          <div class="experiment__parameter"><label><span>Animation Speed</span><span>0.1&times; &rarr; 1.5&times;</span></label><input type="range" id="a2Spd" min="0.1" max="1.5" step="0.2" value="0.6" oninput="syncSpd('a2Spd','a2SpdBadge')"></div>
+        </div>
+        <div class="signal_tracks__controls">
+          <span class="signal_tracks__label">Tracks:</span>
+          <button class="signal_tracks__toggle signal_tracks__toggle--input" id="a2T0" onclick="toggleTr('a2',0)">T1: Clean ECG</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--interference" id="a2T1" onclick="toggleTr('a2',1)">T2: Raw Noisy</button>
+          <button class="signal_tracks__toggle signal_tracks__toggle--selected" id="a2T2" onclick="toggleTr('a2',2)">T3: DSP Output</button>
+          <button class="signal_tracks__toggle" id="a2Ov" onclick="toggleOv('a2')">Overlay 1+3</button>
+        </div>
+        <div class="equation__statement" style="min-height:44px; padding:5px 11px;"><div class="equation__label">ECG Signal Cleanup</div><div class="equation__expression" id="app2EqMain"></div><div class="equation__explanation" id="app2EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasApp2"></canvas></div>
+        <div class="experiment__caption" id="app2Caption"></div>
+      </div>
+    </div>
+  </section>

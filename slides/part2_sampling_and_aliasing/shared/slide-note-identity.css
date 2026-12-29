@@ -1,0 +1,38 @@
+/* Slide-note v2: identity labels never take space in lecture layout. */
+.slide-fp-label {
+  display: none !important;
+  position: fixed;
+  right: 1rem;
+  bottom: .25rem;
+  z-index: 30;
+  padding: .1rem .35rem;
+  border-radius: .2rem;
+  background: #fff;
+  color: #1c3555;
+  font: 11px/1.4 ui-monospace, monospace;
+  letter-spacing: .04em;
+  pointer-events: none;
+  user-select: none;
+}
+
+@media screen and (min-width: 1600px) and (min-height: 900px) {
+  html[data-presentation="large"] .slide-fp-label,
+  :fullscreen .slide-fp-label {
+    display: inline-block !important;
+  }
+}
+
+/* Exporters set data-slide-note-export; print/PDF and standalone-print always hide it. */
+html[data-slide-note-export] .slide-fp-label,
+html[data-export] .slide-fp-label,
+html[data-standalone-print] .slide-fp-label,
+.export-mode .slide-fp-label,
+.standalone-print .slide-fp-label {
+  display: none !important;
+}
+
+@media print {
+  .slide-fp-label {
+    display: none !important;
+  }
+}

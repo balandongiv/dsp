@@ -1,0 +1,27 @@
+<section class="dsp_lesson__topic" data-topic="802e68">
+    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.85fr 1.55fr;">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Shout in a canyon and time how long the echo takes to bounce back! Radar sends a radio pulse and listens for the tiny returning echo—then DSP averages/matches the signal to make the hidden echo jump right out of the noise!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Track 1 (Raw Antenna):</strong> Returning airplane echo is tiny and buried inside heavy static.</li>
+          <li><strong>Track 2 (DSP Matched Output):</strong> DSP correlates the pulse shape—creating a sharp green spike at the airplane's exact range!</li>
+          <li class="dsp_lesson__reading" id="app4DynDist"></li>
+          <li class="dsp_lesson__effect" id="app4DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Used in air-traffic control, weather storm radar, and automotive collision-avoidance radar in modern cars!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="app4Badge">Range: 60 km</div>
+          <button class="experiment__increment" onclick="changeVal('app4Range',-15,updateApp4)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Target Airplane Distance (km)</span><span>15 &rarr; 120 km</span></label><input type="range" id="app4Range" min="15" max="120" step="15" value="60" oninput="updateApp4()"></div>
+          <button class="experiment__increment" onclick="changeVal('app4Range',15,updateApp4)">+</button>
+          <button class="experiment__action experiment__action--primary" id="app4PlayBtn" onclick="togglePlay('a4')">Pause</button>
+          <button class="experiment__action experiment__action--details" onclick="openModal('radar')">&#9432; Details</button>
+        </div>
+        <div class="equation__statement" style="min-height:44px; padding:5px 11px;"><div class="equation__label">Round-Trip Echo Time: t = 2d / c (Speed of Light c = 300 km/ms)</div><div class="equation__expression" id="app4EqMain"></div><div class="equation__explanation" id="app4EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasApp4"></canvas></div>
+        <div class="experiment__caption" id="app4Caption"></div>
+      </div>
+    </div>
+  </section>

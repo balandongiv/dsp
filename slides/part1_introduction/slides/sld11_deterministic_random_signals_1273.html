@@ -1,0 +1,26 @@
+<section class="dsp_lesson__topic" data-topic="1273d5">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A <strong>Deterministic</strong> signal is a train timetable—you know the exact value at <em>n = 100</em> using a formula! A <strong>Random</strong> signal is rolling a die—you can't predict the next number, only its statistics (like average or spread)!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Deterministic:</strong> Described by an exact formula (e.g., <em>x[n] = cos(0.2&pi;n)</em>).</li>
+          <li><strong>Random (Stochastic):</strong> Unpredictable fluctuations (e.g., thermal sensor hiss, wind gusts, static).</li>
+          <li class="dsp_lesson__reading" id="p11DynMix"></li>
+          <li class="dsp_lesson__effect" id="p11DynRes"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Real World:</strong> Most measured signals are <strong>Deterministic Signal + Random Noise</strong>—which is why we need DSP filters!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p11Badge">Noise: 0%</div>
+          <button class="experiment__increment" onclick="changeVal('p11Noise',-25,updateP11)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Random Noise Blend</span><span>0% (Pure Deterministic) &rarr; 100% (Pure Random)</span></label><input type="range" id="p11Noise" min="0" max="100" step="25" value="0" oninput="updateP11()"></div>
+          <button class="experiment__increment" onclick="changeVal('p11Noise',25,updateP11)">+</button>
+          <button class="experiment__action" onclick="reseedP11()">Re-Roll Noise</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Signal Composition</div><div class="equation__expression" id="p11EqMain"></div><div class="equation__explanation" id="p11EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP11"></canvas></div>
+        <div class="experiment__caption" id="p11Caption"></div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,328 @@
+{
+  "schema": "slide-note-manifest",
+  "version": 2,
+  "deck_id": "part3_fir_digital_filtering",
+  "notes_dir": "notes",
+  "slides": [
+    {
+      "order": 1,
+      "slide_id": "sld01_fir_digital_filtering_zero_confusion_interactive",
+      "fingerprint": "ac5424",
+      "title": "FIR Digital Filtering: Zero-Confusion Interactive Deck",
+      "source": "js/slide-data.js",
+      "note": "notes/sld01_fir_digital_filtering_zero_confusion_interactive_ac54.md"
+    },
+    {
+      "order": 2,
+      "slide_id": "sld02_why_should_i_learn_fir_filtering",
+      "fingerprint": "e7fddc",
+      "title": "Why Should I Learn FIR Filtering? (Daily Life Uses)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld02_why_should_i_learn_fir_filtering_e7fd.md"
+    },
+    {
+      "order": 3,
+      "slide_id": "sld03_symbol_decoder_1_what_do_x",
+      "fingerprint": "594c31",
+      "title": "Symbol Decoder 1: What Do x[n] and x[n−k] Mean?",
+      "source": "js/slide-data.js",
+      "note": "notes/sld03_symbol_decoder_1_what_do_x_594c.md"
+    },
+    {
+      "order": 4,
+      "slide_id": "sld04_symbol_decoder_2_what_do_b",
+      "fingerprint": "230996",
+      "title": "Symbol Decoder 2: What Do b k = 1/N and Σ Mean?",
+      "source": "js/slide-data.js",
+      "note": "notes/sld04_symbol_decoder_2_what_do_b_2309.md"
+    },
+    {
+      "order": 5,
+      "slide_id": "sld05_the_fir_difference_equation_in_action",
+      "fingerprint": "45e680",
+      "title": "The FIR Difference Equation in Action",
+      "source": "js/slide-data.js",
+      "note": "notes/sld05_the_fir_difference_equation_in_action_45e6.md"
+    },
+    {
+      "order": 6,
+      "slide_id": "sld06_impulse_response_h_n_the_single",
+      "fingerprint": "a981a6",
+      "title": "Impulse Response h[n] : The Single-Clap Test",
+      "source": "js/slide-data.js",
+      "note": "notes/sld06_impulse_response_h_n_the_single_a981.md"
+    },
+    {
+      "order": 7,
+      "slide_id": "sld07_meet_just_one_symbol_z_1",
+      "fingerprint": "7044fa",
+      "title": "Meet Just ONE Symbol: z −1 = \"Wait 1 Tick\"",
+      "source": "js/slide-data.js",
+      "note": "notes/sld07_meet_just_one_symbol_z_1_7044.md"
+    },
+    {
+      "order": 8,
+      "slide_id": "sld08_direct_form_realization_meet_the_3",
+      "fingerprint": "92fea5",
+      "title": "Direct Form Realization: Meet the 3 Building Blocks",
+      "source": "js/slide-data.js",
+      "note": "notes/sld08_direct_form_realization_meet_the_3_92fe.md"
+    },
+    {
+      "order": 9,
+      "slide_id": "sld09_direct_form_realization_in_action_blocks",
+      "fingerprint": "dee7c1",
+      "title": "Direct Form Realization in Action (Blocks + Live Signal)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld09_direct_form_realization_in_action_blocks_dee7.md"
+    },
+    {
+      "order": 10,
+      "slide_id": "sld10_pause_celebrate_you_built_a_working",
+      "fingerprint": "6113ab",
+      "title": "Pause & Celebrate: You Built a Working FIR Filter!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld10_pause_celebrate_you_built_a_working_6113.md"
+    },
+    {
+      "order": 11,
+      "slide_id": "sld11_what_does_bibo_stable_mean_safe",
+      "fingerprint": "4cd830",
+      "title": "What Does \"BIBO Stable\" Mean? (Safe vs. Exploding!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld11_what_does_bibo_stable_mean_safe_4cd8.md"
+    },
+    {
+      "order": 12,
+      "slide_id": "sld12_why_fir_filters_are_inherently_bibo",
+      "fingerprint": "00f36e",
+      "title": "Why FIR Filters Are Inherently BIBO Stable",
+      "source": "js/slide-data.js",
+      "note": "notes/sld12_why_fir_filters_are_inherently_bibo_00f3.md"
+    },
+    {
+      "order": 13,
+      "slide_id": "sld13_system_function_h_z_the_filter",
+      "fingerprint": "999adf",
+      "title": "System Function H(z) : The Filter's Shorthand ID Card",
+      "source": "js/slide-data.js",
+      "note": "notes/sld13_system_function_h_z_the_filter_999a.md"
+    },
+    {
+      "order": 14,
+      "slide_id": "sld14_what_is_a_pole_stability_proof",
+      "fingerprint": "f0a288",
+      "title": "What Is a \"Pole\"? (Stability Proof on the Z-Plane)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld14_what_is_a_pole_stability_proof_f0a2.md"
+    },
+    {
+      "order": 15,
+      "slide_id": "sld15_what_is_a_zero_the_frequency",
+      "fingerprint": "51e1c3",
+      "title": "What Is a \"Zero\"? (The Frequency Noise Muter!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld15_what_is_a_zero_the_frequency_51e1.md"
+    },
+    {
+      "order": 16,
+      "slide_id": "sld16_quick_check_stability_system_function_h",
+      "fingerprint": "36abc8",
+      "title": "Quick Check: Stability & System Function H(z)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld16_quick_check_stability_system_function_h_36ab.md"
+    },
+    {
+      "order": 17,
+      "slide_id": "sld17_why_does_linear_phase_matter_the",
+      "fingerprint": "7ed6fe",
+      "title": "Why Does \"Linear Phase\" Matter? (The Marching Band!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld17_why_does_linear_phase_matter_the_7ed6.md"
+    },
+    {
+      "order": 18,
+      "slide_id": "sld18_phase_constant_group_delay_g_m",
+      "fingerprint": "ebb883",
+      "title": "Phase & Constant Group Delay: τ g = M / 2",
+      "source": "js/slide-data.js",
+      "note": "notes/sld18_phase_constant_group_delay_g_m_ebb8.md"
+    },
+    {
+      "order": 19,
+      "slide_id": "sld19_the_mirror_trick_symmetric_impulse_response",
+      "fingerprint": "310e0b",
+      "title": "The Mirror Trick: Symmetric Impulse Response",
+      "source": "js/slide-data.js",
+      "note": "notes/sld19_the_mirror_trick_symmetric_impulse_response_310e.md"
+    },
+    {
+      "order": 20,
+      "slide_id": "sld20_how_mirror_symmetry_yields_exact_linear",
+      "fingerprint": "003abc",
+      "title": "How Mirror Symmetry Yields Exact Linear Phase!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld20_how_mirror_symmetry_yields_exact_linear_003a.md"
+    },
+    {
+      "order": 21,
+      "slide_id": "sld21_bonus_gift_of_symmetry_half_the",
+      "fingerprint": "8548a5",
+      "title": "Bonus Gift of Symmetry: Half the Multipliers!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld21_bonus_gift_of_symmetry_half_the_8548.md"
+    },
+    {
+      "order": 22,
+      "slide_id": "sld22_the_flip_mirror_trick_anti_symmetric",
+      "fingerprint": "422f9a",
+      "title": "The Flip-Mirror Trick: Anti-Symmetric h[n]",
+      "source": "js/slide-data.js",
+      "note": "notes/sld22_the_flip_mirror_trick_anti_symmetric_422f.md"
+    },
+    {
+      "order": 23,
+      "slide_id": "sld23_what_is_a_magnitude_response_constraint",
+      "fingerprint": "b466e0",
+      "title": "What Is a \"Magnitude Response Constraint\"? (Locked Equalizer Knobs!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld23_what_is_a_magnitude_response_constraint_b466.md"
+    },
+    {
+      "order": 24,
+      "slide_id": "sld24_the_4_linear_phase_fir_types",
+      "fingerprint": "e12dee",
+      "title": "The 4 Linear-Phase FIR Types & Their Exact Purpose",
+      "source": "js/slide-data.js",
+      "note": "notes/sld24_the_4_linear_phase_fir_types_e12d.md"
+    },
+    {
+      "order": 25,
+      "slide_id": "sld25_type_i_the_all_purpose_swiss",
+      "fingerprint": "bf589d",
+      "title": "Type I: The All-Purpose \"Swiss Army Knife\" Filter",
+      "source": "js/slide-data.js",
+      "note": "notes/sld25_type_i_the_all_purpose_swiss_bf58.md"
+    },
+    {
+      "order": 26,
+      "slide_id": "sld26_type_ii_even_tap_lowpass_bandpass",
+      "fingerprint": "29f719",
+      "title": "Type II: Even-Tap Lowpass & Bandpass Specialist",
+      "source": "js/slide-data.js",
+      "note": "notes/sld26_type_ii_even_tap_lowpass_bandpass_29f7.md"
+    },
+    {
+      "order": 27,
+      "slide_id": "sld27_type_iii_mid_band_differentiator_90",
+      "fingerprint": "97e27d",
+      "title": "Type III: Mid-Band Differentiator & 90° Phase Shifter",
+      "source": "js/slide-data.js",
+      "note": "notes/sld27_type_iii_mid_band_differentiator_90_97e2.md"
+    },
+    {
+      "order": 28,
+      "slide_id": "sld28_type_iv_full_band_differentiator_edge",
+      "fingerprint": "b007b9",
+      "title": "Type IV: Full-Band Differentiator, Edge Detector & Highpass",
+      "source": "js/slide-data.js",
+      "note": "notes/sld28_type_iv_full_band_differentiator_edge_b007.md"
+    },
+    {
+      "order": 29,
+      "slide_id": "sld29_interactive_lab_compare_all_4_types",
+      "fingerprint": "ef849b",
+      "title": "Interactive Lab: Compare All 4 Types & Locked Knobs Live",
+      "source": "js/slide-data.js",
+      "note": "notes/sld29_interactive_lab_compare_all_4_types_ef84.md"
+    },
+    {
+      "order": 30,
+      "slide_id": "sld30_linear_phase_fir_types_purpose_constraints",
+      "fingerprint": "3982db",
+      "title": "Linear-Phase FIR Types: Purpose & Constraints Table",
+      "source": "js/slide-data.js",
+      "note": "notes/sld30_linear_phase_fir_types_purpose_constraints_3982.md"
+    },
+    {
+      "order": 31,
+      "slide_id": "sld31_step_1_of_filter_design_the",
+      "fingerprint": "bf94a7",
+      "title": "Step 1 of Filter Design: The Impossible \"Brick-Wall\" Dream",
+      "source": "js/slide-data.js",
+      "note": "notes/sld31_step_1_of_filter_design_the_bf94.md"
+    },
+    {
+      "order": 32,
+      "slide_id": "sld32_chopping_to_length_n_the_gibbs",
+      "fingerprint": "12cb80",
+      "title": "Chopping to Length N & The Gibbs Ripples!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld32_chopping_to_length_n_the_gibbs_12cb.md"
+    },
+    {
+      "order": 33,
+      "slide_id": "sld33_softening_the_chop_multiply_by_a",
+      "fingerprint": "caf607",
+      "title": "Softening the Chop: Multiply by a Smooth Window w[n]",
+      "source": "js/slide-data.js",
+      "note": "notes/sld33_softening_the_chop_multiply_by_a_caf6.md"
+    },
+    {
+      "order": 34,
+      "slide_id": "sld34_the_big_trade_off_sharp_cliff",
+      "fingerprint": "fb1c34",
+      "title": "The Big Trade-Off: Sharp Cliff vs. Quiet Floor!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld34_the_big_trade_off_sharp_cliff_fb1c.md"
+    },
+    {
+      "order": 35,
+      "slide_id": "sld35_worked_example_hand_design_a_5",
+      "fingerprint": "47bca3",
+      "title": "Worked Example: Hand-Design a 5-Tap Lowpass FIR Filter",
+      "source": "js/slide-data.js",
+      "note": "notes/sld35_worked_example_hand_design_a_5_47bc.md"
+    },
+    {
+      "order": 36,
+      "slide_id": "sld36_windowing_method_quick_comparison_table",
+      "fingerprint": "9c5b86",
+      "title": "Windowing Method: Quick Comparison Table",
+      "source": "js/slide-data.js",
+      "note": "notes/sld36_windowing_method_quick_comparison_table_9c5b.md"
+    },
+    {
+      "order": 37,
+      "slide_id": "sld37_fir_vs_iir_filters_the_engineering",
+      "fingerprint": "c19eed",
+      "title": "FIR vs. IIR Filters: The Engineering Showdown!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld37_fir_vs_iir_filters_the_engineering_c19e.md"
+    },
+    {
+      "order": 38,
+      "slide_id": "sld38_you_are_the_engineer_choose_fir",
+      "fingerprint": "679e02",
+      "title": "You Are the Engineer: Choose FIR or IIR!",
+      "source": "js/slide-data.js",
+      "note": "notes/sld38_you_are_the_engineer_choose_fir_679e.md"
+    },
+    {
+      "order": 39,
+      "slide_id": "sld39_complete_lecture_summary_all_5_learning",
+      "fingerprint": "0909e4",
+      "title": "Complete Lecture Summary: All 5 Learning Outcomes",
+      "source": "js/slide-data.js",
+      "note": "notes/sld39_complete_lecture_summary_all_5_learning_0909.md"
+    },
+    {
+      "order": 40,
+      "slide_id": "sld40_final_mastery_quiz_all_5_learning",
+      "fingerprint": "4c926f",
+      "title": "Final Mastery Quiz (All 5 Learning Outcomes!)",
+      "source": "js/slide-data.js",
+      "note": "notes/sld40_final_mastery_quiz_all_5_learning_4c92.md"
+    }
+  ]
+}

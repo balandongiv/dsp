@@ -1,0 +1,30 @@
+<section class="dsp_lesson__topic" data-topic="47bca3">
+    <div class="dsp_lesson__comparison">
+      <div class="dsp_lesson__explanation">
+        <h3>4 Simple Exam Steps</h3>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Step 1 — Find Center:</strong> Order <em>M = 4</em> &rArr; center of symmetry is <em>&alpha; = M/2 = 2</em> (Group Delay = 2 samples).</li>
+          <li><strong>Step 2 — Ideal Formula:</strong> <em>h<sub>d</sub>[n] = sin((&pi;/2)(n&minus;2)) / (&pi;(n&minus;2))</em>, and at the center <em>n = 2</em>: <em>h<sub>d</sub>[2] = &omega;<sub>c</sub>/&pi; = 0.5</em>.</li>
+          <li><strong>Step 3 — Plug in n = 0, 1, 2, 3, 4:</strong>
+            <br>• <em>h<sub>d</sub>[2] = 0.500</em>
+            <br>• <em>h<sub>d</sub>[1] = h<sub>d</sub>[3] = sin(&pi;/2)/&pi; = 0.318</em>
+            <br>• <em>h<sub>d</sub>[0] = h<sub>d</sub>[4] = sin(&pi;)/(2&pi;) = 0.000</em>
+          </li>
+          <li><strong>Step 4 — Multiply by Window w[n]:</strong> Toggle Rectangular vs. Hamming on the right to see the final tap numbers!</li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Sanity Check:</strong> Notice <em>h[0]=h[4]</em> and <em>h[1]=h[3]</em>—perfect mirror symmetry (Type I Linear Phase)!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <button class="experiment__action experiment__action--primary" id="p35BtnRect" onclick="setP35Win('rect')">Rectangular Window</button>
+          <button class="experiment__action" id="p35BtnHamm" onclick="setP35Win('hamm')">Hamming Window</button>
+        </div>
+        <table class="dsp_lesson__data" style="margin-bottom:10px;">
+          <thead><tr><th>n</th><th>Ideal h<sub>d</sub>[n]</th><th>Window w[n]</th><th>Final h[n] = h<sub>d</sub>&middot;w</th></tr></thead>
+          <tbody id="p35Tbody"></tbody>
+        </table>
+        <div class="experiment__plot" style="min-height:140px;"><canvas id="canvasP35"></canvas></div>
+        <div class="experiment__caption" id="p35Caption"></div>
+      </div>
+    </div>
+  </section>

@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="3e37c8">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>Industrial Physics Role:</strong> Before any fancy AI or spectrum analysis, physicists verify whether stored numbers reflect <em>real physical motion</em> or a <em>fake acquisition artefact</em>!</div>
+        <div class="applications__examples">
+          <div class="applications__example"><h4>Motor Housing Vibration</h4><p>Accelerometer (m/s²) monitoring 0–400 Hz motion while 1800 Hz gear/switching interference lurks nearby.</p></div>
+          <div class="applications__example"><h4>Audio &amp; Acoustic Capture</h4><p>Microphones recording sound pressure (Pa): too-slow clocks invent fake low-pitched rumble that never existed.</p></div>
+          <div class="applications__example"><h4>Solar PV Inverter Ripple</h4><p>Rapid voltage switching superposed on slow solar changes: minute-averaged loggers cannot reveal fast harmonics.</p></div>
+          <div class="applications__example"><h4>Spinning Wheels &amp; MCUs</h4><p>Why car wheels look like they spin backwards on video, and why microcontroller ADC timers need an exact clock.</p></div>
+        </div>
+        <ul class="dsp_lesson__observations" style="margin-bottom:0;"><li class="dsp_lesson__effect" id="p2DynEffect"></li></ul>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p2Badge">fs = 200 Hz</div>
+          <button class="experiment__increment" onclick="changeVal('p2Fs',-50,updateP2)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Snapshot Rate <em>f<sub>s</sub></em> (for a 180 Hz Motor Shake)</span><span>150 &rarr; 1000 Hz</span></label><input type="range" id="p2Fs" min="150" max="1000" step="50" value="200" oninput="updateP2()"></div>
+          <button class="experiment__increment" onclick="changeVal('p2Fs',50,updateP2)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Real Motor Shake (180 Hz) vs. What Your Computer Sees</div><div class="equation__expression" id="p2EqMain"></div><div class="equation__explanation" id="p2EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP2"></canvas></div>
+        <div class="experiment__caption" id="p2Caption"></div>
+      </div>
+    </div>
+  </section>

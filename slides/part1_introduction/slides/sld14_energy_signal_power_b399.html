@@ -1,0 +1,23 @@
+<section class="dsp_lesson__topic" data-topic="b3996c">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> A camera flash lasts 1 millisecond (<strong>Energy Signal</strong>: finite total energy <em>E</em>, average power <em>P = 0</em> over eternity). A ceiling lamp that stays ON forever has infinite total energy, so we rate it by its steady <strong>Average Power P</strong> (watts per step)!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Energy Signal:</strong> Finite total energy (<span class="dsp_lesson__result">0 &lt; E &lt; &infin;</span>) and <em>P = 0</em>. Examples: short pulses, decaying exponentials.</li>
+          <li><strong>Power Signal:</strong> Infinite energy (<em>E = &infin;</em>), finite average power (<span class="dsp_lesson__parameter">0 &lt; P &lt; &infin;</span>). Examples: periodic sinusoids, unit step <em>u[n]</em>.</li>
+          <li class="dsp_lesson__reading" id="p14DynType"></li>
+          <li class="dsp_lesson__effect" id="p14DynCalc"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Periodic Shortcut:</strong> For a periodic sequence of period <em>N</em>, average power is just one period's energy divided by <em>N</em>: <strong>P = (1/N) &Sigma; |x[n]|<sup>2</sup></strong>!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <button class="experiment__action experiment__action--primary" id="p14BtnE" onclick="setP14Mode('energy')">1. Finite Pulse (Energy Signal)</button>
+          <button class="experiment__action" id="p14BtnP" onclick="setP14Mode('power')">2. Forever Square Wave (Power Signal)</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Energy E vs. Average Power P Comparison</div><div class="equation__expression" id="p14EqMain"></div><div class="equation__explanation" id="p14EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP14"></canvas></div>
+        <div class="experiment__caption" id="p14Caption"></div>
+      </div>
+    </div>
+  </section>

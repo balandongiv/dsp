@@ -1,0 +1,24 @@
+<section class="dsp_lesson__topic" data-topic="ebb883">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Math:</strong> Phase angle <em>&ang;H(e<sup>j&omega;</sup>) = &minus;&tau;<sub>g</sub> &middot; &omega;</em> is a straight line! Its negative slope is the <strong>Group Delay &tau;<sub>g</sub></strong>—the exact number of clock ticks every frequency waits!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Formula:</strong> For a length-<em>N</em> (order <em>M = N&minus;1</em>) linear-phase FIR filter, <span class="dsp_lesson__parameter">&tau;<sub>g</sub> = M / 2 = (N&minus;1)/2</span> samples!</li>
+          <li class="dsp_lesson__reading" id="p18DynDelay"></li>
+          <li class="dsp_lesson__effect" id="p18DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Rule of Thumb:</strong> Longer FIR filters (bigger <em>N</em>) give sharper filtering, but you pay with a longer constant delay <em>(N&minus;1)/2</em>!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p18Badge">N = 3</div>
+          <button class="experiment__increment" onclick="changeVal('p18N',-1,updateP18)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>1 &rarr; 9</span></label><input type="range" id="p18N" min="1" max="9" value="3" oninput="updateP18()"></div>
+          <button class="experiment__increment" onclick="changeVal('p18N',1,updateP18)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Phase &amp; Group Delay for N = <span id="p18EqN">3</span></div><div class="equation__expression" id="p18EqMain"></div><div class="equation__explanation" id="p18EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP18"></canvas></div>
+        <div class="experiment__caption" id="p18Caption"></div>
+      </div>
+    </div>
+  </section>

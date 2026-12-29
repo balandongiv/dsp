@@ -1,0 +1,27 @@
+<section class="dsp_lesson__topic" data-topic="45e680">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>Putting Pages <span data-reference="594c31"></span> &amp; <span data-reference="230996"></span> Together:</strong> The yellow window slides along <em>x[n]</em>, grabs <strong>N</strong> numbers, multiplies each by <strong>1/N</strong>, and adds them up to make <strong>y[n]</strong>!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>No Feedback:</strong> <em>y[n]</em> uses ONLY inputs <em>x</em>—never old outputs <em>y</em>.</li>
+          <li class="dsp_lesson__reading" id="p5DynWindow"></li>
+          <li class="dsp_lesson__reading" id="p5DynWeights"></li>
+          <li class="dsp_lesson__effect" id="p5DynEffect"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Why learn this?</strong> This is the exact 1-line equation you code into C, Python, or an Arduino to filter a real sensor!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p5Badge">N = 1</div>
+          <button class="experiment__increment" onclick="changeVal('p5N',-1,updateP5)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Filter Length (<em>N</em> Taps)</span><span>1 &rarr; 6</span></label><input type="range" id="p5N" min="1" max="6" value="1" oninput="updateP5()"></div>
+          <button class="experiment__increment" onclick="changeVal('p5N',1,updateP5)">+</button>
+          <button class="experiment__action experiment__action--primary" id="p5PlayBtn" onclick="toggleP5()">Pause</button>
+          <button class="experiment__action" onclick="stepP5()">Step +1</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Difference Equation for N = <span id="p5EqN">1</span></div><div class="equation__expression" id="p5EqMain"></div><div class="equation__explanation" id="p5EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP5"></canvas></div>
+        <div class="experiment__caption" id="p5Caption"></div>
+      </div>
+    </div>
+  </section>

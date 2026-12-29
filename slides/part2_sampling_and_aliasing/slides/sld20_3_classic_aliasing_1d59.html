@@ -1,0 +1,21 @@
+<section class="dsp_lesson__topic" data-topic="1d597c">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between;">
+      <table class="dsp_lesson__data">
+        <thead>
+          <tr><th>Scenario</th><th>Input <em>f</em></th><th>Clock <em>f<sub>s</sub></em></th><th>Nyquist <em>f<sub>N</sub></em></th><th>Closest <em>k &middot; f<sub>s</sub></em></th><th>Apparent Alias <em>|f &minus; k f<sub>s</sub>|</em></th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>1. Class Mystery</strong></td><td>180 Hz</td><td>200 Hz</td><td>100 Hz</td><td>1 &times; 200 = 200 Hz</td><td><strong class="dsp_lesson__parameter">|180 &minus; 200| = 20 Hz</strong></td></tr>
+          <tr><td><strong>2. Exit Prompt</strong></td><td>900 Hz</td><td>1000 Hz</td><td>500 Hz</td><td>1 &times; 1000 = 1000 Hz</td><td><strong class="dsp_lesson__parameter">|900 &minus; 1000| = 100 Hz</strong></td></tr>
+          <tr><td><strong>3. Motor Interference</strong></td><td>1800 Hz</td><td>1000 Hz</td><td>500 Hz</td><td>2 &times; 1000 = 2000 Hz</td><td><strong class="dsp_lesson__warning_term">|1800 &minus; 2000| = 200 Hz (Hits 0–400 Hz band!)</strong></td></tr>
+          <tr><td><strong>4. Safe Motor Rate</strong></td><td>1800 Hz</td><td>5000 Hz</td><td>2500 Hz</td><td>0 &times; 5000 = 0 Hz</td><td><strong class="dsp_lesson__result">1800 Hz (No aliasing! f &lt; f<sub>N</sub>)</strong></td></tr>
+        </tbody>
+      </table>
+      <div class="dsp_lesson__analogy" style="margin-top:10px; margin-bottom:0;">
+        <strong>Notice Row 3 vs. Row 4:</strong> At <em>f<sub>s</sub> = 1000 Hz</em>, an unblocked 1800 Hz interference tone folds right down to <strong>200 Hz</strong>—masquerading inside your 0–400 Hz vibration measurement band!
+      </div>
+      <div style="display:flex; justify-content:flex-end; margin-top:8px;">
+        <button class="experiment__action experiment__action--primary" onclick="nextSlide()">Next: Can Software Undo Aliasing? &rarr;</button>
+      </div>
+    </div>
+  </section>

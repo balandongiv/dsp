@@ -1,0 +1,41 @@
+<section class="dsp_lesson__topic" data-topic="e12dee">
+    <div style="flex:1; display:flex; flex-direction:column; gap:10px;">
+      <div class="dsp_lesson__analogy" style="margin-bottom:0;">
+        <strong>Why Are There 4 Types?</strong> Each combination of <em>Symmetry</em> and <em>Length</em> locks different equalizer knobs—giving each type a specific <strong>job (purpose)</strong> in engineering! Click any card to explore it:
+      </div>
+      <div class="fir_classification__types">
+        <div class="fir_classification__type" onclick="goToSlide(24)">
+          <div>
+            <span class="dsp_lesson__badge">Type I • Symmetric + Even M (Odd L)</span>
+            <h3 style="margin-top:4px; color:#12304f;">Purpose: The "Swiss Army Knife" General Filter</h3>
+            <p style="font-size:0.81rem; color:#344e69; margin-top:3px;"><strong>Job:</strong> Default go-to choice for <strong>any</strong> standard filter—Lowpass (LPF), Highpass (HPF), Bandpass (BPF), or Bandstop (BSF)—with a clean whole-sample delay.</p>
+          </div>
+          <div style="font-size:0.8rem; color:var(--green); font-weight:700; margin-top:6px;">Locked Knobs: NONE! (Both &omega;=0 &amp; &omega;=&pi; are free)</div>
+        </div>
+        <div class="fir_classification__type fir_classification__type--ii" onclick="goToSlide(25)">
+          <div>
+            <span class="dsp_lesson__badge dsp_lesson__badge--application">Type II • Symmetric + Odd M (Even L)</span>
+            <h3 style="margin-top:4px; color:#12304f;">Purpose: Even-Tap Lowpass &amp; Half-Sample Shifter</h3>
+            <p style="font-size:0.81rem; color:#344e69; margin-top:3px;"><strong>Job:</strong> Great for <strong>Lowpass (LPF)</strong> and <strong>Bandpass (BPF)</strong> when hardware requires an even number of taps (e.g., 2-tap moving average) or a half-sample delay (1.5, 2.5).</p>
+          </div>
+          <div style="font-size:0.8rem; color:var(--amber); font-weight:700; margin-top:6px;">Locked Knob: &omega; = &pi; stuck at 0 &rarr; NO Highpass / Bandstop!</div>
+        </div>
+        <div class="fir_classification__type fir_classification__type--iii" onclick="goToSlide(26)">
+          <div>
+            <span class="dsp_lesson__badge dsp_lesson__badge--analysis">Type III • Anti-Symmetric + Even M (Odd L)</span>
+            <h3 style="margin-top:4px; color:#12304f;">Purpose: Mid-Band Differentiator &amp; 90&deg; Phase Shifter</h3>
+            <p style="font-size:0.81rem; color:#344e69; margin-top:3px;"><strong>Job:</strong> Built for <strong>Hilbert Transformers</strong> (90&deg; phase shift in radio/5G) and <strong>Bandlimited Differentiators</strong> where you want whole-sample delay and want DC + Nyquist muted.</p>
+          </div>
+          <div style="font-size:0.8rem; color:var(--red); font-weight:700; margin-top:6px;">Locked Knobs: BOTH &omega; = 0 AND &omega; = &pi; stuck at 0!</div>
+        </div>
+        <div class="fir_classification__type fir_classification__type--iv" onclick="goToSlide(27)">
+          <div>
+            <span class="dsp_lesson__badge dsp_lesson__badge--concept">Type IV • Anti-Symmetric + Odd M (Even L)</span>
+            <h3 style="margin-top:4px; color:#12304f;">Purpose: Full-Band Differentiator, Edge Detector &amp; HPF</h3>
+            <p style="font-size:0.81rem; color:#344e69; margin-top:3px;"><strong>Job:</strong> Best choice for <strong>Full-Band Differentiators</strong> (measuring speed/slope), <strong>Image Edge Detectors</strong>, <strong>Hilbert Transformers</strong>, and <strong>Highpass</strong> filters because &omega;=&pi; stays open!</p>
+          </div>
+          <div style="font-size:0.8rem; color:var(--purple); font-weight:700; margin-top:6px;">Locked Knob: &omega; = 0 stuck at 0 &rarr; NO Lowpass!</div>
+        </div>
+      </div>
+    </div>
+  </section>

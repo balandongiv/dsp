@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="2ee7ae">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture a silent room where you clap your hands <strong>ONCE</strong> at time <em>n = 0</em>. That single spike of height <strong>1</strong> (and 0 everywhere else) is the <strong>Unit Impulse &delta;[n]</strong>—the "atom" of all discrete signals!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>Definition:</strong> <em>&delta;[n] = 1</em> when <em>n = 0</em>, and <em>0</em> for every other integer <em>n &ne; 0</em>.</li>
+          <li><strong>Shifted Version:</strong> <span class="dsp_lesson__parameter">&delta;[n &minus; k]</span> puts the single spike of height 1 right at <strong>n = k</strong>!</li>
+          <li class="dsp_lesson__reading" id="p16DynPos"></li>
+          <li class="dsp_lesson__effect" id="p16DynJob"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Engineering Purpose:</strong> Hit any DSP filter with a single clap <em>&delta;[n]</em> and record its echo—that echo (the <em>impulse response</em>) reveals the filter's entire DNA!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p16Badge">k = 0</div>
+          <button class="experiment__increment" onclick="changeVal('p16K',-1,updateP16)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Shift Position <em>k</em> in <em>&delta;[n &minus; k]</em></span><span>&minus;4 &rarr; +4</span></label><input type="range" id="p16K" min="-4" max="4" step="1" value="0" oninput="updateP16()"></div>
+          <button class="experiment__increment" onclick="changeVal('p16K',1,updateP16)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Shifted Unit Impulse</div><div class="equation__expression" id="p16EqMain"></div><div class="equation__explanation" id="p16EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP16"></canvas></div>
+        <div class="experiment__caption" id="p16Caption"></div>
+      </div>
+    </div>
+  </section>

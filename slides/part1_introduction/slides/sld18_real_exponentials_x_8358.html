@@ -1,0 +1,25 @@
+<section class="dsp_lesson__topic" data-topic="835898">
+    <div class="dsp_lesson__demonstration">
+      <div class="dsp_lesson__explanation">
+        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Each step multiplies the previous height by <strong>a</strong>! If <em>a = 0.8</em>, every step keeps 80% (like a bouncing ball dying down). If <em>a = 1.2</em>, it snowballs upward! If <em>a &lt; 0</em>, it flips sign every step!</div>
+        <ul class="dsp_lesson__observations">
+          <li><strong>|a| &lt; 1 (Stable Decay):</strong> Dies smoothly to 0 (Finite Energy!).</li>
+          <li><strong>|a| &gt; 1 (Unstable Growth):</strong> Explodes to infinity!</li>
+          <li><strong>a &lt; 0 (Alternating):</strong> Bounces positive/negative every single sample!</li>
+          <li class="dsp_lesson__reading" id="p18DynBeh"></li>
+        </ul>
+        <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Exponential decay models room reverb fading out, RC circuit discharge, and IIR digital filter smoothing!</div>
+      </div>
+      <div class="experiment__simulation">
+        <div class="experiment__sample_count">
+          <div class="experiment__count_value" id="p18Badge">a = 0.70</div>
+          <button class="experiment__increment" onclick="changeVal('p18A',-0.1,updateP18)">&minus;</button>
+          <div class="experiment__parameter"><label><span>Base Multiplier <em>a</em></span><span>&minus;1.2 &rarr; +1.2</span></label><input type="range" id="p18A" min="-1.2" max="1.2" step="0.1" value="0.7" oninput="updateP18()"></div>
+          <button class="experiment__increment" onclick="changeVal('p18A',0.1,updateP18)">+</button>
+        </div>
+        <div class="equation__statement"><div class="equation__label">Live Sequence Values: x[n] = a<sup>n</sup> u[n]</div><div class="equation__expression" id="p18EqMain"></div><div class="equation__explanation" id="p18EqSub"></div></div>
+        <div class="experiment__plot"><canvas id="canvasP18"></canvas></div>
+        <div class="experiment__caption" id="p18Caption"></div>
+      </div>
+    </div>
+  </section>

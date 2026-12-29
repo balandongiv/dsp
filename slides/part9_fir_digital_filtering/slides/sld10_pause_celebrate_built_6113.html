@@ -1,0 +1,21 @@
+<section class="dsp_lesson__topic" data-topic="6113ab">
+    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between;">
+      <table class="dsp_lesson__data">
+        <thead><tr><th>What You Mastered in Part 1</th><th>Plain-English Meaning</th><th>Formula / Rule</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Difference Equation</strong></td><td>Weighted average of the last <em>N</em> input cups</td><td>y[n] = &Sigma;<sub>k=0</sub><sup>N&minus;1</sup> b<sub>k</sub> x[n&minus;k]</td></tr>
+          <tr><td><strong>Impulse Response h[n]</strong></td><td>Finite echo fingerprint after 1 single clap &delta;[n]</td><td>h[n] = b<sub>n</sub> (0 &le; n &le; N&minus;1), else 0</td></tr>
+          <tr><td><strong>Unit Delay z<sup>&minus;1</sup></strong></td><td>A 1-clock-tick waiting room (memory box)</td><td>x[n] &rarr; [z<sup>&minus;1</sup>] &rarr; x[n&minus;1]</td></tr>
+          <tr><td><strong>Direct Form Structure</strong></td><td>The actual tapped delay line circuit</td><td>N&minus;1 delays, N mults, N&minus;1 adders</td></tr>
+        </tbody>
+      </table>
+      <div class="dsp_lesson__analogy" style="margin-top:14px; margin-bottom:0; padding:14px;">
+        <strong>Now Let's Ask Two Big Engineering Questions (Part 2):</strong><br>
+        1. Can this machine ever go crazy, screech, or explode? &rarr; <strong>BIBO Stability</strong>!<br>
+        2. How do we analyze which frequencies (bass vs. buzz) it keeps or mutes? &rarr; <strong>System Function H(z), Poles &amp; Zeros</strong>!
+      </div>
+      <div style="display:flex; justify-content:flex-end; margin-top:10px;">
+        <button class="experiment__action experiment__action--primary" onclick="nextSlide()">Enter Part 2: What Is BIBO Stability? &rarr;</button>
+      </div>
+    </div>
+  </section>
