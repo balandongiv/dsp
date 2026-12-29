@@ -1,8 +1,8 @@
 {
   "deck": "part1-wavelet-transform-mra",
-  "title": "Wavelet Transform & Multiresolution Analysis",
+  "title": "Wavelet Transform, Multiresolution Analysis & Industry Applications",
   "lecturer": "",
-  "source": "lesson plan",
+  "source": "lesson plan; user request for industrial applications and 2025-2026 wavelet trends with animations on every slide",
   "big_screen_only": false,
   "slides": [
     {
@@ -10,7 +10,7 @@
       "file": "slides/cover.html",
       "layout": "cover",
       "tool": "none",
-      "source_text": "Wavelet Transform & Multiresolution Analysis \u2014 Impulse and transient detection \u2014 application-first, blog-style, ~40 minutes",
+      "source_text": "Wavelet Transform & Multiresolution Analysis \u2014 Impulse detection, industry applications & AI",
       "assumed": [
         "lecturer name, e-mail, and version not given; placeholders used",
         "part1 prefix used because lecture number was not given",
@@ -167,6 +167,140 @@
       "assumed": [],
       "flags": [
         "labels below 40 px in drawing (34-38 px)"
+      ]
+    },
+    {
+      "id": "bearing-impact-train-isolation",
+      "file": "slides/bearing-impact-train-isolation.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Rolling-element bearing condition monitoring: periodic outer-race impacts (BPFO) isolated by small-scale wavelet energy.",
+      "assumed": [
+        "topic 1 take-home points drafted for predictive maintenance",
+        "interactive Fault severity slider driving a synthetic rotating-bearing vibration example explicitly labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-30 px)"
+      ]
+    },
+    {
+      "id": "variable-speed-gearbox-tracking",
+      "file": "slides/variable-speed-gearbox-tracking.html",
+      "layout": "evidence-canvas",
+      "tool": "canvas 2d animation",
+      "source_text": "Variable-speed rotating machinery (wind turbines, gearboxes, EVs) fault tracking with CWT vs smeared FFT.",
+      "assumed": [
+        "real 24-scale Morlet CWT and 36-bin DFT computed on a synthetic speed-ramp chirp + impacts labeled 'Example variable-speed signal'"
+      ],
+      "flags": [
+        "canvas labels scale dynamically below 40 px on smaller viewports"
+      ]
+    },
+    {
+      "id": "pv-dc-arc-fault-detection",
+      "file": "slides/pv-dc-arc-fault-detection.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Photovoltaic (PV) DC arc fault detection and localization using high-frequency wavelet details.",
+      "assumed": [
+        "topic 2 take-home points drafted for energy and power grids",
+        "synthetic DC string current + arc burst example labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-30 px)"
+      ]
+    },
+    {
+      "id": "transformer-quasi-dc-bias",
+      "file": "slides/transformer-quasi-dc-bias.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Metro-induced non-stationary quasi-DC bias in utility power transformers extracted via wavelet coarse approximation.",
+      "assumed": [
+        "synthetic AC neutral current + transient metro-rail surge labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (26-32 px)"
+      ]
+    },
+    {
+      "id": "structural-crack-onset-timing",
+      "file": "slides/structural-crack-onset-timing.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Structural health monitoring (wind turbine blades, bridges): acoustic emission crack onset timing via fine-scale wavelet modulus peaks.",
+      "assumed": [
+        "topic 3 take-home points drafted for structures and industrial IoT",
+        "two-sensor elastic wave propagation animation labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-28 px)"
+      ]
+    },
+    {
+      "id": "iiot-impulsive-noise-resilience",
+      "file": "slides/iiot-impulsive-noise-resilience.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Industrial IoT wireless communication using Discrete Wavelet Packet Transform (DWPT) to resist impulsive factory noise.",
+      "assumed": [
+        "synthetic wireless packet stream + impulsive switching burst labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (22-32 px)"
+      ]
+    },
+    {
+      "id": "edge-scalogram-cnn-pipeline",
+      "file": "slides/edge-scalogram-cnn-pipeline.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Industry 4.0 edge predictive maintenance: real-time DAQ -> 2D CWT scalogram -> compact CNN running on embedded edge hardware.",
+      "assumed": [
+        "topic 4 take-home points drafted for latest wavelet AI trends",
+        "illustrative probability bars explicitly labeled 'Example scores' (no benchmark numbers invented)"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (22-32 px)"
+      ]
+    },
+    {
+      "id": "learnable-wavelet-neural-layers",
+      "file": "slides/learnable-wavelet-neural-layers.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "2025-2026 trend: Learnable wavelet neural networks (WKN / Learnable DWT / LWCNet) tuning parametric wavelet scale and frequency via backpropagation.",
+      "assumed": [
+        "illustrative Morlet kernel convergence and exponential training loss labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-30 px)"
+      ]
+    },
+    {
+      "id": "empirical-wavelet-adaptive-bands",
+      "file": "slides/empirical-wavelet-adaptive-bands.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "2025-2026 trend: Empirical Wavelet Transform (EWT) adaptively placing filter boundaries at spectral valleys instead of rigid dyadic octaves.",
+      "assumed": [
+        "synthetic 3-mode example spectrum labeled 'example spectrum'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-32 px)"
+      ]
+    },
+    {
+      "id": "digital-twin-and-explainable-alarms",
+      "file": "slides/digital-twin-and-explainable-alarms.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "2025-2026 trend: Physics-guided wavelet residuals combined with Digital Twins and explainable operator alerts (XAI).",
+      "assumed": [
+        "synthetic scale-by-scale residual bars labeled 'example'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-32 px)"
       ]
     }
   ]

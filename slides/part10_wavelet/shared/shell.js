@@ -135,17 +135,17 @@
 })();
 (() => {
   'use strict';
-  const WORDS = ['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'];
   const make = (tag, className, ...kids) => { const n = document.createElement(tag); if (className) n.className = className; n.append(...kids); return n; };
   const drawing = (paths) => { const t = document.createElement('template'); t.innerHTML = `<svg class="special-icon" viewBox="0 0 120 120" aria-hidden="true">${paths || ''}</svg>`; return t.content.firstChild; };
   function topicCards(topics, current, starts) {
     const nav = make('nav', 'special-right');
     nav.setAttribute('aria-label', 'Lecture topics');
     nav.style.setProperty('--cols', topics.length <= 4 ? 1 : 2);
+    nav.classList.toggle('is-dense', topics.length > 8);
     topics.forEach((topic, i) => {
       const state = current === null ? '' : i < current ? 'is-covered' : i === current ? 'is-current' : 'is-future';
-      const sign = state === 'is-current' ? make('span', 'special-state', 'Incoming topic') : drawing(topic.icon);
-      const head = make('span', 'special-head', String(i + 1).padStart(2, '0') + (state === 'is-covered' ? ' ✓' : ''), sign);
+      const index = make('span', 'special-index', String(i + 1).padStart(2, '0') + (state === 'is-covered' ? ' ✓' : ''));
+      const head = make('span', 'special-head', index, drawing(topic.icon));
       const card = make('a', `special-topic ${state}`, head, make('span', 'special-name', topic.name));
       if (starts[i]) card.href = starts[i];
       if (state === 'is-current') card.setAttribute('aria-current', 'step');
@@ -156,7 +156,6 @@
     return nav;
   }
   function buildTopicSlides(slides, topics, lead) {
-    if (topics.length < 3 || topics.length > 8) console.error(`HouseDeck: a road map holds 3 to 8 topics, not ${topics.length}. Group the topics.`);
     const starts = topics.map((_, i) => {
       const at = slides.findIndex((s) => s.dataset.kind === 'outline' && +s.dataset.topic === i + 1), fp = at < 0 ? '' : slides[at].dataset.slideFp;
       return at < 0 ? '' : fp ? `#/s/${fp}` : `#/slide/${at + 1}`;
@@ -165,24 +164,23 @@
       const topic = topics[slide.dataset.topic - 1];
       if (topic) slide.dataset.section = `${slide.dataset.topic}. ${topic.name}`;
       if (slide.dataset.kind === 'roadmap') {
-        const title = `${WORDS[topics.length] || topics.length}-topic road map`;
-        slide.dataset.title = slide.dataset.title || title;
-        const intro = make('section', 'special-intro', make('p', 'special-kicker', 'Lecture outline'), make('h2', '', title));
+        const title = 'Lecture roadmap';
+        slide.dataset.title = title;
+        const intro = make('section', 'special-intro', make('h2', '', title));
         if (lead) intro.append(make('p', 'special-lead', lead));
         intro.append(drawing(topics[0].icon));
         slide.append(intro, topicCards(topics, null, starts));
       } else if (slide.dataset.kind === 'outline') {
-        slide.dataset.title = slide.dataset.title || `Lecture outline: ${topic.name}`;
+        slide.dataset.title = `Lecture outline: ${topic.name}`;
         const points = make('ul', 'special-points', ...topic.points.map((p) => make('li', '', p)));
-        slide.append(make('section', 'special-intro', make('p', 'special-kicker', 'Lecture outline'), make('h2', '', topic.name), points, drawing(topic.icon)),
+        slide.append(make('section', 'special-intro', make('p', 'special-kicker', `Topic ${slide.dataset.topic} of ${topics.length}`), make('h2', '', topic.name), points, drawing(topic.icon)),
           topicCards(topics, slide.dataset.topic - 1, starts));
       }
     });
   }
   window.HouseDeck = { buildTopicSlides };
 })();
-/* Shell of index.html. Deck.start({ deck, lead, topics, slides: [{ id, title, topic, file }] }).
-   With topics it adds the road map after the cover and an outline before the first slide of each topic. */
+/* One lecture sequence with stable slide addresses from both source decks. */
 (() => {
   'use strict';
   /* First 6 characters of SHA-256: the fixed address of a slide. Never write one by hand. */
@@ -207,21 +205,31 @@
     return (H[0] >>> 0).toString(16).padStart(8, '0').slice(0, 6);
   }
   const slug = (text) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50).replace(/-$/, '');
-  function start({ deck, lead = '', topics = [], slides: list }) {
+  function start({ lead, sections }) {
     const stage = document.querySelector('.house-stage'), slides = [], frames = new Map();
-    const add = (data) => {
-      const s = document.createElement('article'); s.className = 'child-slide';
-      Object.entries(data).forEach(([k, v]) => { if (v) s.dataset[k] = v; });
-      s.dataset.slideFp = sha6(`slide-note-link:v2:${deck}:${data.slideId}`);
-      stage.append(s); slides.push(s);
+    const add = (deck, data) => {
+      const slide = document.createElement('article');
+      slide.className = 'child-slide';
+      Object.entries(data).forEach(([key, value]) => { if (value) slide.dataset[key] = value; });
+      slide.dataset.slideFp = sha6(`slide-note-link:v2:${deck}:${data.slideId}`);
+      stage.append(slide);
+      slides.push(slide);
     };
-    const content = ({ id, title, topic, file }) => add({ slideId: id, title, topic, file, section: topic ? '' : 'Opening' });
-    list.filter((s) => !s.topic || !topics.length).forEach(content);
-    if (topics.length) {
-      add({ slideId: 'topic-road-map', kind: 'roadmap', section: 'Opening' });
-      topics.forEach((topic, i) => { add({ slideId: `outline-${slug(topic.name)}`, kind: 'outline', topic: i + 1 }); list.filter((s) => s.topic === i + 1).forEach(content); });
-      HouseDeck.buildTopicSlides(slides, topics, lead);
-    }
+    const opening = sections[0];
+    const cover = opening.slides.find((slide) => slide.id === 'cover');
+    add(opening.deck, { slideId: cover.id, title: cover.title, file: cover.file, section: 'Opening' });
+    add(opening.deck, { slideId: 'topic-road-map', kind: 'roadmap', section: 'Opening' });
+    let topicNumber = 0;
+    sections.forEach(({ deck, topics, slides: list }) => {
+      topics.forEach((topic, i) => {
+        topicNumber += 1;
+        add(deck, { slideId: `outline-${slug(topic.name)}`, kind: 'outline', topic: topicNumber });
+        list.filter((slide) => slide.topic === i + 1).forEach(({ id, title, file }) => {
+          add(deck, { slideId: id, title, file, topic: topicNumber });
+        });
+      });
+    });
+    HouseDeck.buildTopicSlides(slides, sections.flatMap((section) => section.topics), lead);
     let current = 0;
     const send = (i, message) => { const f = frames.get(i); if (f && f.ready) f.node.contentWindow.postMessage(message, '*'); };
     function load(i) {

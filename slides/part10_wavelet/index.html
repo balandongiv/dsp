@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wavelet Transform &amp; Multiresolution Analysis</title><link rel="stylesheet" href="shared/house.css">
+<title>Wavelet Transform, Multiresolution Analysis &amp; Industry Applications</title><link rel="stylesheet" href="shared/house.css">
 </head>
 <body>
 <main class="house-stage" aria-label="Lecture slides"></main>
@@ -12,30 +12,55 @@
 <script src="shared/shell.js"></script>
 <script>
 Deck.start({
-  deck: 'part1-wavelet-transform-mra',
-  lead: 'Why wavelets exist, how multiresolution works, and how they isolate impulses.',
-  topics: [
-    { name: 'Why STFT falls short', icon: '<rect x="18" y="24" width="84" height="72" rx="8"/><path d="M18 60H48L56 32L64 88L72 60H102"/>', points: ['STFT uses one fixed window for every frequency.', 'Impulses and slow waves need different time scales at once.'] },
-    { name: 'Core idea of wavelets', icon: '<path d="M12 60C22 60 28 54 36 30C44 6 52 108 60 60C68 12 76 114 84 90C92 66 98 60 108 60"/>', points: ['Wavelets analyze a signal at multiple time scales simultaneously.', 'A short pulse stretches for slow trends and compresses for fast details.'] },
-    { name: 'Multiresolution analysis', icon: '<path d="M60 18L104 98H16Z"/><path d="M44 48H76M30 74H90"/>', points: ['MRA splits a signal into coarse trends and fine detail levels.', 'Each pyramid level captures what changed at that time scale.'] },
-    { name: 'CWT, DWT & impulses', icon: '<path d="M16 92H104M24 92V68M44 92V56M64 92V22M84 92V62M100 92V76"/><circle cx="64" cy="22" r="8"/>', points: ['Use CWT for visual scalograms and DWT for compact feature levels.', 'Small-scale coefficients pinpoint sharp impulses in time.'] },
-    { name: 'Choosing a wavelet', icon: '<circle cx="60" cy="60" r="42"/><circle cx="60" cy="60" r="18"/><path d="M60 18V32M60 88V102M18 60H32M88 60H102"/>', points: ['Start with Morlet for visuals, db4 or sym for impulses, and Haar for basics.', 'Wavelets complement FFT, PSD, and STFT rather than replacing them.'] },
-    { name: 'Pitfalls & applications', icon: '<path d="M22 64L46 88L98 32"/><rect x="14" y="14" width="92" height="92" rx="14"/>', points: ['Compare against baselines, detrend raw data, and avoid excess levels.', 'Match wavelet scale to event duration across engineering domains.'] },
-  ],
-  slides: [
-    { id: 'cover', title: 'Cover', file: 'slides/cover.html' },
-    { id: 'stft-fixed-window-tradeoff', title: 'STFT fixed-window tradeoff', topic: 1, file: 'slides/stft-fixed-window-tradeoff.html' },
-    { id: 'where-impulses-and-slow-waves-collide', title: 'Where impulses and slow waves collide', topic: 1, file: 'slides/where-impulses-and-slow-waves-collide.html' },
-    { id: 'wavelets-adapt-window-to-frequency', title: 'Wavelets adapt window to frequency', topic: 2, file: 'slides/wavelets-adapt-window-to-frequency.html' },
-    { id: 'wavelet-stretches-and-slides', title: 'Wavelet stretches and slides', topic: 2, file: 'slides/wavelet-stretches-and-slides.html' },
-    { id: 'multiresolution-decomposition-pyramid', title: 'Multiresolution decomposition pyramid', topic: 3, file: 'slides/multiresolution-decomposition-pyramid.html' },
-    { id: 'cwt-vs-dwt-practical-view', title: 'CWT vs DWT practical view', topic: 4, file: 'slides/cwt-vs-dwt-practical-view.html' },
-    { id: 'impulse-detection-pipeline', title: 'Impulse detection pipeline', topic: 4, file: 'slides/impulse-detection-pipeline.html' },
-    { id: 'choosing-a-wavelet', title: 'Choosing a wavelet', topic: 5, file: 'slides/choosing-a-wavelet.html' },
-    { id: 'wavelets-vs-stft-vs-psd', title: 'Wavelets vs STFT vs PSD', topic: 5, file: 'slides/wavelets-vs-stft-vs-psd.html' },
-    { id: 'common-mistakes-and-fixes', title: 'Common mistakes and fixes', topic: 6, file: 'slides/common-mistakes-and-fixes.html' },
-    { id: 'four-application-domains', title: 'Four application domains', topic: 6, file: 'slides/four-application-domains.html' },
-    { id: 'safe-defaults-and-design-mindset', title: 'Safe defaults and design mindset', topic: 6, file: 'slides/safe-defaults-and-design-mindset.html' },
+  lead: 'Start with the limits of fixed windows, learn how wavelets isolate transients, and apply the same ideas to industrial monitoring and AI.',
+  sections: [
+    {
+      deck: 'part1-wavelet-transform-mra',
+      topics: [
+        { name: 'Why STFT falls short', icon: '<rect x="18" y="24" width="84" height="72" rx="8"/><path d="M18 60H48L56 32L64 88L72 60H102"/>', points: ['STFT uses one fixed window for every frequency.', 'Impulses and slow waves need different time scales at once.'] },
+        { name: 'Core idea of wavelets', icon: '<path d="M12 60C22 60 28 54 36 30C44 6 52 108 60 60C68 12 76 114 84 90C92 66 98 60 108 60"/>', points: ['Wavelets analyze a signal at multiple time scales simultaneously.', 'A short pulse stretches for slow trends and compresses for fast details.'] },
+        { name: 'Multiresolution analysis', icon: '<path d="M60 18L104 98H16Z"/><path d="M44 48H76M30 74H90"/>', points: ['MRA splits a signal into coarse trends and fine detail levels.', 'Each pyramid level captures what changed at that time scale.'] },
+        { name: 'CWT, DWT & impulses', icon: '<path d="M16 92H104M24 92V68M44 92V56M64 92V22M84 92V62M100 92V76"/><circle cx="64" cy="22" r="8"/>', points: ['Use CWT for visual scalograms and DWT for compact feature levels.', 'Small-scale coefficients pinpoint sharp impulses in time.'] },
+        { name: 'Choosing a wavelet', icon: '<circle cx="60" cy="60" r="42"/><circle cx="60" cy="60" r="18"/><path d="M60 18V32M60 88V102M18 60H32M88 60H102"/>', points: ['Start with Morlet for visuals, db4 or sym for impulses, and Haar for basics.', 'Wavelets complement FFT, PSD, and STFT rather than replacing them.'] },
+        { name: 'Pitfalls & applications', icon: '<path d="M22 64L46 88L98 32"/><rect x="14" y="14" width="92" height="92" rx="14"/>', points: ['Detrend the signal, limit decomposition depth, and compare against a baseline.', 'Match scale to event duration before applying the method to machine faults.'] },
+      ],
+      slides: [
+        { id: 'cover', title: 'Cover', file: 'slides/cover.html' },
+        { id: 'stft-fixed-window-tradeoff', title: 'STFT fixed-window tradeoff', topic: 1, file: 'slides/stft-fixed-window-tradeoff.html' },
+        { id: 'where-impulses-and-slow-waves-collide', title: 'Where impulses and slow waves collide', topic: 1, file: 'slides/where-impulses-and-slow-waves-collide.html' },
+        { id: 'wavelets-adapt-window-to-frequency', title: 'Wavelets adapt window to frequency', topic: 2, file: 'slides/wavelets-adapt-window-to-frequency.html' },
+        { id: 'wavelet-stretches-and-slides', title: 'Wavelet stretches and slides', topic: 2, file: 'slides/wavelet-stretches-and-slides.html' },
+        { id: 'multiresolution-decomposition-pyramid', title: 'Multiresolution decomposition pyramid', topic: 3, file: 'slides/multiresolution-decomposition-pyramid.html' },
+        { id: 'cwt-vs-dwt-practical-view', title: 'CWT vs DWT practical view', topic: 4, file: 'slides/cwt-vs-dwt-practical-view.html' },
+        { id: 'impulse-detection-pipeline', title: 'Impulse detection pipeline', topic: 4, file: 'slides/impulse-detection-pipeline.html' },
+        { id: 'choosing-a-wavelet', title: 'Choosing a wavelet', topic: 5, file: 'slides/choosing-a-wavelet.html' },
+        { id: 'wavelets-vs-stft-vs-psd', title: 'Wavelets vs STFT vs PSD', topic: 5, file: 'slides/wavelets-vs-stft-vs-psd.html' },
+        { id: 'common-mistakes-and-fixes', title: 'Common mistakes and fixes', topic: 6, file: 'slides/common-mistakes-and-fixes.html' },
+        { id: 'four-application-domains', title: 'Four application domains', topic: 6, file: 'slides/four-application-domains.html' },
+        { id: 'safe-defaults-and-design-mindset', title: 'Safe defaults and design mindset', topic: 6, file: 'slides/safe-defaults-and-design-mindset.html' },
+      ],
+    },
+    {
+      deck: 'part2-wavelets-in-industry',
+      topics: [
+        { name: 'Predictive maintenance', icon: '<circle cx="60" cy="60" r="42"/><circle cx="60" cy="60" r="18"/><circle cx="60" cy="30" r="5"/><circle cx="90" cy="60" r="5"/><circle cx="60" cy="90" r="5"/><circle cx="30" cy="60" r="5"/>', points: ['Apply small-scale impulse detection to early bearing impacts in noisy vibration.', 'Adapt the analysis scale to track gearbox faults as machine speed changes.'] },
+        { name: 'Energy & power grids', icon: '<path d="M68 14L30 66H58L50 106L90 52H62Z"/>', points: ['High-frequency wavelet details catch solar PV DC arcs before fires start.', 'Coarse approximations isolate non-stationary DC bias in utility transformers.'] },
+        { name: 'Structures & IoT', icon: '<rect x="16" y="24" width="88" height="72" rx="8"/><path d="M56 24L46 54L64 64L52 96"/>', points: ['Fine-scale modulus peaks pinpoint acoustic crack onset across structures.', 'Wavelet packet sub-bands shield factory wireless links from impulse noise.'] },
+        { name: 'Latest trends: Wavelet AI', icon: '<circle cx="28" cy="36" r="10"/><circle cx="28" cy="84" r="10"/><circle cx="92" cy="60" r="12"/><path d="M38 39L80 56M38 81L80 64"/>', points: ['Learnable wavelet layers and adaptive EWT make fault AI compact and interpretable.', 'Edge scalogram CNNs and digital twins bring trusted alarms to the shop floor.'] },
+      ],
+      slides: [
+        { id: 'bearing-impact-train-isolation', title: 'Bearing impact isolation', topic: 1, file: 'slides/bearing-impact-train-isolation.html' },
+        { id: 'variable-speed-gearbox-tracking', title: 'Variable-speed fault tracking', topic: 1, file: 'slides/variable-speed-gearbox-tracking.html' },
+        { id: 'pv-dc-arc-fault-detection', title: 'Solar PV DC arc detection', topic: 2, file: 'slides/pv-dc-arc-fault-detection.html' },
+        { id: 'transformer-quasi-dc-bias', title: 'Transformer quasi-DC bias', topic: 2, file: 'slides/transformer-quasi-dc-bias.html' },
+        { id: 'structural-crack-onset-timing', title: 'Structural crack onset timing', topic: 3, file: 'slides/structural-crack-onset-timing.html' },
+        { id: 'iiot-impulsive-noise-resilience', title: 'Industrial IoT impulse resilience', topic: 3, file: 'slides/iiot-impulsive-noise-resilience.html' },
+        { id: 'edge-scalogram-cnn-pipeline', title: 'Edge scalogram CNN pipeline', topic: 4, file: 'slides/edge-scalogram-cnn-pipeline.html' },
+        { id: 'learnable-wavelet-neural-layers', title: 'Learnable wavelet neural layers', topic: 4, file: 'slides/learnable-wavelet-neural-layers.html' },
+        { id: 'empirical-wavelet-adaptive-bands', title: 'Empirical Wavelet Transform', topic: 4, file: 'slides/empirical-wavelet-adaptive-bands.html' },
+        { id: 'digital-twin-and-explainable-alarms', title: 'Digital twins & explainable alarms', topic: 4, file: 'slides/digital-twin-and-explainable-alarms.html' },
+      ],
+    },
   ],
 });
 </script>

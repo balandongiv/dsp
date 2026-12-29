@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Industrial IoT impulse resilience</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-iiot-impulsive-noise-resilience; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-iiot-impulsive-noise-resilience" data-topic="3" data-slide-id="iiot-impulsive-noise-resilience" data-slide-title="Industrial IoT impulse resilience">
+  <div class="wayfinding-bar"><span>3. Structures &amp; IoT</span></div>
+  <h2 class="assertion-headline">Wavelet packet sub-bands shield industrial IoT links from impulse noise.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Animated Industrial IoT channel hit by a factory switching impulse showing how Wavelet Packet Transform localizes the burst into one time slot while keeping neighboring data packets intact">
+      <!-- Top: Noisy factory wireless signal -->
+      <rect x="20" y="16" width="1600" height="210" rx="14" fill="#f8fafc" stroke="#173b65" stroke-width="4"/>
+      <text x="48" y="56" font-size="32" font-weight="800" fill="#173b65">Factory wireless channel (example: sensor packet stream + motor switching burst)</text>
+      <line x1="56" y1="146" x2="1584" y2="146" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 8"/>
+      <path data-part="chan-wave" d="" fill="none" stroke="#3571d5" stroke-width="4"/>
+      <path data-part="chan-burst" d="" fill="none" stroke="#b45309" stroke-width="6"/>
+      <text data-part="burst-lbl" x="904" y="96" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e" opacity="0">Impulsive interference</text>
+
+      <!-- Bottom: DWPT time-frequency packet grid -->
+      <rect x="20" y="250" width="1600" height="364" rx="14" fill="#f8fafc" stroke="#075aa6" stroke-width="4"/>
+      <text x="48" y="298" font-size="32" font-weight="800" fill="#075aa6">DWPT receiver filter bank: burst stays localized in one time column</text>
+      <g><rect data-slot="0-0" x="56" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-0" x="144" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-1" x="246" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-1" x="334" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-2" x="436" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-2" x="524" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-3" x="626" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-3" x="714" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-4" x="816" y="324" width="176" height="52" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="3" opacity="0"/><text data-slot-txt="0-4" x="904" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#92400e" opacity="0">Impulse</text><rect data-slot="0-5" x="1006" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-5" x="1094" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-6" x="1196" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-6" x="1284" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="0-7" x="1386" y="324" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="0-7" x="1474" y="358" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 1</text><rect data-slot="1-0" x="56" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-0" x="144" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-1" x="246" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-1" x="334" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-2" x="436" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-2" x="524" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-3" x="626" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-3" x="714" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-4" x="816" y="390" width="176" height="52" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="3" opacity="0"/><text data-slot-txt="1-4" x="904" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#92400e" opacity="0">Impulse</text><rect data-slot="1-5" x="1006" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-5" x="1094" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-6" x="1196" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-6" x="1284" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="1-7" x="1386" y="390" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="1-7" x="1474" y="424" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 2</text><rect data-slot="2-0" x="56" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-0" x="144" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-1" x="246" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-1" x="334" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-2" x="436" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-2" x="524" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-3" x="626" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-3" x="714" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-4" x="816" y="456" width="176" height="52" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="3" opacity="0"/><text data-slot-txt="2-4" x="904" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#92400e" opacity="0">Impulse</text><rect data-slot="2-5" x="1006" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-5" x="1094" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-6" x="1196" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-6" x="1284" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="2-7" x="1386" y="456" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="2-7" x="1474" y="490" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 3</text><rect data-slot="3-0" x="56" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-0" x="144" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-1" x="246" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-1" x="334" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-2" x="436" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-2" x="524" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-3" x="626" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-3" x="714" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-4" x="816" y="522" width="176" height="52" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="3" opacity="0"/><text data-slot-txt="3-4" x="904" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#92400e" opacity="0">Impulse</text><rect data-slot="3-5" x="1006" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-5" x="1094" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-6" x="1196" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-6" x="1284" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text><rect data-slot="3-7" x="1386" y="522" width="176" height="52" rx="8" fill="#e7f2ff" stroke="#075aa6" stroke-width="3" opacity="0"/><text data-slot-txt="3-7" x="1474" y="556" text-anchor="middle" font-size="22" font-weight="700" fill="#173b65" opacity="0">Data 4</text></g>
+      <text data-part="footer-note" x="820" y="600" text-anchor="middle" font-size="26" font-weight="800" fill="#1b7f4b" opacity="0">7 of 8 time slots stay clean; error-correcting codes recover the single impacted slot</text>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const X0 = 56, X1 = 1584, N = 260;
+  const sig = (u) => {
+    const carrier = 0.34 * Math.sin(2 * Math.PI * 14 * u) * Math.cos(2 * Math.PI * 3 * u);
+    const d = (u - 0.56) / 0.018;
+    const burst = 1.05 * Math.exp(-0.5 * d * d) * Math.cos(10 * d);
+    return carrier + burst;
+  };
+  const mk = (uA, uB, frac) => {
+    if (frac <= uA) return '';
+    const hi = Math.min(uB, frac);
+    const pts = Math.max(2, Math.round(N * (hi - uA)));
+    let d = '';
+    for (let i = 0; i <= pts; i++) {
+      const u = uA + (hi - uA) * (i / pts);
+      d += (i ? 'L' : 'M') + (X0 + u * (X1 - X0)).toFixed(1) + ' ' + (146 - 58 * sig(u)).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('iiot-impulsive-noise-resilience', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+      const pSig = ramp(0, 3.0);
+      part('chan-wave').setAttribute('d', mk(0, 1, pSig));
+      part('chan-burst').setAttribute('d', mk(0.51, 0.61, pSig));
+      part('burst-lbl').setAttribute('opacity', pSig > 0.56 ? '1' : '0');
+
+      for (let c = 0; c < 8; c++) {
+        const op = ramp(2.8 + c * 0.45, 3.3 + c * 0.45).toFixed(2);
+        for (let r = 0; r < 4; r++) {
+          slide.querySelector(`[data-slot="${r}-${c}"]`).setAttribute('opacity', op);
+          slide.querySelector(`[data-slot-txt="${r}-${c}"]`).setAttribute('opacity', op);
+        }
+      }
+      part('footer-note').setAttribute('opacity', ramp(6.8, 7.6).toFixed(2));
+    },
+  });
+}
+</script>
+</body>
+</html>

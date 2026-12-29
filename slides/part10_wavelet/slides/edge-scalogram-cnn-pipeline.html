@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edge scalogram CNN pipeline</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-edge-scalogram-cnn-pipeline; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-edge-scalogram-cnn-pipeline" data-topic="4" data-slide-id="edge-scalogram-cnn-pipeline" data-slide-title="Edge scalogram CNN pipeline">
+  <div class="wayfinding-bar"><span>4. Latest trends: Wavelet AI</span></div>
+  <h2 class="assertion-headline">Edge devices run lightweight CNNs directly on live wavelet scalograms.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Animated four-stage edge AI predictive maintenance pipeline: sensor DAQ streams vibration into a 2D CWT scalogram, scanned by a compact CNN kernel to output live machine health classification">
+      <!-- Stage 1: Sensor DAQ -->
+      <rect x="20" y="88" width="330" height="450" rx="16" fill="#f8fafc" stroke="#173b65" stroke-width="4"/>
+      <text x="185" y="140" text-anchor="middle" font-size="32" font-weight="800" fill="#173b65">1. Sensor DAQ</text>
+      <rect x="44" y="176" width="282" height="220" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="3"/>
+      <path data-part="daq-sig" d="" fill="none" stroke="#173b65" stroke-width="4.5"/>
+      <text x="185" y="454" text-anchor="middle" font-size="26" font-weight="700" fill="#475569">Live accelerometer</text>
+      <text x="185" y="492" text-anchor="middle" font-size="26" font-weight="700" fill="#475569">on motor or pump</text>
+
+      <!-- Arrow 1->2 -->
+      <path d="M350 312 H444 M424 294 L448 312 L424 330" fill="none" stroke="#075aa6" stroke-width="6"/>
+      <circle data-part="pkt1" cx="350" cy="312" r="10" fill="#b45309" opacity="0"/>
+
+      <!-- Stage 2: 2D CWT Scalogram -->
+      <rect x="454" y="88" width="330" height="450" rx="16" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+      <text x="619" y="140" text-anchor="middle" font-size="32" font-weight="800" fill="#075aa6">2. CWT Scalogram</text>
+      <rect x="484" y="170" width="270" height="230" rx="10" fill="#0f172a"/>
+      <g><rect data-sc="0-0" x="494" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="0-1" x="536" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="0-2" x="578" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="0-3" x="620" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="0-4" x="662" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="0-5" x="704" y="180" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="1-0" x="494" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="1-1" x="536" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="1-2" x="578" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="1-3" x="620" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="1-4" x="662" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="1-5" x="704" y="222" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="2-0" x="494" y="264" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="2-1" x="536" y="264" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="2-2" x="578" y="264" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="2-3" x="620" y="264" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="2-4" x="662" y="264" width="38" height="38" rx="4" fill="#3571d5" opacity="0"/><rect data-sc="2-5" x="704" y="264" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="3-0" x="494" y="306" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="3-1" x="536" y="306" width="38" height="38" rx="4" fill="#f59e0b" opacity="0"/><rect data-sc="3-2" x="578" y="306" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="3-3" x="620" y="306" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="3-4" x="662" y="306" width="38" height="38" rx="4" fill="#f59e0b" opacity="0"/><rect data-sc="3-5" x="704" y="306" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="4-0" x="494" y="348" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="4-1" x="536" y="348" width="38" height="38" rx="4" fill="#f59e0b" opacity="0"/><rect data-sc="4-2" x="578" y="348" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="4-3" x="620" y="348" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/><rect data-sc="4-4" x="662" y="348" width="38" height="38" rx="4" fill="#f59e0b" opacity="0"/><rect data-sc="4-5" x="704" y="348" width="38" height="38" rx="4" fill="#1e3a5f" opacity="0"/></g>
+      <rect data-part="cnn-win" x="494" y="180" width="80" height="80" rx="6" fill="none" stroke="#fef3c7" stroke-width="5" opacity="0"/>
+      <text x="619" y="454" text-anchor="middle" font-size="26" font-weight="700" fill="#173b65">1D signal becomes</text>
+      <text x="619" y="492" text-anchor="middle" font-size="26" font-weight="700" fill="#173b65">2D time-scale image</text>
+
+      <!-- Arrow 2->3 -->
+      <path d="M784 312 H878 M858 294 L882 312 L858 330" fill="none" stroke="#075aa6" stroke-width="6"/>
+      <circle data-part="pkt2" cx="784" cy="312" r="10" fill="#b45309" opacity="0"/>
+
+      <!-- Stage 3: Compact Edge CNN -->
+      <rect x="888" y="88" width="330" height="450" rx="16" fill="#f8fafc" stroke="#3571d5" stroke-width="4"/>
+      <text x="1053" y="140" text-anchor="middle" font-size="32" font-weight="800" fill="#173b65">3. Edge CNN</text>
+      <!-- Feature map layers -->
+      <g data-part="cnn-l1" opacity="0.25">
+        <rect x="920" y="196" width="66" height="176" rx="8" fill="#dbeafe" stroke="#075aa6" stroke-width="3"/>
+        <text x="953" y="294" text-anchor="middle" font-size="22" font-weight="800" fill="#075aa6">Conv</text>
+      </g>
+      <g data-part="cnn-l2" opacity="0.25">
+        <rect x="1020" y="220" width="66" height="128" rx="8" fill="#bfdbfe" stroke="#075aa6" stroke-width="3"/>
+        <text x="1053" y="294" text-anchor="middle" font-size="22" font-weight="800" fill="#075aa6">Pool</text>
+      </g>
+      <g data-part="cnn-l3" opacity="0.25">
+        <rect x="1120" y="244" width="66" height="80" rx="8" fill="#fff6e9" stroke="#b45309" stroke-width="3"/>
+        <text x="1153" y="292" text-anchor="middle" font-size="22" font-weight="800" fill="#92400e">Head</text>
+      </g>
+      <text x="1053" y="454" text-anchor="middle" font-size="26" font-weight="700" fill="#475569">Runs on embedded</text>
+      <text x="1053" y="492" text-anchor="middle" font-size="26" font-weight="700" fill="#475569">MCU or edge SBC</text>
+
+      <!-- Arrow 3->4 -->
+      <path d="M1218 312 H1302 M1282 294 L1306 312 L1282 330" fill="none" stroke="#b45309" stroke-width="6"/>
+      <circle data-part="pkt3" cx="1218" cy="312" r="10" fill="#b45309" opacity="0"/>
+
+      <!-- Stage 4: Live Diagnosis -->
+      <rect x="1312" y="88" width="308" height="450" rx="16" fill="#fff6e9" stroke="#b45309" stroke-width="4"/>
+      <text x="1466" y="140" text-anchor="middle" font-size="32" font-weight="800" fill="#92400e">4. Live Status</text>
+
+      <text x="1338" y="218" font-size="24" font-weight="700" fill="#173b65">Outer-race fault</text>
+      <rect x="1338" y="232" width="256" height="28" rx="6" fill="#e2e8f0"/>
+      <rect data-part="bar-fault" x="1338" y="232" width="0" height="28" rx="6" fill="#b45309"/>
+
+      <text x="1338" y="308" font-size="24" font-weight="700" fill="#173b65">Unbalance</text>
+      <rect x="1338" y="322" width="256" height="28" rx="6" fill="#e2e8f0"/>
+      <rect data-part="bar-unbal" x="1338" y="322" width="0" height="28" rx="6" fill="#3571d5"/>
+
+      <text x="1338" y="398" font-size="24" font-weight="700" fill="#173b65">Healthy</text>
+      <rect x="1338" y="412" width="256" height="28" rx="6" fill="#e2e8f0"/>
+      <rect data-part="bar-ok" x="1338" y="412" width="0" height="28" rx="6" fill="#1b7f4b"/>
+
+      <text x="1466" y="502" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">Example scores</text>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const mkSig = (frac) => {
+    if (frac <= 0) return '';
+    const N = 90, lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      const x = 58 + u * 254;
+      const d1 = (u - 0.30) / 0.04, d2 = (u - 0.74) / 0.04;
+      const v = 22 * Math.sin(16 * u) + 54 * Math.exp(-0.5 * d1 * d1) * Math.cos(5 * d1) + 52 * Math.exp(-0.5 * d2 * d2) * Math.cos(5 * d2);
+      d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + (286 - v).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('edge-scalogram-cnn-pipeline', {
+    seconds: 9, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      // Stage 1: Signal streams in
+      part('daq-sig').setAttribute('d', mkSig(ramp(0, 1.8)));
+
+      // Packet 1->2
+      const p1 = ramp(1.6, 2.3);
+      part('pkt1').setAttribute('cx', (350 + p1 * 94).toFixed(1));
+      part('pkt1').setAttribute('opacity', p1 > 0 && p1 < 1 ? '1' : '0');
+
+      // Stage 2: Scalogram tiles fill left to right
+      for (let c = 0; c < 6; c++) {
+        const op = ramp(2.2 + c * 0.22, 2.6 + c * 0.22).toFixed(2);
+        for (let r = 0; r < 5; r++) {
+          slide.querySelector(`[data-sc="${r}-${c}"]`).setAttribute('opacity', op);
+        }
+      }
+
+      // Scanning CNN receptive-field window over scalogram (3.8..5.6s)
+      const pScan = ramp(3.8, 5.6);
+      const win = part('cnn-win');
+      if (pScan > 0 && pScan < 1) {
+        const col = Math.floor(pScan * 12) % 4;
+        const row = Math.floor(pScan * 3);
+        win.setAttribute('x', (494 + col * 42).toFixed(1));
+        win.setAttribute('y', (180 + Math.min(3, row) * 42).toFixed(1));
+        win.setAttribute('opacity', '1');
+      } else {
+        win.setAttribute('opacity', pScan >= 1 ? '0.9' : '0');
+        if (pScan >= 1) { win.setAttribute('x', '620'); win.setAttribute('y', '296'); }
+      }
+
+      // Packet 2->3
+      const p2 = ramp(5.2, 5.9);
+      part('pkt2').setAttribute('cx', (784 + p2 * 94).toFixed(1));
+      part('pkt2').setAttribute('opacity', p2 > 0 && p2 < 1 ? '1' : '0');
+
+      // Stage 3: CNN layers light up
+      part('cnn-l1').setAttribute('opacity', (0.25 + 0.75 * ramp(5.6, 6.2)).toFixed(2));
+      part('cnn-l2').setAttribute('opacity', (0.25 + 0.75 * ramp(6.1, 6.7)).toFixed(2));
+      part('cnn-l3').setAttribute('opacity', (0.25 + 0.75 * ramp(6.6, 7.2)).toFixed(2));
+
+      // Packet 3->4
+      const p3 = ramp(7.0, 7.6);
+      part('pkt3').setAttribute('cx', (1218 + p3 * 84).toFixed(1));
+      part('pkt3').setAttribute('opacity', p3 > 0 && p3 < 1 ? '1' : '0');
+
+      // Stage 4: Classification bars grow
+      const p4 = ramp(7.5, 8.8);
+      part('bar-fault').setAttribute('width', (228 * p4).toFixed(1));
+      part('bar-unbal').setAttribute('width', (28 * p4).toFixed(1));
+      part('bar-ok').setAttribute('width', (14 * p4).toFixed(1));
+    },
+  });
+}
+</script>
+</body>
+</html>

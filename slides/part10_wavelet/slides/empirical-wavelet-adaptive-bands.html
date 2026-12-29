@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Empirical Wavelet Transform</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-empirical-wavelet-adaptive-bands; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-empirical-wavelet-adaptive-bands" data-topic="4" data-slide-id="empirical-wavelet-adaptive-bands" data-slide-title="Empirical Wavelet Transform">
+  <div class="wayfinding-bar"><span>4. Latest trends: Wavelet AI</span></div>
+  <h2 class="assertion-headline">Empirical Wavelet Transform adapts filter boundaries to the signal itself.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Animated comparison of fixed dyadic DWT octave boundaries slicing across a resonant peak versus Empirical Wavelet Transform boundaries automatically sliding into spectral valleys to isolate each mode cleanly">
+      <!-- Top: Fixed DWT dyadic split -->
+      <rect x="20" y="16" width="1600" height="284" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+      <text x="48" y="58" font-size="32" font-weight="800" fill="#173b65">Standard DWT: rigid octave boundaries can split a fault peak in half</text>
+      <line x1="60" y1="256" x2="1580" y2="256" stroke="#475569" stroke-width="3"/>
+      <path data-part="spec1" d="" fill="#e2e8f0" stroke="#475569" stroke-width="4"/>
+      <!-- Fixed dyadic cut lines at 1/8, 1/4, 1/2 -->
+      <line x1="250" y1="86" x2="250" y2="256" stroke="#b3261e" stroke-width="4" stroke-dasharray="10 6"/>
+      <line x1="440" y1="86" x2="440" y2="256" stroke="#b3261e" stroke-width="4" stroke-dasharray="10 6"/>
+      <line x1="820" y1="86" x2="820" y2="256" stroke="#b3261e" stroke-width="5" stroke-dasharray="10 6"/>
+      <g data-part="dwt-warn" opacity="0">
+        <rect x="650" y="92" width="340" height="48" rx="8" fill="#fee2e2" stroke="#b3261e" stroke-width="3"/>
+        <text x="820" y="125" text-anchor="middle" font-size="25" font-weight="800" fill="#b3261e">Cuts through Mode 2!</text>
+      </g>
+
+      <!-- Bottom: Empirical Wavelet Transform adaptive boundaries -->
+      <rect x="20" y="324" width="1600" height="290" rx="14" fill="#f8fafc" stroke="#075aa6" stroke-width="4"/>
+      <text x="48" y="368" font-size="32" font-weight="800" fill="#075aa6">Empirical Wavelet Transform (EWT): boundaries lock onto spectral valleys</text>
+      <line x1="60" y1="564" x2="1580" y2="564" stroke="#475569" stroke-width="3"/>
+
+      <!-- Adaptive shaded filter bands -->
+      <rect data-part="band0" x="60" y="400" width="380" height="164" fill="#e7f2ff" opacity="0.65"/>
+      <rect data-part="band1" x="440" y="400" width="380" height="164" fill="#fff6e9" opacity="0.72"/>
+      <rect data-part="band2" x="820" y="400" width="760" height="164" fill="#dcfce7" opacity="0.55"/>
+
+      <path data-part="spec2" d="" fill="none" stroke="#173b65" stroke-width="5"/>
+
+      <!-- Sliding EWT boundary lines -->
+      <line data-part="cut1" x1="440" y1="392" x2="440" y2="564" stroke="#075aa6" stroke-width="6"/>
+      <line data-part="cut2" x1="820" y1="392" x2="820" y2="564" stroke="#075aa6" stroke-width="6"/>
+
+      <text data-part="lbl0" x="280" y="434" text-anchor="middle" font-size="26" font-weight="800" fill="#075aa6" opacity="0">Mode 1 (Shaft)</text>
+      <text data-part="lbl1" x="820" y="434" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e" opacity="0">Mode 2 (Fault resonance)</text>
+      <text data-part="lbl2" x="1340" y="434" text-anchor="middle" font-size="26" font-weight="800" fill="#166534" opacity="0">Mode 3 (High band)</text>
+      <text x="820" y="600" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">Frequency (example spectrum) →</text>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const X0 = 60, X1 = 1580, N = 220;
+  // 3 distinct spectral modes: peak1 at u=0.17, peak2 right on the dyadic 0.50 cut!, peak3 at u=0.81
+  const spec = (u) => {
+    const m1 = 0.72 * Math.exp(-Math.pow((u - 0.17) / 0.055, 2));
+    const m2 = 0.96 * Math.exp(-Math.pow((u - 0.50) / 0.075, 2));
+    const m3 = 0.64 * Math.exp(-Math.pow((u - 0.81) / 0.060, 2));
+    return 0.04 + m1 + m2 + m3;
+  };
+  const mkSpec = (yb, close) => {
+    let d = close ? `M${X0} ${yb}` : '';
+    for (let i = 0; i <= N; i++) {
+      const u = i / N;
+      const x = X0 + u * (X1 - X0);
+      const y = yb - 148 * spec(u);
+      d += (i === 0 && !close ? 'M' : 'L') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }
+    if (close) d += `L${X1} ${yb}Z`;
+    return d;
+  };
+  const S1 = mkSpec(256, true);
+  const S2 = mkSpec(564, false);
+
+  Slide.start('empirical-wavelet-adaptive-bands', {
+    seconds: 8, loop: false,
+    setup(slide) {
+      slide.querySelector('[data-part="spec1"]').setAttribute('d', S1);
+      slide.querySelector('[data-part="spec2"]').setAttribute('d', S2);
+    },
+    draw(t, slide) {
+      const ramp = (a, b) => { const p = Math.max(0, Math.min(1, (t - a) / (b - a))); return p * p * (3 - 2 * p); };
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      part('dwt-warn').setAttribute('opacity', ramp(0.8, 1.6).toFixed(2));
+
+      // EWT cuts glide from dyadic positions (440, 820) to true valleys (u=0.33 -> 562, u=0.67 -> 1078)
+      const pMove = ramp(2.4, 5.6);
+      const c1 = 440 + (562 - 440) * pMove;
+      const c2 = 820 + (1078 - 820) * pMove;
+
+      part('cut1').setAttribute('x1', c1.toFixed(1)); part('cut1').setAttribute('x2', c1.toFixed(1));
+      part('cut2').setAttribute('x1', c2.toFixed(1)); part('cut2').setAttribute('x2', c2.toFixed(1));
+
+      part('band0').setAttribute('width', (c1 - 60).toFixed(1));
+      part('band1').setAttribute('x', c1.toFixed(1)); part('band1').setAttribute('width', (c2 - c1).toFixed(1));
+      part('band2').setAttribute('x', c2.toFixed(1)); part('band2').setAttribute('width', (1580 - c2).toFixed(1));
+
+      const op = ramp(5.8, 6.8).toFixed(2);
+      part('lbl0').setAttribute('opacity', op);
+      part('lbl1').setAttribute('opacity', op);
+      part('lbl2').setAttribute('opacity', op);
+    },
+  });
+}
+</script>
+</body>
+</html>

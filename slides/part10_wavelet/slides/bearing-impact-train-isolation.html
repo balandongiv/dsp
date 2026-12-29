@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bearing impact isolation</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-bearing-impact-train-isolation; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-bearing-impact-train-isolation" data-topic="1" data-slide-id="bearing-impact-train-isolation" data-slide-title="Bearing impact isolation">
+  <div class="wayfinding-bar"><span>1. Predictive maintenance</span></div>
+  <h2 class="assertion-headline">Wavelets expose early bearing impacts buried under machine vibration.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Each roller striking an outer-race spall emits a brief decaying ring.</p>
+      <p>Small-scale wavelet details strip away shaft hum and lock onto every impact.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Animated rotating ball bearing with an outer-race defect driving a noisy example vibration waveform and a clean small-scale wavelet detail trace showing periodic impacts">
+        <!-- Left: Rotating bearing schematic -->
+        <rect x="16" y="16" width="298" height="588" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="165" y="58" text-anchor="middle" font-size="30" font-weight="800" fill="#173b65">Rotating bearing</text>
+        <text x="165" y="92" text-anchor="middle" font-size="24" font-weight="600" fill="#475569">Outer-race spall</text>
+
+        <circle cx="165" cy="310" r="118" fill="#ffffff" stroke="#173b65" stroke-width="14"/>
+        <circle cx="165" cy="310" r="46" fill="#e2e8f0" stroke="#475569" stroke-width="8"/>
+        <!-- Spall defect notch at top of outer race (165, 198) -->
+        <polygon points="154,191 165,209 176,191" fill="#b45309"/>
+        <circle data-part="flash" cx="165" cy="212" r="24" fill="#f59e0b" opacity="0"/>
+        <g data-part="cage"><circle data-ball="0" cx="243.0" cy="310.0" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="1" cx="220.2" cy="365.2" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="2" cx="165.0" cy="388.0" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="3" cx="109.8" cy="365.2" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="4" cx="87.0" cy="310.0" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="5" cx="109.8" cy="254.8" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="6" cx="165.0" cy="232.0" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/><circle data-ball="7" cx="220.2" cy="254.8" r="18" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/></g>
+        <text x="165" y="476" text-anchor="middle" font-size="24" font-weight="700" fill="#92400e">Defect hit → impulse</text>
+        <text data-part="hit-readout" x="165" y="518" text-anchor="middle" font-size="26" font-weight="800" fill="#075aa6">Early spall</text>
+
+        <!-- Top right: Raw accelerometer vibration -->
+        <rect x="334" y="16" width="770" height="282" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="358" y="56" font-size="28" font-weight="800" fill="#173b65">Raw vibration (example: hum + noise + impacts)</text>
+        <line x1="358" y1="184" x2="1080" y2="184" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 8"/>
+        <path data-part="raw-wave" d="" fill="none" stroke="#475569" stroke-width="3.5" stroke-linejoin="round"/>
+        <line data-part="scan1" x1="358" y1="74" x2="358" y2="282" stroke="#075aa6" stroke-width="3" stroke-dasharray="8 6"/>
+
+        <!-- Bottom right: Small-scale wavelet detail envelope -->
+        <rect x="334" y="320" width="770" height="284" rx="14" fill="#f8fafc" stroke="#075aa6" stroke-width="3"/>
+        <text x="358" y="360" font-size="28" font-weight="800" fill="#075aa6">Small-scale wavelet energy |W(t)|</text>
+        <line x1="358" y1="556" x2="1080" y2="556" stroke="#475569" stroke-width="3"/>
+        <line x1="358" y1="482" x2="1080" y2="482" stroke="#b45309" stroke-width="3" stroke-dasharray="10 6"/>
+        <text x="1076" y="472" text-anchor="end" font-size="24" font-weight="800" fill="#92400e">Alarm threshold</text>
+        <path data-part="wav-fill" d="" fill="#fff6e9" stroke="none"/>
+        <path data-part="wav-line" d="" fill="none" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>
+        <text x="719" y="592" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">Periodic spacing reveals Ball Pass Frequency (BPFO)</text>
+      </svg>
+    </div>
+  </div>
+  <div class="scene-controls">
+    <label for="bearing-impact-train-isolation-sev">Fault severity</label>
+    <input id="bearing-impact-train-isolation-sev" type="range" min="0" max="2" step="0.05" value="1">
+    <output for="bearing-impact-train-isolation-sev">Early spall</output>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const X0 = 358, X1 = 1080, N = 260;
+  const HITS = [0.16, 0.38, 0.60, 0.82];
+  const rawVal = (u, sev) => {
+    const hum = 0.55 * Math.sin(2 * Math.PI * 3.0 * u) + 0.22 * Math.cos(2 * Math.PI * 7.2 * u);
+    const noise = 0.14 * Math.sin(97 * u) + 0.11 * Math.cos(163 * u);
+    let imp = 0;
+    for (let k = 0; k < HITS.length; k++) {
+      const dt = u - HITS[k];
+      if (dt >= 0 && dt < 0.08) imp += (0.55 * sev) * Math.exp(-dt * 65) * Math.sin(420 * dt);
+    }
+    return hum + noise + imp;
+  };
+  const wavEnv = (u, sev) => {
+    let base = 0.08 + 0.04 * Math.abs(Math.sin(67 * u));
+    for (let k = 0; k < HITS.length; k++) {
+      const d = (u - (HITS[k] + 0.008)) / 0.015;
+      base += (0.85 * sev) * Math.exp(-0.5 * d * d);
+    }
+    return Math.min(1.65, base);
+  };
+
+  Slide.start('bearing-impact-train-isolation', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const sev = +slide.querySelector('input').value;
+      const p = Math.min(1, Math.max(0, t / 8));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      // Rotate bearing cage so a ball passes the top defect at each hit time
+      const deg = (p / 0.22) * 45 - 32.7;
+      part('cage').setAttribute('transform', `rotate(${deg.toFixed(1)} 165 310)`);
+
+      // Impact flash whenever p is near a hit and sev > 0.1
+      let flash = 0;
+      for (let k = 0; k < HITS.length; k++) {
+        const dist = Math.abs(p - HITS[k]);
+        if (dist < 0.03) flash = Math.max(flash, (1 - dist / 0.03) * Math.min(1, sev));
+      }
+      part('flash').setAttribute('opacity', flash.toFixed(2));
+
+      const lim = Math.max(1, Math.round(N * p));
+      let rd = '', wd = '', fd = '';
+      let lastX = X0;
+      for (let i = 0; i <= lim; i++) {
+        const u = i / N;
+        const x = X0 + u * (X1 - X0);
+        const ry = 184 - 58 * rawVal(u, sev);
+        const wy = 556 - 102 * wavEnv(u, sev);
+        rd += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + ry.toFixed(1);
+        wd += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + wy.toFixed(1);
+        fd += (i ? 'L' : `M${x.toFixed(1)} 556L`) + x.toFixed(1) + ' ' + wy.toFixed(1);
+        lastX = x;
+      }
+      fd += `L${lastX.toFixed(1)} 556Z`;
+      part('raw-wave').setAttribute('d', rd);
+      part('wav-line').setAttribute('d', wd);
+      part('wav-fill').setAttribute('d', fd);
+      part('scan1').setAttribute('x1', lastX.toFixed(1));
+      part('scan1').setAttribute('x2', lastX.toFixed(1));
+
+      const label = sev < 0.25 ? 'Healthy' : sev < 1.35 ? 'Early spall' : 'Severe spall';
+      slide.querySelector('output').textContent = label;
+      const hr = part('hit-readout');
+      hr.textContent = label;
+      hr.setAttribute('fill', sev < 0.25 ? '#1b7f4b' : sev < 1.35 ? '#075aa6' : '#b3261e');
+    },
+  });
+}
+</script>
+</body>
+</html>

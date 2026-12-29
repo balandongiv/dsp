@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transformer quasi-DC bias</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-transformer-quasi-dc-bias; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-transformer-quasi-dc-bias" data-topic="2" data-slide-id="transformer-quasi-dc-bias" data-slide-title="Transformer quasi-DC bias">
+  <div class="wayfinding-bar"><span>2. Energy &amp; power grids</span></div>
+  <h2 class="assertion-headline">Wavelets isolate non-stationary DC bias in utility power transformers.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Animated wavelet decomposition of a utility transformer neutral current separating a non-stationary metro-rail quasi-DC surge in the coarse approximation from the steady AC waveform in the detail layer">
+      <!-- Top: Measured neutral current -->
+      <rect x="20" y="16" width="1600" height="218" rx="14" fill="#f8fafc" stroke="#173b65" stroke-width="4"/>
+      <text x="48" y="58" font-size="32" font-weight="800" fill="#173b65">Transformer neutral-point current (example: AC grid + stray metro-rail surge)</text>
+      <line x1="56" y1="154" x2="1584" y2="154" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="10 8"/>
+      <path data-part="total-sig" d="" fill="none" stroke="#173b65" stroke-width="4.5" stroke-linejoin="round"/>
+      <text data-part="metro-tag" x="880" y="102" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e" opacity="0">Metro acceleration surge shifts neutral baseline</text>
+
+      <!-- Down arrows -->
+      <path data-part="split-l" d="M520 234 V288" stroke="#b45309" stroke-width="6" opacity="0"/>
+      <path data-part="split-r" d="M1120 234 V288" stroke="#075aa6" stroke-width="6" opacity="0"/>
+
+      <!-- Bottom Left: Wavelet Coarse Approximation -> Quasi-DC bias -->
+      <g data-part="box-dc" opacity="0">
+        <rect x="20" y="294" width="782" height="318" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="4"/>
+        <text x="48" y="340" font-size="32" font-weight="800" fill="#92400e">Coarse approximation (long scale)</text>
+        <text x="48" y="378" font-size="26" font-weight="600" fill="#475569">Extracts time-varying quasi-DC bias cleanly</text>
+        <line x1="56" y1="538" x2="770" y2="538" stroke="#cbd5e1" stroke-width="2"/>
+        <path data-part="dc-curve" d="" fill="none" stroke="#b45309" stroke-width="7" stroke-linejoin="round"/>
+        <text x="413" y="588" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e">Triggers core-saturation protection</text>
+      </g>
+
+      <!-- Bottom Right: Wavelet Detail -> Clean AC component -->
+      <g data-part="box-ac" opacity="0">
+        <rect x="838" y="294" width="782" height="318" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+        <text x="866" y="340" font-size="32" font-weight="800" fill="#075aa6">Fine details (AC time scale)</text>
+        <text x="866" y="378" font-size="26" font-weight="600" fill="#475569">Retains 50/60 Hz waveform without DC drift</text>
+        <line x1="874" y1="490" x2="1584" y2="490" stroke="#cbd5e1" stroke-width="2"/>
+        <path data-part="ac-curve" d="" fill="none" stroke="#075aa6" stroke-width="5" stroke-linejoin="round"/>
+        <text x="1229" y="588" text-anchor="middle" font-size="26" font-weight="700" fill="#173b65">Conventional FFT smears non-stationary drift</text>
+      </g>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const N = 220;
+  const qdc = (u) => 0.85 * Math.exp(-Math.pow((u - 0.54) / 0.14, 2)) - 0.25 * Math.exp(-Math.pow((u - 0.82) / 0.08, 2));
+  const ac = (u) => 0.36 * Math.sin(2 * Math.PI * 16 * u);
+  const mk = (x0, x1, yc, fn, frac, sy) => {
+    if (frac <= 0) return '';
+    const lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      d += (i ? 'L' : 'M') + (x0 + u * (x1 - x0)).toFixed(1) + ' ' + (yc - sy * fn(u)).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('transformer-quasi-dc-bias', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      part('total-sig').setAttribute('d', mk(56, 1584, 168, (u) => qdc(u) + ac(u), ramp(0, 2.8), 64));
+      part('metro-tag').setAttribute('opacity', ramp(1.4, 2.2).toFixed(2));
+
+      part('split-l').setAttribute('opacity', ramp(2.8, 3.4).toFixed(2));
+      part('box-dc').setAttribute('opacity', ramp(2.8, 3.5).toFixed(2));
+      part('dc-curve').setAttribute('d', mk(56, 770, 538, qdc, ramp(3.2, 5.8), 118));
+
+      part('split-r').setAttribute('opacity', ramp(4.6, 5.2).toFixed(2));
+      part('box-ac').setAttribute('opacity', ramp(4.6, 5.3).toFixed(2));
+      part('ac-curve').setAttribute('d', mk(874, 1584, 490, ac, ramp(5.0, 7.6), 130));
+    },
+  });
+}
+</script>
+</body>
+</html>

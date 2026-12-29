@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital twins & explainable alarms</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-digital-twin-and-explainable-alarms; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-digital-twin-and-explainable-alarms" data-topic="4" data-slide-id="digital-twin-and-explainable-alarms" data-slide-title="Digital twins &amp; explainable alarms">
+  <div class="wayfinding-bar"><span>4. Latest trends: Wavelet AI</span></div>
+  <h2 class="assertion-headline">Physics-guided wavelets feed digital twins and explainable operator alarms.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Animated production loop comparing live machine sensors against a Digital Twin baseline by wavelet scale band to produce an explainable operator alert showing which physical scale triggered the alarm">
+      <!-- Left Column: Live Asset + Digital Twin -->
+      <rect x="20" y="34" width="380" height="250" rx="14" fill="#f8fafc" stroke="#173b65" stroke-width="4"/>
+      <text x="210" y="84" text-anchor="middle" font-size="32" font-weight="800" fill="#173b65">Live Plant Asset</text>
+      <path data-part="live-w" d="" fill="none" stroke="#173b65" stroke-width="4.5"/>
+      <text x="210" y="254" text-anchor="middle" font-size="24" font-weight="700" fill="#475569">Measured vibration &amp; current</text>
+
+      <rect x="20" y="336" width="380" height="250" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+      <text x="210" y="386" text-anchor="middle" font-size="32" font-weight="800" fill="#075aa6">Digital Twin</text>
+      <path data-part="twin-w" d="" fill="none" stroke="#075aa6" stroke-width="4.5" stroke-dasharray="10 6"/>
+      <text x="210" y="556" text-anchor="middle" font-size="24" font-weight="700" fill="#173b65">Expected healthy baseline</text>
+
+      <!-- Connectors to Wavelet Residual Comparison -->
+      <path d="M400 160 C460 160 460 280 510 280" fill="none" stroke="#173b65" stroke-width="5"/>
+      <path d="M400 460 C460 460 460 340 510 340" fill="none" stroke="#075aa6" stroke-width="5"/>
+
+      <!-- Center: Scale-by-Scale Residual Comparison -->
+      <rect x="514" y="34" width="540" height="552" rx="14" fill="#f8fafc" stroke="#3571d5" stroke-width="4"/>
+      <text x="784" y="84" text-anchor="middle" font-size="32" font-weight="800" fill="#173b65">Wavelet Residual by Scale</text>
+      <text x="784" y="122" text-anchor="middle" font-size="24" font-weight="600" fill="#475569">Live energy minus Twin baseline (example)</text>
+
+      <!-- 4 Scale residual bars -->
+      <text x="546" y="198" font-size="26" font-weight="700" fill="#173b65">A3 · Slow load</text>
+      <rect x="546" y="212" width="474" height="36" rx="8" fill="#e2e8f0"/>
+      <rect data-part="res-0" x="546" y="212" width="0" height="36" rx="8" fill="#1b7f4b"/>
+
+      <text x="546" y="298" font-size="26" font-weight="700" fill="#173b65">D3 · Shaft speed</text>
+      <rect x="546" y="312" width="474" height="36" rx="8" fill="#e2e8f0"/>
+      <rect data-part="res-1" x="546" y="312" width="0" height="36" rx="8" fill="#3571d5"/>
+
+      <text x="546" y="398" font-size="26" font-weight="700" fill="#173b65">D2 · Gear mesh</text>
+      <rect x="546" y="412" width="474" height="36" rx="8" fill="#e2e8f0"/>
+      <rect data-part="res-2" x="546" y="412" width="0" height="36" rx="8" fill="#3571d5"/>
+
+      <text x="546" y="498" font-size="26" font-weight="800" fill="#92400e">D1 · Sharp impacts</text>
+      <rect x="546" y="512" width="474" height="36" rx="8" fill="#e2e8f0"/>
+      <rect data-part="res-3" x="546" y="512" width="0" height="36" rx="8" fill="#b45309"/>
+
+      <!-- Connector to Explainable Operator Card -->
+      <path d="M1054 310 H1130 M1110 292 L1134 310 L1110 328" fill="none" stroke="#b45309" stroke-width="6"/>
+
+      <!-- Right: Explainable Operator Dashboard -->
+      <g data-part="xai-card" opacity="0">
+        <rect x="1140" y="34" width="480" height="552" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="4"/>
+        <text x="1380" y="88" text-anchor="middle" font-size="32" font-weight="800" fill="#92400e">Explainable Alert</text>
+        <rect x="1172" y="122" width="416" height="90" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+        <text x="1380" y="160" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e">Trigger: Scale D1 surge</text>
+        <text x="1380" y="196" text-anchor="middle" font-size="24" font-weight="600" fill="#475569">Sub-millisecond bearing impacts</text>
+
+        <text x="1176" y="276" font-size="28" font-weight="800" fill="#173b65">Why operators trust it:</text>
+        <text x="1176" y="330" font-size="26" font-weight="600" fill="#0f172a">• Tied to physical time scale</text>
+        <text x="1176" y="380" font-size="26" font-weight="600" fill="#0f172a">• Checked against twin baseline</text>
+        <text x="1176" y="430" font-size="26" font-weight="600" fill="#0f172a">• No black-box guesswork</text>
+
+        <rect x="1172" y="476" width="416" height="76" rx="10" fill="#1b7f4b"/>
+        <text x="1380" y="524" text-anchor="middle" font-size="28" font-weight="800" fill="#ffffff">Schedule planned inspection</text>
+      </g>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const mk = (yc, withSpikes, frac) => {
+    if (frac <= 0) return '';
+    const N = 100, lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      const x = 48 + u * 324;
+      let v = 26 * Math.sin(2 * Math.PI * 3 * u);
+      if (withSpikes) {
+        const d1 = (u - 0.34) / 0.025, d2 = (u - 0.72) / 0.025;
+        v += 52 * Math.exp(-0.5 * d1 * d1) * Math.cos(5 * d1) + 50 * Math.exp(-0.5 * d2 * d2) * Math.cos(5 * d2);
+      }
+      d += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + (yc - v).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('digital-twin-and-explainable-alarms', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      const pIn = ramp(0, 2.2);
+      part('live-w').setAttribute('d', mk(166, true, pIn));
+      part('twin-w').setAttribute('d', mk(468, false, pIn));
+
+      part('res-0').setAttribute('width', (46 * ramp(2.2, 3.4)).toFixed(1));
+      part('res-1').setAttribute('width', (72 * ramp(2.8, 4.0)).toFixed(1));
+      part('res-2').setAttribute('width', (110 * ramp(3.4, 4.6)).toFixed(1));
+      part('res-3').setAttribute('width', (438 * ramp(4.0, 5.6)).toFixed(1));
+
+      part('xai-card').setAttribute('opacity', ramp(5.8, 7.2).toFixed(2));
+    },
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Variable-speed fault tracking</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-variable-speed-gearbox-tracking; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-variable-speed-gearbox-tracking" data-topic="1" data-slide-id="variable-speed-gearbox-tracking" data-slide-title="Variable-speed fault tracking">
+  <div class="wayfinding-bar"><span>1. Predictive maintenance</span></div>
+  <h2 class="assertion-headline">Adaptive scales keep tracking faults when machine speed ramps up.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <canvas role="img" aria-label="Animated comparison during a wind-turbine or gearbox speed ramp: real Morlet CWT scalogram tracks the rising fault ridge and impacts cleanly while conventional FFT smears the fault across a wide band"></canvas>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const NSIG = 240, NSCALES = 24;
+  // Synthetic example: machine speed ramps from 1x to 2.6x over time, carrying a gear-mesh chirp + 3 transient teeth hits
+  const sig = new Float32Array(NSIG);
+  for (let i = 0; i < NSIG; i++) {
+    const u = i / (NSIG - 1);
+    // Instantaneous frequency rises linearly from f0=6 to f1=19 cycles across window
+    const phase = 2 * Math.PI * (6 * u + 6.5 * u * u);
+    const chirp = 0.72 * Math.sin(phase);
+    const d1 = (u - 0.25) / 0.012, d2 = (u - 0.56) / 0.010, d3 = (u - 0.80) / 0.008;
+    const hits = 0.95 * Math.exp(-0.5 * d1 * d1) * Math.cos(4.2 * d1)
+               + 1.05 * Math.exp(-0.5 * d2 * d2) * Math.cos(4.5 * d2)
+               + 1.10 * Math.exp(-0.5 * d3 * d3) * Math.cos(4.8 * d3);
+    sig[i] = chirp + hits + 0.08 * Math.sin(131 * u);
+  }
+  // Precompute genuine Morlet CWT scalogram (si=0 high freq / small scale at top, si=NSCALES-1 low freq at bottom)
+  const cwt = [];
+  let maxCwt = 1e-6;
+  for (let si = 0; si < NSCALES; si++) {
+    const frac = si / (NSCALES - 1);
+    // Scale from 0.011 (top, high freq) to 0.105 (bottom, low freq)
+    const scale = 0.011 * Math.pow(9.5, frac);
+    const row = new Float32Array(NSIG);
+    for (let i = 0; i < NSIG; i++) {
+      const u0 = i / (NSIG - 1);
+      const half = Math.ceil(2.8 * scale * NSIG);
+      let re = 0, im = 0, norm = 0;
+      const a = Math.max(0, i - half), b = Math.min(NSIG - 1, i + half);
+      for (let j = a; j <= b; j++) {
+        const z = ((j / (NSIG - 1)) - u0) / scale;
+        const env = Math.exp(-0.5 * z * z);
+        re += sig[j] * env * Math.cos(5.2 * z);
+        im += sig[j] * env * Math.sin(5.2 * z);
+        norm += env * env;
+      }
+      const mag = norm > 0 ? Math.hypot(re, im) / Math.sqrt(norm) : 0;
+      row[i] = mag;
+      if (mag > maxCwt) maxCwt = mag;
+    }
+    cwt.push(row);
+  }
+  // Precompute FFT magnitude (DFT at 36 frequency bins matching the vertical axis)
+  const NFFT = 36;
+  const fft = new Float32Array(NFFT);
+  let maxFft = 1e-6;
+  for (let k = 0; k < NFFT; k++) {
+    const freq = 2 + (1 - k / (NFFT - 1)) * 32; // high freq at top (k=0) to low freq at bottom
+    let re = 0, im = 0;
+    for (let i = 0; i < NSIG; i++) {
+      const u = i / (NSIG - 1);
+      const ang = 2 * Math.PI * freq * u;
+      re += sig[i] * Math.cos(ang);
+      im -= sig[i] * Math.sin(ang);
+    }
+    fft[k] = Math.hypot(re, im);
+    if (fft[k] > maxFft) maxFft = fft[k];
+  }
+
+  const heatColor = (v) => {
+    const x = Math.max(0, Math.min(1, v));
+    if (x < 0.35) {
+      const k = x / 0.35;
+      return `rgb(${Math.round(23 + 30 * k)},${Math.round(59 + 54 * k)},${Math.round(101 + 112 * k)})`;
+    } else if (x < 0.72) {
+      const k = (x - 0.35) / 0.37;
+      return `rgb(${Math.round(53 + 178 * k)},${Math.round(113 + 38 * k)},${Math.round(213 - 196 * k)})`;
+    } else {
+      const k = (x - 0.72) / 0.28;
+      return `rgb(${Math.round(231 + 23 * k)},${Math.round(151 + 92 * k)},${Math.round(17 + 182 * k)})`;
+    }
+  };
+  const rrect = (c, x, y, w, h, r) => {
+    const rr = Math.min(r, w / 2, h / 2);
+    c.beginPath(); c.moveTo(x + rr, y);
+    c.arcTo(x + w, y, x + w, y + h, rr); c.arcTo(x + w, y + h, x, y + h, rr);
+    c.arcTo(x, y + h, x, y, rr); c.arcTo(x, y, x + w, y, rr); c.closePath();
+  };
+
+  let ctx = null;
+  Slide.start('variable-speed-gearbox-tracking', {
+    seconds: 9, loop: false,
+    setup(slide) { ctx = slide.querySelector('canvas').getContext('2d'); },
+    draw(t, slide) {
+      const canvas = slide.querySelector('canvas');
+      Slide.fitCanvas(canvas);
+      if (!ctx) return;
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const fs = Math.max(13, Math.round(H * 0.038));
+      const fsSm = Math.max(12, Math.round(H * 0.031));
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+
+      const leftX = W * 0.03, leftW = W * 0.65;
+      const rightX = W * 0.71, rightW = W * 0.26;
+
+      // Top-left: RPM speed ramp + vibration signal
+      const topY = H * 0.04, topH = H * 0.24;
+      ctx.fillStyle = '#f8fafc'; ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2;
+      rrect(ctx, leftX, topY, leftW, topH, 10); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#173b65'; ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.textAlign = 'left'; ctx.textBaseline = 'top';
+      ctx.fillText('Example variable-speed signal (RPM ramping up →)', leftX + 14, topY + 10);
+
+      const p1 = ramp(0, 6.2);
+      const cols = Math.floor(NSIG * p1);
+      ctx.strokeStyle = '#173b65'; ctx.lineWidth = Math.max(2, H * 0.004);
+      ctx.beginPath();
+      for (let i = 0; i < cols; i++) {
+        const x = leftX + 14 + (i / (NSIG - 1)) * (leftW - 28);
+        const y = topY + topH * 0.62 - sig[i] * (topH * 0.19);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      // Bottom-left: Live CWT Scalogram
+      const botY = H * 0.32, botH = H * 0.62;
+      ctx.fillStyle = '#0f172a'; ctx.strokeStyle = '#075aa6'; ctx.lineWidth = 3;
+      rrect(ctx, leftX, botY, leftW, botH, 10); ctx.fill(); ctx.stroke();
+      const padT = H * 0.07, padB = H * 0.06, padX = 14;
+      const plotX = leftX + padX, plotW = leftW - 2 * padX;
+      const plotY = botY + padT, plotH = botH - padT - padB;
+      const cw = plotW / NSIG + 0.8, ch = plotH / NSCALES + 0.8;
+      for (let si = 0; si < NSCALES; si++) {
+        const row = cwt[si];
+        const ry = plotY + (si / NSCALES) * plotH;
+        for (let i = 0; i < cols; i++) {
+          ctx.fillStyle = heatColor(row[i] / maxCwt);
+          ctx.fillRect(plotX + (i / NSIG) * plotW, ry, cw, ch);
+        }
+      }
+      ctx.fillStyle = '#ffffff'; ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Wavelet scalogram: tracks rising fault ridge + sharp impacts', leftX + 14, botY + 10);
+      ctx.fillStyle = '#cbd5e1'; ctx.font = `700 ${fsSm * 0.9}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Time →', leftX + leftW - 88, botY + botH - fsSm * 1.15);
+
+      // Right: Conventional FFT smeared spectrum (appears after p > 0.7)
+      const pFft = ramp(6.2, 8.6);
+      ctx.fillStyle = '#f8fafc'; ctx.strokeStyle = '#b45309'; ctx.lineWidth = 3;
+      rrect(ctx, rightX, botY, rightW, botH, 10); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#92400e'; ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Conventional FFT', rightX + 14, botY + 10);
+      ctx.fillStyle = '#475569'; ctx.font = `600 ${fsSm * 0.88}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Smeared band, no timing', rightX + 14, botY + 14 + fsSm * 1.15);
+
+      if (pFft > 0) {
+        const fx0 = rightX + 18, fW = rightW - 36;
+        const fY0 = plotY + 20, fH = plotH - 20;
+        ctx.fillStyle = 'rgba(180,83,9,0.28)';
+        ctx.strokeStyle = '#b45309'; ctx.lineWidth = Math.max(2.5, H * 0.005);
+        ctx.beginPath();
+        ctx.moveTo(fx0, fY0);
+        for (let k = 0; k < NFFT; k++) {
+          const y = fY0 + (k / (NFFT - 1)) * fH;
+          const x = fx0 + (fft[k] / maxFft) * fW * pFft;
+          ctx.lineTo(x, y);
+        }
+        ctx.lineTo(fx0, fY0 + fH);
+        ctx.closePath();
+        ctx.fill(); ctx.stroke();
+      }
+
+      // Top-right badge
+      ctx.fillStyle = '#e7f2ff'; ctx.strokeStyle = '#075aa6'; ctx.lineWidth = 2;
+      rrect(ctx, rightX, topY, rightW, topH, 10); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#173b65'; ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Why industry switched:', rightX + 14, topY + 14);
+      ctx.fillStyle = '#0f172a'; ctx.font = `600 ${fsSm * 0.9}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Wind turbines & EVs', rightX + 14, topY + 18 + fsSm * 1.45);
+      ctx.fillText('rarely run at fixed RPM.', rightX + 14, topY + 18 + fsSm * 2.65);
+    },
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structural crack onset timing</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-structural-crack-onset-timing; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-structural-crack-onset-timing" data-topic="3" data-slide-id="structural-crack-onset-timing" data-slide-title="Structural crack onset timing">
+  <div class="wayfinding-bar"><span>3. Structures &amp; IoT</span></div>
+  <h2 class="assertion-headline">Wavelet modulus peaks pinpoint crack onset across structures and blades.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>A growing micro-crack launches an acoustic emission wave through the beam.</p>
+      <p>Fine-scale wavelet peaks give crisp arrival times at each sensor to locate damage.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Animated structural beam with two acoustic emission sensors detecting an expanding elastic wave from a crack, with small-scale wavelet modulus traces marking exact arrival times tA and tB">
+        <!-- Top: Composite beam / blade diagram -->
+        <rect x="20" y="16" width="1080" height="176" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="54" font-size="28" font-weight="800" fill="#173b65">Composite blade / bridge beam (example)</text>
+        <rect x="70" y="84" width="980" height="68" rx="10" fill="#e2e8f0" stroke="#475569" stroke-width="4"/>
+
+        <!-- Expanding elastic wave rings from crack at x=360 -->
+        <clipPath id="structural-crack-onset-timing-beam-clip"><rect x="72" y="86" width="976" height="64" rx="8"/></clipPath>
+        <g clip-path="url(#structural-crack-onset-timing-beam-clip)">
+          <circle data-part="ring1" cx="360" cy="118" r="0" fill="none" stroke="#b45309" stroke-width="6" opacity="0"/>
+          <circle data-part="ring2" cx="360" cy="118" r="0" fill="none" stroke="#075aa6" stroke-width="4" opacity="0"/>
+        </g>
+
+        <!-- Crack icon -->
+        <path data-part="crack" d="M360 84 L352 108 L366 116 L356 140" fill="none" stroke="#b3261e" stroke-width="6" opacity="0"/>
+        <text x="360" y="180" text-anchor="middle" font-size="24" font-weight="800" fill="#b3261e">Crack source</text>
+
+        <!-- Sensor A & Sensor B -->
+        <rect x="132" y="62" width="44" height="24" rx="4" fill="#075aa6"/>
+        <text x="154" y="180" text-anchor="middle" font-size="24" font-weight="800" fill="#075aa6">Sensor A</text>
+        <rect x="936" y="62" width="44" height="24" rx="4" fill="#173b65"/>
+        <text x="958" y="180" text-anchor="middle" font-size="24" font-weight="800" fill="#173b65">Sensor B</text>
+
+        <!-- Middle: Sensor A wavelet modulus -->
+        <rect x="20" y="212" width="1080" height="184" rx="14" fill="#f8fafc" stroke="#075aa6" stroke-width="3"/>
+        <text x="44" y="250" font-size="28" font-weight="800" fill="#075aa6">Sensor A — Fine-scale wavelet modulus |W(t)|</text>
+        <line x1="56" y1="364" x2="1064" y2="364" stroke="#475569" stroke-width="3"/>
+        <path data-part="wa" d="" fill="none" stroke="#075aa6" stroke-width="5" stroke-linejoin="round"/>
+        <g data-part="mark-a" opacity="0">
+          <line x1="338" y1="264" x2="338" y2="364" stroke="#b45309" stroke-width="4" stroke-dasharray="8 6"/>
+          <circle cx="338" cy="272" r="9" fill="#b45309"/>
+          <text x="354" y="286" font-size="26" font-weight="800" fill="#92400e">Arrival tA</text>
+        </g>
+
+        <!-- Bottom: Sensor B wavelet modulus -->
+        <rect x="20" y="416" width="1080" height="188" rx="14" fill="#f8fafc" stroke="#173b65" stroke-width="3"/>
+        <text x="44" y="454" font-size="28" font-weight="800" fill="#173b65">Sensor B — Fine-scale wavelet modulus |W(t)|</text>
+        <line x1="56" y1="572" x2="1064" y2="572" stroke="#475569" stroke-width="3"/>
+        <path data-part="wb" d="" fill="none" stroke="#173b65" stroke-width="5" stroke-linejoin="round"/>
+        <g data-part="mark-b" opacity="0">
+          <line x1="712" y1="468" x2="712" y2="572" stroke="#b45309" stroke-width="4" stroke-dasharray="8 6"/>
+          <circle cx="712" cy="482" r="9" fill="#b45309"/>
+          <text x="728" y="496" font-size="26" font-weight="800" fill="#92400e">Arrival tB</text>
+        </g>
+
+        <!-- Delta-t localization span -->
+        <g data-part="delta-badge" opacity="0">
+          <line x1="338" y1="528" x2="712" y2="528" stroke="#b45309" stroke-width="5"/>
+          <rect x="424" y="502" width="202" height="48" rx="10" fill="#fff6e9" stroke="#b45309" stroke-width="3"/>
+          <text x="525" y="535" text-anchor="middle" font-size="26" font-weight="800" fill="#92400e">Δt → position</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const X0 = 56, X1 = 1064, N = 220;
+  const UA = 0.28, UB = 0.65; // Sensor A closer (206px), Sensor B farther (598px)
+  const env = (u, u0, amp) => {
+    let v = 0.05 + 0.03 * Math.abs(Math.sin(91 * u));
+    if (u >= u0 - 0.02) {
+      const d = (u - u0) / 0.014;
+      v += amp * Math.exp(-0.5 * d * d) + (u > u0 ? 0.32 * amp * Math.exp(-(u - u0) * 18) * Math.abs(Math.sin(80 * (u - u0))) : 0);
+    }
+    return Math.min(1.0, v);
+  };
+  const mk = (yc, u0, amp, frac) => {
+    const lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      d += (i ? 'L' : 'M') + (X0 + u * (X1 - X0)).toFixed(1) + ' ' + (yc - 92 * env(u, u0, amp)).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('structural-crack-onset-timing', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const p = Math.min(1, Math.max(0, t / 8));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      part('crack').setAttribute('opacity', Math.min(1, p / 0.08).toFixed(2));
+      const waveDist = Math.max(0, (p - 0.05) * 1020);
+      const r1 = part('ring1'), r2 = part('ring2');
+      r1.setAttribute('r', waveDist.toFixed(1));
+      r1.setAttribute('opacity', waveDist > 0 && waveDist < 680 ? (1 - waveDist / 680).toFixed(2) : '0');
+      const d2 = Math.max(0, waveDist - 55);
+      r2.setAttribute('r', d2.toFixed(1));
+      r2.setAttribute('opacity', d2 > 0 && d2 < 680 ? (0.85 * (1 - d2 / 680)).toFixed(2) : '0');
+
+      part('wa').setAttribute('d', mk(364, UA, 0.96, p));
+      part('wb').setAttribute('d', mk(572, UB, 0.86, p));
+      part('mark-a').setAttribute('opacity', p >= UA + 0.02 ? '1' : '0');
+      part('mark-b').setAttribute('opacity', p >= UB + 0.02 ? '1' : '0');
+      part('delta-badge').setAttribute('opacity', p >= 0.82 ? Math.min(1, (p - 0.82) / 0.12).toFixed(2) : '0');
+    },
+  });
+}
+</script>
+</body>
+</html>
