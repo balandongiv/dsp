@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crest factor compares peak to RMS</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-crest-factor-intuition-formula .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-crest-factor-intuition-formula .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-crest-factor-intuition-formula .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-crest-factor-intuition-formula .viz-box { height: auto; }
+  .slide-crest-factor-intuition-formula .viz-box > svg { height: auto; }
+}
+.slide-crest-factor-intuition-formula .why-card { font-size: calc(2.05 * var(--u)); gap: calc(.9 * var(--u)); }
+.slide-crest-factor-intuition-formula .eq-box { padding: calc(.6 * var(--u)) calc(.85 * var(--u)); border-radius: calc(.5 * var(--u)); background: #fff; color: #173b65; font-family: Consolas, Menlo, monospace; font-size: calc(1.9 * var(--u)); font-weight: 800; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-crest-factor-intuition-formula .why-card { font-size: 16px; }
+  .slide-crest-factor-intuition-formula .eq-box { font-size: 15px; padding: 10px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-crest-factor-intuition-formula" data-topic="4" data-slide-id="crest-factor-intuition-formula" data-slide-title="Crest factor compares peak to RMS">
+  <div class="wayfinding-bar"><span>4. Crest Factor — Peaks vs. Average</span><span>Intuition &amp; Worked Example</span></div>
+  <h2 class="assertion-headline">Crest factor divides the highest peak by the RMS level.</h2>
+  <div class="evidence-canvas why-left">
+    <div class="why-card">
+      <div class="eq-box">CF = max(|x|) / RMS</div>
+      <p><strong>Why learn it:</strong> Fast peak-to-average ratio (dimensionless) for shock, bearing hits, and audio headroom.</p>
+      <p><strong>Same 8-sample pair (RMS = 2.00 m/s²):</strong></p>
+      <p>Smooth: 2.83 / 2.00 = <strong>1.41</strong>. Impulsive: 4.00 / 2.00 = <strong>2.00</strong>.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Comparison of 8-sample smooth sine and impulsive trace both at 2.00 m/s squared RMS with animated peak callipers giving crest factor 1.41 versus 2.00"></canvas>
+        <svg viewBox="0 0 1120 570" aria-hidden="true">
+          <text x="20" y="34" font-size="27" font-weight="700" fill="#075aa6">Smooth wave (synthetic): Peak = 2.83, RMS = 2.00 m/s²</text>
+          <text data-part="cf-a" x="1090" y="34" text-anchor="end" font-size="28" font-weight="800" fill="#075aa6">CF = 1.41</text>
+          <line x1="88" y1="150" x2="1080" y2="150" stroke="#475569" stroke-width="3"/>
+          <line x1="88" y1="54" x2="88" y2="246" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="72" text-anchor="end" font-size="22" fill="#334155">+4</text>
+          <text x="76" y="158" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="76" y="242" text-anchor="end" font-size="22" fill="#334155">−4</text>
+          <text x="1075" y="102" text-anchor="end" font-size="22" font-weight="700" fill="#1b7f4b">RMS = 2.00</text>
+
+          <text x="20" y="308" font-size="27" font-weight="700" fill="#b45309">Impulsive trace (synthetic): Peak = 4.00, RMS = 2.00 m/s²</text>
+          <text data-part="cf-b" x="1090" y="308" text-anchor="end" font-size="28" font-weight="800" fill="#b45309">CF = 2.00</text>
+          <line x1="88" y1="426" x2="1080" y2="426" stroke="#475569" stroke-width="3"/>
+          <line x1="88" y1="330" x2="88" y2="522" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="348" text-anchor="end" font-size="22" fill="#334155">+4</text>
+          <text x="76" y="434" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="76" y="518" text-anchor="end" font-size="22" fill="#334155">−4</text>
+          <text data-part="pk-a" x="420" y="76" font-size="24" font-weight="800" fill="#075aa6" opacity="0">Peak = 2.83 m/s²</text>
+          <text data-part="pk-b" x="420" y="352" font-size="24" font-weight="800" fill="#b3261e" opacity="0">Peak = 4.00 m/s² (2× RMS)</text>
+          <text x="580" y="556" text-anchor="middle" font-size="24" font-weight="700" fill="#334155">Crest factor is dimensionless: (m/s²) ÷ (m/s²)</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const XS = [150, 275, 400, 525, 650, 775, 900, 1025];
+  const SA = [0, 2, 2.8284, 2, 0, -2, -2.8284, -2];
+  const SB = [0, 0, 4, 0, 0, 0, -4, 0];
+  const DOT = Ink.dots([0, 0, 1]);
+  const STEMS_A = SA.map((v, i) => Ink.line([XS[i], 150, XS[i], 150 - v * 21]));
+  const STEMS_B = SB.map((v, i) => Ink.line([XS[i], 426, XS[i], 426 - v * 21]));
+  const RMS_A = Ink.line([88, 150 - 2 * 21, 1080, 150 - 2 * 21]);
+  const RMS_B = Ink.line([88, 426 - 2 * 21, 1080, 426 - 2 * 21]);
+  const PK_A = Ink.line([88, 150 - 2.8284 * 21, 1080, 150 - 2.8284 * 21]);
+  const PK_B = Ink.line([88, 426 - 4 * 21, 1080, 426 - 4 * 21]);
+  const ramp = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+  Slide.start('crest-factor-intuition-formula', {
+    seconds: 7.5,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(1120, 570);
+      const p1 = ramp(t, 0, 2.5), p2 = ramp(t, 2.5, 4.8), p3 = ramp(t, 5.0, 6.8);
+      for (let i = 0; i < 8; i++) {
+        ink.line(STEMS_A[i], { color: '#075aa6', width: 6, to: p1 });
+        if (p1 > 0.8) ink.dots(DOT, { color: '#075aa6' }, Ink.at(XS[i], 150 - SA[i] * 21, 9));
+        if (p2 > 0) {
+          ink.line(STEMS_B[i], { color: '#b45309', width: 6, to: p2 });
+          if (p2 > 0.8) ink.dots(DOT, { color: '#b45309' }, Ink.at(XS[i], 426 - SB[i] * 21, 9));
+        }
+      }
+      if (p3 > 0) {
+        ink.line(RMS_A, { color: '#1b7f4b', width: 3.5, dash: [10, 8], to: p3 });
+        ink.line(RMS_B, { color: '#1b7f4b', width: 3.5, dash: [10, 8], to: p3 });
+        ink.line(PK_A, { color: '#075aa6', width: 3, dash: [6, 6], to: p3 });
+        ink.line(PK_B, { color: '#b3261e', width: 3.5, dash: [6, 6], to: p3 });
+      }
+      ink.end();
+      slide.querySelector('[data-part="pk-a"]').setAttribute('opacity', p3);
+      slide.querySelector('[data-part="pk-b"]').setAttribute('opacity', p3);
+      slide.querySelector('[data-part="cf-a"]').textContent = p3 > 0.5 ? 'CF = 1.41' : 'CF = …';
+      slide.querySelector('[data-part="cf-b"]').textContent = p3 > 0.5 ? 'CF = 2.00' : 'CF = …';
+    },
+  });
+}
+</script>
+</body>
+</html>

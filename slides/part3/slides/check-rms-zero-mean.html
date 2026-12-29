@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 1.1: Why RMS beats mean</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-rms-zero-mean .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-rms-zero-mean .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-rms-zero-mean .mcq-context p { margin: 0; }
+.slide-check-rms-zero-mean .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-rms-zero-mean .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-rms-zero-mean .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-rms-zero-mean .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-rms-zero-mean .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-rms-zero-mean .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-rms-zero-mean .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-rms-zero-mean .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-rms-zero-mean .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-rms-zero-mean .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-rms-zero-mean .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-rms-zero-mean .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-rms-zero-mean .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-rms-zero-mean .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-rms-zero-mean .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-rms-zero-mean .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-rms-zero-mean .mcq-context h3 { font-size: 18px; }
+  .slide-check-rms-zero-mean .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-rms-zero-mean .mcq-note { font-size: 15px; }
+  .slide-check-rms-zero-mean .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-rms-zero-mean .mcq-options { gap: 8px; }
+  .slide-check-rms-zero-mean .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-rms-zero-mean .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-rms-zero-mean .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-rms-zero-mean" data-topic="1" data-slide-id="check-rms-zero-mean" data-slide-title="Check 1.1: Why RMS beats mean">
+  <div class="wayfinding-bar"><span>1. Time-Domain Features & RMS</span><span>Check 1 of 3</span></div>
+  <h2 class="assertion-headline">Why is the simple arithmetic mean unsuitable for measuring AC vibration strength?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card mcq-context">
+      <h3>Context</h3>
+      <p>An accelerometer on a running motor records radial vibration oscillating symmetrically between <strong>+5.0 m/s²</strong> and <strong>−5.0 m/s²</strong> over 10 full cycles.</p>
+      <p class="mcq-note">Goal: quantify overall vibration energy level in m/s².</p>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">The arithmetic mean requires a Fourier transform before computation.</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">Positive and negative swings cancel out, giving a mean near zero regardless of amplitude.</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">The arithmetic mean squares every outlier and overstates quiet signals.</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">The arithmetic mean only works on integer sample counts below 100.</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const CORRECT = "B";
+  const FB = {"A": "Incorrect: This confuses time-domain statistics with spectral analysis. Both mean and RMS are computed directly from time samples without an FFT.", "B": "Correct! Symmetric positive and negative oscillations cancel in a plain average (giving ~0 m/s²), whereas RMS squares each sample first so all swings contribute positively.", "C": "Incorrect: That describes squaring or higher moments, not the plain arithmetic mean. A plain mean does not square values.", "D": "Incorrect: Sample count N does not restrict the mean formula; the real issue is sign cancellation across oscillating positive and negative halves."};
+  Slide.start('check-rms-zero-mean', {
+    setup(slide) {
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false;
+        box.classList.toggle('is-correct', ok);
+        box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    draw() {},
+  });
+}
+</script>
+</body>
+</html>

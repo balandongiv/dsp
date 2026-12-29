@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Common mistakes and fixes</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-common-mistakes-and-fixes; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-common-mistakes-and-fixes" data-topic="6" data-slide-id="common-mistakes-and-fixes" data-slide-title="Common mistakes and fixes">
+  <div class="wayfinding-bar"><span>6. Pitfalls &amp; applications</span></div>
+  <h2 class="assertion-headline">Five common wavelet mistakes have straightforward diagnostic fixes.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card">
+    <table class="data-table" style="--table-text:1.58">
+      <thead>
+        <tr><th scope="col">Mistake</th><th scope="col">Why it hurts</th><th scope="col">Fix</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>1. Expecting one “correct” wavelet</strong></td><td>There isn’t one</td><td>Start simple, compare results</td></tr>
+        <tr><td><strong>2. Over-interpreting coefficients</strong></td><td>Large coefficients ≠ fault automatically</td><td>Compare with baseline signals</td></tr>
+        <tr><td><strong>3. Too many levels</strong></td><td>Noise dominates at very fine scales</td><td>Focus on scales matching expected event duration</td></tr>
+        <tr><td><strong>4. Ignoring preprocessing</strong></td><td>DC offset and trends can dominate</td><td>Detrend or high-pass if needed</td></tr>
+        <tr><td><strong>5. Using wavelets when FFT suffices</strong></td><td>Unnecessary complexity</td><td>Ask first: Is the signal non-stationary or impulsive?</td></tr>
+      </tbody>
+    </table>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('common-mistakes-and-fixes');
+</script>
+</body>
+</html>

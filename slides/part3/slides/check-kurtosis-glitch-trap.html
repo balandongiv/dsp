@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 3.3: Kurtosis glitch failure mode</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-kurtosis-glitch-trap .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-kurtosis-glitch-trap .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-kurtosis-glitch-trap .mcq-context p { margin: 0; }
+.slide-check-kurtosis-glitch-trap .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-kurtosis-glitch-trap .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-kurtosis-glitch-trap .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-kurtosis-glitch-trap .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-kurtosis-glitch-trap .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-kurtosis-glitch-trap .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-kurtosis-glitch-trap .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-kurtosis-glitch-trap .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-kurtosis-glitch-trap .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-kurtosis-glitch-trap .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-kurtosis-glitch-trap .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-kurtosis-glitch-trap .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-kurtosis-glitch-trap .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-kurtosis-glitch-trap .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-kurtosis-glitch-trap .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-kurtosis-glitch-trap .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-kurtosis-glitch-trap .mcq-context h3 { font-size: 18px; }
+  .slide-check-kurtosis-glitch-trap .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-kurtosis-glitch-trap .mcq-note { font-size: 15px; }
+  .slide-check-kurtosis-glitch-trap .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-kurtosis-glitch-trap .mcq-options { gap: 8px; }
+  .slide-check-kurtosis-glitch-trap .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-kurtosis-glitch-trap .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-kurtosis-glitch-trap .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-kurtosis-glitch-trap" data-topic="3" data-slide-id="check-kurtosis-glitch-trap" data-slide-title="Check 3.3: Kurtosis glitch failure mode">
+  <div class="wayfinding-bar"><span>3. Kurtosis — Impulse Detector</span><span>Check 3 of 3</span></div>
+  <h2 class="assertion-headline">Kurtosis spikes from 3.0 to 15.2 for one window while RMS stays 1.8 m/s². Best next step?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card mcq-context">
+      <h3>Monitoring alert</h3>
+      <p>A motor bearing monitor logs K = 3.0 all morning, then a single 0.5 s window reports <strong>K = 15.2</strong> while RMS remains <strong>1.80 m/s²</strong>.</p>
+      <p class="mcq-note">Apply the failure-mode rule for kurtosis alarms.</p>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">Inspect the raw waveform and next windows to separate repeating impacts from a single electrical glitch.</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">Shut down the motor immediately without checking the waveform or subsequent windows.</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">Disable kurtosis permanently because values above 10 are always software bugs.</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">Skip DC removal so that RMS rises to match the kurtosis alert.</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const CORRECT = "A";
+  const FB = {"A": "Correct! One electrical glitch can spike kurtosis above 15 just like an impact. Checking the raw waveform and trend over adjacent windows distinguishes real repeating bearing hits from a glitch.", "B": "Incorrect: Blindly thresholding kurtosis causes costly false shutdowns whenever a single electrical transient hits the cable.", "C": "Incorrect: Values above 10 occur legitimately in real bearing spalls and impacts—the fix is confirming with waveform and RMS, not discarding kurtosis.", "D": "Incorrect: Skipping DC removal corrupts statistics rather than verifying whether impacts are real."};
+  Slide.start('check-kurtosis-glitch-trap', {
+    setup(slide) {
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false;
+        box.classList.toggle('is-correct', ok);
+        box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    draw() {},
+  });
+}
+</script>
+</body>
+</html>

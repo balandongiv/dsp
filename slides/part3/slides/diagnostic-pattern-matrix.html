@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diagnostic feature combinations</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-diagnostic-pattern-matrix .data-table td:nth-child(-n+3), .slide-diagnostic-pattern-matrix .data-table th:nth-child(-n+3) { text-align: center; font-weight: 800; }
+.slide-diagnostic-pattern-matrix .up { color: #b45309; }
+.slide-diagnostic-pattern-matrix .down { color: #b3261e; }
+.slide-diagnostic-pattern-matrix .flat { color: #475569; }
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-diagnostic-pattern-matrix" data-topic="5" data-slide-id="diagnostic-pattern-matrix" data-slide-title="Diagnostic feature combinations">
+  <div class="wayfinding-bar"><span>5. Combining Features &amp; Decisions</span><span>Diagnostic Matrix</span></div>
+  <h2 class="assertion-headline">Individual features mislead; combinations tell the diagnostic story.</h2>
+  <div class="evidence-canvas">
+    <div class="evidence-card">
+      <table class="data-table" style="--table-text:2.05">
+        <thead>
+          <tr><th>RMS</th><th>Kurtosis</th><th>Crest factor</th><th>Likely interpretation (↑ rising, ~ stable, ↓ falling)</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="up">↑</td><td class="flat">~</td><td class="flat">~</td><td>General energy increase (wear, imbalance, load)</td></tr>
+          <tr><td class="flat">~</td><td class="up">↑</td><td class="up">↑</td><td>Impulsive fault emerging (early bearing spall)</td></tr>
+          <tr><td class="up">↑</td><td class="up">↑</td><td class="up">↑</td><td>Severe impacts (advanced mechanical fault)</td></tr>
+          <tr><td class="flat">~</td><td class="flat">~</td><td class="up">↑</td><td>Rare spikes (confirm vs. single glitch)</td></tr>
+          <tr><td class="up">↑</td><td class="flat">~</td><td class="down">↓</td><td>Saturation or sensor clipping</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('diagnostic-pattern-matrix');
+</script>
+</body>
+</html>

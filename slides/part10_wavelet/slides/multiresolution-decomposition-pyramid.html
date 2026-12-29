@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multiresolution decomposition pyramid</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-multiresolution-decomposition-pyramid; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-multiresolution-decomposition-pyramid" data-topic="3" data-slide-id="multiresolution-decomposition-pyramid" data-slide-title="Multiresolution decomposition pyramid">
+  <div class="wayfinding-bar"><span>3. Multiresolution analysis</span></div>
+  <h2 class="assertion-headline">Multiresolution analysis splits a signal into scale layers.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <svg viewBox="0 0 1640 630" role="img" aria-label="Wavelet multiresolution pyramid decomposing an example signal into slow coarse trends at the top, medium variations in the middle, and sharp impulses at the bottom">
+      <!-- Left: Input signal -->
+      <rect x="20" y="180" width="440" height="270" rx="14" fill="#f8fafc" stroke="#173b65" stroke-width="4"/>
+      <text x="240" y="226" text-anchor="middle" font-size="34" font-weight="800" fill="#173b65">Original signal</text>
+      <text x="240" y="262" text-anchor="middle" font-size="24" font-weight="600" fill="#475569">Example: trend + wave + spikes</text>
+      <path data-part="orig" d="" fill="none" stroke="#173b65" stroke-width="4.5" stroke-linejoin="round"/>
+
+      <!-- Branching arrows -->
+      <path data-part="arrow-top" d="M460 280 C540 280 540 112 630 112" fill="none" stroke="#075aa6" stroke-width="6" stroke-dasharray="12 0"/>
+      <path data-part="arrow-mid" d="M460 315 H630" fill="none" stroke="#3571d5" stroke-width="6"/>
+      <path data-part="arrow-bot" d="M460 350 C540 350 540 520 630 520" fill="none" stroke="#b45309" stroke-width="6"/>
+
+      <!-- Pyramid Level 1 (Top: Coarse approximation) -->
+      <g data-part="lvl-top" opacity="0">
+        <rect x="640" y="24" width="660" height="174" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+        <text x="668" y="64" font-size="30" font-weight="800" fill="#075aa6">Top: Coarse approximation</text>
+        <text x="1274" y="64" text-anchor="end" font-size="24" font-weight="700" fill="#173b65">Slow trends</text>
+        <path data-part="w-top" d="" fill="none" stroke="#075aa6" stroke-width="6" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Pyramid Level 2 (Middle: Medium details) -->
+      <g data-part="lvl-mid" opacity="0">
+        <rect x="640" y="226" width="780" height="174" rx="14" fill="#f1f5f9" stroke="#3571d5" stroke-width="4"/>
+        <text x="668" y="266" font-size="30" font-weight="800" fill="#173b65">Middle: Medium-speed variations</text>
+        <text x="1394" y="266" text-anchor="end" font-size="24" font-weight="700" fill="#3571d5">Mid scale</text>
+        <path data-part="w-mid" d="" fill="none" stroke="#3571d5" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Pyramid Level 3 (Bottom: Sharp transients) -->
+      <g data-part="lvl-bot" opacity="0">
+        <rect x="640" y="428" width="976" height="178" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="4"/>
+        <text x="668" y="468" font-size="30" font-weight="800" fill="#92400e">Bottom: Sharp transients &amp; impulses</text>
+        <text x="1590" y="468" text-anchor="end" font-size="24" font-weight="800" fill="#92400e">Fine scale</text>
+        <path data-part="w-bot" d="" fill="none" stroke="#b45309" stroke-width="5" stroke-linejoin="round"/>
+      </g>
+    </svg>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const trend = (u) => 24 * Math.sin(Math.PI * u * 1.4 - 0.3) + 12 * u;
+  const med = (u) => 20 * Math.sin(2 * Math.PI * 5.5 * u);
+  const imp = (u) => 46 * Math.exp(-Math.pow((u - 0.34) / 0.012, 2)) * Math.cos(150 * (u - 0.34)) + 44 * Math.exp(-Math.pow((u - 0.76) / 0.012, 2)) * Math.cos(150 * (u - 0.76));
+  const mk = (x0, x1, yc, fn, frac, scaleY = 1) => {
+    if (frac <= 0) return '';
+    const N = 180, lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      d += (i ? 'L' : 'M') + (x0 + u * (x1 - x0)).toFixed(1) + ' ' + (yc - scaleY * fn(u)).toFixed(1);
+    }
+    return d;
+  };
+  Slide.start('multiresolution-decomposition-pyramid', {
+    seconds: 8, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+      part('orig').setAttribute('d', mk(46, 434, 355, (u) => trend(u) + med(u) + imp(u), ramp(0, 1.5), 0.78));
+
+      const pTop = ramp(1.6, 3.6);
+      part('lvl-top').setAttribute('opacity', ramp(1.4, 2.0).toFixed(2));
+      part('arrow-top').setAttribute('opacity', ramp(1.4, 2.0).toFixed(2));
+      part('w-top').setAttribute('d', mk(672, 1268, 134, trend, pTop, 1.1));
+
+      const pMid = ramp(3.4, 5.4);
+      part('lvl-mid').setAttribute('opacity', ramp(3.2, 3.8).toFixed(2));
+      part('arrow-mid').setAttribute('opacity', ramp(3.2, 3.8).toFixed(2));
+      part('w-mid').setAttribute('d', mk(672, 1388, 336, med, pMid, 1.4));
+
+      const pBot = ramp(5.2, 7.6);
+      part('lvl-bot').setAttribute('opacity', ramp(5.0, 5.6).toFixed(2));
+      part('arrow-bot').setAttribute('opacity', ramp(5.0, 5.6).toFixed(2));
+      part('w-bot').setAttribute('d', mk(672, 1584, 538, imp, pBot, 1.0));
+    },
+  });
+}
+</script>
+</body>
+</html>

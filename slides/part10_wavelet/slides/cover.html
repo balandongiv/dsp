@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-cover; sizes in calc(n * var(--u)) */
+.slide-cover .hero-title { font-size: calc(5.6 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-cover .hero-title { font-size: 34px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-cover" data-kind="cover" data-slide-id="cover" data-slide-title="Cover">
+  <div class="slide-backdrop" aria-hidden="true"></div>
+  <div class="free-area hero">
+    <div>
+      <p class="hero-kicker">Impulse and transient detection</p>
+      <h1 class="hero-title">Wavelet Transform &amp; Multiresolution Analysis</h1>
+      <p class="hero-text"><strong>[Lecturer name]</strong><br>[E-mail]<br>Version 1.0.0</p>
+    </div>
+    <svg class="hero-art special-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M10 34H34C40 34 44 14 50 14C56 14 58 54 64 54C70 54 74 34 80 34H110"/>
+      <path d="M10 78H20C28 78 34 52 44 52C54 52 60 104 70 104C80 104 88 78 100 78H110"/>
+      <path d="M16 106H104" stroke-dasharray="4 6"/>
+    </svg>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('cover');
+</script>
+</body>
+</html>

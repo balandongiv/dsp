@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 3.1: Early bearing fault detection</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-kurtosis-vs-rms .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-kurtosis-vs-rms .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-kurtosis-vs-rms .mcq-context p { margin: 0; }
+.slide-check-kurtosis-vs-rms .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-kurtosis-vs-rms .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-kurtosis-vs-rms .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-kurtosis-vs-rms .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-kurtosis-vs-rms .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-kurtosis-vs-rms .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-kurtosis-vs-rms .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-kurtosis-vs-rms .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-kurtosis-vs-rms .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-kurtosis-vs-rms .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-kurtosis-vs-rms .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-kurtosis-vs-rms .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-kurtosis-vs-rms .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-kurtosis-vs-rms .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-kurtosis-vs-rms .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-kurtosis-vs-rms .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-kurtosis-vs-rms .mcq-context h3 { font-size: 18px; }
+  .slide-check-kurtosis-vs-rms .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-kurtosis-vs-rms .mcq-note { font-size: 15px; }
+  .slide-check-kurtosis-vs-rms .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-kurtosis-vs-rms .mcq-options { gap: 8px; }
+  .slide-check-kurtosis-vs-rms .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-kurtosis-vs-rms .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-kurtosis-vs-rms .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-kurtosis-vs-rms" data-topic="3" data-slide-id="check-kurtosis-vs-rms" data-slide-title="Check 3.1: Early bearing fault detection">
+  <div class="wayfinding-bar"><span>3. Kurtosis — Impulse Detector</span><span>Check 1 of 3</span></div>
+  <h2 class="assertion-headline">Why does kurtosis flag early bearing faults sooner than RMS?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card mcq-context">
+      <h3>Diagnostic reasoning (Stop &amp; Try #3)</h3>
+      <p>A tiny spall on a bearing raceway strikes a rolling element briefly once per shaft revolution, leaving 98% of the vibration window quiet.</p>
+      <p class="mcq-note">Compare how RMS and kurtosis respond to rare high-amplitude impacts.</p>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">Kurtosis uses the FFT to isolate bearing raceway frequencies.</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">Early faults generate rare impulses that barely lift average energy, yet strongly lift the 4th power.</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">RMS cannot be computed on signals sampled above 1 kHz.</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">Kurtosis ignores sensor noise completely even when electrical glitches occur.</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const CORRECT = "B";
+  const FB = {"A": "Incorrect: Kurtosis is a purely time-domain statistic; it does not perform an FFT or locate fault frequencies.", "B": "Correct! Rare sharp hits add little to mean-squared energy (RMS stays stable), but raising peaks to the 4th power makes kurtosis jump sharply.", "C": "Incorrect: RMS works at any sampling rate; its blind spot is energy dilution of rare spikes, not sample rate.", "D": "Incorrect: Kurtosis is actually very sensitive to outliers and electrical glitches—that is its main failure mode."};
+  Slide.start('check-kurtosis-vs-rms', {
+    setup(slide) {
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false;
+        box.classList.toggle('is-correct', ok);
+        box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    draw() {},
+  });
+}
+</script>
+</body>
+</html>

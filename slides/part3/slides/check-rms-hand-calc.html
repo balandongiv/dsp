@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 1.2: RMS hand calculation</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-rms-hand-calc .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-rms-hand-calc .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-rms-hand-calc .mcq-context p { margin: 0; }
+.slide-check-rms-hand-calc .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-rms-hand-calc .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-rms-hand-calc .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-rms-hand-calc .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-rms-hand-calc .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-rms-hand-calc .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-rms-hand-calc .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-rms-hand-calc .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-rms-hand-calc .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-rms-hand-calc .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-rms-hand-calc .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-rms-hand-calc .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-rms-hand-calc .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-rms-hand-calc .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-rms-hand-calc .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-rms-hand-calc .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-rms-hand-calc .mcq-context h3 { font-size: 18px; }
+  .slide-check-rms-hand-calc .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-rms-hand-calc .mcq-note { font-size: 15px; }
+  .slide-check-rms-hand-calc .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-rms-hand-calc .mcq-options { gap: 8px; }
+  .slide-check-rms-hand-calc .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-rms-hand-calc .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-rms-hand-calc .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-rms-hand-calc" data-topic="1" data-slide-id="check-rms-hand-calc" data-slide-title="Check 1.2: RMS hand calculation">
+  <div class="wayfinding-bar"><span>1. Time-Domain Features & RMS</span><span>Check 2 of 3</span></div>
+  <h2 class="assertion-headline">What is the RMS acceleration of this 4-sample zero-mean record?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card mcq-context">
+      <h3>Given synthetic record (N = 4, DC removed)</h3>
+      <p class="mcq-data">x = [−3, −1, −1, +5] m/s²</p>
+      <p>Use RMS = √( (1/N) Σ xᵢ² ) and keep units in <strong>m/s²</strong>.</p>
+      <p class="mcq-note">Check your arithmetic step by step before picking.</p>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">0.00 m/s²</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">2.50 m/s²</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">3.00 m/s²</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">9.00 m/s²</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const CORRECT = "C";
+  const FB = {"A": "Incorrect: 0.00 m/s² is the plain arithmetic mean (−3 − 1 − 1 + 5)/4 = 0, not RMS. Squaring removes minus signs before averaging.", "B": "Incorrect: 2.50 m/s² is the mean absolute value (3 + 1 + 1 + 5)/4 = 2.50, not the root mean square.", "C": "Correct! Σ xᵢ² = 9 + 1 + 1 + 25 = 36 (m/s²)². Dividing by N = 4 gives 9.00 (m/s²)², and √9 = 3.00 m/s².", "D": "Incorrect: 9.00 (m/s²)² is the mean square (variance) — you stopped before taking the final square root to return to m/s²."};
+  Slide.start('check-rms-hand-calc', {
+    setup(slide) {
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false;
+        box.classList.toggle('is-correct', ok);
+        box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    draw() {},
+  });
+}
+</script>
+</body>
+</html>

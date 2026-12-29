@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 2.2: Physical meaning of positive skew</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-skewness-physical-cause .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-skewness-physical-cause .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-skewness-physical-cause .mcq-context p { margin: 0; }
+.slide-check-skewness-physical-cause .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-skewness-physical-cause .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-skewness-physical-cause .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-skewness-physical-cause .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-skewness-physical-cause .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-skewness-physical-cause .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-skewness-physical-cause .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-skewness-physical-cause .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-skewness-physical-cause .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-skewness-physical-cause .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-skewness-physical-cause .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-skewness-physical-cause .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-skewness-physical-cause .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-skewness-physical-cause .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-skewness-physical-cause .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-skewness-physical-cause .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-skewness-physical-cause .mcq-context h3 { font-size: 18px; }
+  .slide-check-skewness-physical-cause .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-skewness-physical-cause .mcq-note { font-size: 15px; }
+  .slide-check-skewness-physical-cause .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-skewness-physical-cause .mcq-options { gap: 8px; }
+  .slide-check-skewness-physical-cause .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-skewness-physical-cause .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-skewness-physical-cause .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-skewness-physical-cause" data-topic="2" data-slide-id="check-skewness-physical-cause" data-slide-title="Check 2.2: Physical meaning of positive skew">
+  <div class="wayfinding-bar"><span>2. Skewness — Asymmetry</span><span>Check 2 of 3</span></div>
+  <h2 class="assertion-headline">A bearing accelerometer shows strong positive skewness. What is the likeliest cause?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card mcq-context">
+      <h3>Industrial scenario (Stop &amp; Try #2)</h3>
+      <p>After DC removal, radial acceleration over a fixed 1.0 s window consistently shows <strong>S = +1.9</strong> with steady RMS.</p>
+      <p class="mcq-note">Identify the most plausible physical mechanism behind directional asymmetry.</p>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">One-sided compression impacts, mounting asymmetry, or sensor polarity bias.</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">Pure symmetric white Gaussian background noise growing louder.</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">An exact sinusoidal shaft imbalance oscillating evenly around zero.</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">A perfectly balanced rotor spinning at a higher RPM.</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const CORRECT = "A";
+  const FB = {"A": "Correct! Positive skewness flags larger positive excursions—pointing physically to one-sided impacts, directional looseness/mounting effects, or sensor bias.", "B": "Incorrect: Symmetric Gaussian noise has skewness near 0 regardless of how loud (high RMS) it becomes.", "C": "Incorrect: A pure sine wave spends equal time and amplitude above and below zero, so its skewness is 0.", "D": "Incorrect: Increasing speed on a balanced rotor changes frequency, not directional positive-vs-negative asymmetry."};
+  Slide.start('check-skewness-physical-cause', {
+    setup(slide) {
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false;
+        box.classList.toggle('is-correct', ok);
+        box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    draw() {},
+  });
+}
+</script>
+</body>
+</html>

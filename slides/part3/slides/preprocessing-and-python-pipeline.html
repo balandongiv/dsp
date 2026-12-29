@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preprocessing and common mistakes</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-preprocessing-and-python-pipeline .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-preprocessing-and-python-pipeline .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-preprocessing-and-python-pipeline .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-preprocessing-and-python-pipeline .viz-box { height: auto; }
+  .slide-preprocessing-and-python-pipeline .viz-box > svg { height: auto; }
+}
+.slide-preprocessing-and-python-pipeline .code-panel { display: flex; flex-direction: column; justify-content: space-between; gap: calc(.8 * var(--u)); padding: calc(1.1 * var(--u)); background: #f8fbff; }
+.slide-preprocessing-and-python-pipeline pre { margin: 0; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.5 * var(--u)); background: #132938; color: #f8fafc; font-family: Consolas, Menlo, monospace; font-size: calc(1.38 * var(--u)); line-height: 1.32; overflow-x: auto; }
+.slide-preprocessing-and-python-pipeline .fixes { margin: 0; padding-left: calc(1.6 * var(--u)); font-size: calc(1.55 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-preprocessing-and-python-pipeline .fixes li + li { margin-top: calc(.35 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-preprocessing-and-python-pipeline .code-panel { padding: 14px; gap: 10px; }
+  .slide-preprocessing-and-python-pipeline pre { font-size: 13px; padding: 10px; }
+  .slide-preprocessing-and-python-pipeline .fixes { font-size: 15px; padding-left: 20px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-preprocessing-and-python-pipeline" data-topic="5" data-slide-id="preprocessing-and-python-pipeline" data-slide-title="Preprocessing and common mistakes">
+  <div class="wayfinding-bar"><span>5. Combining Features &amp; Decisions</span><span>Pipeline &amp; 5 Common Mistakes</span></div>
+  <h2 class="assertion-headline">Remove DC, fix window length, and check clipping before computing features.</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card code-panel">
+      <pre>x = np.asarray(x)
+x = x - np.mean(x)          # 1. Remove DC first
+rms  = np.sqrt(np.mean(x**2))
+skew = stats.skew(x)
+kurt = stats.kurtosis(x, fisher=False)
+cf   = np.max(np.abs(x)) / rms if rms &gt; 0 else 0</pre>
+      <ol class="fixes">
+        <li><strong>Fixed window:</strong> keep window length constant for trends.</li>
+        <li><strong>Preprocess:</strong> detrend &amp; mean-remove before computing.</li>
+        <li><strong>Combine features:</strong> never rely on one number alone.</li>
+        <li><strong>Confirm spikes:</strong> check waveform before alarming.</li>
+        <li><strong>Check limits:</strong> inspect for sensor clipping first.</li>
+      </ol>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Animated demonstration removing a +4.00 m/s squared DC offset from a bearing signal, restoring true RMS from 4.47 down to 2.00 m/s squared and crest factor from 3.41 to 5.90"></canvas>
+        <svg viewBox="0 0 800 550" aria-hidden="true">
+          <text data-part="dc-hdr" x="16" y="34" font-size="27" font-weight="700" fill="#b3261e">Before mean removal: +4.0 m/s² DC offset (synthetic)</text>
+          <line x1="66" y1="260" x2="776" y2="260" stroke="#475569" stroke-width="2.5"/>
+          <line x1="66" y1="62" x2="66" y2="416" stroke="#475569" stroke-width="3"/>
+          <text x="56" y="80" text-anchor="end" font-size="22" fill="#334155">+14</text>
+          <text x="56" y="268" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="56" y="410" text-anchor="end" font-size="22" fill="#334155">−10</text>
+          <rect x="66" y="438" width="340" height="96" rx="10" fill="#fef2f2" stroke="#b3261e" stroke-width="2.5"/>
+          <text x="86" y="474" font-size="22" font-weight="700" fill="#7f1d1d">Computed RMS</text>
+          <text data-part="dc-rms" x="86" y="518" font-size="34" font-weight="800" fill="#b3261e">4.47 m/s²</text>
+          <rect x="424" y="438" width="352" height="96" rx="10" fill="#e7f2ff" stroke="#075aa6" stroke-width="2.5"/>
+          <text x="444" y="474" font-size="22" font-weight="700" fill="#173b65">Computed Crest Factor</text>
+          <text data-part="dc-cf" x="444" y="518" font-size="34" font-weight="800" fill="#075aa6">3.53</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const Y_CLEAN = [0.233, -0.292, 0.351, -0.298, 0.14, 0.02, 0.531, -0.267, 0.467, -0.109, 0.62, -0.18, 0.92, -0.41, -0.404, 0.97, 0.703, -0.098, 0.753, -0.126, -0.79, 1.421, 0.323, 0.295, 0.39, 0.197, 0.433, 0.106, 11.799, 0.485, -6.718, 1.056, 3.187, 0.237, -0.061, -1.324, 0.996, -0.068, -0.163, -0.262, 0.65, -0.55, -0.035, -0.305, 0.069, -0.349, -0.42, -0.049, -0.41, -0.108, -0.293, -0.331, 0.517, -1.199, -1.345, 0.602, -0.153, -0.627, -1.411, 0.608, -0.34, -0.466, -0.041, -0.753, -0.416, -0.347, -0.091, -0.625, -11.735, -0.725, 4.17, 1.316, -2.826, -0.774, 1.558, -0.35, 0.292, -1.395, -0.194, 0.443, 0.199, -0.475, -0.424, 0.587, 0.174, -0.07, 1.053, -0.76, 0.749, -0.406, -0.407, 0.855, 1.461, -0.955, -0.567, 1.134, -0.96, 1.564, -0.238, 0.865];
+  const RMS_RAW = 4.47, CF_RAW = 3.53;
+  const RMS_CLN = 2.0, CF_CLN = 5.9;
+  const pts = []; for (let i = 0; i < Y_CLEAN.length; i++) pts.push(66 + (i / (Y_CLEAN.length - 1)) * 710, 260 - Y_CLEAN[i] * 13.5);
+  const WAVE = Ink.line(pts);
+  const MEAN_LINE = Ink.line([66, 260, 776, 260]);
+  const ramp = (t, a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+  Slide.start('preprocessing-and-python-pipeline', {
+    seconds: 7.5,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(800, 550);
+      const drop = ramp(t, 2.4, 5.2);
+      const offset = 4.0 * (1 - drop);
+      const dy = -offset * 13.5;
+      ink.line(MEAN_LINE, { color: drop > 0.85 ? '#1b7f4b' : '#b3261e', width: 3, dash: [10, 8] }, Ink.at(0, dy));
+      ink.line(WAVE, { color: drop > 0.85 ? '#075aa6' : '#b45309', width: 3.8 }, Ink.at(0, dy));
+      ink.end();
+      const rms = RMS_RAW + (RMS_CLN - RMS_RAW) * drop;
+      const cf = CF_RAW + (CF_CLN - CF_RAW) * drop;
+      slide.querySelector('[data-part="dc-rms"]').textContent = `${rms.toFixed(2)} m/s²`;
+      slide.querySelector('[data-part="dc-cf"]').textContent = `${cf.toFixed(2)}`;
+      slide.querySelector('[data-part="dc-hdr"]').textContent = drop < 0.2
+        ? 'Before mean removal: +4.0 m/s² DC offset (synthetic)'
+        : drop < 0.9
+        ? 'Subtracting x − mean(x)…'
+        : 'After DC removal: true RMS = 2.00 m/s², CF restored!';
+    },
+  });
+}
+</script>
+</body>
+</html>

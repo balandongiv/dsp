@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impulse detection pipeline</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-impulse-detection-pipeline; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-impulse-detection-pipeline" data-topic="4" data-slide-id="impulse-detection-pipeline" data-slide-title="Impulse detection pipeline">
+  <div class="wayfinding-bar"><span>4. CWT, DWT &amp; impulses</span></div>
+  <h2 class="assertion-headline">Small-scale wavelet coefficients pinpoint impulses in time.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card" data-panel>
+    <canvas role="img" aria-label="Animated four-step impulse detection pipeline: example signal with two impulses, real CWT scalogram, extracted small-scale coefficients with threshold, and detected impulse timestamps mapped back to time"></canvas>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const NSIG = 240, NSCALES = 22;
+  const IMP1 = 0.31, IMP2 = 0.74;
+  // Deterministic pseudo-noise + slow wave + two sharp impulses
+  const sig = new Float32Array(NSIG);
+  for (let i = 0; i < NSIG; i++) {
+    const u = i / (NSIG - 1);
+    const slow = 0.52 * Math.sin(2 * Math.PI * 2.2 * u);
+    const noise = 0.08 * Math.sin(71 * u) + 0.06 * Math.cos(137 * u);
+    const d1 = (u - IMP1) / 0.011, d2 = (u - IMP2) / 0.011;
+    const imp = 1.35 * Math.exp(-0.5 * d1 * d1) * Math.cos(3.8 * d1)
+              + 1.25 * Math.exp(-0.5 * d2 * d2) * Math.cos(3.8 * d2);
+    sig[i] = slow + noise + imp;
+  }
+  // Precompute genuine CWT magnitude matrix [scale][time]
+  const cwt = [];
+  let maxVal = 1e-6;
+  for (let si = 0; si < NSCALES; si++) {
+    // si = 0 -> large scale (top, low freq), si = NSCALES-1 -> small scale (bottom, high freq)
+    const frac = si / (NSCALES - 1);
+    const scale = 0.095 * Math.pow(0.11, frac); // 0.095 down to ~0.010
+    const row = new Float32Array(NSIG);
+    for (let i = 0; i < NSIG; i++) {
+      const u0 = i / (NSIG - 1);
+      const half = Math.ceil(3 * scale * NSIG);
+      let re = 0, im = 0, norm = 0;
+      const a = Math.max(0, i - half), b = Math.min(NSIG - 1, i + half);
+      for (let j = a; j <= b; j++) {
+        const z = ((j / (NSIG - 1)) - u0) / scale;
+        const env = Math.exp(-0.5 * z * z);
+        re += sig[j] * env * Math.cos(5 * z);
+        im += sig[j] * env * Math.sin(5 * z);
+        norm += env * env;
+      }
+      const mag = norm > 0 ? Math.hypot(re, im) / Math.sqrt(norm) : 0;
+      row[i] = mag;
+      if (mag > maxVal) maxVal = mag;
+    }
+    cwt.push(row);
+  }
+  const fineRow = cwt[NSCALES - 2];
+  let fineMax = 1e-6;
+  for (let i = 0; i < NSIG; i++) if (fineRow[i] > fineMax) fineMax = fineRow[i];
+
+  const heatColor = (v) => {
+    // Navy -> Blue -> Amber -> Bright Gold (high contrast, colorblind-safe luminance ramp)
+    const x = Math.max(0, Math.min(1, v));
+    if (x < 0.35) {
+      const k = x / 0.35;
+      return `rgb(${Math.round(23 + 30 * k)},${Math.round(59 + 54 * k)},${Math.round(101 + 112 * k)})`;
+    } else if (x < 0.72) {
+      const k = (x - 0.35) / 0.37;
+      return `rgb(${Math.round(53 + 178 * k)},${Math.round(113 + 38 * k)},${Math.round(213 - 196 * k)})`;
+    } else {
+      const k = (x - 0.72) / 0.28;
+      return `rgb(${Math.round(231 + 23 * k)},${Math.round(151 + 92 * k)},${Math.round(17 + 182 * k)})`;
+    }
+  };
+
+  const rrect = (c, x, y, w, h, r) => {
+    const rr = Math.min(r, w / 2, h / 2);
+    c.beginPath(); c.moveTo(x + rr, y);
+    c.arcTo(x + w, y, x + w, y + h, rr); c.arcTo(x + w, y + h, x, y + h, rr);
+    c.arcTo(x, y + h, x, y, rr); c.arcTo(x, y, x + w, y, rr); c.closePath();
+  };
+  let ctx = null;
+  Slide.start('impulse-detection-pipeline', {
+    seconds: 10, loop: false,
+    setup(slide) { ctx = slide.querySelector('canvas').getContext('2d'); },
+    draw(t, slide) {
+      const canvas = slide.querySelector('canvas');
+      Slide.fitCanvas(canvas);
+      if (!ctx) return;
+      const W = canvas.width, H = canvas.height;
+      ctx.clearRect(0, 0, W, H);
+      const padL = W * 0.25, padR = W * 0.03, plotW = W - padL - padR;
+      const fs = Math.max(14, Math.round(H * 0.044));
+      const fsSm = Math.max(12, Math.round(H * 0.034));
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+
+      // Step indicators on left
+      const steps = [
+        { n: '1', label: 'Compute transform', on: t >= 0.4 },
+        { n: '2', label: 'Pick small scales', on: t >= 3.2 },
+        { n: '3', label: 'Threshold peaks',   on: t >= 5.6 },
+        { n: '4', label: 'Map back to time',  on: t >= 7.8 },
+      ];
+      steps.forEach((st, idx) => {
+        const y = H * (0.14 + idx * 0.22);
+        const bw = padL * 0.88, bh = H * 0.16;
+        ctx.fillStyle = st.on ? (idx === 3 ? '#fff6e9' : '#e7f2ff') : '#f1f5f9';
+        ctx.strokeStyle = st.on ? (idx === 3 ? '#b45309' : '#075aa6') : '#cbd5e1';
+        ctx.lineWidth = Math.max(2, H * 0.004);
+        rrect(ctx, W * 0.015, y - bh / 2, bw, bh, 10); ctx.fill(); ctx.stroke();
+        ctx.fillStyle = st.on ? (idx === 3 ? '#92400e' : '#173b65') : '#64748b';
+        ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+        ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+        ctx.fillText(`${st.n}. ${st.label}`, W * 0.03, y);
+      });
+
+      // Band 1: Example signal (top)
+      const y1Top = H * 0.04, y1H = H * 0.26, y1Mid = y1Top + y1H * 0.56;
+      ctx.fillStyle = '#f8fafc'; ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2;
+      rrect(ctx, padL, y1Top, plotW, y1H, 10); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#173b65'; ctx.font = `700 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.textAlign = 'left'; ctx.fillText('Example signal (slow wave + 2 impulses)', padL + 12, y1Top + fsSm * 0.85);
+      ctx.strokeStyle = '#173b65'; ctx.lineWidth = Math.max(2, H * 0.005);
+      ctx.beginPath();
+      for (let i = 0; i < NSIG; i++) {
+        const x = padL + (i / (NSIG - 1)) * plotW;
+        const y = y1Mid - sig[i] * (y1H * 0.24);
+        if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+
+      // Band 2: CWT Scalogram (middle)
+      const y2Top = H * 0.34, y2H = H * 0.32;
+      ctx.fillStyle = '#0f172a'; ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2;
+      rrect(ctx, padL, y2Top, plotW, y2H, 8); ctx.fill(); ctx.stroke();
+      const p1 = ramp(0.4, 2.8);
+      const cols = Math.floor(NSIG * p1);
+      const cw = plotW / NSIG + 0.8, ch = y2H / NSCALES + 0.8;
+      for (let si = 0; si < NSCALES; si++) {
+        const row = cwt[si];
+        const ry = y2Top + (si / NSCALES) * y2H;
+        for (let i = 0; i < cols; i++) {
+          ctx.fillStyle = heatColor(row[i] / maxVal);
+          ctx.fillRect(padL + (i / NSIG) * plotW, ry, cw, ch);
+        }
+      }
+      ctx.fillStyle = '#ffffff'; ctx.font = `700 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Scalogram: Large scale (top) → Small scale (bottom)', padL + 12, y2Top + fsSm * 0.9);
+
+      // Step 2: Highlight small-scale slice
+      const p2 = ramp(3.2, 4.4);
+      if (p2 > 0) {
+        ctx.save(); ctx.globalAlpha = p2;
+        ctx.strokeStyle = '#fef3c7'; ctx.lineWidth = Math.max(3, H * 0.006);
+        ctx.strokeRect(padL + 2, y2Top + y2H * 0.84, plotW - 4, y2H * 0.14);
+        ctx.restore();
+      }
+
+      // Band 3: Small-scale coefficients + threshold
+      const y3Top = H * 0.70, y3H = H * 0.26, y3Base = y3Top + y3H * 0.86;
+      ctx.fillStyle = '#f8fafc'; ctx.strokeStyle = '#cbd5e1'; ctx.lineWidth = 2;
+      rrect(ctx, padL, y3Top, plotW, y3H, 10); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#075aa6'; ctx.font = `700 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+      ctx.fillText('Small-scale coefficients |W(t)|', padL + 12, y3Top + fsSm * 0.85);
+      if (p2 > 0) {
+        ctx.strokeStyle = '#075aa6'; ctx.lineWidth = Math.max(2.5, H * 0.005);
+        ctx.beginPath();
+        const lim = Math.floor(NSIG * p2);
+        for (let i = 0; i < lim; i++) {
+          const x = padL + (i / (NSIG - 1)) * plotW;
+          const y = y3Base - (fineRow[i] / fineMax) * (y3H * 0.62);
+          if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+      }
+
+      // Step 3: Threshold line
+      const p3 = ramp(5.6, 6.8);
+      const thrY = y3Base - 0.52 * (y3H * 0.62);
+      if (p3 > 0) {
+        ctx.save();
+        ctx.strokeStyle = '#b45309'; ctx.lineWidth = Math.max(2.5, H * 0.005);
+        ctx.setLineDash([10, 6]);
+        ctx.beginPath(); ctx.moveTo(padL + 8, thrY); ctx.lineTo(padL + 8 + (plotW - 16) * p3, thrY); ctx.stroke();
+        ctx.setLineDash([]);
+        ctx.fillStyle = '#92400e'; ctx.font = `800 ${fsSm}px Inter, 'Segoe UI', Arial, sans-serif`;
+        ctx.textAlign = 'right'; ctx.fillText('Threshold', padL + plotW - 14, thrY - fsSm * 0.45);
+        ctx.restore();
+      }
+
+      // Step 4: Map peaks back to time
+      const p4 = ramp(7.8, 9.4);
+      if (p4 > 0) {
+        [IMP1, IMP2].forEach((uImp, k) => {
+          const x = padL + uImp * plotW;
+          const yBot = y3Base - 0.88 * (y3H * 0.62);
+          const yCur = yBot - (yBot - (y1Top + y1H * 0.22)) * p4;
+          ctx.save();
+          ctx.strokeStyle = '#b45309'; ctx.lineWidth = Math.max(3, H * 0.006);
+          ctx.beginPath(); ctx.moveTo(x, yBot); ctx.lineTo(x, yCur); ctx.stroke();
+          ctx.fillStyle = '#b45309';
+          ctx.beginPath(); ctx.arc(x, yCur, Math.max(6, H * 0.013), 0, Math.PI * 2); ctx.fill();
+          if (p4 > 0.7) {
+            ctx.fillStyle = '#fff6e9'; ctx.strokeStyle = '#b45309'; ctx.lineWidth = 2;
+            const tw = fsSm * 5.8, th = fsSm * 1.45;
+            rrect(ctx, x - tw / 2, y1Top + 8, tw, th, 6); ctx.fill(); ctx.stroke();
+            ctx.fillStyle = '#92400e'; ctx.font = `800 ${fsSm * 0.9}px Inter, 'Segoe UI', Arial, sans-serif`;
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillText(`Impulse ${k + 1}`, x, y1Top + 8 + th / 2);
+          }
+          ctx.restore();
+        });
+      }
+    },
+  });
+}
+</script>
+</body>
+</html>

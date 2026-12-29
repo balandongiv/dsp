@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shuffle samples while keeping their values</title>
+<link rel="stylesheet" href="../shared/house.css">
+<link rel="stylesheet" href="../shared/extra-features.css">
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active extension-slide" data-topic="8" data-slide-id="entropy-signal" data-slide-title="Shuffle samples while keeping their values" data-feature="entropy" data-scene="signal">
+  <div class="wayfinding-bar"><span>8. Waveform Patterns &amp; Repetition</span><span>Time-domain entropy</span></div>
+  <h2 class="assertion-headline">Shuffle samples while keeping their values</h2>
+  <div class="evidence-canvas studio">
+    <div class="evidence-card studio-panel" data-panel>
+      <div class="studio-grid">
+        <div class="studio-source">
+          <svg viewBox="0 0 840 300" role="img" aria-label="Animated signal source"></svg>
+          <p>Permutation entropy compares the frequencies of ordinal patterns. Follow the three marked samples. The bars count the six possible orders.</p>
+        </div>
+        <div class="studio-readings">
+          <figure class="studio-trace"><figcaption>Reordered waveform · <output class="studio-metrics"></output></figcaption><canvas role="img" aria-label="Active time series"></canvas></figure>
+          <figure><figcaption class="studio-distribution"></figcaption><canvas role="img" aria-label="Feature diagnostic"></canvas></figure>
+          <figure><figcaption class="studio-history"></figcaption><canvas role="img" aria-label="Feature history or lag correlation"></canvas></figure>
+        </div>
+      </div>
+      <div class="scene-controls"><label for="parameter">Shuffle fraction</label><input id="parameter" type="range"><output for="parameter" class="parameter-value"></output><label class="studio-auto studio-overlay"><input type="checkbox" checked> Auto sweep</label><label class="studio-overlay"><input type="checkbox" checked> Dashed baseline</label></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/extra-features.js"></script>
+</body>
+</html>

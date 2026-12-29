@@ -1,0 +1,461 @@
+{
+  "deck": "part1-time-domain-features",
+  "title": "Statistical Features from the Time Domain",
+  "lecturer": "",
+  "source": "time-domain features.md (Scenario B — Undergraduate Industrial Physics)",
+  "big_screen_only": false,
+  "slides": [
+    {
+      "id": "cover",
+      "file": "slides/cover.html",
+      "layout": "cover",
+      "tool": "none",
+      "source_text": "Statistical Features from the Time Domain — RMS, kurtosis, skewness, crest factor",
+      "assumed": [
+        "lecturer name and e-mail missing; placeholders used"
+      ],
+      "flags": []
+    },
+    {
+      "id": "why-time-domain-features",
+      "file": "slides/why-time-domain-features.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "Why time-domain features still matter: fast, intuitive, trend tracking, fault detection. Time-domain features tell you how the signal behaves, not where the frequencies are.",
+      "assumed": [
+        "synthetic 1500 RPM motor bearing accelerometer example (RMS = 2.00 m/s^2) created for opening puzzle"
+      ],
+      "flags": [
+        "labels below 40 px in SVG plot (24-30 px)",
+        "over 36 words including plot labels"
+      ]
+    },
+    {
+      "id": "four-features-overview",
+      "file": "slides/four-features-overview.html",
+      "layout": "data-table",
+      "tool": "none",
+      "source_text": "RMS: How strong is the signal overall? Skewness: Is it biased to one side? Kurtosis: Is it spiky or impulsive? Crest factor: How extreme are the peaks?",
+      "assumed": [
+        "external ResearchGate/Investopedia figure URLs from source Section 2 omitted per offline rule"
+      ],
+      "flags": [
+        "4 external image URLs in source Section 2 flagged and omitted"
+      ]
+    },
+    {
+      "id": "rms-eli5-and-mechanism",
+      "file": "slides/rms-eli5-and-mechanism.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "RMS answers: If this signal were delivering energy, how strong would it be on average? Signals oscillate around zero; RMS accounts for both positive and negative swings.",
+      "assumed": [
+        "synthetic 8-sample sine wave (RMS = 2.00 m/s^2, dt = 1 ms) and walking analogy added for ELI5 bridge"
+      ],
+      "flags": [
+        "labels below 40 px in SVG plot (24-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "rms-formula-and-hand-calc",
+      "file": "slides/rms-formula-and-hand-calc.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "rms = np.sqrt(np.mean(x**2)). RMS is great for overall level, not for impulses.",
+      "assumed": [
+        "synthetic 8-sample impulsive trace [0,0,+4,0,0,0,-4,0] m/s^2 chosen so RMS = 2.00 m/s^2 matches smooth wave"
+      ],
+      "flags": [
+        "labels below 40 px in SVG plot (24-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "rms-tradeoff-hides-spikes",
+      "file": "slides/rms-tradeoff-hides-spikes.html",
+      "layout": "why-left",
+      "tool": "webgpu ink interactive",
+      "source_text": "Stop & Try #1: A smooth sine wave vs a mostly quiet signal with occasional large spikes — both can have similar RMS; RMS hides rare spikes.",
+      "assumed": [
+        "11 precomputed synthetic states holding RMS = 2.00 m/s^2 while peak grows from 2.83 to 9.48 m/s^2"
+      ],
+      "flags": [
+        "labels below 40 px in SVG plot (24-38 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "check-rms-zero-mean",
+      "file": "slides/check-rms-zero-mean.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Signals oscillate around zero; RMS accounts for both positive and negative swings.",
+      "assumed": [
+        "interactive MCQ check added after Topic 1"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-rms-hand-calc",
+      "file": "slides/check-rms-hand-calc.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "rms = np.sqrt(np.mean(x**2))",
+      "assumed": [
+        "synthetic 4-sample zero-mean record [-3,-1,-1,+5] m/s^2 (exact RMS = 3.00 m/s^2)"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-rms-same-level-trap",
+      "file": "slides/check-rms-same-level-trap.html",
+      "layout": "two-equal",
+      "tool": "webgpu ink + mcq",
+      "source_text": "Two very different signals can have the same RMS. RMS hides rare spikes.",
+      "assumed": [
+        "interactive MCQ with WebGPU/Ink dual-trace comparison"
+      ],
+      "flags": [
+        "labels below 40 px (22-30 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "skewness-eli5-histogram",
+      "file": "slides/skewness-eli5-histogram.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "Skewness answers: Is the signal distribution symmetric, or does it lean positive or negative? Easiest to see in a histogram. Impacts only in compression -> positive skew.",
+      "assumed": [
+        "synthetic symmetric vs one-sided positive impact waveforms; source claim 'Clipped negative swings -> negative skew' omitted as mathematically reversed (clipping negative swings leaves positive tail -> positive skew)"
+      ],
+      "flags": [
+        "source factual error flagged: clipped negative swings give positive skew, not negative",
+        "source caution: constant DC offset does not change centered skewness",
+        "labels below 40 px (22-26 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "skewness-formula-and-example",
+      "file": "slides/skewness-formula-and-example.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "skewness = stats.skew(x). Positive skewness -> more/larger positive excursions.",
+      "assumed": [
+        "synthetic 8-sample zero-mean record [0,-2,+4,-2,0,-2,+2,0] m/s^2 chosen for exact RMS = 2.00 m/s^2 and exact S = +0.75"
+      ],
+      "flags": [
+        "labels below 40 px (24-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "skewness-stop-and-try",
+      "file": "slides/skewness-stop-and-try.html",
+      "layout": "why-left",
+      "tool": "webgpu ink interactive",
+      "source_text": "Stop & Try #2: If a vibration signal shows strong positive skewness, what might that suggest physically? One-sided impacts, mounting issues, or sensor bias.",
+      "assumed": [
+        "9 precomputed synthetic zero-mean states (k = -4..+4, RMS = 2.00 m/s^2)"
+      ],
+      "flags": [
+        "labels below 40 px (24-38 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "check-skewness-sign",
+      "file": "slides/check-skewness-sign.html",
+      "layout": "two-equal",
+      "tool": "webgpu ink + mcq",
+      "source_text": "Negative skewness -> more/larger negative excursions. Easiest to see in a histogram.",
+      "assumed": [
+        "interactive MCQ with WebGPU/Ink animated negative-skew histogram"
+      ],
+      "flags": [
+        "labels below 40 px (24-30 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-skewness-physical-cause",
+      "file": "slides/check-skewness-physical-cause.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Stop & Try #2: strong positive skewness suggests one-sided impacts, mounting issues, or sensor bias.",
+      "assumed": [
+        "interactive MCQ check added after Topic 2"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-skewness-outlier-caution",
+      "file": "slides/check-skewness-outlier-caution.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Practical caution: skewness is sensitive to outliers; needs enough data to be meaningful.",
+      "assumed": [
+        "N = 20 small-window example constructed to test source caution"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "kurtosis-eli5-suddenness",
+      "file": "slides/kurtosis-eli5-suddenness.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "RMS measures how much. Kurtosis measures how sudden. Rising kurtosis with stable RMS -> early fault stage. Kurtosis near baseline -> mostly Gaussian-like noise.",
+      "assumed": [
+        "standard Pearson kurtosis (fisher=False, Gaussian = 3) stated explicitly; ocean swell vs hammer hits analogy from source final note"
+      ],
+      "flags": [
+        "labels below 40 px (22-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "kurtosis-formula-and-calc",
+      "file": "slides/kurtosis-formula-and-calc.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "kurt = stats.kurtosis(x, fisher=False) (standard kurtosis).",
+      "assumed": [
+        "same 8-sample smooth vs impulsive pair (RMS = 2.00 m/s^2) yielding exact K = 1.50 vs K = 4.00"
+      ],
+      "flags": [
+        "labels below 40 px (24-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "kurtosis-stop-and-try-glitches",
+      "file": "slides/kurtosis-stop-and-try-glitches.html",
+      "layout": "why-left",
+      "tool": "webgpu ink interactive",
+      "source_text": "Stop & Try #3 & failure modes: extremely sensitive to outliers, can be fooled by electrical glitches; always interpret kurtosis with RMS and domain knowledge.",
+      "assumed": [
+        "6 precomputed synthetic states: healthy Gaussian, 4 early bearing spall levels, and 1 single electrical glitch"
+      ],
+      "flags": [
+        "labels below 40 px (22-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "check-kurtosis-vs-rms",
+      "file": "slides/check-kurtosis-vs-rms.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Stop & Try #3: Why is kurtosis often better than RMS for early bearing fault detection? Early faults create rare impulses, not large average energy.",
+      "assumed": [
+        "interactive MCQ check added after Topic 3"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-kurtosis-hand-calc",
+      "file": "slides/check-kurtosis-hand-calc.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "kurt = stats.kurtosis(x, fisher=False)",
+      "assumed": [
+        "synthetic 8-sample zero-mean record [0,0,0,+2,0,0,0,-2] m/s^2 (exact RMS = 1.00 m/s^2, exact K = 4.00)"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-kurtosis-glitch-trap",
+      "file": "slides/check-kurtosis-glitch-trap.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Failure modes: fooled by electrical glitches. Fix: confirm with raw waveform or other features.",
+      "assumed": [
+        "example K = 3.0 -> 15.2 glitch alert constructed to test source rule"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "crest-factor-intuition-formula",
+      "file": "slides/crest-factor-intuition-formula.html",
+      "layout": "why-left",
+      "tool": "webgpu ink animation",
+      "source_text": "Crest factor answers: How extreme are the peaks compared to the average level? Compares maximum absolute value to RMS level.",
+      "assumed": [
+        "same 8-sample pair (RMS = 2.00 m/s^2) giving CF = 1.41 vs CF = 2.00"
+      ],
+      "flags": [
+        "labels below 40 px (22-28 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "crest-factor-clipping-tradeoff",
+      "file": "slides/crest-factor-clipping-tradeoff.html",
+      "layout": "why-left",
+      "tool": "webgpu ink interactive",
+      "source_text": "Clipped audio -> artificially reduced crest factor. Saturation can lower crest factor misleadingly.",
+      "assumed": [
+        "8 precomputed clip rails (+/-12.0 down to +/-2.5 m/s^2) on fixed synthetic bearing impact waveform"
+      ],
+      "flags": [
+        "labels below 40 px (22-38 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "check-crest-hand-calc",
+      "file": "slides/check-crest-hand-calc.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "crest = np.max(np.abs(x)) / rms if rms > 0 else 0",
+      "assumed": [
+        "example max(|x|) = 6.0 m/s^2, RMS = 1.5 m/s^2 -> CF = 4.0 (dimensionless)"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-crest-clipping",
+      "file": "slides/check-crest-clipping.html",
+      "layout": "two-equal",
+      "tool": "webgpu ink + mcq",
+      "source_text": "Saturation can lower crest factor misleadingly. Check saturation before analysis.",
+      "assumed": [
+        "interactive MCQ with WebGPU/Ink animated clipped trace (+/-5.5 m/s^2 rail)"
+      ],
+      "flags": [
+        "labels below 40 px (22-30 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-crest-single-sample",
+      "file": "slides/check-crest-single-sample.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Very sensitive to a single bad sample. Rule: Crest factor is a peak detector, not a stability metric.",
+      "assumed": [
+        "5000-sample single bit-error example constructed to test source rule"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "diagnostic-pattern-matrix",
+      "file": "slides/diagnostic-pattern-matrix.html",
+      "layout": "data-table",
+      "tool": "none",
+      "source_text": "Individually, features can mislead. Together, they tell a story. Diagnostic patterns table (5 rows: general energy, impulsive fault, severe impacts, rare spikes, saturation/clipping).",
+      "assumed": [],
+      "flags": []
+    },
+    {
+      "id": "preprocessing-and-python-pipeline",
+      "file": "slides/preprocessing-and-python-pipeline.html",
+      "layout": "two-equal",
+      "tool": "webgpu ink animation",
+      "source_text": "Minimal Python feature extraction (Section 8) & 5 common mistakes (Section 9): fixed window, detrend/mean-remove, combine features, confirm spikes, check saturation.",
+      "assumed": [
+        "synthetic +4.0 m/s^2 DC offset animation added to demonstrate x = x - np.mean(x)"
+      ],
+      "flags": [
+        "code font 26 px & labels 22-34 px (< 40 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "industrial-case-motor-bearing",
+      "file": "slides/industrial-case-motor-bearing.html",
+      "layout": "why-left",
+      "tool": "webgpu ink interactive",
+      "source_text": "Rotating machinery module (RMS -> severity, Kurtosis -> early faults, Crest factor -> impacts) & Golden rule: Never interpret without looking at the waveform.",
+      "assumed": [
+        "3 synthetic motor bearing records (Healthy, Early Spall, Clipped) at 1500 RPM, fixed 0.5 s window, DC removed"
+      ],
+      "flags": [
+        "labels below 40 px (22-34 px)",
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "recap-and-golden-rule",
+      "file": "slides/recap-and-golden-rule.html",
+      "layout": "card-row",
+      "tool": "none",
+      "source_text": "Practical cheat sheet (Section 11), Golden rule & Wrap-up takeaways (Section 12).",
+      "assumed": [],
+      "flags": [
+        "over 36 words"
+      ]
+    },
+    {
+      "id": "check-combined-matrix",
+      "file": "slides/check-combined-matrix.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Diagnostic pattern: RMS increasing, Kurtosis stable, Crest factor decreasing -> Saturation or clipping.",
+      "assumed": [
+        "interactive MCQ check added after Topic 5"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-preprocessing-mistake",
+      "file": "slides/check-preprocessing-mistake.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Mistake 1: inconsistent window lengths -> keep window length fixed. Mistake 2: ignoring preprocessing -> detrend, mean-remove.",
+      "assumed": [
+        "Monday vs Tuesday gearbox technician example constructed to test source mistakes 1 & 2"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    },
+    {
+      "id": "check-exit-engineering-decision",
+      "file": "slides/check-exit-engineering-decision.html",
+      "layout": "two-equal",
+      "tool": "mcq interactive",
+      "source_text": "Rising kurtosis with stable RMS and rising crest factor -> impulsive fault emerging; time-domain features tell how the signal behaves, not where the frequencies are.",
+      "assumed": [
+        "centrifugal pump bearing transfer scenario (RMS 1.8->1.9 m/s^2, K 3.1->8.4, CF 3.2->5.8) constructed for exit check"
+      ],
+      "flags": [
+        "MCQ button text 30 px (< 40 px)",
+        "over 36 words (MCQ options & feedback)"
+      ]
+    }
+  ]
+}

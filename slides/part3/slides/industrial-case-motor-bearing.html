@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motor bearing engineering decision</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-industrial-case-motor-bearing .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-industrial-case-motor-bearing .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-industrial-case-motor-bearing .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-industrial-case-motor-bearing .viz-box { height: auto; }
+  .slide-industrial-case-motor-bearing .viz-box > svg { height: auto; }
+}
+.slide-industrial-case-motor-bearing .why-card { font-size: calc(2.05 * var(--u)); gap: calc(.9 * var(--u)); }
+.slide-industrial-case-motor-bearing .decision-box { padding: calc(.65 * var(--u)) calc(.85 * var(--u)); border-radius: calc(.5 * var(--u)); background: #fff6e9; color: #7c2d12; font-size: calc(1.78 * var(--u)); font-weight: 700; line-height: 1.24; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-industrial-case-motor-bearing .why-card { font-size: 16px; }
+  .slide-industrial-case-motor-bearing .decision-box { font-size: 15px; padding: 10px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-industrial-case-motor-bearing" data-topic="5" data-slide-id="industrial-case-motor-bearing" data-slide-title="Motor bearing engineering decision">
+  <div class="wayfinding-bar"><span>5. Combining Features &amp; Decisions</span><span>Return to Opening Case</span></div>
+  <h2 class="assertion-headline">Return to the motor bearing: combine numbers and waveform to decide.</h2>
+  <div class="evidence-canvas why-left">
+    <div class="why-card">
+      <p><strong>Context:</strong> 1500 RPM motor bearing accelerometer, radial a(t) in m/s², fixed 0.5 s window, DC removed (synthetic records).</p>
+      <p><strong>Task:</strong> Pick the diagnosis &amp; next measurement using values + units + one limitation.</p>
+      <p class="decision-box" data-part="decision-txt">Continue routine monitoring; log fixed-window trend.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Interactive motor bearing diagnostic viewer switching between Healthy baseline, Early bearing spall, and Clipped sensor records with live RMS, skewness, kurtosis, and crest factor readouts"></canvas>
+        <svg viewBox="0 0 1120 570" aria-hidden="true">
+          <text data-part="rec-title" x="20" y="34" font-size="28" font-weight="700" fill="#075aa6">Record A: Healthy baseline (synthetic)</text>
+          <line x1="82" y1="216" x2="1090" y2="216" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="82" y1="54" x2="82" y2="378" stroke="#475569" stroke-width="3"/>
+          <text x="70" y="72" text-anchor="end" font-size="22" fill="#334155">+11</text>
+          <text x="70" y="224" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="70" y="374" text-anchor="end" font-size="22" fill="#334155">−11</text>
+
+          <rect x="82" y="424" width="236" height="122" rx="10" fill="#e7f2ff" stroke="#075aa6" stroke-width="3"/>
+          <text x="102" y="464" font-size="24" font-weight="700" fill="#173b65">RMS</text>
+          <text data-part="m-rms" x="102" y="518" font-size="34" font-weight="800" fill="#075aa6">2.00 m/s²</text>
+
+          <rect x="336" y="424" width="236" height="122" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+          <text x="356" y="464" font-size="24" font-weight="700" fill="#334155">Skewness</text>
+          <text data-part="m-skew" x="356" y="518" font-size="34" font-weight="800" fill="#173b65">−0.01</text>
+
+          <rect x="590" y="424" width="242" height="122" rx="10" fill="#fff6e9" stroke="#b45309" stroke-width="3"/>
+          <text x="610" y="464" font-size="24" font-weight="700" fill="#92400e">Kurtosis (K)</text>
+          <text data-part="m-kurt" x="610" y="518" font-size="34" font-weight="800" fill="#b45309">3.4</text>
+
+          <rect x="850" y="424" width="240" height="122" rx="10" fill="#fef2f2" stroke="#b3261e" stroke-width="3"/>
+          <text x="870" y="464" font-size="24" font-weight="700" fill="#7f1d1d">Crest Factor</text>
+          <text data-part="m-cf" x="870" y="518" font-size="34" font-weight="800" fill="#b3261e">2.93</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="scene-controls">
+    <label for="industrial-case-motor-bearing-rec">Motor record</label>
+    <input id="industrial-case-motor-bearing-rec" type="range" min="0" max="2" step="1" value="0">
+    <output for="industrial-case-motor-bearing-rec">A: Healthy</output>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const CASES = [{"name": "Record A: Healthy baseline", "y": [0.797, -0.711, 1.146, -0.719, 0.55, 0.208, 1.683, -0.614, 1.506, -0.15, 1.955, -0.347, 2.827, -1.006, -0.987, 2.975, 2.207, -0.1, 2.354, -0.18, -2.091, 4.279, 1.115, 1.032, 1.306, 0.748, 1.427, 0.483, 0.152, 1.568, -1.722, 3.209, 0.376, 0.84, 4.584, -3.667, 0.651, -0.057, 0.88, -0.622, 1.376, -1.462, 0.338, -0.765, 0.143, -0.901, -1.026, -0.044, -1.133, -0.223, -0.737, -0.871, 1.559, -3.38, -3.796, 1.808, -0.371, -1.736, -3.995, 1.821, -0.913, -1.275, -0.047, -2.1, -1.127, -0.927, -0.187, -1.723, 0.288, -2.007, -5.367, 3.881, 0.917, -2.134, -0.014, -0.903, 3.314, -3.908, -1.656, 1.399, 1.324, -1.238, -1.405, 1.832, 0.811, -0.053, 3.103, -2.034, 2.362, -1.006, -1.026, 2.634, 4.396, -2.575, -1.46, 3.449, -2.583, 4.69, -0.504, 2.678, -1.049, 3.236, 1.382, 0.766, 2.189, -0.135, 0.986, 0.925, 0.461, 1.258, 1.669, -0.182, 2.512, -1.295, -3.56, 4.476, 1.507, -0.912, 0.162, 0.095, -3.311, 3.225, -0.899, 0.472, -1.154, 0.396, 4.793, -5.863, -0.929, -0.427, -2.156, 0.548, -0.485, -1.336, 2.358, -4.347, 0.142, -2.249, -2.881, 0.707, 2.618, -4.806, -1.288, -0.859, -0.215, -1.839, -1.903, -0.008, -0.545, -1.174, -1.426, -0.06, -0.774, -0.442, -0.643, -0.274, -0.616, 0.022, -0.436, 0.179], "f": {"rms": 2.0, "skew": -0.01, "kurt": 3.38, "peak": 5.86, "cf": 2.93}, "color": "#075aa6", "decision": "Continue routine monitoring; log fixed-window trend."}, {"name": "Record B: Early bearing spall", "y": [0.246, -0.221, 0.351, -0.227, 0.164, 0.057, 0.512, -0.199, 0.454, -0.058, 0.591, -0.121, 0.859, -0.326, -0.321, 0.903, 0.665, -0.049, 0.709, -0.074, -0.664, 1.304, 0.327, 0.301, 0.386, 0.214, 0.425, 0.134, 10.547, 0.471, -5.944, 0.98, 2.877, 0.25, -0.015, -1.14, 0.926, -0.022, -0.106, -0.194, 0.618, -0.451, 0.008, -0.232, 0.1, -0.272, -0.335, -0.004, -0.326, -0.057, -0.222, -0.256, 0.5, -1.029, -1.159, 0.575, -0.097, -0.519, -1.218, 0.58, -0.264, -0.376, 0.003, -0.632, -0.331, -0.27, -0.042, -0.517, -10.412, -0.607, 3.753, 1.211, -2.478, -0.65, 1.427, -0.272, 0.299, -1.204, -0.134, 0.433, 0.216, -0.384, -0.338, 0.562, 0.194, -0.023, 0.977, -0.638, 0.706, -0.323, -0.323, 0.8, 1.34, -0.811, -0.466, 1.049, -0.816, 1.432, -0.173, 0.809, -0.342, 0.982, 0.409, 0.219, 0.659, -0.058, 0.288, 0.27, 10.643, 0.375, -4.896, -0.068, 3.537, -0.41, -2.531, 1.376, 1.19, -0.286, -0.328, 0.028, -0.831, 0.998, -0.374, 0.15, -0.3, 0.129, 1.463, -1.802, -0.263, -0.12, -0.661, 0.183, -0.132, -0.398, 0.743, -1.327, 0.062, -0.678, -0.873, 0.236, 0.827, -1.467, -0.381, -0.248, -10.565, -0.552, 4.826, 0.013, -2.926, -0.349, 0.995, -0.007, -0.96, -0.127, 0.184, -0.078, -0.378, 0.011, -0.033, 0.057], "f": {"rms": 2.0, "skew": -0.06, "kurt": 20.48, "peak": 10.64, "cf": 5.32}, "color": "#b45309", "decision": "RMS steady (2.00 m/s\u00b2), K & CF high \u2192 inspect + run envelope FFT (limitation: time domain gives no fault frequency)."}, {"name": "Record C: Clipped sensor", "y": [2.392, -1.997, 3.406, -2.02, 1.67, 0.676, 4.966, -1.715, 4.448, -0.368, 5.573, -0.941, 5.573, -2.859, -2.804, 5.573, 5.573, -0.224, 5.573, -0.456, -5.427, 5.573, 3.309, 3.069, 3.866, 2.242, 4.218, 1.472, 4.189, 4.627, -5.427, 5.573, 2.134, 2.513, 5.573, -5.427, 2.22, -0.093, 2.499, -1.738, 4.143, -4.179, 1.021, -2.15, 0.51, -2.546, -2.917, -0.052, -3.213, -0.571, -2.068, -2.455, 4.614, -5.427, -5.427, 5.336, -1.0, -4.97, -5.427, 5.375, -2.575, -3.629, -0.058, -5.427, -3.199, -2.618, -0.466, -4.933, -2.765, -5.427, -5.427, 5.573, 1.774, -5.427, 0.533, -2.55, 5.573, -5.427, -4.612, 4.142, 3.856, -3.528, -3.979, 5.399, 2.41, -0.083, 5.573, -5.427, 5.573, -2.858, -2.914, 5.573, 5.573, -5.427, -4.179, 5.573, -5.427, 5.573, -1.398, 5.573, -2.983, 5.573, 4.085, 2.293, 5.573, -0.324, 2.934, 2.756, 5.089, 3.727, 3.031, -0.461, 5.573, -3.697, -5.427, 5.573, 4.708, -2.582, 0.412, 0.349, -5.427, 5.573, -2.574, 1.446, -3.262, 1.226, 5.573, -5.427, -2.62, -1.164, -5.427, 1.672, -1.331, -3.807, 5.573, -5.427, 0.491, -5.427, -5.427, 2.134, 5.573, -5.427, -3.667, -2.42, -4.227, -5.27, -3.565, 0.056, -2.478, -3.337, -3.572, -0.098, -2.432, -1.209, -1.662, -0.722, -1.785, 0.139, -1.161, 0.594], "f": {"rms": 3.85, "skew": 0.12, "kurt": 1.66, "peak": 5.57, "cf": 1.45}, "color": "#b3261e", "decision": "RMS \u2191, CF \u2193, flat peaks at \u00b15.5 m/s\u00b2 \u2192 increase sensor range/gain before trusting alarms."}];
+  const LINES = CASES.map((c) => {
+    const p = []; for (let i = 0; i < c.y.length; i++) p.push(82 + (i / (c.y.length - 1)) * 1008, 216 - c.y[i] * 14.0);
+    return Ink.line(p);
+  });
+  const RAIL_HI = Ink.line([82, 216 - 5.5 * 14, 1090, 216 - 5.5 * 14]);
+  const RAIL_LO = Ink.line([82, 216 + 5.5 * 14, 1090, 216 + 5.5 * 14]);
+  const TAGS = ['A: Healthy', 'B: Early spall', 'C: Clipped'];
+  Slide.start('industrial-case-motor-bearing', {
+    seconds: 3.5,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      const i = +slide.querySelector('input').value, c = CASES[i];
+      const p = Math.min(1, Math.max(0.05, t / 2.2));
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(1120, 570);
+      if (i === 2) {
+        ink.line(RAIL_HI, { color: '#b3261e', width: 2.8, dash: [10, 8] });
+        ink.line(RAIL_LO, { color: '#b3261e', width: 2.8, dash: [10, 8] });
+      }
+      ink.line(LINES[i], { color: c.color, width: 4, to: p });
+      ink.end();
+      slide.querySelector('[data-part="rec-title"]').textContent = `${c.name} (synthetic)`;
+      slide.querySelector('[data-part="m-rms"]').textContent = `${c.f.rms.toFixed(2)} m/s²`;
+      slide.querySelector('[data-part="m-skew"]').textContent = `${c.f.skew >= 0 ? '+' : ''}${c.f.skew.toFixed(2)}`;
+      slide.querySelector('[data-part="m-kurt"]').textContent = `${c.f.kurt.toFixed(1)}`;
+      slide.querySelector('[data-part="m-cf"]').textContent = `${c.f.cf.toFixed(2)}`;
+      slide.querySelector('[data-part="decision-txt"]').textContent = c.decision;
+      slide.querySelector('output').textContent = TAGS[i];
+    },
+  });
+}
+</script>
+</body>
+</html>

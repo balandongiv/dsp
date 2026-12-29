@@ -1,0 +1,173 @@
+{
+  "deck": "part1-wavelet-transform-mra",
+  "title": "Wavelet Transform & Multiresolution Analysis",
+  "lecturer": "",
+  "source": "lesson plan",
+  "big_screen_only": false,
+  "slides": [
+    {
+      "id": "cover",
+      "file": "slides/cover.html",
+      "layout": "cover",
+      "tool": "none",
+      "source_text": "Wavelet Transform & Multiresolution Analysis \u2014 Impulse and transient detection \u2014 application-first, blog-style, ~40 minutes",
+      "assumed": [
+        "lecturer name, e-mail, and version not given; placeholders used",
+        "part1 prefix used because lecture number was not given",
+        "timing (~40 minutes, 2 minutes, 6 minutes), math-background check, and Stop & Try class activities omitted from slides per house lesson-plan rules"
+      ],
+      "flags": []
+    },
+    {
+      "id": "stft-fixed-window-tradeoff",
+      "file": "slides/stft-fixed-window-tradeoff.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "STFT has a built-in limitation: One fixed window length for all frequencies. Short window -> good timing, poor low-frequency resolution. Long window -> good low-frequency resolution, impulses smear in time.",
+      "assumed": [
+        "topic 1 take-home points drafted from section 1: 'STFT uses one fixed window for every frequency.' and 'Impulses and slow waves need different time scales at once.'",
+        "synthetic example signal (3.5-cycle slow sinusoid + Gaussian-enveloped impulse at 56% time) labeled 'Example signal' on the slide"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (26-30 px) for diagram readability"
+      ]
+    },
+    {
+      "id": "where-impulses-and-slow-waves-collide",
+      "file": "slides/where-impulses-and-slow-waves-collide.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Example problems: Bearing fault impulses buried in vibration; ECG spikes (QRS complexes); Network traffic bursts; Crack events in materials; Switching transients in power electronics.",
+      "assumed": [
+        "illustrative synthetic waveforms generated for each of the five problem domains, explicitly labeled 'Illustrative example waveforms'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (26-34 px)"
+      ]
+    },
+    {
+      "id": "wavelets-adapt-window-to-frequency",
+      "file": "slides/wavelets-adapt-window-to-frequency.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Wavelets analyze a signal at multiple time scales simultaneously. Instead of sliding one fixed window (STFT), wavelets use: Short windows for high frequencies, Long windows for low frequencies. Automatically.",
+      "assumed": [
+        "topic 2 take-home points drafted from section 2: 'Wavelets analyze a signal at multiple time scales simultaneously.' and 'A short pulse stretches for slow trends and compresses for fast details.'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (28-30 px)"
+      ]
+    },
+    {
+      "id": "wavelet-stretches-and-slides",
+      "file": "slides/wavelet-stretches-and-slides.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "Think of wavelets as a smart microscope: Zoomed-out view -> captures slow trends; Zoomed-in view -> captures sharp details. A wavelet is a short waveform that looks a bit like a pulse or wiggle. It's stretched (slow) or compressed (fast) to match signal features. We slide and scale this waveform across the signal and measure how well it matches.",
+      "assumed": [
+        "real Morlet wavelet inner-product match computed on a synthetic example signal (slow wave + burst at 65% time), labeled 'Example signal'"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (26-30 px)"
+      ]
+    },
+    {
+      "id": "multiresolution-decomposition-pyramid",
+      "file": "slides/multiresolution-decomposition-pyramid.html",
+      "layout": "evidence-canvas",
+      "tool": "svg animation",
+      "source_text": "Multiresolution analysis means the signal is viewed at different levels of detail. Wavelet decomposition builds a pyramid: Top: very slow trends (low frequency, long time scale); Middle: medium-speed variations; Bottom: sharp transients and impulses.",
+      "assumed": [
+        "topic 3 take-home points drafted from section 3: 'MRA splits a signal into coarse trends and fine detail levels.' and 'Each pyramid level captures what changed at that time scale.'",
+        "4 external image URLs in section 3.2 could not be fetched or embedded offline; replaced by a code-drawn animated MRA decomposition pyramid on an example signal"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (24-34 px)",
+        "source had 4 external image URLs in section 3.2 (not embedded per offline/no-image rules)"
+      ]
+    },
+    {
+      "id": "cwt-vs-dwt-practical-view",
+      "file": "slides/cwt-vs-dwt-practical-view.html",
+      "layout": "two-equal",
+      "tool": "svg steps",
+      "source_text": "4.1 CWT: Produces a scalogram (similar to a spectrogram), very visual and intuitive, great for exploring signals, impulse detection, fault diagnostics. 4.2 DWT: Produces levels of coefficients, efficient and compact, often used for denoising, compression, feature extraction. Rule of thumb: Want visualization and intuition -> CWT; Want features and algorithms -> DWT.",
+      "assumed": [
+        "topic 4 take-home points drafted from sections 4 and 5: 'Use CWT for visual scalograms and DWT for compact feature levels.' and 'Small-scale coefficients pinpoint sharp impulses in time.'",
+        "verbatim 'Teaching narration' block placed in notes/cwt-vs-dwt-practical-view.md"
+      ],
+      "flags": [
+        "labels below 40 px in drawing (26-38 px)",
+        "more than 36 words across both panels",
+        "source numbering jumps from section 5 to section 7 (no section 6 heading)"
+      ]
+    },
+    {
+      "id": "impulse-detection-pipeline",
+      "file": "slides/impulse-detection-pipeline.html",
+      "layout": "evidence-canvas",
+      "tool": "canvas 2d animation",
+      "source_text": "Practical detection idea (no math): 1. Compute wavelet transform 2. Look at small-scale coefficients 3. Threshold or track peaks 4. Map back to time.",
+      "assumed": [
+        "real 22-scale Morlet CWT computed in JavaScript on a synthetic example signal (slow wave + low noise + two sharp impulses at 31% and 74% time), labeled 'Example signal'"
+      ],
+      "flags": [
+        "canvas labels scale dynamically below 40 px on smaller viewports"
+      ]
+    },
+    {
+      "id": "choosing-a-wavelet",
+      "file": "slides/choosing-a-wavelet.html",
+      "layout": "card-row",
+      "tool": "svg steps",
+      "source_text": "Common beginner-friendly choices: Morlet (CWT): great for visualization; Daubechies (db4, db6): common for impulses; Symlets: good symmetry, stable; Haar: simplest, very sharp edges.",
+      "assumed": [
+        "topic 5 take-home points drafted from sections 7 and 8: 'Start with Morlet for visuals, db4 or sym for impulses, and Haar for basics.' and 'Wavelets complement FFT, PSD, and STFT rather than replacing them.'",
+        "verbatim 'Teaching line' placed in notes/choosing-a-wavelet.md"
+      ],
+      "flags": []
+    },
+    {
+      "id": "wavelets-vs-stft-vs-psd",
+      "file": "slides/wavelets-vs-stft-vs-psd.html",
+      "layout": "table",
+      "tool": "none",
+      "source_text": "Table: FFT | Stationary frequency content; PSD | Average power distribution; STFT | Time-varying frequencies; Wavelets | Transients, impulses, multiscale behavior. Key insight: Wavelets don't replace STFT \u2014 they complement it.",
+      "assumed": [],
+      "flags": []
+    },
+    {
+      "id": "common-mistakes-and-fixes",
+      "file": "slides/common-mistakes-and-fixes.html",
+      "layout": "table",
+      "tool": "none",
+      "source_text": "Mistake 1: Expecting a single 'correct' wavelet -> There isn't one -> start simple, compare results. Mistake 2: Over-interpreting coefficients -> Large coefficients != fault automatically -> compare with baseline signals. Mistake 3: Too many levels -> Noise dominates at very fine scales -> focus on scales matching expected event duration. Mistake 4: Ignoring signal preprocessing -> DC offset and trends can dominate -> detrend or high-pass if needed. Mistake 5: Using wavelets when FFT would suffice -> Unnecessary complexity -> ask first: Is the signal non-stationary or impulsive?",
+      "assumed": [
+        "topic 6 take-home points drafted from sections 9, 10, and closing notes: 'Compare against baselines, detrend raw data, and avoid excess levels.' and 'Match wavelet scale to event duration across engineering domains.'"
+      ],
+      "flags": []
+    },
+    {
+      "id": "four-application-domains",
+      "file": "slides/four-application-domains.html",
+      "layout": "card-row",
+      "tool": "svg steps",
+      "source_text": "Module A Bearing fault detection: isolate repetitive impacts, track coefficient energy over time, detect early-stage faults. Module B Biomedical spike detection: QRS complexes in ECG, neural spikes, preserve timing and shape. Module C Structural health monitoring: crack events, acoustic emission bursts, outperform FFT for onset detection. Module D Power electronics: switching transients, EMI bursts, time-localized frequency content.",
+      "assumed": [],
+      "flags": [
+        "slightly over 36 words (39 words including headline) to preserve all four application modules"
+      ]
+    },
+    {
+      "id": "safe-defaults-and-design-mindset",
+      "file": "slides/safe-defaults-and-design-mindset.html",
+      "layout": "why-left",
+      "tool": "svg animation",
+      "source_text": "When to use wavelets: Impulses, Transients, Signals with multiple time scales, Fault/event detection. Safe defaults: CWT + Morlet for visualization; DWT + db4 for detection; Focus on small scales for impulses. Design mindset: Think in time scales, not frequencies; Match wavelet scale to expected event duration.",
+      "assumed": [],
+      "flags": [
+        "labels below 40 px in drawing (34-38 px)"
+      ]
+    }
+  ]
+}

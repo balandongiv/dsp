@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four time-domain features</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-four-features-overview .note-bar { margin: calc(.8 * var(--u)) 0 0; font-size: calc(1.9 * var(--u)); font-weight: 700; color: #173b65; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-four-features-overview .note-bar { font-size: 16px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-four-features-overview" data-topic="1" data-slide-id="four-features-overview" data-slide-title="Four time-domain features">
+  <div class="wayfinding-bar"><span>1. Time-Domain Features &amp; RMS</span><span>Overview</span></div>
+  <h2 class="assertion-headline">Time-domain features show how a signal behaves, not where frequencies sit.</h2>
+  <div class="evidence-canvas">
+    <div class="evidence-card">
+      <table class="data-table" style="--table-text:2.05">
+        <thead>
+          <tr><th>Feature</th><th>Question it answers</th><th>Typical industrial use</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>RMS</strong></td><td>“How strong is the signal overall?”</td><td>Vibration severity, power, trend tracking</td></tr>
+          <tr><td><strong>Skewness</strong></td><td>“Is it biased to one side?”</td><td>Asymmetric impacts, sensor bias</td></tr>
+          <tr><td><strong>Kurtosis</strong></td><td>“Is it spiky or impulsive?”</td><td>Early bearing faults, transient hits</td></tr>
+          <tr><td><strong>Crest factor</strong></td><td>“How extreme are the peaks?”</td><td>Impact detection, clipping checks</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('four-features-overview');
+</script>
+</body>
+</html>

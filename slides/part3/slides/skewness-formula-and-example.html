@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skewness formula and worked example</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-skewness-formula-and-example .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-skewness-formula-and-example .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-skewness-formula-and-example .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-skewness-formula-and-example .viz-box { height: auto; }
+  .slide-skewness-formula-and-example .viz-box > svg { height: auto; }
+}
+.slide-skewness-formula-and-example .why-card { font-size: calc(2.05 * var(--u)); gap: calc(.9 * var(--u)); }
+.slide-skewness-formula-and-example .eq-box { padding: calc(.6 * var(--u)) calc(.85 * var(--u)); border-radius: calc(.5 * var(--u)); background: #fff; color: #173b65; font-family: Consolas, Menlo, monospace; font-size: calc(1.85 * var(--u)); font-weight: 800; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-skewness-formula-and-example .why-card { font-size: 16px; }
+  .slide-skewness-formula-and-example .eq-box { font-size: 15px; padding: 10px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-skewness-formula-and-example" data-topic="2" data-slide-id="skewness-formula-and-example" data-slide-title="Skewness formula and worked example">
+  <div class="wayfinding-bar"><span>2. Skewness — Asymmetry</span><span>Formal Equation &amp; Worked Example</span></div>
+  <h2 class="assertion-headline">Cubing keeps the sign so one large positive spike outweighs small negatives.</h2>
+  <div class="evidence-canvas why-left">
+    <div class="why-card">
+      <div class="eq-box">S = (1/N) Σ (xᵢ − x̄)³ / σ³</div>
+      <p><strong>Same RMS = 2.00 m/s² (N = 8):</strong> [0, −2, +4, −2, 0, −2, +2, 0] m/s².</p>
+      <p><strong>Cubes Σ xᵢ³:</strong> 64 + 8 − 8 − 8 − 8 = <strong>+48 (m/s²)³</strong>.</p>
+      <p><strong>Result:</strong> S = (48 / 8) / 2³ = 6 / 8 = <strong>+0.75</strong> (dimensionless).</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Stepped reveal of 8-sample asymmetric signal and its signed cubes showing +4 cubed equals +64, dominating three -2 samples at -8 each to yield skewness +0.75"></canvas>
+        <svg viewBox="0 0 1120 570" aria-hidden="true">
+          <text x="20" y="34" font-size="27" font-weight="700" fill="#173b65">Zero-mean samples xᵢ (m/s², RMS = 2.00, synthetic)</text>
+          <line x1="90" y1="145" x2="1080" y2="145" stroke="#475569" stroke-width="3"/>
+          <line x1="90" y1="54" x2="90" y2="236" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="72" text-anchor="end" font-size="24" fill="#334155">+4</text>
+          <text x="76" y="153" text-anchor="end" font-size="24" fill="#334155">0</text>
+          <text x="76" y="232" text-anchor="end" font-size="24" fill="#334155">−4</text>
+
+          <text x="20" y="294" font-size="27" font-weight="700" fill="#b45309">Signed cubes xᵢ³ (m³/s⁶) — sign preserved!</text>
+          <text data-part="skew-out" x="1090" y="294" text-anchor="end" font-size="28" font-weight="800" fill="#1b7f4b">S = 0.00</text>
+          <line x1="90" y1="458" x2="1080" y2="458" stroke="#475569" stroke-width="3"/>
+          <line x1="90" y1="316" x2="90" y2="516" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="336" text-anchor="end" font-size="24" fill="#334155">+64</text>
+          <text x="76" y="465" text-anchor="end" font-size="24" fill="#334155">0</text>
+          <text x="76" y="510" text-anchor="end" font-size="24" fill="#334155">−16</text>
+          <text data-part="cube-hi" x="400" y="332" text-anchor="middle" font-size="26" font-weight="800" fill="#075aa6" opacity="0">(+4)³ = +64</text>
+          <text x="150" y="552" text-anchor="middle" font-size="24" fill="#334155">0</text>
+          <text x="275" y="552" text-anchor="middle" font-size="24" fill="#b45309">−2</text>
+          <text x="400" y="552" text-anchor="middle" font-size="24" font-weight="700" fill="#075aa6">+4</text>
+          <text x="525" y="552" text-anchor="middle" font-size="24" fill="#b45309">−2</text>
+          <text x="650" y="552" text-anchor="middle" font-size="24" fill="#334155">0</text>
+          <text x="775" y="552" text-anchor="middle" font-size="24" fill="#b45309">−2</text>
+          <text x="900" y="552" text-anchor="middle" font-size="24" fill="#075aa6">+2</text>
+          <text x="1025" y="552" text-anchor="middle" font-size="24" fill="#334155">0</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const X = [0, -2, 4, -2, 0, -2, 2, 0];
+  const XS = [150, 275, 400, 525, 650, 775, 900, 1025];
+  const RECT = Ink.shape([[0, 0, 1, 0, 1, 1, 0, 1]]);
+  const DOT = Ink.dots([0, 0, 1]);
+  const STEMS = X.map((v, i) => Ink.line([XS[i], 145, XS[i], 145 - v * 20]));
+  const box = (x, y, w, h, look) => { if (w > 0.5 && h > 0.5) ink.shape(RECT, look, [w, 0, 0, h, x, y]); };
+  Slide.start('skewness-formula-and-example', {
+    seconds: 9,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(1120, 570);
+      const shown = Math.min(8, Math.max(1, Math.floor(t / 1.0) + 1));
+      let sum3 = 0;
+      for (let i = 0; i < shown; i++) {
+        const v = X[i], v3 = v * v * v;
+        sum3 += v3;
+        const col = v > 0 ? '#075aa6' : v < 0 ? '#b45309' : '#64748b';
+        ink.line(STEMS[i], { color: col, width: 6 });
+        ink.dots(DOT, { color: col }, Ink.at(XS[i], 145 - v * 20, 10));
+        if (v3 > 0) box(XS[i] - 32, 458 - v3 * 1.95, 64, v3 * 1.95, { color: '#075aa6', alpha: 0.85 });
+        else if (v3 < 0) box(XS[i] - 32, 458, 64, (-v3) * 1.95, { color: '#b45309', alpha: 0.85 });
+      }
+      ink.end();
+      const sVal = (sum3 / 8) / 8;
+      slide.querySelector('[data-part="cube-hi"]').setAttribute('opacity', shown >= 3 ? 1 : 0);
+      slide.querySelector('[data-part="skew-out"]').textContent = `Running S = ${sVal >= 0 ? '+' : ''}${sVal.toFixed(2)}`;
+    },
+  });
+}
+</script>
+</body>
+</html>

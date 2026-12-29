@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RMS intuition and mechanism</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-rms-eli5-and-mechanism .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-rms-eli5-and-mechanism .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-rms-eli5-and-mechanism .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-rms-eli5-and-mechanism .viz-box { height: auto; }
+  .slide-rms-eli5-and-mechanism .viz-box > svg { height: auto; }
+}
+.slide-rms-eli5-and-mechanism .bridge-card { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #204578; color: #fff; font-size: calc(2.15 * var(--u)); line-height: 1.28; }
+.slide-rms-eli5-and-mechanism .bridge-card p { margin: 0; }
+.slide-rms-eli5-and-mechanism .bridge-limit { padding: calc(.7 * var(--u)) calc(1 * var(--u)); border-radius: calc(.5 * var(--u)); background: #fff6e9; color: #7c2d12; font-size: calc(1.85 * var(--u)); font-weight: 700; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-rms-eli5-and-mechanism .bridge-card { font-size: 17px; padding: 14px; gap: 10px; }
+  .slide-rms-eli5-and-mechanism .bridge-limit { font-size: 15px; padding: 10px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-rms-eli5-and-mechanism" data-topic="1" data-slide-id="rms-eli5-and-mechanism" data-slide-title="RMS intuition and mechanism">
+  <div class="wayfinding-bar"><span>1. Time-Domain Features &amp; RMS</span><span>ELI5 Bridge &amp; Operation</span></div>
+  <h2 class="assertion-headline">Oscillations average to zero, so RMS squares each sample first.</h2>
+  <div class="evidence-canvas why-left">
+    <div class="why-card bridge-card">
+      <p><strong>Analogy:</strong> Walking +2 m then −2 m gives 0 m average, yet you still spent energy.</p>
+      <p><strong>Signal mapping:</strong> + and − swings cancel in a plain mean; squaring makes every swing positive.</p>
+      <p class="bridge-limit">Analogy stops at peak shock: same total energy can still hide sharp spikes.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Stepped 8-sample synthetic sine wave showing raw samples canceling to zero mean while squared samples stay positive and average to 4"></canvas>
+        <svg viewBox="0 0 1120 570" aria-hidden="true">
+          <text x="20" y="34" font-size="28" font-weight="700" fill="#173b65">Raw samples xₙ (m/s², Δt = 1 ms, synthetic)</text>
+          <text data-part="mean-out" x="1095" y="34" text-anchor="end" font-size="28" font-weight="800" fill="#475569">Mean = 0.00 m/s²</text>
+          <line x1="90" y1="150" x2="1080" y2="150" stroke="#475569" stroke-width="3"/>
+          <line x1="90" y1="56" x2="90" y2="244" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="74" text-anchor="end" font-size="24" fill="#334155">+3</text>
+          <text x="76" y="158" text-anchor="end" font-size="24" fill="#334155">0</text>
+          <text x="76" y="240" text-anchor="end" font-size="24" fill="#334155">−3</text>
+
+          <text x="20" y="302" font-size="28" font-weight="700" fill="#075aa6">Squared samples xₙ² (m²/s⁴) — all positive</text>
+          <text data-part="rms-out" x="1095" y="302" text-anchor="end" font-size="28" font-weight="800" fill="#1b7f4b">RMS = 0.00 m/s²</text>
+          <line x1="90" y1="510" x2="1080" y2="510" stroke="#475569" stroke-width="3"/>
+          <line x1="90" y1="328" x2="90" y2="510" stroke="#475569" stroke-width="3"/>
+          <text x="76" y="346" text-anchor="end" font-size="24" fill="#334155">8</text>
+          <text x="76" y="428" text-anchor="end" font-size="24" fill="#334155">4</text>
+          <text x="76" y="516" text-anchor="end" font-size="24" fill="#334155">0</text>
+          <text x="150" y="550" text-anchor="middle" font-size="24" fill="#334155">n=0</text>
+          <text x="275" y="550" text-anchor="middle" font-size="24" fill="#334155">1</text>
+          <text x="400" y="550" text-anchor="middle" font-size="24" fill="#334155">2</text>
+          <text x="525" y="550" text-anchor="middle" font-size="24" fill="#334155">3</text>
+          <text x="650" y="550" text-anchor="middle" font-size="24" fill="#334155">4</text>
+          <text x="775" y="550" text-anchor="middle" font-size="24" fill="#334155">5</text>
+          <text x="900" y="550" text-anchor="middle" font-size="24" fill="#334155">6</text>
+          <text x="1025" y="550" text-anchor="middle" font-size="24" fill="#334155">7</text>
+          <text data-part="ms-lbl" x="1080" y="410" text-anchor="end" font-size="24" font-weight="700" fill="#1b7f4b" opacity="0">Mean x² = 4.00 → √4 = 2.00 m/s²</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const X = [0, 2, 2.8284, 2, 0, -2, -2.8284, -2];
+  const XS = [150, 275, 400, 525, 650, 775, 900, 1025];
+  const RECT = Ink.shape([[0, 0, 1, 0, 1, 1, 0, 1]]);
+  const DOT = Ink.dots([0, 0, 1]);
+  const MEAN_SQ_LINE = Ink.line([90, 510 - 4 * 20.5, 1080, 510 - 4 * 20.5]);
+  const STEMS = X.map((v, i) => Ink.line([XS[i], 150, XS[i], 150 - v * 28]));
+  const box = (x, y, w, h, look) => { if (w > 0.5 && h > 0.5) ink.shape(RECT, look, [w, 0, 0, h, x, y]); };
+  Slide.start('rms-eli5-and-mechanism', {
+    seconds: 9.5,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(1120, 570);
+      const shown = Math.min(8, Math.max(1, Math.floor(t / 1.0) + 1));
+      let sum = 0, sum2 = 0;
+      for (let i = 0; i < shown; i++) {
+        const v = X[i], v2 = v * v;
+        sum += v; sum2 += v2;
+        const col = v >= 0 ? '#075aa6' : '#b45309';
+        ink.line(STEMS[i], { color: col, width: 6 });
+        ink.dots(DOT, { color: col }, Ink.at(XS[i], 150 - v * 28, 10));
+        const bh = v2 * 20.5;
+        box(XS[i] - 32, 510 - bh, 64, bh, { color: '#3571d5', alpha: 0.85 });
+      }
+      const fin = Math.min(1, Math.max(0, (t - 8.2) / 0.8));
+      if (fin > 0) ink.line(MEAN_SQ_LINE, { color: '#1b7f4b', width: 4, dash: [12, 8], to: fin });
+      ink.end();
+      const mean = sum / shown, rms = Math.sqrt(sum2 / shown);
+      slide.querySelector('[data-part="mean-out"]').textContent = `Mean (1..${shown}) = ${mean.toFixed(2)} m/s²`;
+      slide.querySelector('[data-part="rms-out"]').textContent = `RMS (1..${shown}) = ${rms.toFixed(2)} m/s²`;
+      slide.querySelector('[data-part="ms-lbl"]').setAttribute('opacity', fin);
+    },
+  });
+}
+</script>
+</body>
+</html>

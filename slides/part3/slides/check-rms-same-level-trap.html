@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check 1.3: Equal RMS diagnostic trap</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-check-rms-same-level-trap .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-check-rms-same-level-trap .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-check-rms-same-level-trap .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-rms-same-level-trap .viz-box { height: auto; }
+  .slide-check-rms-same-level-trap .viz-box > svg { height: auto; }
+}
+.slide-check-rms-same-level-trap .mcq-context { display: flex; flex-direction: column; justify-content: center; gap: calc(1.1 * var(--u)); padding: calc(1.4 * var(--u)); background: #f8fbff; font-size: calc(1.85 * var(--u)); line-height: 1.32; color: #0f172a; }
+.slide-check-rms-same-level-trap .mcq-context h3 { margin: 0; font-size: calc(2.05 * var(--u)); color: #173b65; }
+.slide-check-rms-same-level-trap .mcq-context p { margin: 0; }
+.slide-check-rms-same-level-trap .mcq-data { margin: 0; padding: calc(.8 * var(--u)) calc(1.1 * var(--u)); border-left: calc(.35 * var(--u)) solid #075aa6; border-radius: calc(.4 * var(--u)); background: #e7f2ff; font-family: Consolas, Menlo, monospace; font-size: calc(1.75 * var(--u)); font-weight: 700; color: #173b65; }
+.slide-check-rms-same-level-trap .mcq-note { font-size: calc(1.55 * var(--u)); color: #334155; }
+.slide-check-rms-same-level-trap .mcq-panel { display: flex; flex-direction: column; gap: calc(.7 * var(--u)); padding: calc(1 * var(--u)); }
+.slide-check-rms-same-level-trap .mcq-options { display: flex; flex-direction: column; gap: calc(.55 * var(--u)); }
+.slide-check-rms-same-level-trap .mcq-btn { display: flex; align-items: flex-start; gap: calc(.8 * var(--u)); width: 100%; text-align: left; padding: calc(.65 * var(--u)) calc(.9 * var(--u)); border: calc(.16 * var(--u)) solid #94a3b8; border-radius: calc(.6 * var(--u)); background: #fff; color: #0f172a; font-family: inherit; font-size: calc(1.55 * var(--u)); font-weight: 600; line-height: 1.24; cursor: pointer; }
+.slide-check-rms-same-level-trap .mcq-btn:hover { background: #e7f2ff; border-color: #075aa6; }
+.slide-check-rms-same-level-trap .mcq-btn .mcq-key { flex: 0 0 auto; display: inline-grid; place-items: center; width: calc(2.2 * var(--u)); height: calc(2.2 * var(--u)); border-radius: calc(.4 * var(--u)); background: #e2eefb; color: #173b65; font-weight: 800; }
+.slide-check-rms-same-level-trap .mcq-btn.is-correct { background: #ecfdf5; border-color: #1b7f4b; border-width: calc(.24 * var(--u)); color: #14532d; }
+.slide-check-rms-same-level-trap .mcq-btn.is-correct .mcq-key { background: #1b7f4b; color: #fff; }
+.slide-check-rms-same-level-trap .mcq-btn.is-wrong { background: #fef2f2; border-color: #b3261e; border-width: calc(.24 * var(--u)); color: #7f1d1d; }
+.slide-check-rms-same-level-trap .mcq-btn.is-wrong .mcq-key { background: #b3261e; color: #fff; }
+.slide-check-rms-same-level-trap .mcq-feedback { flex: 1 1 auto; overflow-y: auto; padding: calc(.8 * var(--u)) calc(1 * var(--u)); border-radius: calc(.6 * var(--u)); border-left: calc(.4 * var(--u)) solid #075aa6; background: #f8fafc; font-size: calc(1.48 * var(--u)); line-height: 1.28; color: #0f172a; }
+.slide-check-rms-same-level-trap .mcq-feedback.is-correct { border-left-color: #1b7f4b; background: #ecfdf5; color: #14532d; }
+.slide-check-rms-same-level-trap .mcq-feedback.is-wrong { border-left-color: #b3261e; background: #fef2f2; color: #7f1d1d; }
+.slide-check-rms-same-level-trap .mcq-feedback strong { display: block; margin-bottom: calc(.25 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-check-rms-same-level-trap .mcq-context { font-size: 16px; gap: 10px; padding: 14px; }
+  .slide-check-rms-same-level-trap .mcq-context h3 { font-size: 18px; }
+  .slide-check-rms-same-level-trap .mcq-data { font-size: 15px; padding: 10px 12px; border-left-width: 4px; }
+  .slide-check-rms-same-level-trap .mcq-note { font-size: 15px; }
+  .slide-check-rms-same-level-trap .mcq-panel { gap: 10px; padding: 14px; }
+  .slide-check-rms-same-level-trap .mcq-options { gap: 8px; }
+  .slide-check-rms-same-level-trap .mcq-btn { font-size: 16px; padding: 10px 12px; border-width: 2px; border-radius: 8px; gap: 10px; min-height: 44px; }
+  .slide-check-rms-same-level-trap .mcq-btn .mcq-key { width: 28px; height: 28px; border-radius: 5px; font-size: 15px; }
+  .slide-check-rms-same-level-trap .mcq-feedback { font-size: 15px; padding: 12px; border-left-width: 5px; border-radius: 8px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-check-rms-same-level-trap" data-topic="1" data-slide-id="check-rms-same-level-trap" data-slide-title="Check 1.3: Equal RMS diagnostic trap">
+  <div class="wayfinding-bar"><span>1. Time-Domain Features & RMS</span><span>Check 3 of 3</span></div>
+  <h2 class="assertion-headline">Both synthetic signals measure 2.00 m/s² RMS. Which conclusion is valid?</h2>
+  <div class="evidence-canvas two-equal">
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Two synthetic traces: Signal 1 smooth sine wave and Signal 2 quiet baseline with large rare spikes, both having 2.00 m/s squared RMS"></canvas>
+        <svg viewBox="0 0 800 540" aria-hidden="true">
+          <text x="16" y="34" font-size="28" font-weight="700" fill="#075aa6">Signal 1: Smooth (RMS = 2.00 m/s²)</text>
+          <line x1="60" y1="145" x2="780" y2="145" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="60" y1="55" x2="60" y2="235" stroke="#475569" stroke-width="3"/>
+          <text x="50" y="75" text-anchor="end" font-size="22" fill="#334155">+9</text>
+          <text x="50" y="153" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="50" y="232" text-anchor="end" font-size="22" fill="#334155">−9</text>
+          <text x="16" y="310" font-size="28" font-weight="700" fill="#b45309">Signal 2: Spiky (RMS = 2.00 m/s²)</text>
+          <line x1="60" y1="420" x2="780" y2="420" stroke="#cbd5e1" stroke-width="2"/>
+          <line x1="60" y1="330" x2="60" y2="510" stroke="#475569" stroke-width="3"/>
+          <text x="50" y="350" text-anchor="end" font-size="22" fill="#334155">+9</text>
+          <text x="50" y="428" text-anchor="end" font-size="22" fill="#334155">0</text>
+          <text x="50" y="506" text-anchor="end" font-size="22" fill="#334155">−9</text>
+        </svg>
+      </div>
+    </div>
+    <div class="evidence-card mcq-panel">
+      <div class="mcq-options" role="group" aria-label="Answer choices">
+        <button type="button" class="mcq-btn" data-opt="A" aria-pressed="false"><span class="mcq-key">A</span><span class="mcq-text">Both share the same average energy level, but RMS alone cannot rule out impacts in Signal 2.</span></button>
+        <button type="button" class="mcq-btn" data-opt="B" aria-pressed="false"><span class="mcq-key">B</span><span class="mcq-text">Both machines have identical bearing health because their RMS severity matches.</span></button>
+        <button type="button" class="mcq-btn" data-opt="C" aria-pressed="false"><span class="mcq-key">C</span><span class="mcq-text">Signal 2 must have a higher RMS because its peak exceeds 9 m/s².</span></button>
+        <button type="button" class="mcq-btn" data-opt="D" aria-pressed="false"><span class="mcq-key">D</span><span class="mcq-text">Signal 1 is more impulsive because its energy is spread evenly across time.</span></button>
+      </div>
+      <div class="mcq-feedback" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const CORRECT = "A";
+  const FB = {"A": "Correct! Equal RMS means equal mean-squared energy, but rare high spikes in Signal 2 are diluted across the window—so impulse features and waveform inspection are required.", "B": "Incorrect: Treating equal RMS as equal health is the classic single-feature trap. Signal 2 hides severe transient impacts.", "C": "Incorrect: Confusing peak amplitude with RMS fails here. Brief spikes contribute energy only during a tiny fraction of the window, keeping RMS at 2.00 m/s².", "D": "Incorrect: This reverses the definition of impulsiveness. Smooth energy spread evenly across time is non-impulsive; sharp rare bursts are impulsive."};
+  const Y1 = [-0.0, 0.442, 0.874, 1.284, 1.663, 2.0, 2.288, 2.52, 2.69, 2.794, 2.828, 2.794, 2.69, 2.52, 2.288, 2.0, 1.663, 1.284, 0.874, 0.442, 0.0, -0.442, -0.874, -1.284, -1.663, -2.0, -2.288, -2.52, -2.69, -2.794, -2.828, -2.794, -2.69, -2.52, -2.288, -2.0, -1.663, -1.284, -0.874, -0.442, -0.0, 0.442, 0.874, 1.284, 1.663, 2.0, 2.288, 2.52, 2.69, 2.794, 2.828, 2.794, 2.69, 2.52, 2.288, 2.0, 1.663, 1.284, 0.874, 0.442, 0.0, -0.442, -0.874, -1.284, -1.663, -2.0, -2.288, -2.52, -2.69, -2.794, -2.828, -2.794, -2.69, -2.52, -2.288, -2.0, -1.663, -1.284, -0.874, -0.442, -0.0, 0.442, 0.874, 1.284, 1.663, 2.0, 2.288, 2.52, 2.69, 2.794, 2.828, 2.794, 2.69, 2.52, 2.288, 2.0, 1.663, 1.284, 0.874, 0.442, 0.0, -0.442, -0.874, -1.284, -1.663, -2.0, -2.288, -2.52, -2.69, -2.794, -2.828, -2.794, -2.69, -2.52, -2.288, -2.0, -1.663, -1.284, -0.874, -0.442];
+  const Y2 = [0.0, 0.04, 0.08, 0.117, 0.152, 0.183, 0.209, 0.231, 0.246, 0.256, 0.259, 0.256, 0.246, 0.231, 0.209, 0.183, 0.155, 0.208, 1.189, 5.01, 8.193, 4.929, 1.029, -0.026, -0.149, -0.183, -0.209, -0.231, -0.246, -0.256, -0.259, -0.256, -0.246, -0.231, -0.209, -0.183, -0.152, -0.117, -0.08, -0.04, -0.0, 0.04, 0.08, 0.117, 0.152, 0.183, 0.207, 0.14, -0.863, -4.714, -7.935, -4.714, -0.863, 0.14, 0.207, 0.183, 0.152, 0.117, 0.08, 0.04, 0.0, -0.04, -0.08, -0.117, -0.152, -0.183, -0.209, -0.231, -0.246, -0.256, -0.259, -0.256, -0.246, -0.231, -0.209, -0.183, -0.149, -0.026, 1.029, 4.929, 8.193, 5.01, 1.189, 0.208, 0.155, 0.183, 0.209, 0.231, 0.246, 0.256, 0.259, 0.256, 0.246, 0.231, 0.209, 0.183, 0.152, 0.117, 0.08, 0.04, 0.0, -0.04, -0.08, -0.117, -0.152, -0.183, -0.212, -0.322, -1.355, -5.225, -8.452, -5.225, -1.355, -0.322, -0.212, -0.183, -0.152, -0.117, -0.08, -0.04];
+  const mk = (arr, ym) => { const p = []; for (let i = 0; i < arr.length; i++) p.push(60 + (i / (arr.length - 1)) * 720, ym - arr[i] * 8.5); return Ink.line(p); };
+  const L1 = mk(Y1, 145), L2 = mk(Y2, 420);
+  Slide.start('check-rms-same-level-trap', {
+    seconds: 4,
+    async setup(slide) {
+      ink = await Ink.open(slide.querySelector('canvas'));
+      const btns = [...slide.querySelectorAll('.mcq-btn')];
+      const box = slide.querySelector('.mcq-feedback');
+      btns.forEach((btn) => btn.addEventListener('click', () => {
+        const opt = btn.dataset.opt, ok = opt === CORRECT;
+        btns.forEach((b) => { b.setAttribute('aria-pressed', String(b === btn)); b.classList.remove('is-correct', 'is-wrong'); });
+        btn.classList.add(ok ? 'is-correct' : 'is-wrong');
+        box.hidden = false; box.classList.toggle('is-correct', ok); box.classList.toggle('is-wrong', !ok);
+        box.innerHTML = `<strong>${ok ? '✓ Correct' : '✗ Not quite'} (Option ${opt})</strong>${FB[opt]}`;
+      }));
+    },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(800, 540);
+      const p = Math.min(1, Math.max(0.05, t / 3.0));
+      ink.line(L1, { color: '#075aa6', width: 4, to: p });
+      ink.line(L2, { color: '#b45309', width: 4, to: p });
+      ink.end();
+    },
+  });
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheat sheet and golden rule</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-recap-and-golden-rule .golden-rule { margin: calc(1.2 * var(--u)) 0 0; padding: calc(.8 * var(--u)) calc(1.2 * var(--u)); border-left: calc(.5 * var(--u)) solid #b45309; border-radius: calc(.6 * var(--u)); background: #fff6e9; color: #7c2d12; font-size: calc(2.2 * var(--u)); font-weight: 800; }
+.slide-recap-and-golden-rule .card-row strong { font-size: calc(2.8 * var(--u)); margin: calc(1 * var(--u)) 0; }
+.slide-recap-and-golden-rule .card-row > li { font-size: calc(2.1 * var(--u)); }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-recap-and-golden-rule .golden-rule { font-size: 17px; padding: 12px; border-left-width: 5px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-recap-and-golden-rule" data-topic="5" data-slide-id="recap-and-golden-rule" data-slide-title="Cheat sheet and golden rule">
+  <div class="wayfinding-bar"><span>5. Combining Features &amp; Decisions</span><span>Recap &amp; Applications</span></div>
+  <div class="slide-body is-tall">
+    <h2 class="assertion-headline">Choose each feature for its job—and always verify the waveform.</h2>
+    <ul class="card-row">
+      <li><span class="card-tag">Energy</span><strong>RMS</strong><span>Overall level, severity &amp; wear trends</span></li>
+      <li><span class="card-tag">Asymmetry</span><strong>Skewness</strong><span>One-sided impacts, polarity &amp; bias</span></li>
+      <li><span class="card-tag">Impulses</span><strong>Kurtosis</strong><span>Early bearing faults &amp; sharp transients</span></li>
+      <li><span class="card-tag">Peaks</span><strong>Crest factor</strong><span>Extreme shocks, headroom &amp; clipping</span></li>
+    </ul>
+    <p class="golden-rule">Golden rule: Never interpret time-domain features without looking at the waveform at least once.</p>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('recap-and-golden-rule');
+</script>
+</body>
+</html>

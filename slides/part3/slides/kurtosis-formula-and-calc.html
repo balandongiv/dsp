@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kurtosis equation and hand calculation</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-kurtosis-formula-and-calc .viz-box { position: relative; width: 100%; height: 100%; }
+.slide-kurtosis-formula-and-calc .viz-box > canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.slide-kurtosis-formula-and-calc .viz-box > svg { position: relative; display: block; width: 100%; height: 100%; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-kurtosis-formula-and-calc .viz-box { height: auto; }
+  .slide-kurtosis-formula-and-calc .viz-box > svg { height: auto; }
+}
+.slide-kurtosis-formula-and-calc .why-card { font-size: calc(2.0 * var(--u)); gap: calc(.9 * var(--u)); }
+.slide-kurtosis-formula-and-calc .eq-box { padding: calc(.6 * var(--u)) calc(.85 * var(--u)); border-radius: calc(.5 * var(--u)); background: #fff; color: #173b65; font-family: Consolas, Menlo, monospace; font-size: calc(1.85 * var(--u)); font-weight: 800; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-kurtosis-formula-and-calc .why-card { font-size: 16px; }
+  .slide-kurtosis-formula-and-calc .eq-box { font-size: 15px; padding: 10px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-kurtosis-formula-and-calc" data-topic="3" data-slide-id="kurtosis-formula-and-calc" data-slide-title="Kurtosis equation and hand calculation">
+  <div class="wayfinding-bar"><span>3. Kurtosis — Impulse Detector</span><span>Formal Equation &amp; Worked Example</span></div>
+  <h2 class="assertion-headline">Fourth powers amplify rare peaks far more than steady waves.</h2>
+  <div class="evidence-canvas why-left">
+    <div class="why-card">
+      <div class="eq-box">K = (1/N) Σ (xᵢ − x̄)⁴ / σ⁴</div>
+      <p><strong>Same pair (N = 8, σ = 2.00 m/s², σ⁴ = 16):</strong></p>
+      <p><strong>Smooth sine:</strong> mean x⁴ = 24 → K = 24 / 16 = <strong>1.50</strong>.</p>
+      <p><strong>Impulsive [0,0,+4,0,0,0,−4,0]:</strong> (256+256)/8 = 64 → K = 64 / 16 = <strong>4.00</strong>.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <div class="viz-box">
+        <canvas role="img" aria-label="Stepped 4th-power bar comparison between 8-sample smooth sine with max 64 and impulsive trace with +4 and -4 raised to 256, giving standard kurtosis 1.50 versus 4.00"></canvas>
+        <svg viewBox="0 0 1120 570" aria-hidden="true">
+          <text x="20" y="34" font-size="27" font-weight="700" fill="#075aa6">Smooth wave xᵢ⁴ (max = 64) → K = 1.50</text>
+          <text x="20" y="70" font-size="24" font-weight="700" fill="#b45309">Impulsive trace xᵢ⁴ (max = 256!) → K = 4.00</text>
+          <text data-part="k-stat" x="1090" y="48" text-anchor="end" font-size="28" font-weight="800" fill="#173b65">Raising to 4th power…</text>
+          <line x1="96" y1="490" x2="1080" y2="490" stroke="#475569" stroke-width="3"/>
+          <line x1="96" y1="110" x2="96" y2="490" stroke="#475569" stroke-width="3"/>
+          <text x="84" y="126" text-anchor="end" font-size="24" fill="#334155">256</text>
+          <text x="84" y="396" text-anchor="end" font-size="24" fill="#334155">64</text>
+          <text x="84" y="496" text-anchor="end" font-size="24" fill="#334155">0</text>
+          <text data-part="p256-a" x="415" y="114" text-anchor="middle" font-size="26" font-weight="800" fill="#b45309" opacity="0">(+4)⁴ = 256</text>
+          <text data-part="p256-b" x="905" y="114" text-anchor="middle" font-size="26" font-weight="800" fill="#b45309" opacity="0">(−4)⁴ = 256</text>
+          <text x="155" y="534" text-anchor="middle" font-size="24" fill="#334155">n=0</text>
+          <text x="278" y="534" text-anchor="middle" font-size="24" fill="#334155">1</text>
+          <text x="400" y="534" text-anchor="middle" font-size="24" fill="#334155">2</text>
+          <text x="522" y="534" text-anchor="middle" font-size="24" fill="#334155">3</text>
+          <text x="645" y="534" text-anchor="middle" font-size="24" fill="#334155">4</text>
+          <text x="768" y="534" text-anchor="middle" font-size="24" fill="#334155">5</text>
+          <text x="890" y="534" text-anchor="middle" font-size="24" fill="#334155">6</text>
+          <text x="1012" y="534" text-anchor="middle" font-size="24" fill="#334155">7</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script src="../shared/ink.js"></script>
+<script>
+{
+  let ink;
+  const XS = [155, 278, 400, 522, 645, 768, 890, 1012];
+  const S4 = [0, 16, 64, 16, 0, 16, 64, 16];
+  const I4 = [0, 0, 256, 0, 0, 0, 256, 0];
+  const RECT = Ink.shape([[0, 0, 1, 0, 1, 1, 0, 1]]);
+  const box = (x, y, w, h, look) => { if (w > 0.5 && h > 0.5) ink.shape(RECT, look, [w, 0, 0, h, x, y]); };
+  const MEAN_S = Ink.line([96, 490 - 24 * 1.42, 1080, 490 - 24 * 1.42]);
+  const MEAN_I = Ink.line([96, 490 - 64 * 1.42, 1080, 490 - 64 * 1.42]);
+  Slide.start('kurtosis-formula-and-calc', {
+    seconds: 8.5,
+    async setup(slide) { ink = await Ink.open(slide.querySelector('canvas')); },
+    dispose() { if (ink) ink.destroy(); },
+    draw(t, slide) {
+      if (!ink) return;
+      Slide.fitCanvas(slide.querySelector('canvas'));
+      ink.begin(1120, 570);
+      const pS = Math.min(1, Math.max(0, t / 3.0));
+      const pI = Math.min(1, Math.max(0, (t - 3.0) / 3.2));
+      const pM = Math.min(1, Math.max(0, (t - 6.4) / 1.4));
+      for (let i = 0; i < 8; i++) {
+        const hs = S4[i] * 1.42 * pS;
+        box(XS[i] - 34, 490 - hs, 30, hs, { color: '#075aa6', alpha: 0.85 });
+        const hi = I4[i] * 1.42 * pI;
+        box(XS[i] + 4, 490 - hi, 30, hi, { color: '#b45309', alpha: 0.9 });
+      }
+      if (pM > 0) {
+        ink.line(MEAN_S, { color: '#075aa6', width: 3, dash: [10, 8], to: pM });
+        ink.line(MEAN_I, { color: '#b45309', width: 3.5, dash: [10, 8], to: pM });
+      }
+      ink.end();
+      slide.querySelector('[data-part="p256-a"]').setAttribute('opacity', pI);
+      slide.querySelector('[data-part="p256-b"]').setAttribute('opacity', pI);
+      slide.querySelector('[data-part="k-stat"]').textContent = pM > 0.5 ? 'K = 1.50 vs 4.00 (2.7× jump!)' : pI > 0.2 ? 'Spikes explode as x⁴' : 'Smooth wave x⁴ stays low';
+    },
+  });
+}
+</script>
+</body>
+</html>

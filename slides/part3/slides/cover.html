@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cover</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+.slide-cover .hero-title { font-size: calc(6.2 * var(--u)); }
+.slide-cover .hero-sub { margin: calc(1.2 * var(--u)) 0 0; font-size: calc(2.4 * var(--u)); font-weight: 600; color: #173b65; line-height: 1.28; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .slide-cover .hero-title { font-size: 36px; }
+  .slide-cover .hero-sub { font-size: 18px; }
+}
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-cover" data-kind="cover" data-slide-id="cover" data-slide-title="Cover">
+  <div class="slide-backdrop" aria-hidden="true"></div>
+  <div class="free-area hero">
+    <div>
+      <p class="hero-kicker">Industrial Physics</p>
+      <h1 class="hero-title">Statistical Features from the Time Domain</h1>
+      <p class="hero-sub">RMS, skewness, kurtosis &amp; crest factor<br>MAD/IQR, TKEO, Hjorth, sEMG, entropy &amp; autocorrelation</p>
+      <p class="hero-text"><strong>[Lecturer name]</strong><br>[E-mail]<br>Version 1.1.0</p>
+    </div>
+    <svg class="hero-art special-icon" viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M8 62H24L32 42L40 82L48 56L54 62H66L72 16L78 104L84 52L90 62H112"/>
+      <path d="M8 40H112" stroke-dasharray="4 6" stroke-width="2.5"/>
+      <path d="M8 84H112" stroke-dasharray="4 6" stroke-width="2.5"/>
+    </svg>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('cover');
+</script>
+</body>
+</html>

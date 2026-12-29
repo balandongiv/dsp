@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavelets vs STFT vs PSD</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-wavelets-vs-stft-vs-psd; sizes in calc(n * var(--u)) */
+.slide-wavelets-vs-stft-vs-psd .is-highlight td { background: #fff6e9; font-weight: 700; color: #92400e; }
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-wavelets-vs-stft-vs-psd" data-topic="5" data-slide-id="wavelets-vs-stft-vs-psd" data-slide-title="Wavelets vs STFT vs PSD">
+  <div class="wayfinding-bar"><span>5. Choosing a wavelet</span></div>
+  <h2 class="assertion-headline">Wavelets complement FFT, PSD, and STFT rather than replacing them.</h2>
+  <div class="evidence-canvas one-line"><div class="evidence-card">
+    <table class="data-table" style="--table-text:2.35">
+      <thead>
+        <tr><th scope="col">Tool</th><th scope="col">Best for</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>FFT</strong></td><td>Stationary frequency content</td></tr>
+        <tr><td><strong>PSD</strong></td><td>Average power distribution</td></tr>
+        <tr><td><strong>STFT</strong></td><td>Time-varying frequencies</td></tr>
+        <tr class="is-highlight"><td><strong>Wavelets</strong></td><td>Transients, impulses, multiscale behavior</td></tr>
+      </tbody>
+    </table>
+  </div></div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+Slide.start('wavelets-vs-stft-vs-psd');
+</script>
+</body>
+</html>

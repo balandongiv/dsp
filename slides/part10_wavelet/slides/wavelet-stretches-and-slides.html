@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wavelet stretches and slides</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-wavelet-stretches-and-slides; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-wavelet-stretches-and-slides" data-topic="2" data-slide-id="wavelet-stretches-and-slides" data-slide-title="Wavelet stretches and slides">
+  <div class="wayfinding-bar"><span>2. Core idea of wavelets</span></div>
+  <h2 class="assertion-headline">A wavelet slides and scales like a smart microscope.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>A wavelet is a short pulse or wiggle.</p>
+      <p>Compress it to catch sharp details; stretch it for slow trends.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Animated wavelet sliding across an example signal while computing real-time match strength at the selected scale">
+        <rect x="20" y="16" width="1080" height="278" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="54" font-size="30" font-weight="700" fill="#173b65">Example signal + sliding wavelet</text>
+        <text data-part="mode-tag" x="1076" y="54" text-anchor="end" font-size="28" font-weight="800" fill="#92400e">Zoomed in (fast scale)</text>
+        <line x1="56" y1="180" x2="1064" y2="180" stroke="#cbd5e1" stroke-width="2" stroke-dasharray="8 8"/>
+        <path data-part="sig" d="" fill="none" stroke="#173b65" stroke-width="4.5" stroke-linejoin="round"/>
+        <path data-part="wav" d="" fill="none" stroke="#b45309" stroke-width="5.5" stroke-linejoin="round"/>
+        <line data-part="cursor" x1="56" y1="74" x2="56" y2="282" stroke="#b45309" stroke-width="3" stroke-dasharray="8 6"/>
+
+        <rect x="20" y="316" width="1080" height="288" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="3"/>
+        <text x="44" y="356" font-size="30" font-weight="700" fill="#075aa6">Wavelet match strength (coefficient magnitude)</text>
+        <line x1="56" y1="548" x2="1064" y2="548" stroke="#475569" stroke-width="3"/>
+        <path data-part="corr-fill" d="" fill="#e7f2ff" stroke="none"/>
+        <path data-part="corr-line" d="" fill="none" stroke="#075aa6" stroke-width="5" stroke-linejoin="round"/>
+        <circle data-part="corr-dot" cx="56" cy="548" r="10" fill="#b45309"/>
+        <text x="560" y="588" text-anchor="middle" font-size="26" font-weight="700" fill="#475569">Shift position along signal</text>
+      </svg>
+    </div>
+  </div>
+  <div class="scene-controls">
+    <label for="wavelet-stretches-and-slides-scale">Wavelet scale</label>
+    <input id="wavelet-stretches-and-slides-scale" type="range" min="1" max="5" step="0.1" value="1.2">
+    <output for="wavelet-stretches-and-slides-scale">Compressed (fast)</output>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const X0 = 56, X1 = 1064, YSIG = 180, YCORR = 548, N = 260;
+  // Synthetic example signal: slow oscillation + sharp high-frequency burst at u = 0.65
+  const sig = (u) => {
+    const slow = 0.58 * Math.sin(2 * Math.PI * 2.5 * u);
+    const d = (u - 0.65) / 0.022;
+    const burst = 1.15 * Math.exp(-0.5 * d * d) * Math.cos(4.2 * d);
+    return slow + burst;
+  };
+  // Real Morlet wavelet at shift u0 and scale s
+  const morlet = (u, u0, s) => {
+    const z = (u - u0) / s;
+    return Math.exp(-0.5 * z * z) * Math.cos(5.0 * z);
+  };
+  const SIG_SAMPLES = Array.from({ length: N + 1 }, (_, i) => sig(i / N));
+  let SIG_PATH = '';
+  for (let i = 0; i <= N; i++) {
+    const x = X0 + (i / N) * (X1 - X0);
+    const y = YSIG - 66 * SIG_SAMPLES[i];
+    SIG_PATH += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+  }
+
+  Slide.start('wavelet-stretches-and-slides', {
+    seconds: 9, loop: false,
+    setup(slide) {
+      slide.querySelector('[data-part="sig"]').setAttribute('d', SIG_PATH);
+    },
+    draw(t, slide) {
+      const scaleSlider = +slide.querySelector('input').value; // 1..5
+      const s = 0.015 + (scaleSlider - 1) * 0.024; // 0.015 (sharp) to 0.111 (slow)
+      const p = Math.min(1, Math.max(0, t / 9));
+      const uCur = 0.04 + p * 0.92;
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+
+      // Draw wavelet centered at uCur
+      let wd = '';
+      const span = Math.min(0.45, 3.2 * s);
+      const uA = Math.max(0, uCur - span), uB = Math.min(1, uCur + span);
+      for (let i = 0; i <= 90; i++) {
+        const u = uA + (uB - uA) * (i / 90);
+        const x = X0 + u * (X1 - X0);
+        const y = YSIG - 62 * morlet(u, uCur, s);
+        wd += (i ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+      }
+      part('wav').setAttribute('d', wd);
+      const cx = X0 + uCur * (X1 - X0);
+      part('cursor').setAttribute('x1', cx.toFixed(1));
+      part('cursor').setAttribute('x2', cx.toFixed(1));
+
+      // Compute inner product magnitude up to uCur (normalized by sqrt(s))
+      const M = 110;
+      let ld = '', fd = '';
+      let lastX = X0, lastY = YCORR;
+      const maxSteps = Math.max(1, Math.round(p * M));
+      for (let k = 0; k <= maxSteps; k++) {
+        const u0 = 0.04 + (k / M) * 0.92;
+        let sum = 0, wNorm = 0;
+        const idx0 = Math.max(0, Math.floor((u0 - 3 * s) * N));
+        const idx1 = Math.min(N, Math.ceil((u0 + 3 * s) * N));
+        for (let j = idx0; j <= idx1; j++) {
+          const w = morlet(j / N, u0, s);
+          sum += SIG_SAMPLES[j] * w;
+          wNorm += w * w;
+        }
+        const mag = wNorm > 1e-6 ? Math.abs(sum) / Math.sqrt(wNorm * (idx1 - idx0 + 1)) : 0;
+        const h = Math.min(165, mag * 270);
+        const x = X0 + u0 * (X1 - X0);
+        const y = YCORR - h;
+        ld += (k ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        fd += (k ? 'L' : `M${x.toFixed(1)} ${YCORR}L`) + x.toFixed(1) + ' ' + y.toFixed(1);
+        lastX = x; lastY = y;
+      }
+      fd += `L${lastX.toFixed(1)} ${YCORR}Z`;
+      part('corr-line').setAttribute('d', ld);
+      part('corr-fill').setAttribute('d', fd);
+      part('corr-dot').setAttribute('cx', lastX.toFixed(1));
+      part('corr-dot').setAttribute('cy', lastY.toFixed(1));
+
+      const out = slide.querySelector('output');
+      const tag = part('mode-tag');
+      if (scaleSlider < 2.2) {
+        out.textContent = 'Compressed (fast)';
+        tag.textContent = 'Zoomed in → locks onto sharp burst';
+        tag.setAttribute('fill', '#92400e');
+      } else if (scaleSlider > 3.6) {
+        out.textContent = 'Stretched (slow)';
+        tag.textContent = 'Zoomed out → tracks slow oscillation';
+        tag.setAttribute('fill', '#075aa6');
+      } else {
+        out.textContent = 'Medium scale';
+        tag.textContent = 'Mid-scale view';
+        tag.setAttribute('fill', '#173b65');
+      }
+    },
+  });
+}
+</script>
+</body>
+</html>

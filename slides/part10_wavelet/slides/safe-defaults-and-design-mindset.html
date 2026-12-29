@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safe defaults and design mindset</title>
+<link rel="stylesheet" href="../shared/house.css">
+<style>
+/* only this slide: every selector starts with .slide-safe-defaults-and-design-mindset; sizes in calc(n * var(--u)) */
+</style>
+</head>
+<body>
+<main class="house-stage">
+<article class="child-slide active slide-safe-defaults-and-design-mindset" data-topic="6" data-slide-id="safe-defaults-and-design-mindset" data-slide-title="Safe defaults and design mindset">
+  <div class="wayfinding-bar"><span>6. Pitfalls &amp; applications</span></div>
+  <h2 class="assertion-headline">Think in time scales and start with safe wavelet defaults.</h2>
+  <div class="evidence-canvas one-line why-left">
+    <div class="why-card">
+      <p>Use wavelets for impulses, transients, and multiscale signals.</p>
+      <p>Match wavelet scale to expected event duration.</p>
+    </div>
+    <div class="evidence-card" data-panel>
+      <svg viewBox="0 0 1120 620" role="img" aria-label="Three safe wavelet defaults: CWT plus Morlet for visualization, DWT plus db4 for detection, and small scales for impulses">
+        <g data-part="card-0" opacity="0">
+          <rect x="24" y="24" width="1072" height="168" rx="14" fill="#e7f2ff" stroke="#075aa6" stroke-width="4"/>
+          <text x="60" y="88" font-size="38" font-weight="800" fill="#075aa6">Visualization</text>
+          <text x="60" y="144" font-size="34" font-weight="700" fill="#173b65">CWT + Morlet</text>
+          <path d="M560 112 H660" stroke="#075aa6" stroke-width="5" stroke-dasharray="10 6"/>
+          <rect x="680" y="48" width="384" height="120" rx="10" fill="#ffffff" stroke="#075aa6" stroke-width="3"/>
+          <path data-part="w-morlet" d="" fill="none" stroke="#075aa6" stroke-width="5"/>
+        </g>
+
+        <g data-part="card-1" opacity="0">
+          <rect x="24" y="226" width="1072" height="168" rx="14" fill="#f1f5f9" stroke="#3571d5" stroke-width="4"/>
+          <text x="60" y="290" font-size="38" font-weight="800" fill="#173b65">Detection</text>
+          <text x="60" y="346" font-size="34" font-weight="700" fill="#3571d5">DWT + db4</text>
+          <path d="M560 314 H660" stroke="#3571d5" stroke-width="5" stroke-dasharray="10 6"/>
+          <rect x="680" y="250" width="384" height="120" rx="10" fill="#ffffff" stroke="#3571d5" stroke-width="3"/>
+          <path data-part="w-db4" d="" fill="none" stroke="#3571d5" stroke-width="5"/>
+        </g>
+
+        <g data-part="card-2" opacity="0">
+          <rect x="24" y="428" width="1072" height="168" rx="14" fill="#fff6e9" stroke="#b45309" stroke-width="4"/>
+          <text x="60" y="492" font-size="38" font-weight="800" fill="#92400e">Impulses</text>
+          <text x="60" y="548" font-size="34" font-weight="700" fill="#92400e">Focus on small scales</text>
+          <path d="M560 516 H660" stroke="#b45309" stroke-width="5" stroke-dasharray="10 6"/>
+          <rect x="680" y="452" width="384" height="120" rx="10" fill="#ffffff" stroke="#b45309" stroke-width="3"/>
+          <path data-part="w-imp" d="" fill="none" stroke="#b45309" stroke-width="5.5"/>
+          <circle data-part="imp-dot" cx="872" cy="472" r="10" fill="#b45309" opacity="0"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</article>
+</main>
+<script src="../shared/slide.js"></script>
+<script>
+{
+  const mk = (x0, x1, yc, fn, frac) => {
+    if (frac <= 0) return '';
+    const N = 80, lim = Math.max(1, Math.round(N * frac));
+    let d = '';
+    for (let i = 0; i <= lim; i++) {
+      const u = i / N;
+      d += (i ? 'L' : 'M') + (x0 + u * (x1 - x0)).toFixed(1) + ' ' + (yc - fn(u)).toFixed(1);
+    }
+    return d;
+  };
+  const fMorlet = (u) => { const z = (u - 0.5) * 6; return 40 * Math.exp(-0.5 * z * z) * Math.cos(5 * z); };
+  const fDb4 = (u) => { const z = (u - 0.45) * 8; return 42 * Math.exp(-0.35 * z * z) * Math.sin(3.4 * z) * (1 + 0.4 * Math.tanh(z)); };
+  const fImp = (u) => { const d = (u - 0.5) / 0.045; return 42 * Math.exp(-0.5 * d * d) * Math.cos(2.8 * d); };
+  Slide.start('safe-defaults-and-design-mindset', {
+    seconds: 7, loop: false,
+    draw(t, slide) {
+      const ramp = (a, b) => Math.max(0, Math.min(1, (t - a) / (b - a)));
+      const part = (name) => slide.querySelector(`[data-part="${name}"]`);
+      part('card-0').setAttribute('opacity', ramp(0.0, 0.7).toFixed(2));
+      part('w-morlet').setAttribute('d', mk(704, 1040, 108, fMorlet, ramp(0.4, 2.0)));
+
+      part('card-1').setAttribute('opacity', ramp(2.1, 2.8).toFixed(2));
+      part('w-db4').setAttribute('d', mk(704, 1040, 310, fDb4, ramp(2.5, 4.1)));
+
+      part('card-2').setAttribute('opacity', ramp(4.2, 4.9).toFixed(2));
+      part('w-imp').setAttribute('d', mk(704, 1040, 512, fImp, ramp(4.6, 6.2)));
+      part('imp-dot').setAttribute('opacity', ramp(6.2, 6.8).toFixed(2));
+    },
+  });
+}
+</script>
+</body>
+</html>
