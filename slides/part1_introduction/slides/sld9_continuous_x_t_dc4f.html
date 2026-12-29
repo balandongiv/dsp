@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="dc4f97">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> <strong>x(t)</strong> with round parentheses is a smooth real-life movie where time <em>t</em> can be any decimal (like 1.3742 s). <strong>x[n]</strong> with square brackets is a numbered <strong>flipbook</strong> where <em>n</em> is an integer page number (0, 1, 2, 3&hellip;)!</div>
+<section class="house-slide is-short-title" data-topic="dc4f97">
+    <div class="wayfinding-bar"><span>2. Signals &amp; Properties</span></div>
+    <h2 class="assertion-headline">From Continuous <em>x(t)</em> to Discrete Sequence <em>x[n]</em></h2>
+    <p class="deck-full reading-only">Parentheses ( ) vs. Square Brackets [ ]</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p9EqMain"></p>
+      <p class="reading-only" id="p9EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> <strong>x(t)</strong> with round parentheses is a smooth real-life movie where time <em>t</em> can be any decimal (like 1.3742 s). <strong>x[n]</strong> with square brackets is a numbered <strong>flipbook</strong> where <em>n</em> is an integer page number (0, 1, 2, 3&hellip;)!</div>
         <ul class="dsp_lesson__observations">
           <li><strong>The Bracket Rule:</strong> Round <code>(t)</code> = continuous time; Square <code>[n]</code> = discrete integer index!</li>
           <li><strong>Link Between Them:</strong> <span class="dsp_lesson__parameter">x[n] = x(n &middot; T<sub>s</sub>)</span> — sample #<em>n</em> is just the value of the analog wave at time <em>nT<sub>s</sub></em>.</li>
@@ -9,17 +16,19 @@
           <li class="dsp_lesson__effect" id="p9DynNote"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Python Link:</strong> In code, <code>x[n]</code> is literally an array lookup—you can ask for <code>x[3]</code>, never <code>x[3.5]</code>!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="p9Badge">n = 2</div>
-          <button class="experiment__increment" onclick="changeVal('p9N',-1,updateP9)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Inspect Integer Index <em>n</em></span><span>0 &rarr; 10</span></label><input type="range" id="p9N" min="0" max="10" step="1" value="2" oninput="updateP9()"></div>
-          <button class="experiment__increment" onclick="changeVal('p9N',1,updateP9)">+</button>
+          <p>Inspect Integer Index n: 0 &rarr; 10</p>
+          <p>Live Sequence Lookup (Ts = 1 ms)</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Live Sequence Lookup (T<sub>s</sub> = 1 ms)</div><div class="equation__expression" id="p9EqMain"></div><div class="equation__explanation" id="p9EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP9"></canvas></div>
-        <div class="experiment__caption" id="p9Caption"></div>
+        <p class="stage-only"><b>x(t)</b>: smooth movie</p>
+        <p class="stage-only"><b>x[n]</b>: <span class="deck-nowrap">numbered flipbook</span></p>
+        <p class="stage-only"><span class="deck-nowrap">n = <b>integer</b></span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP9" role="img" aria-label="The continuous curve x(t) with its samples x[n]"></canvas></div>
+        <p class="deck-caption" id="p9Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Inspect Integer Index n" onclick="changeVal('p9N',-1,updateP9)">&minus;</button><input type="range" id="p9N" min="0" max="10" step="1" value="2" aria-label="Inspect Integer Index n" oninput="updateP9()"><button type="button" aria-label="Increase Inspect Integer Index n" onclick="changeVal('p9N',1,updateP9)">+</button><output class="strip-readout" id="p9Badge"></output></div>
     </div>
   </section>

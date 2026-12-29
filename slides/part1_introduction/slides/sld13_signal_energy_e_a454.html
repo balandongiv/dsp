@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="a4543b">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Think of <strong>&Sigma;</strong> (capital Sigma) as a grocery checkout scanner that adds everything up! To measure a signal's total <strong>Energy E</strong>, we <strong>square</strong> each bar's height (so negatives count positively too!) and add them all together.</div>
+<section class="house-slide" data-topic="a4543b">
+    <div class="wayfinding-bar"><span>2. Signals &amp; Properties</span></div>
+    <h2 class="assertion-headline">Signal Energy (<em>E</em>): Adding Up the Squared Heights!</h2>
+    <p class="deck-full reading-only">Progressive Summation Slider (N = 1 &rarr; 6)</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p13EqMain"></p>
+      <p class="reading-only" id="p13EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Think of <strong>&Sigma;</strong> (capital Sigma) as a grocery checkout scanner that adds everything up! To measure a signal's total <strong>Energy E</strong>, we <strong>square</strong> each bar's height (so negatives count positively too!) and add them all together.</div>
         <ul class="dsp_lesson__observations">
           <li><strong>Formula:</strong> <span class="dsp_lesson__parameter">E = &Sigma; |x[n]|<sup>2</sup></span> (sum over all samples <em>n</em>).</li>
           <li><strong>Why Square?</strong> Both +2 and &minus;2 carry real punch—squaring turns both into <strong>+4</strong> so they don't cancel out!</li>
@@ -9,17 +16,18 @@
           <li class="dsp_lesson__effect" id="p13DynTot"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Audio engineers measure signal energy to detect when someone starts speaking (Voice Activity Detection) vs. silence!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="p13Badge">N = 1</div>
-          <button class="experiment__increment" onclick="changeVal('p13N',-1,updateP13)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Number of Included Samples <em>N</em></span><span>1 &rarr; 6 samples</span></label><input type="range" id="p13N" min="1" max="6" step="1" value="1" oninput="updateP13()"></div>
-          <button class="experiment__increment" onclick="changeVal('p13N',1,updateP13)">+</button>
+          <p>Number of Included Samples N: 1 &rarr; 6 samples</p>
+          <p>Live Term-by-Term Energy Expansion</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Live Term-by-Term Energy Expansion</div><div class="equation__expression" id="p13EqMain"></div><div class="equation__explanation" id="p13EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP13"></canvas></div>
-        <div class="experiment__caption" id="p13Caption"></div>
+        <p class="stage-only"><span class="deck-nowrap">E = Σ |x[n]|<sup>2</sup></span></p>
+        <p class="stage-only"><span class="deck-nowrap">(+2)<sup>2</sup> = <b>4</b></span><br><span class="deck-nowrap">(−2)<sup>2</sup> = <b>4</b></span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP13" role="img" aria-label="The six samples; the included ones show the energy they add"></canvas></div>
+        <p class="deck-caption" id="p13Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Number of Included Samples" onclick="changeVal('p13N',-1,updateP13)">&minus;</button><input type="range" id="p13N" min="1" max="6" step="1" value="1" aria-label="Number of Included Samples" oninput="updateP13()"><button type="button" aria-label="Increase Number of Included Samples" onclick="changeVal('p13N',1,updateP13)">+</button><output class="strip-readout" id="p13Badge"></output></div>
     </div>
   </section>

@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="dcb60e">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture a ramp (<strong>Analog</strong>: smooth everywhere), stepping stones along the ramp (<strong>Discrete-Time</strong>: discrete time, exact heights), and Lego stairs (<strong>Digital</strong>: discrete time AND heights snapped to finite levels!).</div>
+<section class="house-slide" data-topic="dcb60e">
+    <div class="wayfinding-bar"><span>2. Signals &amp; Properties</span></div>
+    <h2 class="assertion-headline">3 Types of Signals: Analog vs. Discrete-Time vs. Digital</h2>
+    <p class="deck-full reading-only">Time Axis (Sampling) vs. Amplitude Axis (Quantization)</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p10EqMain"></p>
+      <p class="reading-only" id="p10EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Picture a ramp (<strong>Analog</strong>: smooth everywhere), stepping stones along the ramp (<strong>Discrete-Time</strong>: discrete time, exact heights), and Lego stairs (<strong>Digital</strong>: discrete time AND heights snapped to finite levels!).</div>
         <ul class="dsp_lesson__observations">
           <li><strong>1. Continuous-Time (Analog):</strong> Continuous in time <em>and</em> continuous in amplitude.</li>
           <li><strong>2. Discrete-Time (Sampled):</strong> Discrete in time (integer <em>n</em>), still continuous/exact in amplitude.</li>
@@ -9,17 +16,21 @@
           <li class="dsp_lesson__reading" id="p10DynMode"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Exam Favorite:</strong> Students often confuse Discrete-Time with Digital—remember: <strong>Digital = Sampled + Quantized!</strong></div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <button class="experiment__action experiment__action--primary" id="p10BtnA" onclick="setP10Mode('analog')">1. Analog</button>
-          <button class="experiment__action" id="p10BtnD" onclick="setP10Mode('discrete')">2. Discrete-Time</button>
-          <button class="experiment__action" id="p10BtnDig" onclick="setP10Mode('digital')">3. Digital (Quantized)</button>
-          <div class="experiment__parameter" style="min-width:95px;"><label><span>Bits <em>b</em>: <strong id="p10BitTxt" style="color:var(--amber)">2-bit</strong></span><span>2&rarr;4</span></label><input type="range" id="p10Bits" min="2" max="4" step="1" value="2" oninput="updateP10()"></div>
+          <p>Bits b: 2&rarr;4</p>
+          <p>3. Digital (Quantized)</p>
+          <p>Active Signal Classification</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Active Signal Classification</div><div class="equation__expression" id="p10EqMain"></div><div class="equation__explanation" id="p10EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP10"></canvas></div>
-        <div class="experiment__caption" id="p10Caption"></div>
+        <p class="stage-only"><b>Analog</b>: smooth</p>
+        <p class="stage-only"><b>Discrete-Time</b>: integer n</p>
+        <p class="stage-only"><b>Digital</b>: sampled <span class="deck-nowrap">+ quantized</span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP10" role="img" aria-label="A sine shown as analog, discrete-time or digital signal"></canvas></div>
+        <p class="deck-caption" id="p10Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" id="p10BtnA" aria-pressed="false" onclick="setP10Mode('analog')"><span>1. Analog</span></button><button type="button" id="p10BtnD" aria-pressed="false" onclick="setP10Mode('discrete')"><span>2. Discrete-Time</span></button><button type="button" id="p10BtnDig" aria-pressed="false" onclick="setP10Mode('digital')"><span>3. Digital</span></button></div>
+      <div class="strip-row"><span>Bits b:</span><input type="range" id="p10Bits" min="2" max="4" step="1" value="2" aria-label="Bits b" oninput="updateP10()"><output class="strip-readout" id="p10BitTxt"></output></div>
     </div>
   </section>

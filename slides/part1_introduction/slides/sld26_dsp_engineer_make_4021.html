@@ -1,43 +1,44 @@
-<section class="dsp_lesson__topic" data-topic="402180">
-    <div class="dsp_lesson__explanation" style="flex:1; justify-content:space-between; overflow-y:auto;">
-      <div class="dsp_lesson__analogy" style="margin-bottom:8px;"><strong>Click the best engineering answer for each real-world scenario below:</strong></div>
-      <div class="knowledge_check__questions">
-        <div class="knowledge_check__scenario">
-          <h4>1. Precision Medical Filter Across 10,000 Devices</h4>
-          <p>Every hospital unit must behave identically over 10 years with zero temperature drift. Choose:</p>
-          <div style="display:flex; gap:6px;">
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',false)">Analog RC Circuit</button>
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s1',true)">Digital DSP Filter</button>
-          </div>
-          <div id="fb-s1" style="font-size:0.76rem; min-height:15px;"></div>
+<section class="house-slide is-short-title is-quiz" data-topic="402180">
+    <div class="wayfinding-bar"><span>4. Operations &amp; Impulses</span></div>
+    <h2 class="assertion-headline">You Are the DSP Engineer: Make the Call!</h2>
+    <p class="deck-full reading-only">Think-Pair-Share Scenarios</p>
+    <p class="reading-only">Click the best engineering answer for each real-world scenario below:</p>
+    <div class="quiz-grid" style="--cols:2">
+      <div class="evidence-card quiz-card">
+        <p class="quiz-question stage-only">10,000 medical devices, zero temperature drift over 10 years:</p>
+        <div class="reading-only"><p class="quiz-question">1. Precision Medical Filter Across 10,000 Devices</p><p>Every hospital unit must behave identically over 10 years with zero temperature drift. Choose:</p></div>
+        <div class="quiz-options is-row">
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s1',false)"><span>Analog RC Circuit</span></div>
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s1',true)"><span>Digital DSP Filter</span></div>
         </div>
-        <div class="knowledge_check__scenario">
-          <h4>2. Creating a 3-Sample Audio Echo</h4>
-          <p>You want to delay your voice sequence <em>x[n]</em> by 3 samples to the RIGHT. Write:</p>
-          <div style="display:flex; gap:6px;">
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',true)">x[n &minus; 3]</button>
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s2',false)">x[n + 3]</button>
-          </div>
-          <div id="fb-s2" style="font-size:0.76rem; min-height:15px;"></div>
+        <p class="quiz-feedback" id="fb-s1" role="status"></p>
+      </div>
+      <div class="evidence-card quiz-card">
+        <p class="quiz-question stage-only">Delay x[n] by 3 samples to the RIGHT:</p>
+        <div class="reading-only"><p class="quiz-question">2. Creating a 3-Sample Audio Echo</p><p>You want to delay your voice sequence <em>x[n]</em> by 3 samples to the RIGHT. Write:</p></div>
+        <div class="quiz-options is-row">
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s2',true)"><span>x[n &minus; 3]</span></div>
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s2',false)"><span>x[n + 3]</span></div>
         </div>
-        <div class="knowledge_check__scenario">
-          <h4>3. Turning a Formula ON Only for n &ge; 0</h4>
-          <p>Which elementary sequence multiplies <em>(0.8)<sup>n</sup></em> so it is 0 for all <em>n &lt; 0</em>?</p>
-          <div style="display:flex; gap:6px;">
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',false)">Unit Impulse &delta;[n]</button>
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s3',true)">Unit Step u[n]</button>
-          </div>
-          <div id="fb-s3" style="font-size:0.76rem; min-height:15px;"></div>
+        <p class="quiz-feedback" id="fb-s2" role="status"></p>
+      </div>
+      <div class="evidence-card quiz-card">
+        <p class="quiz-question stage-only">Which sequence makes (0.8)<sup>n</sup> zero for all n &lt; 0?</p>
+        <div class="reading-only"><p class="quiz-question">3. Turning a Formula ON Only for n &ge; 0</p><p>Which elementary sequence multiplies <em>(0.8)<sup>n</sup></em> so it is 0 for all <em>n &lt; 0</em>?</p></div>
+        <div class="quiz-options is-row">
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s3',false)"><span>Unit Impulse &delta;[n]</span></div>
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s3',true)"><span>Unit Step u[n]</span></div>
         </div>
-        <div class="knowledge_check__scenario">
-          <h4>4. Energy vs. Power of a Forever 50 Hz Hum</h4>
-          <p>A steady periodic 50 Hz sinusoid runs forever. How do we quantify its strength?</p>
-          <div style="display:flex; gap:6px;">
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',false)">Finite Energy E</button>
-            <button class="knowledge_check__answer" style="flex:1; text-align:center;" onclick="checkScen(this,'s4',true)">Average Power P</button>
-          </div>
-          <div id="fb-s4" style="font-size:0.76rem; min-height:15px;"></div>
+        <p class="quiz-feedback" id="fb-s3" role="status"></p>
+      </div>
+      <div class="evidence-card quiz-card">
+        <p class="quiz-question stage-only">A 50 Hz hum runs forever. Quantify its strength:</p>
+        <div class="reading-only"><p class="quiz-question">4. Energy vs. Power of a Forever 50 Hz Hum</p><p>A steady periodic 50 Hz sinusoid runs forever. How do we quantify its strength?</p></div>
+        <div class="quiz-options is-row">
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s4',false)"><span>Finite Energy E</span></div>
+          <div class="quiz-option knowledge_check__answer" tabindex="0" onclick="checkScen(this,'s4',true)"><span>Average Power P</span></div>
         </div>
+        <p class="quiz-feedback" id="fb-s4" role="status"></p>
       </div>
     </div>
   </section>

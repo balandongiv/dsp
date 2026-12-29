@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="835898">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Each step multiplies the previous height by <strong>a</strong>! If <em>a = 0.8</em>, every step keeps 80% (like a bouncing ball dying down). If <em>a = 1.2</em>, it snowballs upward! If <em>a &lt; 0</em>, it flips sign every step!</div>
+<section class="house-slide" data-topic="835898">
+    <div class="wayfinding-bar"><span>3. Building Blocks</span></div>
+    <h2 class="assertion-headline">Real Exponentials <em>x[n] = a<sup>n</sup> u[n]</em>: Decay, Growth &amp; Flip-Flop!</h2>
+    <p class="deck-full reading-only">Watch One Number "a" Change Everything</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p18EqMain"></p>
+      <p class="reading-only" id="p18EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Each step multiplies the previous height by <strong>a</strong>! If <em>a = 0.8</em>, every step keeps 80% (like a bouncing ball dying down). If <em>a = 1.2</em>, it snowballs upward! If <em>a &lt; 0</em>, it flips sign every step!</div>
         <ul class="dsp_lesson__observations">
           <li><strong>|a| &lt; 1 (Stable Decay):</strong> Dies smoothly to 0 (Finite Energy!).</li>
           <li><strong>|a| &gt; 1 (Unstable Growth):</strong> Explodes to infinity!</li>
@@ -9,17 +16,17 @@
           <li class="dsp_lesson__reading" id="p18DynBeh"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Exponential decay models room reverb fading out, RC circuit discharge, and IIR digital filter smoothing!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="p18Badge">a = 0.70</div>
-          <button class="experiment__increment" onclick="changeVal('p18A',-0.1,updateP18)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Base Multiplier <em>a</em></span><span>&minus;1.2 &rarr; +1.2</span></label><input type="range" id="p18A" min="-1.2" max="1.2" step="0.1" value="0.7" oninput="updateP18()"></div>
-          <button class="experiment__increment" onclick="changeVal('p18A',0.1,updateP18)">+</button>
+          <p>Base Multiplier a: &minus;1.2 &rarr; +1.2</p>
+          <p>Live Sequence Values: x[n] = a<sup>n</sup> u[n]</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Live Sequence Values: x[n] = a<sup>n</sup> u[n]</div><div class="equation__expression" id="p18EqMain"></div><div class="equation__explanation" id="p18EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP18"></canvas></div>
-        <div class="experiment__caption" id="p18Caption"></div>
+        <p class="stage-only deck-tall-lines"><span class="deck-nowrap">|a| &lt; 1: <b>decays</b></span><br><span class="deck-nowrap">|a| &gt; 1: <b>explodes</b></span><br><span class="deck-nowrap">a &lt; 0: <b>flips sign</b></span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP18" role="img" aria-label="Stems of a to the power n"></canvas></div>
+        <p class="deck-caption" id="p18Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Base Multiplier a" onclick="changeVal('p18A',-0.1,updateP18)">&minus;</button><input type="range" id="p18A" min="-1.2" max="1.2" step="0.1" value="0.7" aria-label="Base Multiplier a" oninput="updateP18()"><button type="button" aria-label="Increase Base Multiplier a" onclick="changeVal('p18A',0.1,updateP18)">+</button><output class="strip-readout" id="p18Badge"></output></div>
     </div>
   </section>

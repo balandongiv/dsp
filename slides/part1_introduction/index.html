@@ -6,42 +6,59 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>Week 1: Intro to DSP, Signal Classification &amp; Elementary Sequences — Interactive ELI5 Deck</title>
-<link rel="stylesheet" href="shared/master.css">
-<link rel="stylesheet" href="css/theme.css">
-<link rel="stylesheet" href="shared/opening.css">
+<link rel="stylesheet" href="shared/house-frame.css">
+<link rel="stylesheet" href="shared/house-layouts.css">
 <link rel="stylesheet" href="shared/slide-note-identity.css">
-<link rel="stylesheet" href="css/seamless.css">
+<link rel="stylesheet" href="css/house.css">
 </head>
 <body>
-<main id="stage" class="lecture-content" aria-label="Lecture slide"></main>
-<div class="dsp_lesson dsp_lesson--controls"><div class="lesson_navigation__progress"><div class="lesson_navigation__completion" id="progressFill"></div></div><div class="engineering_brief__dialog" id="detailModal" onclick="if(event.target===this) closeModal()">
-<div class="engineering_brief__content">
-<div class="engineering_brief__heading">
+<main id="stage" class="house-stage" aria-label="Lecture slides"></main>
+
+<dialog class="deck-dialog" id="detailModal" aria-labelledby="mTitle">
+<div class="deck-dialog__body">
+<div class="deck-dialog__heading">
 <div>
-<span class="dsp_lesson__badge dsp_lesson__badge--concept" id="mTag">Real-World DSP Brief</span>
-<h2 id="mTitle" style="font-size:1.2rem; margin-top:2px;">Details</h2>
+<div class="deck-dialog__tag" id="mTag">Real-World DSP Brief</div>
+<h2 id="mTitle">Details</h2>
 </div>
-<button class="engineering_brief__dismiss" onclick="closeModal()">×</button>
+<button type="button" onclick="closeModal()" aria-label="Close">×</button>
 </div>
-<div class="engineering_brief__section engineering_brief__section--measurement"><h4 style="color:var(--green);">1. What We WANT to Measure / Hear</h4><div id="mWant"></div></div>
-<div class="engineering_brief__section engineering_brief__section--interference"><h4 style="color:var(--red);">2. The Problem / Interference</h4><div id="mAvoid"></div></div>
-<div class="engineering_brief__section engineering_brief__section--solution"><h4 style="color:var(--amber);">3. How DSP Solves It</h4><div id="mGoal"></div></div>
-<div style="display:flex; justify-content:flex-end;"><button class="experiment__action experiment__action--primary" onclick="closeModal()">Got It — Back to Slide</button></div>
+<section><h3 style="color:#00694e">1. What We WANT to Measure / Hear</h3><div id="mWant"></div></section>
+<section><h3 style="color:#b42332">2. The Problem / Interference</h3><div id="mAvoid"></div></section>
+<section><h3 style="color:#894800">3. How DSP Solves It</h3><div id="mGoal"></div></section>
+<button type="button" class="deck-dialog__ok" onclick="closeModal()">Got It — Back to Slide</button>
 </div>
-</div><div class="lesson_navigation__controls">
-<div style="display:flex; align-items:center; gap:10px;">
-<span style="font-size:0.8rem; color:var(--muted); font-weight:600;">Jump:</span>
-<select class="lesson_navigation__destination" id="jumpSel" onchange="goToSlide(parseInt(this.value,10))"></select>
-</div>
-<div style="display:flex; gap:8px; align-items:center;">
-<span id="slideCounter" style="font-size:0.82rem; color:var(--muted); font-weight:700; margin-right:6px;"></span>
-<button class="experiment__action" onclick="prevSlide()">← Prev</button>
-<button class="experiment__action experiment__action--primary" onclick="nextSlide()">Next →</button>
-</div>
-</div></div>
+</dialog>
+
+<template id="house-header-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-header-art" viewBox="0 0 1002 40" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="top-topBlue" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0%" stop-color="#26367d"/><stop offset="24%" stop-color="#2c4b9d"/><stop offset="70%" stop-color="#3571d5"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+</defs>
+<path d="M0 0 H600 L608 10 H0 Z" fill="url(#top-topBlue)"/>
+<path d="M0 0 H600 L608 10" fill="none" stroke="#16374a" stroke-width=".8"/>
+<path d="M612 0 H1002 V39 H878 C868 39 860 35 852 28 L840 15 C836 10 833 9 827 9 H622 Z" fill="#838786"/>
+<path class="number-tab" d="M976 9 H1002 V24 H976 L969 17 Z" fill="#bfc0c0"/></svg></template>
+<template id="house-footer-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-footer-art" viewBox="0 510 1002 42" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="bottom-bottomBlue" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="52%" stop-color="#3264c1"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+<linearGradient id="bottom-leftTab" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="100%" stop-color="#304a9c"/>
+</linearGradient>
+<linearGradient id="bottom-lowerHighlight" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3571d5"/><stop offset="100%" stop-color="#a1b8e2"/>
+</linearGradient>
+</defs>
+<path d="M0 513 H145 Q158 513 166 524 L193 543 H835 L848 552 H0 Z" fill="url(#bottom-bottomBlue)"/>
+<path d="M0 513 H145 Q156 513 164 522 V552 H0 Z" fill="url(#bottom-leftTab)"/>
+<path d="M193 543 H835 L848 552 H193 Z" fill="url(#bottom-lowerHighlight)" opacity=".2"/>
+<path d="M965 543 H1002 V552 H975 Z" fill="#3571d5"/></svg></template>
 <script src="shared/slide-note-identity.js"></script>
-<script src="shared/master.js"></script>
+<script src="shared/house-frame.js"></script>
+<script src="shared/house-deck.js"></script>
 <script src="js/slide-data.js"></script>
+<script src="js/topic-cards.js"></script>
 <script src="js/app.js"></script>
-<script src="js/seamless.js"></script>
-</body></html>
+</body>
+</html>

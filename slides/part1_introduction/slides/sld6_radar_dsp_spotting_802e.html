@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="802e68">
-    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.85fr 1.55fr;">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Shout in a canyon and time how long the echo takes to bounce back! Radar sends a radio pulse and listens for the tiny returning echo—then DSP averages/matches the signal to make the hidden echo jump right out of the noise!</div>
+<section class="house-slide" data-topic="802e68">
+    <div class="wayfinding-bar"><span>1. What is DSP &amp; Why?</span></div>
+    <h2 class="assertion-headline">Radar DSP: Spotting an Airplane Echo Buried in Static</h2>
+    <p class="deck-full reading-only">Measuring Distance from Echo Delay Time</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="app4EqMain"></p>
+      <p class="reading-only" id="app4EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Shout in a canyon and time how long the echo takes to bounce back! Radar sends a radio pulse and listens for the tiny returning echo—then DSP averages/matches the signal to make the hidden echo jump right out of the noise!</div>
         <ul class="dsp_lesson__observations">
           <li><strong>Track 1 (Raw Antenna):</strong> Returning airplane echo is tiny and buried inside heavy static.</li>
           <li><strong>Track 2 (DSP Matched Output):</strong> DSP correlates the pulse shape—creating a sharp green spike at the airplane's exact range!</li>
@@ -9,19 +16,19 @@
           <li class="dsp_lesson__effect" id="app4DynRes"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Used in air-traffic control, weather storm radar, and automotive collision-avoidance radar in modern cars!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="app4Badge">Range: 60 km</div>
-          <button class="experiment__increment" onclick="changeVal('app4Range',-15,updateApp4)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Target Airplane Distance (km)</span><span>15 &rarr; 120 km</span></label><input type="range" id="app4Range" min="15" max="120" step="15" value="60" oninput="updateApp4()"></div>
-          <button class="experiment__increment" onclick="changeVal('app4Range',15,updateApp4)">+</button>
-          <button class="experiment__action experiment__action--primary" id="app4PlayBtn" onclick="togglePlay('a4')">Pause</button>
-          <button class="experiment__action experiment__action--details" onclick="openModal('radar')">&#9432; Details</button>
+          <p>Target Airplane Distance (km): 15 &rarr; 120 km</p>
+          <p>Round-Trip Echo Time: t = 2d / c (Speed of Light c = 300 km/ms)</p>
+          <p>1. Raw Radar Antenna Signal (Weak Echo Completely Buried in Static!). 2. DSP Matched-Filter Output &rarr; Sharp Target Lock</p>
         </div>
-        <div class="equation__statement" style="min-height:44px; padding:5px 11px;"><div class="equation__label">Round-Trip Echo Time: t = 2d / c (Speed of Light c = 300 km/ms)</div><div class="equation__expression" id="app4EqMain"></div><div class="equation__explanation" id="app4EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasApp4"></canvas></div>
-        <div class="experiment__caption" id="app4Caption"></div>
+        <p class="stage-only">Send a <b>pulse</b>,<br>time the <b>echo</b>!</p>
+        <p class="stage-only"><span class="deck-nowrap">c = 300 km/ms</span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasApp4" role="img" aria-label="Raw antenna signal and matched filter output against delay"></canvas></div>
+        <p class="deck-caption" id="app4Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Target Airplane Distance" onclick="changeVal('app4Range',-15,updateApp4)">&minus;</button><input type="range" id="app4Range" min="15" max="120" step="15" value="60" aria-label="Target Airplane Distance" oninput="updateApp4()"><button type="button" aria-label="Increase Target Airplane Distance" onclick="changeVal('app4Range',15,updateApp4)">+</button><output class="strip-readout" id="app4Badge"></output><button type="button" id="app4Details" aria-haspopup="dialog" onclick="openModal('radar')">Details</button></div>
     </div>
   </section>

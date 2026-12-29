@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="3575ae">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Place a mirror straight down the middle at <strong>n = 0</strong>! Every sample on the right (+1, +2, +3) jumps to the left (&minus;1, &minus;2, &minus;3)—just like playing a voice recording in reverse!</div>
+<section class="house-slide" data-topic="3575ae">
+    <div class="wayfinding-bar"><span>4. Operations &amp; Impulses</span></div>
+    <h2 class="assertion-headline">Time Reversal (Folding) <em>x[&minus;n]</em>: Playing Audio Backwards!</h2>
+    <p class="deck-full reading-only">Mirror Flip Across the n = 0 Axis</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p23EqMain"></p>
+      <p class="reading-only" id="p23EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Place a mirror straight down the middle at <strong>n = 0</strong>! Every sample on the right (+1, +2, +3) jumps to the left (&minus;1, &minus;2, &minus;3)—just like playing a voice recording in reverse!</div>
         <ul class="dsp_lesson__observations">
           <li><strong>Rule:</strong> Whatever was at index <em>+m</em> moves to <em>&minus;m</em>; the value at <em>n = 0</em> stays pinned!</li>
           <li><strong>Why It Matters:</strong> Convolution in Week 2 literally starts by <strong>folding</strong> (reversing) the filter response into <em>h[&minus;k]</em> and sliding it across <em>x[k]</em>!</li>
@@ -9,16 +16,17 @@
           <li class="dsp_lesson__effect" id="p23DynMap"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Order Warning:</strong> For <em>x[&minus;n + k]</em>, shift FIRST to <em>x[n + k]</em>, then fold! (Or simply plug in integer values of <em>n</em> to check!)</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <button class="experiment__action experiment__action--primary" id="p23BtnOrig" onclick="setP23Mode('orig')">Original x[n]</button>
-          <button class="experiment__action experiment__action--risk" id="p23BtnFold" onclick="setP23Mode('fold')">Folded x[&minus;n]</button>
-          <button class="experiment__action" id="p23BtnBoth" onclick="setP23Mode('both')">Overlay Both</button>
+          <p>Mirror Operation Across n = 0</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Mirror Operation Across n = 0</div><div class="equation__expression" id="p23EqMain"></div><div class="equation__explanation" id="p23EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP23"></canvas></div>
-        <div class="experiment__caption" id="p23Caption"></div>
+        <p class="stage-only">Mirror at <span class="deck-nowrap">n = 0</span><br><span class="deck-nowrap">+m → −m</span></p>
+        <p class="stage-only"><span class="deck-nowrap">x[−n + k]:</span><br>shift, then fold</p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP23" role="img" aria-label="The sequence, its mirror image, or both"></canvas></div>
+        <p class="deck-caption" id="p23Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" id="p23BtnOrig" aria-pressed="false" onclick="setP23Mode('orig')"><span>Original x[n]</span></button><button type="button" id="p23BtnFold" aria-pressed="false" onclick="setP23Mode('fold')"><span>Folded x[&minus;n]</span></button><button type="button" id="p23BtnBoth" aria-pressed="false" onclick="setP23Mode('both')"><span>Overlay Both</span></button></div>
     </div>
   </section>

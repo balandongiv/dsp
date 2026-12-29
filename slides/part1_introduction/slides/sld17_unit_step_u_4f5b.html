@@ -1,7 +1,14 @@
-<section class="dsp_lesson__topic" data-topic="4f5b3d">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Flip a light switch ON at time <em>n = 0</em> and leave it ON forever! The height is <strong>0</strong> for all <em>n &lt; 0</em> and <strong>1</strong> for all <em>n &ge; 0</em>.</div>
+<section class="house-slide is-short-title" data-topic="4f5b3d">
+    <div class="wayfinding-bar"><span>3. Building Blocks</span></div>
+    <h2 class="assertion-headline">The Unit Step <em>u[n]</em>: The "Light Switch" Sequence!</h2>
+    <p class="deck-full reading-only">OFF (0) Before k, ON (1) Forever After k</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="p17EqMain"></p>
+      <p class="reading-only" id="p17EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Flip a light switch ON at time <em>n = 0</em> and leave it ON forever! The height is <strong>0</strong> for all <em>n &lt; 0</em> and <strong>1</strong> for all <em>n &ge; 0</em>.</div>
         <ul class="dsp_lesson__observations">
           <li><strong>Definition:</strong> <em>u[n] = 1</em> for <em>n &ge; 0</em>, and <em>0</em> for <em>n &lt; 0</em>.</li>
           <li><strong>Golden Link to &delta;[n]:</strong> Subtracting two steps gives an impulse: <span class="dsp_lesson__result">&delta;[n] = u[n] &minus; u[n &minus; 1]</span>!</li>
@@ -9,17 +16,18 @@
           <li class="dsp_lesson__effect" id="p17DynJob"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Engineering Purpose:</strong> Multiplying any formula by <em>u[n]</em> cleanly "turns it on" at <em>n = 0</em> (causal signals), and <em>u[n] &minus; u[n &minus; L]</em> creates a rectangular window of length <em>L</em>!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="p17Badge">k = 0</div>
-          <button class="experiment__increment" onclick="changeVal('p17K',-1,updateP17)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Switch-On Time <em>k</em> in <em>u[n &minus; k]</em></span><span>&minus;3 &rarr; +4</span></label><input type="range" id="p17K" min="-3" max="4" step="1" value="0" oninput="updateP17()"></div>
-          <button class="experiment__increment" onclick="changeVal('p17K',1,updateP17)">+</button>
+          <p>Switch-On Time k in u[n &minus; k]: &minus;3 &rarr; +4</p>
+          <p>Live Shifted Unit Step</p>
         </div>
-        <div class="equation__statement"><div class="equation__label">Live Shifted Unit Step</div><div class="equation__expression" id="p17EqMain"></div><div class="equation__explanation" id="p17EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP17"></canvas></div>
-        <div class="experiment__caption" id="p17Caption"></div>
+        <p class="stage-only"><span class="deck-nowrap">u[n] = <b>1</b> for n ≥ 0</span></p>
+        <p class="stage-only"><span class="deck-nowrap">δ[n] = u[n] − u[n − 1]</span></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP17" role="img" aria-label="The shifted unit step"></canvas></div>
+        <p class="deck-caption" id="p17Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Switch-On Time k" onclick="changeVal('p17K',-1,updateP17)">&minus;</button><input type="range" id="p17K" min="-3" max="4" step="1" value="0" aria-label="Switch-On Time k" oninput="updateP17()"><button type="button" aria-label="Increase Switch-On Time k" onclick="changeVal('p17K',1,updateP17)">+</button><output class="strip-readout" id="p17Badge"></output></div>
     </div>
   </section>

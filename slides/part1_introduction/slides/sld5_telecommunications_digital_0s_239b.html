@@ -1,26 +1,34 @@
-<section class="dsp_lesson__topic" data-topic="239b4a">
-    <div class="dsp_lesson__demonstration" style="grid-template-columns: 0.85fr 1.55fr;">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Analog radio is like whispering a secret—any background static permanently scrambles the message. Digital telecom sends crisp <strong>HIGH (1)</strong> and <strong>LOW (0)</strong> pulses: as long as a 1 still looks closer to HIGH than LOW, the receiver snaps it back to a <strong>100% spotless 1!</strong></div>
+<section class="house-slide" data-topic="239b4a">
+    <div class="wayfinding-bar"><span>1. What is DSP &amp; Why?</span></div>
+    <h2 class="assertion-headline">Telecommunications: How Digital 0s &amp; 1s Survive Noisy Air</h2>
+    <p class="deck-full reading-only">Why Wi-Fi &amp; 5G Don't Turn Into Static</p>
+    <div class="deck-equation">
+      <p class="deck-equation__line" id="app3EqMain"></p>
+      <p class="reading-only" id="app3EqSub"></p>
+    </div>
+    <div class="evidence-canvas deck-split">
+      <div class="evidence-card deck-words is-fit is-key">
+        <div class="reading-only deck-orig"><div class="dsp_lesson__analogy"><strong>ELI5 Analogy:</strong> Analog radio is like whispering a secret—any background static permanently scrambles the message. Digital telecom sends crisp <strong>HIGH (1)</strong> and <strong>LOW (0)</strong> pulses: as long as a 1 still looks closer to HIGH than LOW, the receiver snaps it back to a <strong>100% spotless 1!</strong></div>
         <ul class="dsp_lesson__observations">
           <li><strong>Add Channel Noise &rarr;</strong> Watch how an analog wave stays permanently fuzzy, while the digital receiver cleanly recovers every single 0 and 1!</li>
           <li class="dsp_lesson__reading" id="app3DynNoise"></li>
           <li class="dsp_lesson__effect" id="app3DynRes"></li>
         </ul>
         <div class="dsp_lesson__rationale"><strong>Daily Life Link:</strong> Every text message, Zoom call, and 5G video stream relies on digital threshold recovery + error-correcting DSP!</div>
-      </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="app3Badge">Noise: 20%</div>
-          <button class="experiment__increment" onclick="changeVal('app3Noise',-10,updateApp3)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Wireless Air Interference (Noise Level)</span><span>0% &rarr; 50%</span></label><input type="range" id="app3Noise" min="0" max="50" step="10" value="20" oninput="updateApp3()"></div>
-          <button class="experiment__increment" onclick="changeVal('app3Noise',10,updateApp3)">+</button>
-          <button class="experiment__action experiment__action--primary" id="app3PlayBtn" onclick="togglePlay('a3')">Pause</button>
-          <button class="experiment__action experiment__action--details" onclick="openModal('telecom')">&#9432; Details</button>
+          <p>Wireless Air Interference (Noise Level): 0% &rarr; 50%</p>
+          <p>Digital Threshold Recovery: Bits Sent = [ 1, 0, 1, 1, 0, 1, 0, 0 ]</p>
+          <p>1. Noisy Wireless Signal Arriving at Phone (Brown Dashed = 0.5 Threshold). 2. Digital DSP Regenerated Bits (Noise Completely Erased!)</p>
         </div>
-        <div class="equation__statement" style="min-height:44px; padding:5px 11px;"><div class="equation__label">Digital Threshold Recovery: Bits Sent = [ 1, 0, 1, 1, 0, 1, 0, 0 ]</div><div class="equation__expression" id="app3EqMain"></div><div class="equation__explanation" id="app3EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasApp3"></canvas></div>
-        <div class="experiment__caption" id="app3Caption"></div>
+        <p class="stage-only"><span class="deck-nowrap"><b>HIGH</b> = 1, <b>LOW</b> = 0</span></p>
+        <p class="stage-only"><span class="deck-nowrap">&gt; 0.5 → Bit <b>1</b></span><br><span class="deck-nowrap">≤ 0.5 → Bit <b>0</b></span></p>
+        <p class="stage-only">Receiver snaps back a <b>spotless 1!</b></p>
       </div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasApp3" role="img" aria-label="Noisy received signal with its threshold, and the regenerated bits"></canvas></div>
+        <p class="deck-caption" id="app3Caption"></p>
+      </div>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Wireless Air Interference" onclick="changeVal('app3Noise',-10,updateApp3)">&minus;</button><input type="range" id="app3Noise" min="0" max="50" step="10" value="20" aria-label="Wireless Air Interference" oninput="updateApp3()"><button type="button" aria-label="Increase Wireless Air Interference" onclick="changeVal('app3Noise',10,updateApp3)">+</button><output class="strip-readout" id="app3Badge"></output><button type="button" id="app3Details" aria-haspopup="dialog" onclick="openModal('telecom')">Details</button></div>
     </div>
   </section>

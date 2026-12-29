@@ -1,28 +1,31 @@
-<section class="dsp_lesson__topic" data-topic="0f298a">
-    <div class="dsp_lesson__demonstration">
-      <div class="dsp_lesson__explanation">
-        <div class="dsp_lesson__objective"><strong>Core Difference:</strong> Analog circuits process voltages using physical resistors/capacitors (which drift with heat &amp; age). Digital systems run exact math on numbers in software!</div>
-        <table class="dsp_lesson__data" style="margin-bottom:8px;">
+<section class="house-slide no-equation" data-topic="0f298a">
+    <div class="wayfinding-bar"><span>1. What is DSP &amp; Why?</span></div>
+    <h2 class="assertion-headline">Digital vs. Analog Processing: Why Engineers Choose DSP</h2>
+    <p class="deck-full reading-only">Simulate Heat &amp; Aging Drift!</p>
+    <div class="evidence-canvas deck-split is-table">
+      <div class="evidence-card deck-tablecard"><table class="deck-table">
           <thead><tr><th>Feature</th><th>Analog Circuit</th><th>Digital (DSP)</th></tr></thead>
           <tbody>
-            <tr><td><strong>Reproducibility</strong></td><td>Component tolerances vary</td><td><strong class="dsp_lesson__result">100% identical</strong> every copy</td></tr>
-            <tr><td><strong>Flexibility</strong></td><td>Must re-solder hardware</td><td><strong class="dsp_lesson__result">Update code</strong> in seconds</td></tr>
-            <tr><td><strong>Noise Immunity</strong></td><td>Noise accumulates permanently</td><td><strong class="dsp_lesson__result">Clean 0/1 regeneration</strong></td></tr>
-            <tr><td><strong>Heat / Aging Drift</strong></td><td>Drifts over temp &amp; years</td><td><strong class="dsp_lesson__result">Zero drift</strong> (math never ages!)</td></tr>
+            <tr><td><strong>Reproducibility</strong></td><td>Component tolerances vary</td><td><strong class="is-good">100% identical</strong> every copy</td></tr>
+            <tr><td><strong>Flexibility</strong></td><td>Must re-solder hardware</td><td><strong class="is-good">Update code</strong> in seconds</td></tr>
+            <tr><td><strong>Noise Immunity</strong></td><td>Noise accumulates permanently</td><td><strong class="is-good">Clean 0/1 regeneration</strong></td></tr>
+            <tr><td><strong>Heat / Aging Drift</strong></td><td>Drifts over temp &amp; years</td><td><strong class="is-good">Zero drift</strong> (math never ages!)</td></tr>
           </tbody>
-        </table>
-        <ul class="dsp_lesson__observations" style="margin-bottom:0;"><li class="dsp_lesson__effect" id="p8DynDrift"></li></ul>
+        </table></div>
+      <div class="evidence-card deck-demo">
+        <div class="deck-canvas"><canvas id="canvasP8" role="img" aria-label="Gain against frequency of the digital filter and of the drifting analog filter"></canvas></div>
+        <p class="reading-only deck-caption" id="p8Caption"></p>
       </div>
-      <div class="experiment__simulation">
-        <div class="experiment__sample_count">
-          <div class="experiment__count_value" id="p8Badge">Temp: 25&deg;C</div>
-          <button class="experiment__increment" onclick="changeVal('p8Temp',-15,updateP8)">&minus;</button>
-          <div class="experiment__parameter"><label><span>Room Temperature / Component Aging</span><span>25&deg;C (Fresh) &rarr; 85&deg;C (Hot/Aged)</span></label><input type="range" id="p8Temp" min="25" max="85" step="15" value="25" oninput="updateP8()"></div>
-          <button class="experiment__increment" onclick="changeVal('p8Temp',15,updateP8)">+</button>
-        </div>
-        <div class="equation__statement"><div class="equation__label">Target Filter Cutoff = 500 Hz • Analog Drift vs. Digital Precision</div><div class="equation__expression" id="p8EqMain"></div><div class="equation__explanation" id="p8EqSub"></div></div>
-        <div class="experiment__plot"><canvas id="canvasP8"></canvas></div>
-        <div class="experiment__caption" id="p8Caption"></div>
-      </div>
+    </div>
+    <div class="reading-only deck-after">
+      <p><strong>Core Difference:</strong> Analog circuits process voltages using physical resistors/capacitors (which drift with heat &amp; age). Digital systems run exact math on numbers in software!</p>
+      <p id="p8DynDrift"></p>
+      <p>Target Filter Cutoff = 500 Hz &bull; Analog Drift vs. Digital Precision</p>
+      <p id="p8EqMain"></p>
+      <p id="p8EqSub"></p>
+      <p>Room Temperature / Component Aging: 25&deg;C (Fresh) &rarr; 85&deg;C (Hot/Aged)</p>
+    </div>
+    <div class="deck-strip" hidden>
+      <div class="strip-row" data-row="play"><button type="button" aria-label="Decrease Room Temperature / Component Aging" onclick="changeVal('p8Temp',-15,updateP8)">&minus;</button><input type="range" id="p8Temp" min="25" max="85" step="15" value="25" aria-label="Room Temperature / Component Aging" oninput="updateP8()"><button type="button" aria-label="Increase Room Temperature / Component Aging" onclick="changeVal('p8Temp',15,updateP8)">+</button><output class="strip-readout" id="p8Badge"></output></div>
     </div>
   </section>
