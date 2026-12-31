@@ -1,8 +1,0 @@
-- Topic 0 checked, 8 rows, 1 new scenes, 2 revision lines.
-- Topic 1 checked, 8 rows, 1 new scenes, 8 revision lines.
-- Topic 2 checked, 16 rows, 1 new scenes, 16 revision lines.
-- Topic 3 checked, 13 rows, 1 new scenes, 13 revision lines.
-- Topic 4 checked, 13 rows, 1 new scenes, 13 revision lines.
-- Topic 5 checked, 9 rows, 1 new scenes, 9 revision lines.
-- Topic 6 checked, 10 rows, 1 new scenes, 10 revision lines.
-- Topic 7 checked, 5 rows, 1 new scenes, 5 revision lines.

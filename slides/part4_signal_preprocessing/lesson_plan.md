@@ -16,6 +16,25 @@
 2. Select appropriate preprocessing techniques for correcting signal quality issues.
 3. Evaluate how preprocessing affects subsequent signal analysis and interpretation.
 
+### **Teaching order**
+
+Preprocessing improves signal quality: first find the faults, then repair them. Each topic takes care of what the one before could not do. The section numbers below stay as they are, because the storyboard and the slides refer to them.
+
+| Topic | Name | Sections | What is still missing, so the next topic is needed |
+| ----- | ---- | -------- | -------------------------------------------------- |
+| Opening | What is preprocessing, the steps, why learn it | 4.1 (overview of the steps) | |
+| 1 | Clean bad readings | 4.2 (duplicates, invalid readings, irregular sampling, saturation), 4.1 (visual inspection) | The faults are found, not measured |
+| 2 | Mean, median and spread (basics) | 4.1 (descriptive statistics) | Numbers do not say whether a reading is right |
+| 3 | Measurement error and SNR (basics) | 4.1 (errors, accuracy, precision, reliability, SNR) | Nothing is repaired yet |
+| 4 | Detect and remove outliers | 4.4, 4.2 (outliers and spikes) | A removed spike leaves an empty slot |
+| 5 | Fill gaps | 4.3, 4.2 (missing data) | The record is complete, but its level is wrong |
+| 6 | Correct the baseline | 4.5, 4.2 (sensor drift) | Other sensors use other units and ranges |
+| 7 | Scale and split | 4.6 | The practice record was simulated |
+| 8 | Applications | 4.7 | |
+
+- Topics 2 and 3 are prerequisites that students already know: topic 2 for topics 4 to 7, topic 3 for topics 4 to 8 and Part 7. They are skipped in class and stay in the slides for self-study.
+- Every topic starts with a definition of what it is about. Topics 4 to 7 each end with the same motor record before and after the improvement.
+
 ### **Detailed subtopics**
 
 **4.1 Signal quality assessment**
@@ -86,9 +105,9 @@
 | Duration    | Learning activity                              |
 | ----------- | ---------------------------------------------- |
 | 15 min      | Investigation of poor-quality sensor data      |
-| 25 min      | Describing a record in numbers                 |
 | 35 min      | Signal quality problems and measurement errors |
-| 55 min      | Missing data and outlier correction            |
+| 25 min      | Describing a record in numbers                 |
+| 55 min      | Outlier correction and missing data            |
 | 35 min      | Baseline correction, detrending and scaling    |
 | 15 min      | Comparative preprocessing case studies         |
 | **180 min** |                                                |
