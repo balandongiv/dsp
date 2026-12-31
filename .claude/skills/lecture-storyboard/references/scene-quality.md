@@ -26,6 +26,13 @@ Gemini and ChatGPT Sol had the same storyboard and direction. Gemini got one sel
    After adding slides to the deck run `audit_projection.py` once on a copy. Found this way in the first round: labels under 40 px, picture lower than 80 %, play strip not joined, labels unreadable on phones. `scene.py` and `assets/scene.css` now take care of all four.
 6. **Return or accept.** At most two returns with exact remarks ("the car has no doors, the battery floats"), then give the slide to the next provider. Never accept a slide because it is the third try; tell the lecturer instead.
 
+## Lessons from Part 6 (60 picture slides, 2026-12-31)
+- **`scene.py check` does not see words that meet.** About one slide in four passed it and still had sentences on each other, on a label or on the drawing. After every batch run `scripts/photos.py <deck index.html> <ids> --out <folder>`, then look at the pictures. A label still sliding in may be reported; that is no fault.
+- **Give each sentence its real height.** Most collisions came from a sentence that needed one line more than planned. A body line is 54 px high; count the lines at the given width and leave one line free below. A wider box is often the better repair than a smaller gap.
+- **Repair small faults yourself** in `layout.json` or `scene.svg.js` (move a sentence, widen a label box). Send a slide back only when the drawing is weak.
+- **Graph slides:** the curve appears within 0.5 s, never after 2 s of empty axes. The main drawing fills the stage; a table or bar of one label height is a miniature and goes back.
+- **A result the source does not give is left out**, also in the drawing: mark positions, not invented heights.
+
 ## Judge the picture (all must be yes)
 - Would it look at home between the four reference slides, or is it the simplest of the five?
 - Can one name every object without its label? Are parts, proportions and contact with the ground right?

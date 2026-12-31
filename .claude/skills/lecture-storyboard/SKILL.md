@@ -72,6 +72,7 @@ After each build:
 - `SB check <part> --against edited.json` fails if an `Approved` row changed. Then build.
 - **Lesson plan:** apply only rows marked `Accept` on "Plan changes", and only when the lecturer asks.
 - **Hand over:** when all rows are `Approved` or `Drop`, give `edited.json` to `teaching-builder-ppt`. The wording is the lecturer's (H18); the builder does not rewrite it.
+- **Folder of the finished deck:** `index.html`, `css`, `js`, `slides`, `shared` lie directly in `slides/<part>/`, as in `part1_introduction`, never in `html/<part>/`. Only briefs, picture sources and tools stand in `slides/<part>/html/`; they are working files. When the deck is finished, tell the lecturer what they hold and delete them when asked, not before.
 
 ## From the storyboard to HTML
 
@@ -97,6 +98,7 @@ The lecturer decided on 2026-12-30: no separate checking or animation round by A
 
 - Start every worker with `scripts/run_codex.ps1 <agent> <handoff file name>.md <level> -Model <model>` as a background task. The handoff is a bare file name in `agent_board/handoffs/`, not a path.
 - Model and level come from `~/.claude/routing/providers.json`; `terra`/`medium` suits research, `sol`/`medium` the draft (`terra` filled animations with set phrases).
-- **Logins:** only the two Team logins in `agent_board/codex_accounts.json`; the script moves to the other one at a limit. Never use the personal login without asking. Exit code 75: no credit left, ask the lecturer.
+- **Logins:** the script takes the Team login with the most room and moves to the other one at a limit (`$HOME/.claude/routing/codex_accounts.json`). The personal login only when the lecturer said so for this work: `-AllowLogin cisir4 -Authorization "<their words>"`. Exit code 75: no credit left, ask the lecturer.
+- **Which login has room, and when a full one returns:** skill `codex-account-monitor`. "Out of credits" often means only that the 5-hour window is full.
 - **Cut off:** `agent_board/pending/<agent>.json` exists while a worker is unfinished, with the command to start it again. Look there at the start of a session and check what is on disk first.
 - One refused shell command at the start is normal in the sandbox; look whether the log keeps growing before stopping a worker.
