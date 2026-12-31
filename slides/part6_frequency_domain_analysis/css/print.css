@@ -1,0 +1,22 @@
+/* Print and PDF: one 1920x1080 page per slide, every step shown. deck-runtime.js sets body.print-stage while printing. */
+@page { size: 1920px 1080px; margin: 0; }
+.print-art { display: none; }
+html:has(body.print-stage) { font-size: 22.6px !important; }
+body.print-stage { --u: 19.2px; --edge: 108px; --stage-w: 1920px; margin: 0; width: 1920px; height: auto; min-height: 0; overflow: visible; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+.print-stage .house-stage { display: block; position: static; width: 1920px; max-width: none; height: auto; margin: 0; padding: 0; overflow: visible; zoom: 1; }
+.print-stage article.child-slide { display: block !important; visibility: visible !important; position: relative !important; inset: auto !important; width: 1920px !important; height: 1080px !important; min-height: 0 !important; margin: 0 !important; padding: 0; overflow: hidden !important; break-after: page; break-inside: avoid; }
+.print-stage article.child-slide:last-child { break-after: auto; }
+.print-stage > .house-header-art, .print-stage > .house-footer-art, .print-stage .house-number, .print-stage .house-nav, .print-stage .house-toc, .print-stage .house-controls, .print-stage [data-print-hide] { display: none !important; }
+.print-stage .print-art { display: block; position: absolute; inset: 0; pointer-events: none; z-index: 20; }
+.print-stage .print-art svg { position: absolute; left: 0; width: 1920px; display: block; visibility: visible; }
+.print-stage .print-art .print-header { top: 0; height: 70px; }
+.print-stage .print-art .print-footer { bottom: 0; height: 76px; }
+.print-stage .print-number { position: absolute; right: 0; top: 16px; width: 50px; text-align: center; font-size: 25px; font-weight: 700; line-height: 1; color: #1f2d36; }
+.print-stage .anim-step { opacity: 1 !important; visibility: visible !important; transform: none; transition: none !important; animation: none !important; }
+.print-stage .scene-panel canvas { font-size: 40px; }
+.print-stage .ref-tiles { position: absolute; }
+/* Fixed parts would repeat on every page: they belong to their own slide. */
+.print-stage article.child-slide { background: var(--paper); }
+.print-stage .slide-backdrop, .print-stage .special-intro, .print-stage .special-right { position: absolute !important; }
+.print-stage .slide-backdrop { inset: 0; width: auto; height: auto; }
+.print-stage .special-intro { left: 0; top: 0; bottom: 0; height: auto; }

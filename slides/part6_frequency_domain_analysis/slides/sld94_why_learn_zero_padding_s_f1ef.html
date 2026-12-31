@@ -1,0 +1,851 @@
+<article data-topic="4" data-steps="3" class="child-slide slide pilot gm" data-slide-id="why-mri-interpolation" data-slide-fp="f1efa2" data-slide-title="Why learn zero-padding&#x27;s limit? A smoother image can lack detail.">
+  <div class="wayfinding-bar"><span>4. Choose what to record</span></div>
+  <h2 class="assertion-headline">Why learn zero-padding&#x27;s limit? A smoother image can lack detail.</h2>
+  <section class="gm-scene" data-panel aria-label="Animated scene">
+<svg data-scene class="gm-art" role="img" aria-label="Coarse and fine schematic pixel grids of equal extent with a detail card between them."
+  id="why-mri-interpolation-svg"
+  viewBox="0 236 1920 628"
+  width="1920"
+  height="628"
+  xmlns="http://www.w3.org/2000/svg">
+<defs >
+<clipPath id="why-mri-interpolation-grid-clip">
+<rect x="0" y="0" width="224" height="224" rx="0" fill="var(--sk-card)"/>
+</clipPath>
+<clipPath id="why-mri-interpolation-moving-clip">
+<rect id="why-mri-interpolation-moving-reveal" x="0" y="0" width="0" height="224"/>
+</clipPath>
+<pattern id="why-mri-interpolation-fine-grid" width="4" height="4" patternUnits="userSpaceOnUse">
+<path d="M0 4 V0 H4" fill="none" stroke="var(--sk-pale-border)" stroke-width="0.72"/>
+</pattern>
+</defs>
+<g id="why-mri-interpolation-room" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M0 740 H612 L705 790 H957 L1044 845 H1920 V864 H0 Z"
+  fill="var(--sk-pale)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="3"/>
+<path d="M0 812 H650 L750 848 H981 M0 844 H598" fill="none" stroke="var(--sk-pale-border)" stroke-width="2"/>
+<ellipse cx="232" cy="823" rx="307" ry="21" fill="var(--sk-pale-strong)"/>
+<path d="M609 706 Q653 706 664 739 Q681 785 736 785 H914" fill="none" stroke="var(--sk-pale-border)" stroke-width="3"/>
+</g>
+<g id="why-mri-interpolation-scanner" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-base-shell" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M-97 786 V475 Q-97 305 66 288 H170 Q357 288 374 487 V735 Q374 785 328 802 H-70 Z"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-navy)"
+  stroke-width="5"/>
+<rect
+  x="-79"
+  y="754"
+  width="480"
+  height="61"
+  rx="12"
+  fill="var(--sk-blue-band)"
+  stroke="var(--sk-navy)"
+  stroke-width="4"/>
+<rect
+  x="-67"
+  y="777"
+  width="453"
+  height="20"
+  rx="5"
+  fill="var(--sk-pale)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3"/>
+<ellipse cx="354" cy="787" rx="7" ry="7" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g id="why-mri-interpolation-front-shell" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M-65 765 V475 Q-65 338 23 307 Q66 285 154 285 Q257 285 324 362 Q380 423 380 522 V741 Q381 778 343 789 H-51 Z"
+  fill="var(--sk-card)"
+  stroke="var(--sk-navy)"
+  stroke-width="5"/>
+<path
+  d="M-38 738 V481 Q-38 347 69 321 Q115 308 157 310 Q274 314 330 412 Q354 453 354 522 V724"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="4"/>
+<path
+  d="M-46 722 H28 M288 722 H374 M-51 742 H18 M318 742 H374"
+  fill="none"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3"/>
+</g>
+<g id="why-mri-interpolation-bore" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="133" cy="535" rx="172" ry="190" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="5"/>
+<ellipse cx="135" cy="535" rx="149" ry="166" fill="var(--sk-blue-band)" stroke="var(--sk-blue-line)" stroke-width="4"/>
+<ellipse cx="145" cy="533" rx="118" ry="136" fill="var(--sk-blue-deep)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path
+  d="M-11 584 Q72 672 170 666 Q242 656 271 595 L277 644 Q241 696 168 707 Q52 719 -15 647 Z"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3"/>
+<path
+  d="M30 469 Q61 421 106 407 M46 459 Q74 428 108 419 M191 412 Q231 428 250 464"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="3"/>
+<path d="M-17 529 Q-17 424 68 379 M263 444 Q294 493 282 556" fill="none" stroke="var(--sk-card)" stroke-width="3"/>
+<path d="M7 614 Q72 670 161 672 Q219 669 256 638" fill="none" stroke="var(--sk-card)" stroke-width="3"/>
+</g>
+<g id="why-mri-interpolation-air-vents" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="25"
+  y="746"
+  width="229"
+  height="31"
+  rx="7"
+  fill="var(--sk-pale)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<rect
+  x="37"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="50"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="63"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="76"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="89"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="102"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="115"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="128"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="141"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="154"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="167"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="180"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="193"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="206"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="219"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+<rect
+  x="232"
+  y="753"
+  width="6"
+  height="17"
+  rx="3"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1.7"/>
+</g>
+<g id="why-mri-interpolation-fasteners" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-screw-13" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="13" cy="391" rx="6" ry="6" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+<line x1="11" y1="393" x2="15" y2="389" stroke="var(--sk-navy)" stroke-width="1.8"/>
+</g>
+<g id="why-mri-interpolation-screw-275" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="275" cy="369" rx="6" ry="6" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+<line x1="273" y1="371" x2="277" y2="367" stroke="var(--sk-navy)" stroke-width="1.8"/>
+</g>
+<g id="why-mri-interpolation-screw-333" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="333" cy="477" rx="6" ry="6" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+<line x1="331" y1="479" x2="335" y2="475" stroke="var(--sk-navy)" stroke-width="1.8"/>
+</g>
+<g id="why-mri-interpolation-screw-309" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="309" cy="695" rx="6" ry="6" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+<line x1="307" y1="697" x2="311" y2="693" stroke="var(--sk-navy)" stroke-width="1.8"/>
+</g>
+<g id="why-mri-interpolation-screw-11" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="11" cy="700" rx="6" ry="6" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+<line x1="9" y1="702" x2="13" y2="698" stroke="var(--sk-navy)" stroke-width="1.8"/>
+</g>
+</g>
+<g id="why-mri-interpolation-console" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="303"
+  y="440"
+  width="73"
+  height="126"
+  rx="11"
+  fill="var(--sk-pale)"
+  stroke="var(--sk-navy)"
+  stroke-width="3.5"/>
+<rect
+  x="311"
+  y="451"
+  width="57"
+  height="43"
+  rx="6"
+  fill="var(--sk-blue-band)"
+  stroke="var(--sk-navy)"
+  stroke-width="3"/>
+<path
+  d="M319 478 L325 478 L331 467 L339 481 L345 473 L359 473"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<rect
+  x="318"
+  y="506"
+  width="41"
+  height="13"
+  rx="5"
+  fill="var(--sk-card)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<rect
+  x="318"
+  y="528"
+  width="41"
+  height="16"
+  rx="5"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<ellipse cx="326" cy="536" rx="3.2" ry="3.2" fill="var(--sk-blue-line)"/>
+<ellipse cx="339" cy="536" rx="3.2" ry="3.2" fill="var(--sk-blue-line)"/>
+<ellipse cx="352" cy="536" rx="3.2" ry="3.2" fill="var(--sk-blue-line)"/>
+<circle id="why-mri-interpolation-console-lamp" cx="338" cy="513" r="4" fill="var(--sk-blue-mid)"/>
+</g>
+</g>
+<g id="why-mri-interpolation-patient-table" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-support" stroke-linejoin="round" stroke-linecap="round">
+<path d="M384 665 H545 L521 795 H413 Z" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M408 674 H520 L507 766 H427 Z" fill="var(--sk-pale)" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M425 691 H511 M425 709 H510 M428 747 H505" fill="none" stroke="var(--sk-pale-border)" stroke-width="2.5"/>
+<rect
+  x="375"
+  y="789"
+  width="202"
+  height="36"
+  rx="10"
+  fill="var(--sk-blue-band)"
+  stroke="var(--sk-navy)"
+  stroke-width="4"/>
+<rect
+  x="386"
+  y="807"
+  width="177"
+  height="14"
+  rx="4"
+  fill="var(--sk-pale)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<ellipse cx="401" cy="798" rx="4" ry="4" fill="var(--sk-pale-border)" stroke="var(--sk-navy)" stroke-width="2"/>
+<ellipse cx="550" cy="798" rx="4" ry="4" fill="var(--sk-pale-border)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g id="why-mri-interpolation-carriage" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M18 622 H601 Q620 622 622 638 V656 Q622 674 602 674 H25 Z"
+  fill="var(--sk-blue-band)"
+  stroke="var(--sk-navy)"
+  stroke-width="4"/>
+<rect
+  x="40"
+  y="636"
+  width="562"
+  height="18"
+  rx="7"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3"/>
+<line x1="45" y1="663" x2="604" y2="663" stroke="var(--sk-pale-border)" stroke-width="2.5"/>
+<rect x="37" y="605" width="569" height="23" rx="10" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M51 614 H589" fill="none" stroke="var(--sk-card)" stroke-width="3"/>
+<ellipse cx="424" cy="646" rx="4.4" ry="4.4" fill="var(--sk-blue-line)" stroke="var(--sk-navy)" stroke-width="2"/>
+<ellipse cx="469" cy="646" rx="4.4" ry="4.4" fill="var(--sk-blue-line)" stroke="var(--sk-navy)" stroke-width="2"/>
+<ellipse cx="516" cy="646" rx="4.4" ry="4.4" fill="var(--sk-blue-line)" stroke="var(--sk-navy)" stroke-width="2"/>
+<ellipse cx="569" cy="646" rx="4.4" ry="4.4" fill="var(--sk-blue-line)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+</g>
+<g id="why-mri-interpolation-patient" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-pillow" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M73 596 Q71 578 91 571 Q125 571 171 585 L180 605 H81 Z"
+  fill="var(--sk-card)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3.5"/>
+<path d="M81 589 Q115 581 155 594" fill="none" stroke="var(--sk-pale-border)" stroke-width="2.5"/>
+</g>
+<g id="why-mri-interpolation-head" stroke-linejoin="round" stroke-linecap="round">
+<path d="M166 593 L180 592 L187 603 H157 Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="3"/>
+<path
+  d="M105 582 Q98 556 124 548 Q147 540 161 558 L169 565 L173 573 L167 576 Q164 593 147 594 Q126 597 105 582 Z"
+  fill="var(--sk-card)"
+  stroke="var(--sk-navy)"
+  stroke-width="3.5"/>
+<path
+  d="M102 574 Q94 556 107 548 Q121 536 144 544 Q153 546 160 554 Q145 549 137 557 Q128 560 126 576 L120 584
+     Q109 582 102 574 Z"
+  fill="var(--sk-blue-deep)"
+  stroke="var(--sk-navy)"
+  stroke-width="3"/>
+<path
+  d="M106 554 Q119 545 133 548 M113 560 Q121 553 126 554"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<path
+  d="M151 564 Q155 566 159 563 M156 582 L164 580 M128 575 Q126 566 132 568"
+  fill="none"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2"/>
+</g>
+<g id="why-mri-interpolation-socks" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M514 582 H545 Q554 573 556 561 Q565 552 573 560 Q578 567 574 582 L575 600 Q567 608 516 604 Z"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-navy)"
+  stroke-width="3.5"/>
+<path
+  d="M525 585 H548 Q554 577 561 577 Q569 571 572 563 Q579 554 586 561 Q594 568 590 582 Q593 600 582 605 H520 Z"
+  fill="var(--sk-card)"
+  stroke="var(--sk-navy)"
+  stroke-width="3.5"/>
+<path
+  d="M578 571 L585 573 M576 578 L584 580 M541 597 H583"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2.3"/>
+</g>
+<g id="why-mri-interpolation-blanket" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M165 598 Q175 576 205 569 Q237 559 266 573 Q305 588 359 579 Q394 560 426 566 Q443 567 455 579 L528
+     583 L532 604 H169 Z"
+  fill="var(--sk-pale-strong)"
+  stroke="var(--sk-navy)"
+  stroke-width="4"/>
+<path
+  d="M181 591 Q215 574 244 577 Q275 590 307 592 M337 593 Q371 589 396 574 M415 578 Q425 584 429 593 M459
+     587 Q497 595 520 591 M177 603 H528"
+  fill="none"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<path d="M198 583 Q214 569 258 579 Q275 585 288 590" fill="none" stroke="var(--sk-card)" stroke-width="3"/>
+</g>
+</g>
+<g id="why-mri-interpolation-data-link" stroke-linejoin="round" stroke-linecap="round">
+<path
+  d="M366 502 H524 Q569 502 576 554 L588 616 Q594 684 646 684 H927"
+  fill="none"
+  stroke="var(--sk-navy)"
+  stroke-width="5"/>
+<path
+  d="M366 502 H524 Q569 502 576 554 L588 616 Q594 684 646 684 H927"
+  fill="none"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2.5"/>
+<path
+  id="why-mri-interpolation-data-path"
+  d="M366 502 H524 Q569 502 576 554 L588 616 Q594 684 646 684 H927"
+  stroke="var(--sk-blue-line)"
+  stroke-width="1"
+  fill="none"/>
+<circle id="why-mri-interpolation-data-pulse" cx="0" cy="0" r="5.5" fill="var(--sk-blue-mid)"/>
+</g>
+<g id="why-mri-interpolation-coarse-frame" stroke-linejoin="round" stroke-linecap="round">
+<rect x="915" y="553" width="248" height="248" rx="12" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g
+  transform="translate(927 565)"
+  id="why-mri-interpolation-coarse-frame-origin"
+  stroke-linejoin="round"
+  stroke-linecap="round">
+<g clip-path="url(#why-mri-interpolation-grid-clip)">
+<rect x="0" y="0" width="224" height="224" rx="0" fill="var(--sk-pale)"/>
+<path
+  d="M28 112 H35 V98 H49 V91 H56 V84 H63 V70 H70 V63 H77 V56 H91 V49 H133 V56 H147 V63 H154 V70 H168 V77
+     H175 V84 H182 V112 H189 V119 H196 V147 H189 V161 H182 V175 H168 V182 H140 V175 H126 V182 H98 V175 H84
+     V168 H77 V161 H56 V154 H42 V147 H35 V133 H28 Z"
+  fill="var(--sk-pale-border)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<g id="why-mri-interpolation-spot-initial-117" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="113" cy="117" rx="34" ry="24" fill="var(--sk-blue-mid)"/>
+<ellipse cx="113" cy="117" rx="25" ry="16" fill="var(--sk-blue-band)"/>
+<ellipse cx="113" cy="117" rx="16" ry="10" fill="var(--sk-blue-deep)"/>
+</g>
+<g id="why-mri-interpolation-coarse-grid-lines" opacity="0.62">
+<line x1="0" y1="0" x2="0" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="0" x2="224" y2="0" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="7" y1="0" x2="7" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="7" x2="224" y2="7" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="14" y1="0" x2="14" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="14" x2="224" y2="14" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="21" y1="0" x2="21" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="21" x2="224" y2="21" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="28" y1="0" x2="28" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="28" x2="224" y2="28" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="35" y1="0" x2="35" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="35" x2="224" y2="35" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="42" y1="0" x2="42" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="42" x2="224" y2="42" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="49" y1="0" x2="49" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="49" x2="224" y2="49" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="56" y1="0" x2="56" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="56" x2="224" y2="56" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="63" y1="0" x2="63" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="63" x2="224" y2="63" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="70" y1="0" x2="70" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="70" x2="224" y2="70" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="77" y1="0" x2="77" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="77" x2="224" y2="77" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="84" y1="0" x2="84" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="84" x2="224" y2="84" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="91" y1="0" x2="91" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="91" x2="224" y2="91" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="98" y1="0" x2="98" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="98" x2="224" y2="98" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="105" y1="0" x2="105" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="105" x2="224" y2="105" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="112" y1="0" x2="112" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="112" x2="224" y2="112" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="119" y1="0" x2="119" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="119" x2="224" y2="119" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="126" y1="0" x2="126" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="126" x2="224" y2="126" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="133" y1="0" x2="133" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="133" x2="224" y2="133" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="140" y1="0" x2="140" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="140" x2="224" y2="140" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="147" y1="0" x2="147" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="147" x2="224" y2="147" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="154" y1="0" x2="154" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="154" x2="224" y2="154" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="161" y1="0" x2="161" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="161" x2="224" y2="161" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="168" y1="0" x2="168" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="168" x2="224" y2="168" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="175" y1="0" x2="175" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="175" x2="224" y2="175" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="182" y1="0" x2="182" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="182" x2="224" y2="182" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="189" y1="0" x2="189" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="189" x2="224" y2="189" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="196" y1="0" x2="196" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="196" x2="224" y2="196" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="203" y1="0" x2="203" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="203" x2="224" y2="203" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="210" y1="0" x2="210" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="210" x2="224" y2="210" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="217" y1="0" x2="217" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="217" x2="224" y2="217" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="224" y1="0" x2="224" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="224" x2="224" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+</g>
+<g id="why-mri-interpolation-coarse-motion" stroke-linejoin="round" stroke-linecap="round">
+<line x1="0" y1="0" x2="0" y2="224" stroke="var(--sk-blue-band)" stroke-width="3"/>
+<rect x="-14" y="0" width="14" height="224" rx="0" fill="var(--sk-pale-strong)"/>
+</g>
+</g>
+</g>
+<rect x="927" y="565" width="224" height="224" rx="2" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<ellipse cx="922" cy="560" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="1156" cy="560" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="922" cy="794" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="1156" cy="794" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+</g>
+<g visibility="hidden" id="why-mri-interpolation-expanded-display" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-fine-frame" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="1522"
+  y="553"
+  width="248"
+  height="248"
+  rx="12"
+  fill="var(--sk-card)"
+  stroke="var(--sk-navy)"
+  stroke-width="4"/>
+<g
+  transform="translate(1534 565)"
+  id="why-mri-interpolation-fine-frame-origin"
+  stroke-linejoin="round"
+  stroke-linecap="round">
+<g clip-path="url(#why-mri-interpolation-grid-clip)">
+<rect x="0" y="0" width="224" height="224" rx="0" fill="var(--sk-pale)"/>
+<path
+  d="M28 112 H35 V98 H49 V91 H56 V84 H63 V70 H70 V63 H77 V56 H91 V49 H133 V56 H147 V63 H154 V70 H168 V77
+     H175 V84 H182 V112 H189 V119 H196 V147 H189 V161 H182 V175 H168 V182 H140 V175 H126 V182 H98 V175 H84
+     V168 H77 V161 H56 V154 H42 V147 H35 V133 H28 Z"
+  fill="var(--sk-pale-border)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<g id="why-mri-interpolation-spot-before-117" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="113" cy="117" rx="34" ry="24" fill="var(--sk-blue-mid)"/>
+<ellipse cx="113" cy="117" rx="25" ry="16" fill="var(--sk-blue-band)"/>
+<ellipse cx="113" cy="117" rx="16" ry="10" fill="var(--sk-blue-deep)"/>
+</g>
+<g opacity="0.62">
+<line x1="0" y1="0" x2="0" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="0" x2="224" y2="0" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="7" y1="0" x2="7" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="7" x2="224" y2="7" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="14" y1="0" x2="14" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="14" x2="224" y2="14" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="21" y1="0" x2="21" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="21" x2="224" y2="21" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="28" y1="0" x2="28" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="28" x2="224" y2="28" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="35" y1="0" x2="35" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="35" x2="224" y2="35" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="42" y1="0" x2="42" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="42" x2="224" y2="42" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="49" y1="0" x2="49" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="49" x2="224" y2="49" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="56" y1="0" x2="56" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="56" x2="224" y2="56" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="63" y1="0" x2="63" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="63" x2="224" y2="63" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="70" y1="0" x2="70" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="70" x2="224" y2="70" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="77" y1="0" x2="77" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="77" x2="224" y2="77" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="84" y1="0" x2="84" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="84" x2="224" y2="84" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="91" y1="0" x2="91" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="91" x2="224" y2="91" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="98" y1="0" x2="98" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="98" x2="224" y2="98" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="105" y1="0" x2="105" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="105" x2="224" y2="105" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="112" y1="0" x2="112" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="112" x2="224" y2="112" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="119" y1="0" x2="119" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="119" x2="224" y2="119" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="126" y1="0" x2="126" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="126" x2="224" y2="126" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="133" y1="0" x2="133" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="133" x2="224" y2="133" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="140" y1="0" x2="140" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="140" x2="224" y2="140" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="147" y1="0" x2="147" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="147" x2="224" y2="147" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="154" y1="0" x2="154" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="154" x2="224" y2="154" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="161" y1="0" x2="161" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="161" x2="224" y2="161" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="168" y1="0" x2="168" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="168" x2="224" y2="168" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="175" y1="0" x2="175" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="175" x2="224" y2="175" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="182" y1="0" x2="182" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="182" x2="224" y2="182" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="189" y1="0" x2="189" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="189" x2="224" y2="189" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="196" y1="0" x2="196" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="196" x2="224" y2="196" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="203" y1="0" x2="203" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="203" x2="224" y2="203" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="210" y1="0" x2="210" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="210" x2="224" y2="210" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="217" y1="0" x2="217" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="217" x2="224" y2="217" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="224" y1="0" x2="224" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+<line x1="0" y1="224" x2="224" y2="224" stroke="var(--sk-pale-border)" stroke-width="1"/>
+</g>
+<g clip-path="url(#why-mri-interpolation-moving-clip)">
+<rect x="0" y="0" width="224" height="224" rx="0" fill="var(--sk-pale)"/>
+<path
+  d="M27 126 C24 105 37 96 52 89 C66 82 66 61 86 54 C116 43 137 55 153 73 C171 76 183 91 180 107 C201 119
+     201 147 185 165 C170 186 143 189 124 175 C104 185 84 178 74 163 C47 166 31 152 27 126 Z"
+  fill="var(--sk-pale-border)"
+  stroke="var(--sk-blue-line)"
+  stroke-width="2.5"/>
+<g id="why-mri-interpolation-spot-fine-117" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="113" cy="117" rx="34" ry="24" fill="var(--sk-blue-mid)"/>
+<ellipse cx="113" cy="117" rx="25" ry="16" fill="var(--sk-blue-band)"/>
+<ellipse cx="113" cy="117" rx="16" ry="10" fill="var(--sk-blue-deep)"/>
+</g>
+<rect x="0" y="0" width="224" height="224" fill="url(#why-mri-interpolation-fine-grid)" opacity="0.72"/>
+<path
+  id="why-mri-interpolation-boundary"
+  d="M27 126 C24 105 37 96 52 89 C66 82 66 61 86 54 C116 43 137 55 153 73 C171 76 183 91 180 107 C201 119
+     201 147 185 165 C170 186 143 189 124 175 C104 185 84 178 74 163 C47 166 31 152 27 126 Z"
+  fill="none"
+  stroke="var(--sk-accent)"
+  stroke-width="3.2"
+  pathLength="100"
+  stroke-dasharray="100"
+  stroke-dashoffset="100"/>
+<path
+  id="why-mri-interpolation-contour-head"
+  d="M27 126 C24 105 37 96 52 89 C66 82 66 61 86 54 C116 43 137 55 153 73 C171 76 183 91 180 107 C201 119
+     201 147 185 165 C170 186 143 189 124 175 C104 185 84 178 74 163 C47 166 31 152 27 126 Z"
+  fill="none"
+  stroke="var(--sk-accent-soft)"
+  stroke-width="5"
+  pathLength="100"
+  stroke-dasharray="9 91"
+  visibility="hidden"/>
+</g>
+<g id="why-mri-interpolation-seam" stroke-linejoin="round" stroke-linecap="round">
+<line x1="0" y1="1" x2="0" y2="223" stroke="var(--sk-accent)" stroke-width="4"/>
+<path d="M-6 9 h12 M-6 215 h12" fill="none" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+<g id="why-mri-interpolation-fine-motion" stroke-linejoin="round" stroke-linecap="round">
+<line x1="0" y1="4" x2="0" y2="220" stroke="var(--sk-blue-line)" stroke-width="2.5"/>
+</g>
+</g>
+</g>
+<rect x="1534" y="565" width="224" height="224" rx="2" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<ellipse cx="1529" cy="560" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="1763" cy="560" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="1529" cy="794" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+<ellipse cx="1763" cy="794" rx="2.7" ry="2.7" fill="var(--sk-blue-line)"/>
+</g>
+</g>
+<g visibility="hidden" id="why-mri-interpolation-detail-comparison" stroke-linejoin="round" stroke-linecap="round">
+<path d="M1153 688 H1281 M1407 688 H1530" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path
+  d="M1268 682 L1278 688 L1268 694 M1518 682 L1528 688 L1518 694"
+  fill="none"
+  stroke="var(--sk-blue-line)"
+  stroke-width="3"/>
+<g
+  transform="translate(1344 688)"
+  id="why-mri-interpolation-detail-card"
+  stroke-linejoin="round"
+  stroke-linecap="round">
+<rect
+  x="-63"
+  y="-48"
+  width="126"
+  height="96"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-navy)"
+  stroke-width="3.5"/>
+<line x1="-48" y1="0" x2="48" y2="0" stroke="var(--sk-pale-border)" stroke-width="2"/>
+<line x1="0" y1="-34" x2="0" y2="34" stroke="var(--sk-pale-border)" stroke-width="2"/>
+<g id="why-mri-interpolation-spot-detail-0" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="0" cy="0" rx="34" ry="24" fill="var(--sk-blue-mid)"/>
+<ellipse cx="0" cy="0" rx="25" ry="16" fill="var(--sk-blue-band)"/>
+<ellipse cx="0" cy="0" rx="16" ry="10" fill="var(--sk-blue-deep)"/>
+</g>
+<ellipse cx="0" cy="0" rx="42" ry="31" fill="none" stroke="var(--sk-blue-line)" stroke-width="2"/>
+</g>
+<g id="why-mri-interpolation-smoother-label" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="1172"
+  y="570"
+  width="342"
+  height="54"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<text
+  x="1343"
+  y="610"
+  text-anchor="middle"
+  font-family="inherit"
+  font-size="40"
+  font-weight="650"
+  fill="var(--sk-navy)">
+Smoother display
+</text>
+</g>
+</g>
+<g id="why-mri-interpolation-original-size" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="915"
+  y="795"
+  width="251"
+  height="54"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<text
+  x="1040.5"
+  y="835"
+  text-anchor="middle"
+  font-family="inherit"
+  font-size="40"
+  font-weight="650"
+  fill="var(--sk-navy)">
+32 × 32
+</text>
+</g>
+<g visibility="hidden" id="why-mri-interpolation-expanded-tag" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-mri-interpolation-expanded-size" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="1509"
+  y="795"
+  width="276"
+  height="54"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<text
+  x="1647"
+  y="835"
+  text-anchor="middle"
+  font-family="inherit"
+  font-size="40"
+  font-weight="650"
+  fill="var(--sk-navy)">
+1,024 × 1,024
+</text>
+</g>
+</g>
+<g id="why-mri-interpolation-tutorial-label" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="684"
+  y="578"
+  width="194"
+  height="54"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<text
+  x="781"
+  y="618"
+  text-anchor="middle"
+  font-family="inherit"
+  font-size="40"
+  font-weight="650"
+  fill="var(--sk-navy)">
+Tutorial
+</text>
+</g>
+<g id="why-mri-interpolation-schematic-label" stroke-linejoin="round" stroke-linecap="round">
+<rect
+  x="654"
+  y="733"
+  width="232"
+  height="54"
+  rx="11"
+  fill="var(--sk-card)"
+  stroke="var(--sk-pale-border)"
+  stroke-width="2"/>
+<text
+  x="770"
+  y="773"
+  text-anchor="middle"
+  font-family="inherit"
+  font-size="40"
+  font-weight="650"
+  fill="var(--sk-navy)">
+Schematic
+</text>
+</g>
+</svg>
+  </section>
+  <p class="label-list">Smoother display · 32 × 32 · 1,024 × 1,024 · Tutorial · Schematic</p>
+  <div class="gm-text">
+    <p class="anim-step" data-step="2" style="--x:631;--y:256;--w:1169">An MRI tutorial zero-fills 32 × 32 data to 1,024 × 1,024. The picture is smoother without recovering detail.</p>
+    <p class="anim-step" data-step="3" style="--x:631;--y:425;--w:1169">Finer grid points can smooth a picture while the original information stays fixed.</p>
+  </div>
+  <nav class="ref-tiles stage-only" aria-label="Sources">
+    <a class="ref-tile" href="https://arxiv.org/pdf/2304.05582" target="_blank" rel="noopener noreferrer" aria-label="Source: Tong and colleagues, Columbia University, Virtual Scanner Games: expanding access to Magnetic Resonance (MR) education through interactive web tutorials (2023)" data-tip="Tong and colleagues, Columbia University, Virtual Scanner Games: expanding access to Magnetic Resonance (MR) education through interactive web tutorials (2023)"></a>
+  </nav>
+</article>

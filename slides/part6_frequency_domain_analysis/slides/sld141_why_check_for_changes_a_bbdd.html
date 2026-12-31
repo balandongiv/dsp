@@ -1,0 +1,482 @@
+<article data-topic="7" data-steps="3" class="child-slide slide pilot gm" data-slide-id="why-wind-speed-change" data-slide-fp="bbdd7f" data-slide-title="Why check for changes? A speeding turbine can smear FFT peaks.">
+  <div class="wayfinding-bar"><span>7. Keep track of when</span></div>
+  <h2 class="assertion-headline">Why check for changes? A speeding turbine can smear FFT peaks.</h2>
+  <section class="gm-scene" data-panel aria-label="Animated scene">
+<svg data-scene class="gm-art" role="img" aria-label="Schematic turbine-to-gearbox view and an unnumbered output ruler." id="why-wind-speed-change-svg" viewBox="0 236 1920 628" width="1920" height="628" xmlns="http://www.w3.org/2000/svg" stroke-linejoin="round" stroke-linecap="round">
+<g id="why-wind-speed-change-sky">
+<g id="why-wind-speed-change-cloud0" transform="translate(1110 251)">
+<path d="M0 40Q0 16 30 21Q48 -13 88 10Q121 -2 135 26Q167 20 169 40Z" fill="var(--sk-card)" stroke="var(--sk-pale-border)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-cloud1" transform="translate(1590 251)">
+<path d="M0 40Q0 16 30 21Q48 -13 88 10Q121 -2 135 26Q167 20 169 40Z" fill="var(--sk-card)" stroke="var(--sk-pale-border)" stroke-width="3"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-tower">
+<path d="M1354 639H1510L1533 864H1330Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M1462 665H1508L1528 864H1480Z" fill="var(--sk-pale-strong)" stroke="none" stroke-width="0"/>
+<path d="M1341 785H1523M1343 793H1524" fill="none" stroke="var(--sk-pale-border)" stroke-width="3"/>
+<rect x="1320" y="625" width="220" height="48" rx="7" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1333" y="639" width="194" height="18" rx="3" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1345" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1342 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1364" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1361 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1383" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1380 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1402" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1399 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1421" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1418 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1440" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1437 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1459" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1456 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1478" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1475 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1497" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1494 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1516" cy="648" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1513 648h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g id="why-wind-speed-change-shell">
+<path d="M1092 341Q1109 301 1160 301H1750Q1811 302 1825 357L1834 578Q1835 631 1778 637H1120Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M1124 349Q1134 328 1173 328H1741Q1795 328 1797 373V589H1124Z" fill="var(--sk-pale-strong)" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<rect x="1128" y="590" width="665" height="35" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1155" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1152 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1201" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1198 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1247" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1244 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1293" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1290 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1339" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1336 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1385" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1382 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1431" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1428 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1477" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1474 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1523" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1520 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1569" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1566 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1615" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1612 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1661" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1658 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1707" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1704 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1753" cy="608" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1750 608h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1150 316H1350M1470 316H1728M1812 422V539" fill="none" stroke="var(--sk-pale-border)" stroke-width="3"/>
+</g>
+<defs>
+<clipPath id="why-wind-speed-change-edge">
+<rect x="918" y="236" width="1002" height="628"/>
+</clipPath>
+</defs>
+<g clip-path="url(#why-wind-speed-change-edge)">
+<g id="why-wind-speed-change-blades" transform="translate(1060 454)">
+<g transform="rotate(0)">
+<path d="M-39 -58L-53 -145Q-61 -220 -22 -530L18 -530L35 -150L39 -58Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M-38 -123L-49 -150L-22 -446L-9 -147Z" fill="var(--sk-pale-strong)" stroke="none" stroke-width="0"/>
+<rect x="-44" y="-113" width="88" height="22" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="-42" y="-89" width="84" height="15" rx="3" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="-27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M-30 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M24 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(120)">
+<path d="M-39 -58L-53 -145Q-61 -220 -22 -530L18 -530L35 -150L39 -58Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M-38 -123L-49 -150L-22 -446L-9 -147Z" fill="var(--sk-pale-strong)" stroke="none" stroke-width="0"/>
+<rect x="-44" y="-113" width="88" height="22" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="-42" y="-89" width="84" height="15" rx="3" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="-27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M-30 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M24 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(240)">
+<path d="M-39 -58L-53 -145Q-61 -220 -22 -530L18 -530L35 -150L39 -58Z" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M-38 -123L-49 -150L-22 -446L-9 -147Z" fill="var(--sk-pale-strong)" stroke="none" stroke-width="0"/>
+<rect x="-44" y="-113" width="88" height="22" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="-42" y="-89" width="84" height="15" rx="3" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="-27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M-30 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="27" cy="-102" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M24 -102h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+</g>
+</g>
+<g id="why-wind-speed-change-hub">
+<path d="M1066 354H1110L1155 406V504L1110 554H1066Z" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1060" cy="454" r="101" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1060" cy="454" r="85" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1134" cy="454" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1131 454h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1124" cy="491" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1121 491h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1097" cy="518" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1094 518h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1060" cy="528" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1057 528h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1023" cy="518" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1020 518h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="996" cy="491" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M993 491h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="986" cy="454" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M983 454h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="996" cy="417" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M993 417h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1023" cy="390" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1020 390h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1060" cy="380" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1057 380h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1097" cy="390" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1094 390h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1124" cy="417" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1121 417h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1060" cy="454" r="57" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M1029 451Q1034 422 1063 422" fill="none" stroke="var(--sk-pale-border)" stroke-width="3"/>
+</g>
+<g id="why-wind-speed-change-shaft">
+<rect x="1133" y="432" width="260" height="44" rx="6" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M1140 445H1335" fill="none" stroke="var(--sk-pale-strong)" stroke-width="4"/>
+<g id="why-wind-speed-change-bearing0">
+<rect x="1171" y="397" width="42" height="112" rx="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1164" y="416" width="56" height="76" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1173" y="428" width="38" height="52" rx="4" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1192" cy="407" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1189 407h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1192" cy="499" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1189 499h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+
+<g id="why-wind-speed-change-bearing1">
+<rect x="1263" y="397" width="42" height="112" rx="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1256" y="416" width="56" height="76" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1265" y="428" width="38" height="52" rx="4" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1284" cy="407" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1281 407h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1284" cy="499" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1281 499h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<path d="M1172 508L1158 590H1226L1212 508M1264 508L1250 590H1318L1304 508" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1224" y="419" width="27" height="70" rx="4" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g id="why-wind-speed-change-stripe">
+<rect x="1227" y="446" width="21" height="16" rx="3" fill="var(--sk-accent)" stroke="var(--sk-card)" stroke-width="2"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-box">
+<rect x="1330" y="352" width="207" height="235" rx="19" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1341" y="367" width="183" height="202" rx="16" fill="var(--sk-card)" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<circle cx="1342" cy="363" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1339 363h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1524" cy="363" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1521 363h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1342" cy="575" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1339 575h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1524" cy="575" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1521 575h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1471" y="492" width="160" height="27" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g id="why-wind-speed-change-big" transform="translate(1410 454)">
+<circle cx="0" cy="0" r="67" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g transform="rotate(0)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(15)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(30)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(45)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(60)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(75)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(90)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(105)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(120)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(135)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(150)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(165)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(180)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(195)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(210)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(225)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(240)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(255)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(270)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(285)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(300)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(315)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(330)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(345)">
+<rect x="-5" y="-78" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="62" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="3"/>
+<circle cx="48" cy="0" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="24" cy="42" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-24" cy="42" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-48" cy="0" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-24" cy="-42" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="24" cy="-42" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="0" cy="0" r="19" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="0" cy="0" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M-3 0h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g id="why-wind-speed-change-small" transform="translate(1496 506)">
+<circle cx="0" cy="0" r="36" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g transform="rotate(0)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(25.714285714285715)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(51.42857142857143)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(77.14285714285714)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(102.85714285714286)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(128.57142857142858)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(154.28571428571428)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(180)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(205.71428571428572)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(231.42857142857142)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(257.14285714285717)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(282.85714285714283)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(308.57142857142856)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<g transform="rotate(334.2857142857143)">
+<rect x="-5" y="-47" width="10" height="13" rx="2" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+<circle cx="0" cy="0" r="31" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="3"/>
+<circle cx="17" cy="0" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="9" cy="15" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-8" cy="15" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-17" cy="0" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="-9" cy="-15" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="9" cy="-15" r="8" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="0" cy="0" r="19" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="0" cy="0" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M-3 0h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-brake">
+<rect x="1549" y="443" width="22" height="126" rx="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1553" y="457" width="14" height="96" rx="3" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<g id="why-wind-speed-change-disc">
+<circle cx="1560" cy="506" r="46" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1595" cy="506" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1585" cy="531" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1560" cy="541" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1535" cy="531" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1525" cy="506" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1535" cy="481" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1560" cy="471" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1585" cy="481" r="5" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1560" cy="506" r="19" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+</g>
+<rect x="1538" y="429" width="45" height="39" rx="6" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1550" cy="448" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1547 448h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1571" cy="448" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1568 448h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1549 569V591H1573V569" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+</g>
+<g id="why-wind-speed-change-generator">
+<rect x="1600" y="392" width="166" height="181" rx="16" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1611" y="405" width="143" height="155" rx="9" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1616" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1630" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1644" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1658" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1672" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1686" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1700" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1714" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1728" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1742" y="418" width="8" height="127" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="2"/>
+<rect x="1590" y="452" width="25" height="100" rx="6" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1752" y="419" width="27" height="127" rx="6" fill="var(--sk-pale-strong)" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M1759 434h13" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M1759 456h13" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M1759 478h13" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M1759 500h13" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M1759 522h13" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<rect x="1622" y="568" width="119" height="22" rx="3" fill="var(--sk-blue-mid)" stroke="var(--sk-navy)" stroke-width="4"/>
+<circle cx="1637" cy="579" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1634 579h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<circle cx="1726" cy="579" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1723 579h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M1660 390V358H1720V390" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="1671" y="367" width="38" height="12" rx="3" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="4"/>
+</g>
+<g id="why-wind-speed-change-lead">
+<path d="M1237 490V547Q1237 562 1224 562H1150Q1125 562 1125 584V693Q1125 714 1098 714H998" fill="none" stroke="var(--sk-blue-line)" stroke-width="5"/>
+<rect x="1227" y="489" width="21" height="18" rx="3" fill="var(--sk-pale)" stroke="var(--sk-navy)" stroke-width="4"/>
+<rect x="981" y="702" width="23" height="24" rx="4" fill="var(--sk-blue-band)" stroke="var(--sk-navy)" stroke-width="4"/>
+</g>
+<g id="why-wind-speed-change-speed">
+<rect x="1315" y="666" width="486" height="54" rx="10" fill="var(--sk-card)" stroke="var(--sk-pale-border)" stroke-width="3"/>
+<text x="1558" y="708" text-anchor="middle" font-family="inherit" font-size="40" font-weight="650" fill="var(--sk-navy)">Changing shaft speed</text>
+</g>
+<g id="why-wind-speed-change-tape">
+<rect x="750" y="728" width="1028" height="113" rx="12" fill="var(--sk-card)" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M764 780H1764" fill="none" stroke="var(--sk-pale-border)" stroke-width="2"/>
+<g id="why-wind-speed-change-trace">
+<path d="M766 780H1762" fill="none" stroke="var(--sk-blue-line)" stroke-width="4"/>
+</g>
+<g id="why-wind-speed-change-ticks">
+<path d="M766 819v15" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+</g>
+<g id="why-wind-speed-change-pointer">
+<path d="M0 735V835" fill="none" stroke="var(--sk-accent)" stroke-width="3"/>
+<circle cx="0" cy="780" r="7" fill="var(--sk-accent)" stroke="var(--sk-card)" stroke-width="2"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-ruler">
+<rect x="109" y="755" width="606" height="85" rx="12" fill="var(--sk-card)" stroke="var(--sk-pale-border)" stroke-width="3"/>
+<path d="M132 815H691" fill="none" stroke="var(--sk-navy)" stroke-width="4"/>
+<path d="M141 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M186 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M231 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M276 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M321 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M366 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M411 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M456 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M501 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M546 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M591 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M636 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<path d="M681 815v16" fill="none" stroke="var(--sk-navy)" stroke-width="3"/>
+<g id="why-wind-speed-change-bins">
+<g id="why-wind-speed-change-bin0">
+<rect x="266" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin1">
+<rect x="311" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin2">
+<rect x="356" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin3">
+<rect x="401" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin4">
+<rect x="446" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin5">
+<rect x="491" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+<g id="why-wind-speed-change-bin6">
+<rect x="536" y="761" width="20" height="54" rx="4" fill="var(--sk-accent-soft)" stroke="var(--sk-accent)" stroke-width="3"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-scan" opacity="0">
+<path d="M0 760V830" fill="none" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<path d="M-10 760H10L0 772Z" fill="var(--sk-blue-mid)" stroke="var(--sk-blue-line)" stroke-width="2"/>
+</g>
+
+</g>
+<g id="why-wind-speed-change-caption" opacity="0">
+<g id="why-wind-speed-change-smear">
+<rect x="253" y="697" width="316" height="54" rx="10" fill="var(--sk-card)" stroke="var(--sk-accent)" stroke-width="3"/>
+<text x="411" y="739" text-anchor="middle" font-family="inherit" font-size="40" font-weight="650" fill="var(--sk-navy)">Smeared peak</text>
+</g>
+
+</g>
+<g id="why-wind-speed-change-scheme">
+<rect x="780.5" y="654" width="257" height="54" rx="10" fill="var(--sk-card)" stroke="var(--sk-pale-border)" stroke-width="3"/>
+<text x="909" y="696" text-anchor="middle" font-family="inherit" font-size="40" font-weight="650" fill="var(--sk-navy)">Schematic</text>
+</g>
+<g id="why-wind-speed-change-tag" opacity="0">
+<path d="M805 237V251L909 267V472L893 483H89V252H770L805 251" fill="var(--sk-card)" stroke="var(--sk-blue-line)" stroke-width="3"/>
+<circle cx="889" cy="281" r="5" fill="var(--sk-card)" stroke="var(--sk-navy)" stroke-width="2"/>
+<path d="M886 281h6" fill="none" stroke="var(--sk-navy)" stroke-width="2"/>
+</g>
+</svg>
+  </section>
+  <p class="label-list">Changing shaft speed · Smeared peak · Schematic</p>
+  <div class="gm-text">
+    <p class="anim-step" data-step="2" style="--x:108;--y:261;--w:790">A wind-energy study says changing shaft speed spreads gearbox features over several bins. It resampled by shaft position.</p>
+    <p class="anim-step" data-step="3" style="--x:108;--y:507;--w:790">When speed changes within a record, gearbox features no longer stay at single rates.</p>
+  </div>
+  <nav class="ref-tiles stage-only" aria-label="Sources">
+    <a class="ref-tile" href="https://digital.library.unt.edu/ark:/67531/metadc845835/m2/1/high_res_d/1048981.pdf" target="_blank" rel="noopener noreferrer" aria-label="Source: Luo and colleagues (GE), in NREL report TP-5000-54530, Wind Turbine Gearbox Condition Monitoring Round Robin Study: Vibration Analysis, Chapter 3 (2012)" data-tip="Luo and colleagues (GE), in NREL report TP-5000-54530, Wind Turbine Gearbox Condition Monitoring Round Robin Study: Vibration Analysis, Chapter 3 (2012)"></a>
+  </nav>
+</article>
