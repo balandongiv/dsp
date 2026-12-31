@@ -1,0 +1,228 @@
+[
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      5.94,
+      1.81,
+      8.17
+    ],
+    "slide": "18f58d",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 7.77,
+    "draw_ms_p95": 17.860000000000582,
+    "draw_ms_max": 35.5
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      0.91,
+      0.91,
+      0.89
+    ],
+    "slide": "df76d7",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 7.2,
+    "draw_ms_p95": 8.800000000000182,
+    "draw_ms_max": 9.679999999999382
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      1.45,
+      0.8,
+      1.16
+    ],
+    "slide": "c3ad7d",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 8.65,
+    "draw_ms_p95": 13.800000000000182,
+    "draw_ms_max": 24.600000000000364
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      0.54,
+      1.74,
+      1.49,
+      1.57
+    ],
+    "slide": "c1ef3f",
+    "steps": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 7.35,
+    "draw_ms_p95": 19.040000000000873,
+    "draw_ms_max": 25.040000000000873
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      0.08,
+      2.71,
+      5.04
+    ],
+    "slide": "8d6bff",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 14.65,
+    "draw_ms_p95": 38.599999999998545,
+    "draw_ms_max": 108.27999999999884
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      1.51,
+      0.92,
+      3.19
+    ],
+    "slide": "b3db99",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 8.95,
+    "draw_ms_p95": 13.100000000000364,
+    "draw_ms_max": 21.280000000000655
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 864,
+      "sceneLeft": 0,
+      "sceneRight": 1920,
+      "sceneTop": 256
+    },
+    "layout_issues": [],
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "changed_scene_percent": [
+      5.22,
+      1.41,
+      0.0
+    ],
+    "slide": "156b9e",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 9.15,
+    "draw_ms_p95": 19.400000000000546,
+    "draw_ms_max": 32.599999999999454
+  }
+]

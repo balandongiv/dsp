@@ -1,0 +1,1185 @@
+{
+  "schema": "slide-note-manifest",
+  "version": 2,
+  "deck_id": "part6-frequency-domain-analysis",
+  "notes_dir": "notes",
+  "slides": [
+    {
+      "order": 1,
+      "slide_id": "cover",
+      "fingerprint": "6350aa",
+      "title": "Frequency-Domain Signal Analysis",
+      "source": "slides/sld1_frequency_domain_signal_6350.html",
+      "note": null
+    },
+    {
+      "order": 2,
+      "slide_id": "road-map",
+      "fingerprint": "3e3741",
+      "title": "Topic road map",
+      "source": "slides/sld2_topic_road_map_3e37.html",
+      "note": null
+    },
+    {
+      "order": 3,
+      "slide_id": "why-this-part",
+      "fingerprint": "e5ab47",
+      "title": "Why should I learn frequency-domain signal analysis?",
+      "source": "slides/sld3_why_should_i_learn_frequ_e5ab.html",
+      "note": null
+    },
+    {
+      "order": 4,
+      "slide_id": "iberian-grid",
+      "fingerprint": "dfd927",
+      "title": "An investigation found a 0.63 Hz oscillation before the blackout.",
+      "source": "slides/sld4_an_investigation_found_a_dfd9.html",
+      "note": null
+    },
+    {
+      "order": 5,
+      "slide_id": "hornsea-drop",
+      "fingerprint": "4c23ef",
+      "title": "Hornsea One found a poorly damped electrical oscillation.",
+      "source": "slides/sld5_hornsea_one_found_a_poor_4c23.html",
+      "note": null
+    },
+    {
+      "order": 6,
+      "slide_id": "rotor-warning",
+      "fingerprint": "62ccd2",
+      "title": "A helicopter monitor recorded a warning that was missed.",
+      "source": "slides/sld6_a_helicopter_monitor_rec_62cc.html",
+      "note": null
+    },
+    {
+      "order": 7,
+      "slide_id": "fnet-model",
+      "fingerprint": "baca04",
+      "title": "FNet trained faster with a trade-off in accuracy.",
+      "source": "slides/sld7_fnet_trained_faster_with_baca.html",
+      "note": null
+    },
+    {
+      "order": 8,
+      "slide_id": "ai-objection",
+      "fingerprint": "081e2e",
+      "title": "Does AI make frequency analysis unnecessary?",
+      "source": "slides/sld8_does_ai_make_frequency_a_081e.html",
+      "note": null
+    },
+    {
+      "order": 9,
+      "slide_id": "tacoma-cause",
+      "fingerprint": "1fe3ec",
+      "title": "A matching frequency does not establish the cause.",
+      "source": "slides/sld9_a_matching_frequency_doe_1fe3.html",
+      "note": null
+    },
+    {
+      "order": 10,
+      "slide_id": "outline-repeats",
+      "fingerprint": "cf2280",
+      "title": "Lecture outline: See what repeats",
+      "source": "slides/sld10_lecture_outline_see_what_cf22.html",
+      "note": null
+    },
+    {
+      "order": 11,
+      "slide_id": "why-probe",
+      "fingerprint": "c7984e",
+      "title": "Why learn two views? A solar probe study found two slow peaks.",
+      "source": "slides/sld11_why_learn_two_views_a_so_c798.html",
+      "note": null
+    },
+    {
+      "order": 12,
+      "slide_id": "clock-stamps",
+      "fingerprint": "eb6330",
+      "title": "Two clocks can keep different beats.",
+      "source": "slides/sld12_two_clocks_can_keep_diff_eb63.html",
+      "note": null
+    },
+    {
+      "order": 13,
+      "slide_id": "cycles-per-second",
+      "fingerprint": "fa1dda",
+      "title": "Frequency is the number of cycles per second.",
+      "source": "slides/sld13_frequency_is_the_number_fa1d.html",
+      "note": null
+    },
+    {
+      "order": 14,
+      "slide_id": "seconds-per-cycle",
+      "fingerprint": "cfb6ce",
+      "title": "The period is the time for one cycle.",
+      "source": "slides/sld14_the_period_is_the_time_f_cfb6.html",
+      "note": null
+    },
+    {
+      "order": 15,
+      "slide_id": "read-time",
+      "fingerprint": "7e02de",
+      "title": "The time domain shows a reading as it changes over time.",
+      "source": "slides/sld15_the_time_domain_shows_a_7e02.html",
+      "note": null
+    },
+    {
+      "order": 16,
+      "slide_id": "read-rates",
+      "fingerprint": "c422e6",
+      "title": "The frequency domain puts repeat rates on a hertz axis.",
+      "source": "slides/sld16_the_frequency_domain_put_c422.html",
+      "note": null
+    },
+    {
+      "order": 17,
+      "slide_id": "name-spectrum",
+      "fingerprint": "486dd8",
+      "title": "A spectrum shows how a signal is spread across frequencies.",
+      "source": "slides/sld17_a_spectrum_shows_how_a_s_486d.html",
+      "note": null
+    },
+    {
+      "order": 18,
+      "slide_id": "why-tides",
+      "fingerprint": "30a84f",
+      "title": "Why learn sinusoidal components? NOAA adds them to predict tides.",
+      "source": "slides/sld18_why_learn_sinusoidal_com_30a8.html",
+      "note": null
+    },
+    {
+      "order": 19,
+      "slide_id": "wheel-shadow",
+      "fingerprint": "fa8631",
+      "title": "A turning wheel makes a smoothly moving shadow.",
+      "source": "slides/sld19_a_turning_wheel_makes_a_fa86.html",
+      "note": null
+    },
+    {
+      "order": 20,
+      "slide_id": "smooth-wave",
+      "fingerprint": "238edd",
+      "title": "A sinusoid has the smooth repeating shape of a rotating shadow.",
+      "source": "slides/sld20_a_sinusoid_has_the_smoot_238e.html",
+      "note": null
+    },
+    {
+      "order": 21,
+      "slide_id": "why-wingbeat",
+      "fingerprint": "8f695c",
+      "title": "Why learn the fundamental? A phone hears a mosquito's wingbeat.",
+      "source": "slides/sld21_why_learn_the_fundamenta_8f69.html",
+      "note": null
+    },
+    {
+      "order": 22,
+      "slide_id": "linked-wheels",
+      "fingerprint": "401fd9",
+      "title": "The linked wheels return together after one slow turn.",
+      "source": "slides/sld22_the_linked_wheels_return_401f.html",
+      "note": null
+    },
+    {
+      "order": 23,
+      "slide_id": "motor-base",
+      "fingerprint": "a88cc6",
+      "title": "The fundamental frequency is the rate of the full pattern's repeat.",
+      "source": "slides/sld23_the_fundamental_frequenc_a88c.html",
+      "note": null
+    },
+    {
+      "order": 24,
+      "slide_id": "why-neutral",
+      "fingerprint": "4d93ed",
+      "title": "Why learn harmonics? Distorted loads can add neutral current.",
+      "source": "slides/sld24_why_learn_harmonics_dist_4d93.html",
+      "note": null
+    },
+    {
+      "order": 25,
+      "slide_id": "motor-multiples",
+      "fingerprint": "d9bcdb",
+      "title": "A harmonic is a whole-number multiple of the fundamental frequency.",
+      "source": "slides/sld25_a_harmonic_is_a_whole_nu_d9bc.html",
+      "note": null
+    },
+    {
+      "order": 26,
+      "slide_id": "same-note",
+      "fingerprint": "d376c8",
+      "title": "Two instruments can share one note but have different harmonics.",
+      "source": "slides/sld26_two_instruments_can_shar_d376.html",
+      "note": null
+    },
+    {
+      "order": 27,
+      "slide_id": "joint-repeat",
+      "fingerprint": "b06b5d",
+      "title": "The lowest visible line need not be the base rate.",
+      "source": "slides/sld27_the_lowest_visible_line_b06b.html",
+      "note": null
+    },
+    {
+      "order": 28,
+      "slide_id": "why-fan",
+      "fingerprint": "7b2187",
+      "title": "Why learn amplitude and phase? A fan changed in both.",
+      "source": "slides/sld28_why_learn_amplitude_and_7b21.html",
+      "note": null
+    },
+    {
+      "order": 29,
+      "slide_id": "swing-pair",
+      "fingerprint": "e58024",
+      "title": "Equal swings can reach the end at different moments.",
+      "source": "slides/sld29_equal_swings_can_reach_t_e580.html",
+      "note": null
+    },
+    {
+      "order": 30,
+      "slide_id": "from-centre",
+      "fingerprint": "75c4d3",
+      "title": "Amplitude is the largest distance from a sinusoid's centre.",
+      "source": "slides/sld30_amplitude_is_the_largest_75c4.html",
+      "note": null
+    },
+    {
+      "order": 31,
+      "slide_id": "where-cycle-starts",
+      "fingerprint": "59f63b",
+      "title": "Phase says where a sinusoid starts in its cycle.",
+      "source": "slides/sld31_phase_says_where_a_sinus_59f6.html",
+      "note": null
+    },
+    {
+      "order": 32,
+      "slide_id": "why-constituents",
+      "fingerprint": "94337b",
+      "title": "Why learn decomposition? Tide prediction needs separate constituents.",
+      "source": "slides/sld32_why_learn_decomposition_9433.html",
+      "note": null
+    },
+    {
+      "order": 33,
+      "slide_id": "split-the-curve",
+      "fingerprint": "ef0c99",
+      "title": "Frequency decomposition separates a signal into repeating components.",
+      "source": "slides/sld33_frequency_decomposition_ef0c.html",
+      "note": null
+    },
+    {
+      "order": 34,
+      "slide_id": "add-eight-hz",
+      "fingerprint": "6c7f9a",
+      "title": "Adding the orange tone adds one line to the spectrum.",
+      "source": "slides/sld34_adding_the_orange_tone_a_6c7f.html",
+      "note": null
+    },
+    {
+      "order": 35,
+      "slide_id": "outline-fourier",
+      "fingerprint": "abae61",
+      "title": "Lecture outline: Find the repeating parts",
+      "source": "slides/sld35_lecture_outline_find_the_abae.html",
+      "note": null
+    },
+    {
+      "order": 36,
+      "slide_id": "why-square",
+      "fingerprint": "fd802f",
+      "title": "Why learn Fourier series? A square shape can be built from waves.",
+      "source": "slides/sld36_why_learn_fourier_series_fd80.html",
+      "note": null
+    },
+    {
+      "order": 37,
+      "slide_id": "layer-cutouts",
+      "fingerprint": "fd6673",
+      "title": "Layered cutouts can build a silhouette with flat ledges.",
+      "source": "slides/sld37_layered_cutouts_can_buil_fd66.html",
+      "note": null
+    },
+    {
+      "order": 38,
+      "slide_id": "odd-series",
+      "fingerprint": "e71bd6",
+      "title": "A Fourier series builds a repeating shape from harmonics.",
+      "source": "slides/sld38_a_fourier_series_builds_e71b.html",
+      "note": null
+    },
+    {
+      "order": 39,
+      "slide_id": "jump-overshoot",
+      "fingerprint": "b9ae81",
+      "title": "More terms narrow the overshoot near a jump.",
+      "source": "slides/sld39_more_terms_narrow_the_ov_b9ae.html",
+      "note": null
+    },
+    {
+      "order": 40,
+      "slide_id": "why-nmr",
+      "fingerprint": "5ba63c",
+      "title": "Why learn the Fourier Transform? An NMR measurement got faster.",
+      "source": "slides/sld40_why_learn_the_fourier_tr_5ba6.html",
+      "note": null
+    },
+    {
+      "order": 41,
+      "slide_id": "matching-overlay",
+      "fingerprint": "db0df3",
+      "title": "A matching stencil lines up with a repeating trim.",
+      "source": "slides/sld41_a_matching_stencil_lines_db0d.html",
+      "note": null
+    },
+    {
+      "order": 42,
+      "slide_id": "continuous-transform",
+      "fingerprint": "880d44",
+      "title": "The Fourier Transform describes a continuous signal by frequency.",
+      "source": "slides/sld42_the_fourier_transform_de_880d.html",
+      "note": null
+    },
+    {
+      "order": 43,
+      "slide_id": "why-clock-dft",
+      "fingerprint": "c8f065",
+      "title": "Why learn the DFT? Clock measurements come in finite records.",
+      "source": "slides/sld43_why_learn_the_dft_clock_c8f0.html",
+      "note": null
+    },
+    {
+      "order": 44,
+      "slide_id": "hand-dft",
+      "fingerprint": "d21113",
+      "title": "The Discrete Fourier Transform tests a finite list at set rates.",
+      "source": "slides/sld44_the_discrete_fourier_tra_d211.html",
+      "note": null
+    },
+    {
+      "order": 45,
+      "slide_id": "match-to-line",
+      "fingerprint": "2fbc55",
+      "title": "The raw match becomes a line size after scaling.",
+      "source": "slides/sld45_the_raw_match_becomes_a_2fbc.html",
+      "note": null
+    },
+    {
+      "order": 46,
+      "slide_id": "why-desktop",
+      "fingerprint": "724425",
+      "title": "Why learn FFT? A desktop test shows how its cost grows.",
+      "source": "slides/sld46_why_learn_fft_a_desktop_7244.html",
+      "note": null
+    },
+    {
+      "order": 47,
+      "slide_id": "reuse-stencils",
+      "fingerprint": "62225e",
+      "title": "A repeated stencil job can reuse completed pieces.",
+      "source": "slides/sld47_a_repeated_stencil_job_c_6222.html",
+      "note": null
+    },
+    {
+      "order": 48,
+      "slide_id": "define-fft",
+      "fingerprint": "1d59a0",
+      "title": "A Fast Fourier Transform computes the DFT by reusing work.",
+      "source": "slides/sld48_a_fast_fourier_transform_1d59.html",
+      "note": null
+    },
+    {
+      "order": 49,
+      "slide_id": "why-nist-route",
+      "fingerprint": "48b285",
+      "title": "Why compare DFT and FFT? They describe one transform.",
+      "source": "slides/sld49_why_compare_dft_and_fft_48b2.html",
+      "note": null
+    },
+    {
+      "order": 50,
+      "slide_id": "same-transform",
+      "fingerprint": "e8ae1e",
+      "title": "The two routes produce the same line values.",
+      "source": "slides/sld50_the_two_routes_produce_t_e8ae.html",
+      "note": null
+    },
+    {
+      "order": 51,
+      "slide_id": "why-operation-count",
+      "fingerprint": "d6ada1",
+      "title": "Why learn FFT cost? A report counted far less work.",
+      "source": "slides/sld51_why_learn_fft_cost_a_rep_d6ad.html",
+      "note": null
+    },
+    {
+      "order": 52,
+      "slide_id": "fast-growth",
+      "fingerprint": "2d6abd",
+      "title": "The FFT count grows more slowly as the record grows.",
+      "source": "slides/sld52_the_fft_count_grows_more_2d6a.html",
+      "note": null
+    },
+    {
+      "order": 53,
+      "slide_id": "outline-line-reading",
+      "fingerprint": "95de18",
+      "title": "Lecture outline: Read the lines",
+      "source": "slides/sld53_lecture_outline_read_the_95de.html",
+      "note": null
+    },
+    {
+      "order": 54,
+      "slide_id": "why-ultrasound",
+      "fingerprint": "c7473f",
+      "title": "Why learn frequency bins? An ultrasonic capture has a fixed grid.",
+      "source": "slides/sld54_why_learn_frequency_bins_c747.html",
+      "note": null
+    },
+    {
+      "order": 55,
+      "slide_id": "numbered-hooks",
+      "fingerprint": "321c6b",
+      "title": "A row of hooks gives each tag a place to hang.",
+      "source": "slides/sld55_a_row_of_hooks_gives_eac_321c.html",
+      "note": null
+    },
+    {
+      "order": 56,
+      "slide_id": "rate-bin",
+      "fingerprint": "cf533d",
+      "title": "A frequency bin is a tested position on the frequency ruler.",
+      "source": "slides/sld56_a_frequency_bin_is_a_tes_cf53.html",
+      "note": null
+    },
+    {
+      "order": 57,
+      "slide_id": "why-quake-size",
+      "fingerprint": "df6c65",
+      "title": "Why learn magnitude? USGS compared earthquake frequency contributions.",
+      "source": "slides/sld57_why_learn_magnitude_usgs_df6c.html",
+      "note": null
+    },
+    {
+      "order": 58,
+      "slide_id": "size-area-shelf",
+      "fingerprint": "7adc11",
+      "title": "The size of a block can be described in several ways.",
+      "source": "slides/sld58_the_size_of_a_block_can_7adc.html",
+      "note": null
+    },
+    {
+      "order": 59,
+      "slide_id": "read-magnitude",
+      "fingerprint": "b7577e",
+      "title": "A magnitude spectrum shows the size of each frequency component.",
+      "source": "slides/sld59_a_magnitude_spectrum_sho_b757.html",
+      "note": null
+    },
+    {
+      "order": 60,
+      "slide_id": "why-image-phase",
+      "fingerprint": "90876c",
+      "title": "Why learn phase? It can carry structure in an image.",
+      "source": "slides/sld60_why_learn_phase_it_can_c_9087.html",
+      "note": null
+    },
+    {
+      "order": 61,
+      "slide_id": "rotate-shelf",
+      "fingerprint": "83b73f",
+      "title": "Equal arrows can point in different directions.",
+      "source": "slides/sld61_equal_arrows_can_point_i_83b7.html",
+      "note": null
+    },
+    {
+      "order": 62,
+      "slide_id": "read-phase-spectrum",
+      "fingerprint": "580f36",
+      "title": "A phase spectrum shows the starting angle of each component.",
+      "source": "slides/sld62_a_phase_spectrum_shows_t_580f.html",
+      "note": null
+    },
+    {
+      "order": 63,
+      "slide_id": "phase-weak-limit",
+      "fingerprint": "a50a75",
+      "title": "A noise-only line has no useful signal phase.",
+      "source": "slides/sld63_a_noise_only_line_has_no_a50a.html",
+      "note": null
+    },
+    {
+      "order": 64,
+      "slide_id": "why-planck-power",
+      "fingerprint": "1c84f8",
+      "title": "Why learn power spectra? Planck compared fluctuation strength.",
+      "source": "slides/sld64_why_learn_power_spectra_1c84.html",
+      "note": null
+    },
+    {
+      "order": 65,
+      "slide_id": "read-power-spectrum",
+      "fingerprint": "e55879",
+      "title": "A power spectrum shows mean-square contribution at each frequency.",
+      "source": "slides/sld65_a_power_spectrum_shows_m_e558.html",
+      "note": null
+    },
+    {
+      "order": 66,
+      "slide_id": "why-vibration-profile",
+      "fingerprint": "f60454",
+      "title": "Why learn PSD? A component test specifies vibration per hertz.",
+      "source": "slides/sld66_why_learn_psd_a_componen_f604.html",
+      "note": null
+    },
+    {
+      "order": 67,
+      "slide_id": "read-density",
+      "fingerprint": "f89268",
+      "title": "Power spectral density gives power per hertz.",
+      "source": "slides/sld67_power_spectral_density_g_f892.html",
+      "note": null
+    },
+    {
+      "order": 68,
+      "slide_id": "three-questions",
+      "fingerprint": "b6613e",
+      "title": "Choose the vertical scale for the question you need to answer.",
+      "source": "slides/sld68_choose_the_vertical_scal_b661.html",
+      "note": null
+    },
+    {
+      "order": 69,
+      "slide_id": "why-lake-bed",
+      "fingerprint": "9e5879",
+      "title": "Why learn dominant frequency? One station recorded a two-second repeat.",
+      "source": "slides/sld69_why_learn_dominant_frequ_9e58.html",
+      "note": null
+    },
+    {
+      "order": 70,
+      "slide_id": "tallest-in-tray",
+      "fingerprint": "3ada16",
+      "title": "A movable frame changes which tower is tallest inside it.",
+      "source": "slides/sld70_a_movable_frame_changes_3ada.html",
+      "note": null
+    },
+    {
+      "order": 71,
+      "slide_id": "pick-dominant",
+      "fingerprint": "916f1d",
+      "title": "Dominant frequency is where the largest peak in the chosen band sits.",
+      "source": "slides/sld71_dominant_frequency_is_wh_916f.html",
+      "note": null
+    },
+    {
+      "order": 72,
+      "slide_id": "why-lab-motor",
+      "fingerprint": "8a38db",
+      "title": "Why read harmonic amplitudes? Added rotor faults changed their pattern.",
+      "source": "slides/sld72_why_read_harmonic_amplit_8a38.html",
+      "note": null
+    },
+    {
+      "order": 73,
+      "slide_id": "motor-line-sizes",
+      "fingerprint": "374a8d",
+      "title": "Known shaft speed tells us where to read each harmonic amplitude.",
+      "source": "slides/sld73_known_shaft_speed_tells_374a.html",
+      "note": null
+    },
+    {
+      "order": 74,
+      "slide_id": "why-beta-band",
+      "fingerprint": "5c82f7",
+      "title": "Why learn band power? A study used it to adjust stimulation.",
+      "source": "slides/sld74_why_learn_band_power_a_s_5c82.html",
+      "note": null
+    },
+    {
+      "order": 75,
+      "slide_id": "integrate-band",
+      "fingerprint": "e3379f",
+      "title": "Band power is the total power in a selected frequency interval.",
+      "source": "slides/sld75_band_power_is_the_total_e337.html",
+      "note": null
+    },
+    {
+      "order": 76,
+      "slide_id": "outline-capture",
+      "fingerprint": "94b3f5",
+      "title": "Lecture outline: Choose what to record",
+      "source": "slides/sld76_lecture_outline_choose_w_94b3.html",
+      "note": null
+    },
+    {
+      "order": 77,
+      "slide_id": "why-bat-recorder",
+      "fingerprint": "357ec1",
+      "title": "Why learn sampling frequency? Bat surveys specify a fast recorder.",
+      "source": "slides/sld77_why_learn_sampling_frequ_357e.html",
+      "note": null
+    },
+    {
+      "order": 78,
+      "slide_id": "photo-shutter",
+      "fingerprint": "b45c2c",
+      "title": "A faster shutter catches more positions in the same second.",
+      "source": "slides/sld78_a_faster_shutter_catches_b45c.html",
+      "note": null
+    },
+    {
+      "order": 79,
+      "slide_id": "sampling-rate",
+      "fingerprint": "6b4619",
+      "title": "Sampling frequency is the number of readings taken per second.",
+      "source": "slides/sld79_sampling_frequency_is_th_6b46.html",
+      "note": null
+    },
+    {
+      "order": 80,
+      "slide_id": "nyquist-recall",
+      "fingerprint": "825399",
+      "title": "The Nyquist frequency is half the sampling frequency.",
+      "source": "slides/sld80_the_nyquist_frequency_is_8253.html",
+      "note": null
+    },
+    {
+      "order": 81,
+      "slide_id": "aliasing-recall",
+      "fingerprint": "78fb67",
+      "title": "Aliasing makes a frequency appear at another rate after sampling.",
+      "source": "slides/sld81_aliasing_makes_a_frequen_78fb.html",
+      "note": null
+    },
+    {
+      "order": 82,
+      "slide_id": "why-bearing-length",
+      "fingerprint": "c56f25",
+      "title": "Why count samples? A bearing study varied the input length.",
+      "source": "slides/sld82_why_count_samples_a_bear_c56f.html",
+      "note": null
+    },
+    {
+      "order": 83,
+      "slide_id": "count-the-dots",
+      "fingerprint": "20bc37",
+      "title": "Sample count joins the rate and the duration.",
+      "source": "slides/sld83_sample_count_joins_the_r_20bc.html",
+      "note": null
+    },
+    {
+      "order": 84,
+      "slide_id": "why-athlete-record",
+      "fingerprint": "c18a32",
+      "title": "Why learn record duration? Slow heart-rate power needed more time.",
+      "source": "slides/sld84_why_learn_record_duratio_c18a.html",
+      "note": null
+    },
+    {
+      "order": 85,
+      "slide_id": "stretch-time-bracket",
+      "fingerprint": "4c06f6",
+      "title": "Recording longer adds cycles while the sampling rate stays fixed.",
+      "source": "slides/sld85_recording_longer_adds_cy_4c06.html",
+      "note": null
+    },
+    {
+      "order": 86,
+      "slide_id": "why-giant-star",
+      "fingerprint": "6fed27",
+      "title": "Why learn resolution? Split lines reveal how red giants rotate.",
+      "source": "slides/sld86_why_learn_resolution_spl_6fed.html",
+      "note": null
+    },
+    {
+      "order": 87,
+      "slide_id": "nearby-addresses",
+      "fingerprint": "fcfa6e",
+      "title": "A finer map can separate two nearby addresses.",
+      "source": "slides/sld87_a_finer_map_can_separate_fcfa.html",
+      "note": null
+    },
+    {
+      "order": 88,
+      "slide_id": "resolution-ruler",
+      "fingerprint": "cfa3c9",
+      "title": "Frequency resolution tells how closely spaced tones we can distinguish.",
+      "source": "slides/sld88_frequency_resolution_tel_cfa3.html",
+      "note": null
+    },
+    {
+      "order": 89,
+      "slide_id": "rate-versus-length",
+      "fingerprint": "199191",
+      "title": "Faster sampling widens the range. Longer capture sharpens the detail.",
+      "source": "slides/sld89_faster_sampling_widens_t_1991.html",
+      "note": null
+    },
+    {
+      "order": 90,
+      "slide_id": "separate-ten-eleven",
+      "fingerprint": "3e53ee",
+      "title": "More recorded seconds separate 10 and 11 Hz.",
+      "source": "slides/sld90_more_recorded_seconds_se_3e53.html",
+      "note": null
+    },
+    {
+      "order": 91,
+      "slide_id": "why-open-gravity",
+      "fingerprint": "3e5c61",
+      "title": "Why learn leakage? An open-data guide warns of spreading.",
+      "source": "slides/sld91_why_learn_leakage_an_ope_3e5c.html",
+      "note": null
+    },
+    {
+      "order": 92,
+      "slide_id": "between-trays",
+      "fingerprint": "1a3283",
+      "title": "A marker between tray centres leaves a wider print.",
+      "source": "slides/sld92_a_marker_between_tray_ce_1a32.html",
+      "note": null
+    },
+    {
+      "order": 93,
+      "slide_id": "off-grid-leakage",
+      "fingerprint": "5211d0",
+      "title": "Spectral leakage spreads a tone across bins of a finite record.",
+      "source": "slides/sld93_spectral_leakage_spreads_5211.html",
+      "note": null
+    },
+    {
+      "order": 94,
+      "slide_id": "why-mri-interpolation",
+      "fingerprint": "f1efa2",
+      "title": "Why learn zero-padding's limit? A smoother image can lack detail.",
+      "source": "slides/sld94_why_learn_zero_padding_s_f1ef.html",
+      "note": null
+    },
+    {
+      "order": 95,
+      "slide_id": "more-ruler-ticks",
+      "fingerprint": "19cbe6",
+      "title": "More ruler marks can locate a hilltop more closely.",
+      "source": "slides/sld95_more_ruler_marks_can_loc_19cb.html",
+      "note": null
+    },
+    {
+      "order": 96,
+      "slide_id": "zero-pad-peak",
+      "fingerprint": "91ca2b",
+      "title": "Zero-padding appends zeros before taking the DFT.",
+      "source": "slides/sld96_zero_padding_appends_zer_91ca.html",
+      "note": null
+    },
+    {
+      "order": 97,
+      "slide_id": "padding-cannot-separate",
+      "fingerprint": "27dd68",
+      "title": "Padding the half-second record leaves one peak.",
+      "source": "slides/sld97_padding_the_half_second_27dd.html",
+      "note": null
+    },
+    {
+      "order": 98,
+      "slide_id": "why-pulsar",
+      "fingerprint": "981c27",
+      "title": "Why learn about measurement noise? A pulsar search had to test peaks.",
+      "source": "slides/sld98_why_learn_about_measurem_981c.html",
+      "note": null
+    },
+    {
+      "order": 99,
+      "slide_id": "coherent-claps",
+      "fingerprint": "05b5a4",
+      "title": "Claps in step add up in the same count.",
+      "source": "slides/sld99_claps_in_step_add_up_in_05b5.html",
+      "note": null
+    },
+    {
+      "order": 100,
+      "slide_id": "noise-floor",
+      "fingerprint": "c05082",
+      "title": "The noise floor describes typical background height in a spectrum.",
+      "source": "slides/sld100_the_noise_floor_describe_c050.html",
+      "note": null
+    },
+    {
+      "order": 101,
+      "slide_id": "part-four-power-ratio",
+      "fingerprint": "233df8",
+      "title": "SNR compares total signal power with total noise power.",
+      "source": "slides/sld101_snr_compares_total_signa_233d.html",
+      "note": null
+    },
+    {
+      "order": 102,
+      "slide_id": "noise-record-length",
+      "fingerprint": "9d2c31",
+      "title": "A longer record can make a steady tone stand out from noise.",
+      "source": "slides/sld102_a_longer_record_can_make_9d2c.html",
+      "note": null
+    },
+    {
+      "order": 103,
+      "slide_id": "outline-taper",
+      "fingerprint": "98b91b",
+      "title": "Lecture outline: Soften the record edges",
+      "source": "slides/sld103_lecture_outline_soften_t_98b9.html",
+      "note": null
+    },
+    {
+      "order": 104,
+      "slide_id": "why-hard-cut",
+      "fingerprint": "8abdf3",
+      "title": "Why learn a rectangular window? A hard cut can leave a false stripe.",
+      "source": "slides/sld104_why_learn_a_rectangular_8abd.html",
+      "note": null
+    },
+    {
+      "order": 105,
+      "slide_id": "shade-the-strip",
+      "fingerprint": "885ee3",
+      "title": "A soft stencil makes the ends of a strip count less.",
+      "source": "slides/sld105_a_soft_stencil_makes_the_885e.html",
+      "note": null
+    },
+    {
+      "order": 106,
+      "slide_id": "window-function",
+      "fingerprint": "31e74c",
+      "title": "A window function assigns a weight to each sample.",
+      "source": "slides/sld106_a_window_function_assign_31e7.html",
+      "note": null
+    },
+    {
+      "order": 107,
+      "slide_id": "rectangular-weight",
+      "fingerprint": "866a04",
+      "title": "A rectangular window gives every retained sample weight one.",
+      "source": "slides/sld107_a_rectangular_window_giv_866a.html",
+      "note": null
+    },
+    {
+      "order": 108,
+      "slide_id": "why-sanctuary",
+      "fingerprint": "2ab5dc",
+      "title": "Why learn Hann? A marine sound dataset used this taper.",
+      "source": "slides/sld108_why_learn_hann_a_marine_2ab5.html",
+      "note": null
+    },
+    {
+      "order": 109,
+      "slide_id": "hann-weights",
+      "fingerprint": "475b60",
+      "title": "The Hann window fades from near zero at the ends.",
+      "source": "slides/sld109_the_hann_window_fades_fr_475b.html",
+      "note": null
+    },
+    {
+      "order": 110,
+      "slide_id": "why-speech-standard",
+      "fingerprint": "f9864e",
+      "title": "Why learn Hamming? A speech standard gives its exact weights.",
+      "source": "slides/sld110_why_learn_hamming_a_spee_f986.html",
+      "note": null
+    },
+    {
+      "order": 111,
+      "slide_id": "hamming-weights",
+      "fingerprint": "b06daa",
+      "title": "The Hamming window leaves a small weight at the ends.",
+      "source": "slides/sld111_the_hamming_window_leave_b06d.html",
+      "note": null
+    },
+    {
+      "order": 112,
+      "slide_id": "why-harris-tones",
+      "fingerprint": "e35ff5",
+      "title": "Why change windows? Harris showed a strong tone hiding a weak one.",
+      "source": "slides/sld112_why_change_windows_harri_e35f.html",
+      "note": null
+    },
+    {
+      "order": 113,
+      "slide_id": "taper-leakage",
+      "fingerprint": "0b0632",
+      "title": "Hann reduces distant leakage and widens the central peak.",
+      "source": "slides/sld113_hann_reduces_distant_lea_0b06.html",
+      "note": null
+    },
+    {
+      "order": 114,
+      "slide_id": "weak-sixteen",
+      "fingerprint": "444f92",
+      "title": "Lower leakage can make a weak 16 Hz tone visible.",
+      "source": "slides/sld114_lower_leakage_can_make_a_444f.html",
+      "note": null
+    },
+    {
+      "order": 115,
+      "slide_id": "why-window-trade",
+      "fingerprint": "8aadeb",
+      "title": "Why compare windows? A technical report describes a trade-off.",
+      "source": "slides/sld115_why_compare_windows_a_te_8aad.html",
+      "note": null
+    },
+    {
+      "order": 116,
+      "slide_id": "lamp-spill",
+      "fingerprint": "22d4d8",
+      "title": "A light pattern can have a bright centre and faint outer patches.",
+      "source": "slides/sld116_a_light_pattern_can_have_22d4.html",
+      "note": null
+    },
+    {
+      "order": 117,
+      "slide_id": "central-lobe",
+      "fingerprint": "b70d65",
+      "title": "The main lobe is the central peak around the tested tone.",
+      "source": "slides/sld117_the_main_lobe_is_the_cen_b70d.html",
+      "note": null
+    },
+    {
+      "order": 118,
+      "slide_id": "outer-lobes",
+      "fingerprint": "450505",
+      "title": "A side lobe is a smaller response peak beyond the main lobe.",
+      "source": "slides/sld118_a_side_lobe_is_a_smaller_4505.html",
+      "note": null
+    },
+    {
+      "order": 119,
+      "slide_id": "close-versus-weak",
+      "fingerprint": "ad2ac8",
+      "title": "A taper can expose a weak tone and blur close tones.",
+      "source": "slides/sld119_a_taper_can_expose_a_wea_ad2a.html",
+      "note": null
+    },
+    {
+      "order": 120,
+      "slide_id": "outline-use-lines",
+      "fingerprint": "3cdd0e",
+      "title": "Lecture outline: Use lines to make a decision",
+      "source": "slides/sld120_lecture_outline_use_line_3cdd.html",
+      "note": null
+    },
+    {
+      "order": 121,
+      "slide_id": "why-gearbox",
+      "fingerprint": "af68a9",
+      "title": "Why monitor vibration spectra? A gearbox's overall level missed a clue.",
+      "source": "slides/sld121_why_monitor_vibration_sp_af68.html",
+      "note": null
+    },
+    {
+      "order": 122,
+      "slide_id": "equal-level-motor",
+      "fingerprint": "e7faff",
+      "title": "Two motor records can share a power while their spectra differ.",
+      "source": "slides/sld122_two_motor_records_can_sh_e7fa.html",
+      "note": null
+    },
+    {
+      "order": 123,
+      "slide_id": "why-whale-call",
+      "fingerprint": "6a436a",
+      "title": "Why identify acoustic events by frequency? Buoys listened for whales.",
+      "source": "slides/sld123_why_identify_acoustic_ev_6a43.html",
+      "note": null
+    },
+    {
+      "order": 124,
+      "slide_id": "sound-event-match",
+      "fingerprint": "261e1d",
+      "title": "An event's frequency band can help select it for review.",
+      "source": "slides/sld124_an_event_s_frequency_ban_261e.html",
+      "note": null
+    },
+    {
+      "order": 125,
+      "slide_id": "why-valve-speed",
+      "fingerprint": "113745",
+      "title": "Why read motor speed? A valve patent uses a current spectrum.",
+      "source": "slides/sld125_why_read_motor_speed_a_v_1137.html",
+      "note": null
+    },
+    {
+      "order": 126,
+      "slide_id": "read-shaft-rpm",
+      "fingerprint": "869834",
+      "title": "Use the shaft line to estimate motor rpm.",
+      "source": "slides/sld126_use_the_shaft_line_to_es_8698.html",
+      "note": null
+    },
+    {
+      "order": 127,
+      "slide_id": "why-robot-arm",
+      "fingerprint": "716432",
+      "title": "Why detect resonance? A modelled robot arm rang after moving.",
+      "source": "slides/sld127_why_detect_resonance_a_m_7164.html",
+      "note": null
+    },
+    {
+      "order": 128,
+      "slide_id": "push-in-step",
+      "fingerprint": "e21392",
+      "title": "A push at the right moment makes a swing build up.",
+      "source": "slides/sld128_a_push_at_the_right_mome_e213.html",
+      "note": null
+    },
+    {
+      "order": 129,
+      "slide_id": "define-resonance",
+      "fingerprint": "f9904e",
+      "title": "Resonance is a strong response when forcing is near a natural frequency.",
+      "source": "slides/sld129_resonance_is_a_strong_re_f990.html",
+      "note": null
+    },
+    {
+      "order": 130,
+      "slide_id": "robot-review-peak",
+      "fingerprint": "b43878",
+      "title": "A post-move vibration spectrum locates a mode to check.",
+      "source": "slides/sld130_a_post_move_vibration_sp_b438.html",
+      "note": null
+    },
+    {
+      "order": 131,
+      "slide_id": "why-whisper-input",
+      "fingerprint": "5865e4",
+      "title": "Why extract frequency features for AI? Whisper uses an audio picture.",
+      "source": "slides/sld131_why_extract_frequency_fe_5865.html",
+      "note": null
+    },
+    {
+      "order": 132,
+      "slide_id": "feature-two-heights",
+      "fingerprint": "d3c86d",
+      "title": "Two line heights can form a small feature vector.",
+      "source": "slides/sld132_two_line_heights_can_for_d3c8.html",
+      "note": null
+    },
+    {
+      "order": 133,
+      "slide_id": "why-drive-current",
+      "fingerprint": "ac882c",
+      "title": "Why analyse power quality? A factory drive drew distorted current.",
+      "source": "slides/sld133_why_analyse_power_qualit_ac88.html",
+      "note": null
+    },
+    {
+      "order": 134,
+      "slide_id": "current-third",
+      "fingerprint": "294020",
+      "title": "A current spectrum shows whether a third harmonic is present.",
+      "source": "slides/sld134_a_current_spectrum_shows_2940.html",
+      "note": null
+    },
+    {
+      "order": 135,
+      "slide_id": "compare-operating-condition",
+      "fingerprint": "817926",
+      "title": "A changed spectrum can have more than one explanation.",
+      "source": "slides/sld135_a_changed_spectrum_can_h_8179.html",
+      "note": null
+    },
+    {
+      "order": 136,
+      "slide_id": "decision-target",
+      "fingerprint": "4f406d",
+      "title": "Start with the decision the measurement must support.",
+      "source": "slides/sld136_start_with_the_decision_4f40.html",
+      "note": null
+    },
+    {
+      "order": 137,
+      "slide_id": "outline-when",
+      "fingerprint": "a55393",
+      "title": "Lecture outline: Keep track of when",
+      "source": "slides/sld137_lecture_outline_keep_tra_a553.html",
+      "note": null
+    },
+    {
+      "order": 138,
+      "slide_id": "why-detector-time",
+      "fingerprint": "131a7f",
+      "title": "Why locate an event in time? A detector glitch preceded a merger.",
+      "source": "slides/sld138_why_locate_an_event_in_t_131a.html",
+      "note": null
+    },
+    {
+      "order": 139,
+      "slide_id": "reverse-delivery",
+      "fingerprint": "d454b0",
+      "title": "A final inventory can hide the order of deliveries.",
+      "source": "slides/sld139_a_final_inventory_can_hi_d454.html",
+      "note": null
+    },
+    {
+      "order": 140,
+      "slide_id": "reversed-order-spectra",
+      "fingerprint": "aa182d",
+      "title": "Reversing the record leaves the magnitude spectrum unchanged.",
+      "source": "slides/sld140_reversing_the_record_lea_aa18.html",
+      "note": null
+    },
+    {
+      "order": 141,
+      "slide_id": "why-wind-speed-change",
+      "fingerprint": "bbdd7f",
+      "title": "Why check for changes? A speeding turbine can smear FFT peaks.",
+      "source": "slides/sld141_why_check_for_changes_a_bbdd.html",
+      "note": null
+    },
+    {
+      "order": 142,
+      "slide_id": "rising-rate",
+      "fingerprint": "3f1684",
+      "title": "A changing rate can make one component spread across frequencies.",
+      "source": "slides/sld142_a_changing_rate_can_make_3f16.html",
+      "note": null
+    },
+    {
+      "order": 143,
+      "slide_id": "why-redoubt",
+      "fingerprint": "8a5074",
+      "title": "Why keep time and frequency together? A volcano's tremor sped up.",
+      "source": "slides/sld143_why_keep_time_and_freque_8a50.html",
+      "note": null
+    },
+    {
+      "order": 144,
+      "slide_id": "pegboard-calendar",
+      "fingerprint": "e65210",
+      "title": "A board can keep a label's type and its time together.",
+      "source": "slides/sld144_a_board_can_keep_a_label_e652.html",
+      "note": null
+    },
+    {
+      "order": 145,
+      "slide_id": "time-frequency-idea",
+      "fingerprint": "5d2ab9",
+      "title": "Time-frequency analysis describes rates together with when they occur.",
+      "source": "slides/sld145_time_frequency_analysis_5d2a.html",
+      "note": null
+    },
+    {
+      "order": 146,
+      "slide_id": "spectrogram-picture",
+      "fingerprint": "d15333",
+      "title": "A spectrogram uses shading to show frequency strength over time.",
+      "source": "slides/sld146_a_spectrogram_uses_shadi_d153.html",
+      "note": null
+    },
+    {
+      "order": 147,
+      "slide_id": "filter-bridge",
+      "fingerprint": "6784b8",
+      "title": "A frequency picture helps us decide what to keep.",
+      "source": "slides/sld147_a_frequency_picture_help_6784.html",
+      "note": null
+    }
+  ],
+  "retired_ids": []
+}

@@ -1,0 +1,1082 @@
+
+
+<!-- This _public page copied by nhcWeb -->
+
+<!-- Used by archived advisories -->
+
+
+
+  
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- This _public page copied by nhcWeb -->
+  
+  <title></title>
+  <meta charset="utf-8">
+  <script async="" src="/assets/js/uswds-init.min.js"></script>
+  <link rel="preload" as="style" href="/assets/css/uswds-styles-22f6e7a4a2.min.css" />
+  <link rel="stylesheet" href="/assets/css/uswds-styles-22f6e7a4a2.min.css" type="text/css" />
+  
+  </head>
+<body>
+  <div class="skipheader">
+    <a href="#contents"><img height="1" alt="Skip Navigation Links" src="/css/images/skipgraphic.gif" width="1" border="0"></a>
+  </div>
+  
+  <!-- Top Menu Navigation Section -->
+<div class="altformatcenter">
+  <div class="altformatcontent">
+    <script src="https://www.weather.gov/source/nws/govshutdown.js" defer></script>
+    <div class="altformat">
+      <div class="format-type">
+        <a href="/index.shtml">Home</a>
+      </div>
+      <div class="format-type">
+        <a href="/mobile">Mobile Site</a>
+      </div>
+      <div class="format-type">
+        <a href="?text">Text Version</a>
+      </div>
+      <div class="format-type">
+        <a href="/aboutrss.shtml">RSS</a>
+      </div>
+
+      <div class="local-forecast">
+        <form name="getForecast" id="getForecast" action="https://forecast.weather.gov/zipcity.php" method="get">
+    <!--    <label for="inputstring">Local forecast by "City, St" or ZIP code</label> -->
+        <input id="inputstring" name="inputstring" type="text" size="8" value="Enter City,St or ZIP code" onclick="this.value=''">
+        <input name="btnSearch" id="btnSearch" type="submit" value="Go">
+        </form>
+      </div>
+      <div class="forecast-description">
+        <a href="https://www.weather.gov">Local Forecast</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+<!-- Header Section -->
+<div class="header">
+  <div class="header-content">
+    <a href="http://www.noaa.gov"><img class="header-noaa-icon" src="/assets/images/NOAA_noText_logo.svg" alt="National Oceanic and Atmospheric Administration logo" role="img" style="height: 68px; margin-top: 5px;"></a>
+    <a href="http://www.weather.gov"><img class="header-nws-icon" src="/assets/images/NWS_logo.svg" alt="National Weather Service logo" role="img" style="height: 68px; margin-top: 5px;"></a>
+    <a href="http://www.commerce.gov" class="header-doc"><img src="/assets/images/DOC_logo.svg" alt="United States Department of Commerce" role="img" style="height: 68px; margin-top: 5px; margin-right: 6px;"></a>
+    <div class="header-center-text"><a class="header-center-text" href="/index.php" style="height:auto;">NATIONAL HURRICANE CENTER and<br>CENTRAL PACIFIC HURRICANE CENTER</a></div>
+    <div class="header-noaa-text"><a class="header-noaa-text">National Oceanic and Atmospheric Administration</a></div>
+  </div>
+</div>
+<div class="header-shadow"><div class="header-shadow-content"></div></div>
+
+  <div class="center">
+    <div class="content">
+  <div class="usa-overlay"></div>
+<header class="usa-header nhc-header">
+  <div class="usa-nav-container">
+    <nav id="nhc-main-nav" aria-label="Primary navigation" class="usa-nav bg-white border-bottom-1px border-base-lighter">      
+      <ul class="usa-nav__primary usa-accordion margin-0 padding-0 display-flex flex-wrap">
+
+        <!-- Forecast Links -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-forecast-menu"
+          >
+            <span>Analysis & Forecasts</span>
+          </button>
+          <ul id="nav-forecast-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/cyclones">Tropical Cyclone Products</a></li>
+            <li><a class="usa-link" href="/gtwo.php">Tropical Weather Outlooks</a></li>
+            <li><a class="usa-link" href="/marine">Marine Products</a></li>
+            <li><a class="usa-link" href="/rip-currents/map.html">Rip Currents Map</a></li>
+            <li><a class="usa-link" href="/aboutrss.shtml">RSS Feeds</a></li>
+            <li><a class="usa-link" href="/gis/">GIS Products</a></li>
+            <li><a class="usa-link" href="/aboutalternate.shtml">Alternate Formats</a></li>
+            <li><a class="usa-link" href="/aboutnhcprod.shtml">Tropical Cyclone Product Descriptions</a></li>
+            <li><a class="usa-link" href="/productexamples/">Tropical Cyclone Product Examples</a></li>
+            <li><a class="usa-link" href="/abouttafbprod.shtml">Marine Product Descriptions</a></li>
+          </ul>
+        </li>
+        
+        <!-- Data & Tools -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-data-menu"
+          >
+            <span>Data & Tools</span>
+          </button>
+          <ul id="nav-data-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/satellite.php">Satellite Imagery</a></li>
+            <li><a class="usa-link" href="/radar.php">Radar Imagery</a></li>
+            <li><a class="usa-link" href="/recon.php">Aircraft Reconnaissance</a></li>
+            <li><a class="usa-link" href="/analysis_tools.php">Tropical Analysis Tools</a></li>
+            <li><a class="usa-link" href="/experimental/">Experimental Products</a></li>
+            <li><a class="usa-link" href="/gccalc.shtml">Lat/Lon Distance Calculator</a></li>
+            <li><a class="usa-link" href="/tracking_charts.shtml">Blank Tracking Maps</a></li>
+          </ul>
+        </li>
+
+        <!-- Outreach & Education-->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-education-menu"
+          >
+            <span>Educational Resources</span>
+          </button>
+          <ul id="nav-education-menu" class="usa-nav__submenu bg-white" hidden>
+            <li>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.weather.gov/wrn/hurricane-preparedness"
+                target="_blank"
+              >
+                Be Prepared!<br>NWS Hurricane Prep Week
+              </a>
+            </li>
+            <li><a class="usa-link" href="/outreach">Outreach Documents</a></li>
+            <li><a class="usa-link" href="/TCvideos.shtml">TC Videos</a></li>
+            <li><a class="usa-link" href="/rip-currents/">Rip Currents</a></li>
+            <li><a class="usa-link" href="/surge/">Storm Surge</a></li>
+            <li><a class="usa-link" href="/breakpoints/">Watch/Warning Breakpoints</a></li>
+            <li><a class="usa-link" href="/climo/">Climatology</a></li>
+            <li><a class="usa-link" href="/aboutnames.shtml">Tropical Cyclone Names</a></li>
+            <li><a class="usa-link" href="/aboutsshws.php">Wind Scale</a></li>
+            <li><a class="usa-link" href="/dcmi.shtml">Records and Facts</a></li>
+            <li><a class="usa-link" href="/outreach/history">Historical Hurricane Summaries</a></li>
+            <li><a class="usa-link" href="/modelsummary.shtml">Forecast Models</a></li>
+            <li><a class="usa-link" href="/aboutpubs.shtml">NHC Publications</a></li>
+            <li><a class="usa-link" href="/aboutgloss.shtml">NHC Glossary</a></li>
+            <li><a class="usa-link" href="/acronyms.shtml">Acronyms</a></li>
+            <li><a class="usa-link" href="/faq.shtml">Frequent Questions</a></li>
+          </ul>
+        </li>
+
+        <!-- Archives -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-archive-menu"
+          >
+            <span>Archives</span>
+          </button>
+          <ul id="nav-archive-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/archive/2026/">Tropical Cyclone Advisories</a></li>
+            <li><a class="usa-link" href="/archive/xgtwo/gtwo_archive.php">Tropical Weather Outlooks</a></li>
+            <li><a class="usa-link" href="/data/tcr/index.php">Tropical Cyclone Reports and Season Summaries</a></li>
+            <li><a class="usa-link" href="/verification/">Tropical Cyclone Forecast Verification</a></li> 
+            <li><a class="usa-link" href="/newsarchive.shtml">NHC News Archive</a></li>
+            <li><a class="usa-link" href="/data/">Other Archives: HURDAT, Track Maps, Marine Products, and more</a></li>
+          </ul>
+        </li>
+
+        <!-- About NHC/CPHC -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-about-menu"
+          >
+            <span>About</span>
+          </button>
+          <ul id="nav-about-menu" class="usa-nav__submenu bg-white" hidden>
+            <li><a class="usa-link" href="/aboutintro.shtml">National Hurricane Center</a></li>
+            <li><a class="usa-link" href="/aboutcphc.php">Central Pacific Hurricane Center</a></li>
+            <li><a class="usa-link" href="/aboutlibrary.php">Library</a></li>
+            <li><a class="usa-link" href="/contact.shtml">Contact Us</a></li>
+          </ul>
+        </li>
+
+        <!-- Search -->
+        <li class="usa-nav__primary-item">
+          <button
+            type="button"
+            class="usa-accordion__button usa-nav__link"
+            aria-expanded="false"
+            aria-controls="nav-search-menu"
+          >
+            <span>Search</span>
+          </button>
+          <ul id="nav-search-menu" class="usa-nav__submenu bg-white" hidden>
+            <li>
+              <form id="search-form" method="get" action="https://search.usa.gov/search" class="usa-search usa-search--small padding-1" role="search">
+                <fieldset class="usa-fieldset">
+                  <legend class="usa-legend usa-legend">Search for</legend>
+                  <input type="hidden" name="v:project" value="firstgov">
+                  <input type="hidden" name="affiliate" value="nws.noaa.gov">
+                  <label class="usa-sr-only" for="search-field-en-small">Search</label>
+                  <input
+                    class="usa-input width-auto"
+                    id="search-field-en-small"
+                    type="search"
+                    name="query"
+                  />
+                  <button class="usa-button" type="submit">
+                    <img
+                      src="/assets/img/usa-icons-bg/search--white.svg"
+                      class="usa-search__submit-icon"
+                      alt="Search"
+                    />
+                  </button>
+                </fieldset>
+              </form>
+            </li>
+          </ul>
+        </li>
+      </ul>
+  
+    </nav>
+  </div>
+</header>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  // Find the sub-menu that contains the search form
+  const searchMenuContainer = document.querySelector('#nav-search-menu');
+
+  if (searchMenuContainer) {
+    // Prevent the 'click' event from bubbling up to the document.
+    // This stops the USWDS script from closing the menu when you
+    // interact with the form inside it.
+    searchMenuContainer.addEventListener('click', function(event) {
+      event.stopPropagation();
+    });
+  }
+});
+</script>
+
+  <!-- BEGIN Google Analytics code -->
+<!-- We participate in the US government's analytics program. See the data at analytics.usa.gov. -->
+<script src="//dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=DOC&amp;subagency=NOAA" id="_fed_an_ua_tag"></script>
+<!-- END Google Analytics code -->
+
+  <a name="contents" id="contents"></a><br>
+  
+  <h2 align="center" style="width: 100%;">Glossary of NHC Terms</h2>
+  <hr width="100%" align="left">
+  
+  
+
+
+<div class="tiny" style="text-align:center; font-weight:bold;">
+ <a href="/outreach/">Outreach Resources</a> |
+ <a href="/aboutgloss.shtml">Glossary</a> |
+ <a href="/acronyms.shtml">Acronyms</a> |
+ <a href="/faq.shtml">FAQ</a>
+<hr noshade align="left" width="100%" />
+</div>
+
+
+
+<div align="center">
+<p class="hdr">
+See also: <a href="http://www.weather.gov/glossary/">NWS Glossary</a>
+</p>
+</div>
+
+<p class="reg"><div align="center">
+Jump to: &nbsp;<a href="#a">a</a> - <a href="#b">b</a> - <a href="#c">c</a> - <a href="#d">d</a> - <a href="#e">e</a> - <a href="#f">f</a> - 
+<a href="#g">g</a> - <a href="#h">h</a> - <a href="#i">i</a> - j - k - <a href="#l">l</a> - <a href="#m">m</a> - <a href="#n">n</a> - o - 
+<a href="#p">p</a> - q - <a href="#r">r</a> - <a href="#s">s</a> - <a href="#t">t</a> - u - v - w - x - y - z
+</div>
+</p>
+<p class="reg">
+<dl>
+<dt><a name="a"><a name="ADVISORY"></a> <b>Advisory:</b></dt>
+<dd>Official information issued by tropical cyclone warning centers
+describing all <a href="#TROPCYC">tropical cyclone</a> watches and
+warnings in effect along with details concerning tropical cyclone
+locations, intensity and movement, and precautions that should be
+taken. Advisories are also issued to describe: (a) 
+<a href="#TROPCYC">tropical cyclones</a> prior to issuance of watches and
+warnings and (b) <a href="#SUBCYC">subtropical
+cyclones</a>.</dd><br><br>
+
+<dt><a name="b"><a name="BEST"></a> <b>Best Track:</b></dt>
+<dd>A subjectively-smoothed representation of a <a href="#TROPCYC">tropical cyclone's</a> location, 
+intensity, type, and size over its lifetime. The best track contains the cyclone's latitude, longitude, 
+maximum sustained surface winds, minimum sea-level pressure, stage (e.g., tropical, extratropical, 
+remnant low, etc.), and size (e.g., radius of maximum winds, hurricane-force winds, 50-kt winds, and 
+tropical storm-force winds) at 6-hourly intervals and at landfall for tropical storms and hurricanes. 
+These best track attributes, based on a post-storm assessment of all available data, may differ from 
+values contained in system advisories. The best track locations also generally will not reflect the 
+erratic motion implied by connecting individual <a href="#FIX">center fix</a> positions.
+
+<dt><a name="c"><a name="CENTER"></a> <b>Center:</b></dt>
+<dd>Generally speaking, the vertical axis of a 
+<a href="#TROPCYC">tropical cyclone</a>,
+usually defined by the location of minimum wind or minimum pressure.
+The cyclone center position can vary with altitude.  In 
+<a href="#ADVISORY">advisory</a>
+products, refers to the center position at the surface. </dd><br><br>
+
+<dt><a name="FIX"></a> <b>Center / Vortex Fix:</b></dt>
+<dd>The location of the center of a 
+<a href="#TROPCYC">tropical</a> or 
+<a href="#SUBCYC">subtropical cyclone</a>
+obtained by 
+<a href="recon.php">reconnaissance aircraft</a> 
+penetration, satellite, radar, or synoptic data.</dd><br><br>
+
+<dt><a name="CDO"></a> <b>Central Dense Overcast:</b></dt>
+<dd> A dense mass of clouds that covers the eyewall or the most 
+tightly curved inner bands of a tropical cyclone.
+</dd><br><br>
+
+<dt><a name="CPAC"></a> <b>Central North Pacific Basin:</b></dt>
+<dd>The region north of the Equator between 140W and the
+International Dateline. The 
+<a href="https://www.nhc.noaa.gov/cphc">
+Central Pacific Hurricane Center (CPHC)</a> in
+Honolulu, Hawaii is responsible for tracking 
+<a href="#TROPCYC">tropical cyclones</a> in this
+region. </dd><br><br>
+
+<dt><a name="CYC"></a> <b>Cyclone:</b></dt>
+<dd>An atmospheric closed circulation rotating counter-clockwise in
+the Northern Hemisphere and clockwise in the Southern
+Hemisphere.</dd><br><br>
+
+<dt><a name="d"><a name="DIRECTHIT"></a> <b>Direct Hit:</b></dt>
+<dd>A close approach of a <a href="#TROPCYC">tropical cyclone</a> 
+to a particular location.
+For locations on the left-hand side of a tropical cyclone's track
+(looking in the direction of motion), a direct hit occurs when the
+cyclone passes to within a distance equal to the cyclone's 
+<a href="#RADIUSMAX">radius of
+maximum wind</a>. For locations on the right-hand side of the track, a
+direct hit occurs when the cyclone passes to within a distance equal
+to twice the radius of maximum wind.  Compare 
+<a href="#INDIRECTHIT">indirect hit</a>, <a href="#STRIKE">strike</a>.
+</dd><br><br>
+
+<dt><a name="e"><a name="EPAC"></a> <b>Eastern North Pacific Basin:</b></dt>
+<dd>The portion of the North Pacific Ocean east of 140W. The National
+Hurricane Center in Miami, Florida is responsible for tracking 
+<a href="#TROPCYC">tropical
+cyclones</a> in this region.</dd><br><br>
+
+<dt><a name="EYE"></a> <b>Eye:</b></dt>
+<dd>The roughly circular area of comparatively light winds that
+encompasses the center of a severe 
+<a href="#TROPCYC">tropical cyclone</a>.  The eye is
+either completely or partially surrounded by the
+<a href="#EYEWALL">eyewall</a> cloud.</dd><br><br>
+
+<dt><a name="EYEWALL"></a> <b>Eyewall / Wall Cloud:</b></dt>
+<dd>An organized band or ring of cumulonimbus clouds that surround
+the eye, or light-wind center of a <a href="#TROPCYC">tropical
+cyclone</a>.  Eyewall and wall
+cloud are used synonymously.</dd><br><br>
+
+<dt><a name="EXTRA"></a> <b>Extratropical:</b></dt>
+<dd>A term used in advisories and tropical summaries to indicate that
+a cyclone has lost its "tropical" characteristics. The term implies
+both poleward displacement of the cyclone and the conversion of the
+cyclone's primary energy source from the release of latent heat of
+condensation to baroclinic (the temperature contrast between warm and
+cold air masses) processes. It is important to note that cyclones can
+become extratropical and still retain winds of
+<a href="#HURRICANE">hurricane</a> or
+<a href="#TROPSTRM">tropical storm</a> force.</dd><br><br>
+
+<dt><a name="EXTRAC"></a> <b>Extratropical Cyclone:</b></dt>
+<dd>
+A cyclone of any intensity for which the primary energy source is baroclinic, that is, results from 
+the temperature contrast between warm and cold air masses.
+</dd><br><br>
+
+<dt><a name="f"><a name="FUJI"></a> <b>Fujiwhara Effect:</b></dt>
+<dd>The tendency of two nearby <a href="#TROPCYC">tropical cyclones</a> 
+to rotate cyclonically about each other.</dd><br><br>
+
+<dt><a name="g"><a name="GALE"></a> <b>Gale Warning:</b></dt>
+<dd>A warning of 1-minute sustained surface winds in the range 34 kt
+(39 mph or 63 km/hr) to 47 kt (54 mph or 87 km/hr) inclusive, either
+predicted or occurring and not directly associated with 
+<a href="#TROPCYC">tropical cyclones</a>. </dd><br><br>
+
+<dt><a name="h"><a name="HIGHW"></a> <b>High Wind Warning:</b></dt>
+<dd>A high wind warning is defined as 1-minute average surface winds
+of 35 kt (40 mph or 64 km/hr) or greater lasting for 1 hour or longer,
+or winds gusting to 50 kt (58 mph or 93 km/hr) or greater regardless
+of duration that are either expected or observed over
+land.</dd><br><br>
+
+<dt><a name="HURRICANE"></a> <b>Hurricane / Typhoon:</b></dt>
+<dd>A <a href="#TROPCYC">tropical cyclone</a> 
+in which the maximum sustained surface wind
+(using the U.S. 1-minute average) is 64 kt (74 mph or 119 km/hr) or
+more. The term hurricane is used for Northern Hemisphere tropical
+cyclones east of the International Dateline to the Greenwich Meridian.
+The term typhoon is used for Pacific tropical cyclones north of the
+Equator west of the International Dateline.</dd><br><br>
+
+<dt><a name="HLS"></a> <b>Hurricane Local Statement:</b></dt>
+<dd>A public release prepared by local 
+<a href="http://www.nws.noaa.gov/organization.php#local">National Weather Service offices</a>
+ in or near a threatened area giving specific details for its
+county/parish warning area on (1) weather conditions, (2) evacuation
+decisions made by local officials, and (3) other precautions necessary
+to protect life and property. </dd><br><br>
+
+<dt><a name="SEASON"></a> <b>Hurricane Season:</b></dt>
+<dd>The portion of the year having a relatively high incidence of
+hurricanes. The hurricane season in the Atlantic, Caribbean, and Gulf
+of America runs from June 1 to November 30. The hurricane season in the
+<a href="#EPAC">Eastern Pacific basin</a> 
+runs from May 15 to November 30. The hurricane
+season in the <a href="#CPAC">Central Pacific basin</a> 
+runs from June 1 to November 30.</dd><br><br>
+
+<dt><a name="HURWARN"></a> <b>Hurricane Warning:</b></dt>
+<dd>An announcement that sustained winds of 64 knots (74 mph or 119 km/hr) 
+or higher are <span style="font-style:italic;">expected</span> somewhere 
+within the specified area in association with a 
+<a href="#TROPCYC">tropical</a>, <a href="#SUBCYC">subtropical</a>, 
+or <a href="#PTC">post-tropical</a> cyclone.  Because hurricane 
+preparedness activities become difficult once winds reach  
+<a href="#TROPSTRM">tropical storm</a> force, the warning is issued 36 
+hours in advance of the anticipated onset of tropical-storm-force winds. 
+The warning can remain in effect when dangerously high water or a 
+combination of dangerously high water and waves continue, even though 
+winds may be less than <a href="#HURRICANE">hurricane</a> force.
+</dd><br><br>
+
+<dt><a name="HURWATCH"></a> <b>Hurricane Watch:</b></dt>
+<dd>An announcement that sustained winds of 64 knots (74 mph or 119 km/hr)
+or higher are <span style="font-style:italic;">possible</span> within the 
+specified area in association with a <a href="#TROPCYC">tropical</a>, 
+<a href="#SUBCYC">subtropical</a>, or <a href="#PTC">post-tropical</a> 
+cyclone. Because hurricane preparedness activities become difficult once 
+winds reach <a href="#TROPSTRM">tropical storm</a> force, the hurricane 
+watch is issued 48 hours in advance of the anticipated onset of tropical 
+storm force winds.
+</dd><br><br>
+
+<dt><a name="i"><a name="INDIRECTHIT"></a> <b>Indirect Hit:</b></dt>
+<dd>Generally refers to locations that do not experience a direct hit
+from a <a href="#TROPCYC">tropical cyclone</a>, but do experience 
+<a href="#HURRICANE">hurricane</a> force winds
+(either sustained or gusts) or tides of at least 4 feet above normal.
+</dd><br><br>
+
+<dt><a name="ITCZ"></a> <b>Inter-Tropical Convergence Zone:</b></dt>
+<dd>A zonally elongated axis of surface wind confluence of northeasterly and southeasterly trade winds in the tropics.                                                                              
+</dd><br><br>
+
+<dt><a name="INVEST"></a> <b>Invest:</b></dt>
+<dd>
+A weather system for which a tropical cyclone forecast center  
+(NHC, CPHC, or JTWC) is interested in collecting specialized data  
+sets (e.g., microwave imagery) and/or running model guidance.  Once a  
+system has been designated as an invest, data collection and  
+processing is initiated on a number of government and academic web  
+sites, including the Naval Research Laboratory (NRL) and the  
+University of Wisconsin Cooperative Institute for Meteorological  
+Satellite Studies (UW-CIMSS).   The designation of a system as an  
+invest does not correspond to any particular likelihood of  
+development of the system into a tropical cyclone; operational  
+products such as the Tropical Weather Outlook or the JTWC/TCFA should  
+be consulted for this purpose.
+</dd><br><br>
+
+<dt><a name="i"><a name="INUNDATION"></a> <b>Inundation:</b></dt>
+<dd>
+The flooding of normally dry land, primarily caused by severe weather 
+events along the coasts, estuaries, and adjoining rivers. These storms, 
+which include hurricanes and nor'easters, bring strong winds and heavy rains. 
+The winds drive large waves and storm surge on shore, and heavy rains raise 
+rivers. (A tsunami &mdash; a giant wave caused by earthquakes or volcanic 
+eruptions under the sea or landslides into the sea &mdash; is another kind of 
+coastal inundation, but should not be confused with storm surge.)
+</dd><br><br>
+
+<dt><a name="l"><a name="LANDFALL"></a> <b>Landfall:</b></dt>
+<dd>The intersection of the surface <a href="#CENTER">center</a> of a
+<a href="#TROPCYC">tropical cyclone</a> with a coastline.  Because the
+strongest winds in a tropical cyclone are not located precisely at the
+center, it is possible for a cyclone's strongest winds to be
+experienced over land even if landfall does not occur. Similarly, it
+is possible for a tropical cyclone to make landfall and have its
+strongest winds remain over the water.  Compare 
+<a href="#DIRECTHIT">direct hit</a>, 
+<a href="#INDIRECTHIT">indirect hit</a>, and 
+<a href="#STRIKE">strike</a>.
+</dd><br><br>
+
+<dt><a name="m"><a name="MAJOR"></a> <b>Major Hurricane:</b></dt>
+<dd>A <a href="#HURRICANE">hurricane</a> that is classified as Category 3 or higher.
+</dd><br><br>
+
+<dt><a name="maxwind"></a> <b>Maximum Sustained Surface Wind:</b></dt>
+<dd>The standard measure of a tropical cyclone's intensity.  When the term is applied to a particular weather system, 
+it refers to the highest one-minute average wind (at an elevation of 10 meters with an unobstructed exposure) 
+associated with that weather system at a particular point in time.
+</dd><br><br>
+
+<dt><a name="monsoon"></a> <b>Monsoon:</b></dt>
+<dd>A large-scale, seasonally-reversing surface wind circulation in the tropics accompanied by large amplitude  
+seasonal changes in precipitation.
+</dd><br><br>
+
+<dt><a name="monsoontrough"></a> <b>Monsoon Trough:</b></dt>
+<dd>A surface trough in association with a <a href="#monsoon">monsoon</a> circulation.  This is depicted by a line
+on a weather map showing the location of minimum sea level pressure coinciding with the maximum cyclonic turning
+of the surface winds, with southwesterly or northwesterly flow prevailing equatorward and northeasterly flow prevailing 
+poleward of the typically zonally oriented trough axis.
+</dd><br><br>
+
+<dt><a name="n"><a name="NGVD1929"></a><b>National Geodetic Vertical Datum of 1929 [NGVD 1929]:</b></dt>
+<dd>A fixed reference adopted as a standard geodetic datum for elevations determined by leveling. The datum was 
+derived for surveys from a general adjustment of the first-order leveling nets of both the United States and Canada. 
+In the adjustment, mean sea level was held fixed as observed at 21 tide stations in the United States and 5 in Canada. 
+The year indicates the time of the general adjustment. A synonym for Sea-level Datum of 1929. The geodetic datum is 
+fixed and does not take into account the changing stands of sea level. Because there are many variables affecting sea 
+level, and because the geodetic datum represents a best fit over a broad area, the relationship between the geodetic 
+datum and local mean sea level is not consistent from one location to another in either time or space. For this 
+reason, the National Geodetic Vertical Datum should not be confused with mean sea level. 
+</dd><br><br>
+
+<dt><a name="p"><a name="PSR"></a> <b>Post-storm Report:</b></dt>
+<dd>A report issued by a local National Weather Service office
+summarizing the impact of a <a href="#TROPCYC">tropical cyclone</a>
+on its forecast area.
+These reports include information on observed winds, pressures, storm
+surges, rainfall, tornadoes, damage and casualties.</dd><br><br>
+
+<dt><a name="PTC"></a> <b>Post-tropical Cyclone:</b></dt>
+<dd>
+A former tropical cyclone.  This generic term describes a cyclone that no longer possesses sufficient tropical characteristics to be considered a 
+<a href="#TROPCYC">tropical cyclone</a>.  Post-tropical cyclones can continue carrying heavy rains and high winds.  Note that former tropical cyclones that have
+become fully <a href="#EXTRA">extratropical</a>...as well as <a href="#REM">remnant lows</a>...are two classes of post-tropical cyclones.  
+</dd><br><br>
+
+<dt><a name="POTENTIALTC"></a> <b>Potential Tropical Cyclone:</b></dt>
+<dd>
+A term used in NWS advisory products to describe a disturbance that is not yet a <a href="#TROPCYC">tropical cyclone</a>, but which poses the threat of bringing <a href="#TROPSTRM">tropical storm</a> or <a href="#HURRICANE">hurricane</a> conditions to land areas within 72 hours.
+</dd><br><br>
+
+<dt><a name="PRELIM"></a> <b>Preliminary Report:</b></dt>
+<dd>Now known as the "Tropical Cyclone Report". A report summarizing
+the life history and effects of an Atlantic or eastern Pacific
+<a href="#TROPCYC">tropical cyclone</a>. 
+It contains a summary of the cyclone life cycle and
+pertinent meteorological data, including the post-analysis 
+<a href="#BEST">best track</a>
+(six-hourly positions and intensities) and other meteorological
+statistics. It also contains a description of damage and casualties
+the system produced, as well as information on forecasts and warnings
+associated with the cyclone. NHC writes a report on every tropical
+cyclone in its area of responsibility.</dd><br><br>
+
+<dt><a name="PRESMOV"></a> <b>Present Movement:</b></dt>
+<dd>The best estimate of the movement of the 
+<a href="#CENTER">center</a> of a <a href="#TROPCYC">tropical
+cyclone</a> at a given time and given position. This estimate does not
+reflect the short-period, small scale oscillations of the cyclone
+center. </dd><br><br>
+
+<dt><a name="r"><a name="RADIUSMAX"></a> <b>Radius of Maximum Winds:</b></dt>
+<dd>The distance from the <a href="#CENTER">center</a> of a 
+<a href="#TROPCYC">tropical cyclone</a> to the location of the cyclone's
+maximum winds.  In well-developed <a href="#HURRICANE">hurricanes</a>,
+the radius of maximum winds is generally found at the inner edge of
+the <a href="#EYEWALL">eyewall</a>.
+</dd><br><br>
+
+<dt>
+<a name="EXDEEP"></a><!--explosive deepening deleted 5/31/2011 by request of J. Franklin. Anchor added here for legacy alternate definition. JS -->
+<a name="RDEEP"></a> <b>Rapid Intensification:</b></dt>
+<dd>
+An increase in the maximum sustained winds of a
+<a href="#TROPCYC">tropical cyclone</a> 
+of at least 30 kt in a 24-h period.
+</dd><br><br>
+
+<dt><a name="REL"></a> <b>Relocated:</b></dt>
+<dd>A term used in an <a href="#ADVISORY">advisory</a>
+to indicate that a vector drawn from
+the preceding advisory position to the latest known position is not
+necessarily a reasonable representation of the cyclone's
+movement.</dd><br><br>
+
+<dt><a name="REM"></a> <b>Remnant Low:</b></dt>
+<dd>
+A <a href="#PTC">post-tropical cyclone</a> that no longer possesses the convective organization required of a <a href="#TROPCYC">tropical cyclone</a>...and has maximum 
+sustained winds of less than 34 knots.  The term is most commonly applied to the nearly deep-convection-free swirls of stratocumulus
+in the eastern North Pacific.  
+</dd><br><br>
+
+<dt><a name="s"><a name="SSHWS"></a> <b>Saffir-Simpson Hurricane Wind Scale:</b></dt>
+<dd>
+The Saffir-Simpson Hurricane Wind Scale is a 1 to 5 categorization based on the hurricane's intensity at the indicated time. The scale 
+provides examples of the type of damage and impacts in the United States associated with winds of the indicated intensity.  
+The following table shows the scale broken down by winds: <br><br>
+<table style="text-align: left; width: 100%;" border="1"
+ cellpadding="2" cellspacing="0">
+  <tbody>
+    <tr>
+      <td style="font-weight: bold;" align="undefined"
+ valign="undefined">Category</td>
+      <td style="font-weight: bold;" align="undefined"
+ valign="undefined">Wind Speed (mph)</td>
+      <td style="font-weight: bold;" align="undefined"
+ valign="undefined">Damage</td>
+    </tr>
+    <tr>
+      <td align="undefined" valign="undefined">1</td>
+      <td align="undefined" valign="undefined">74 - 95</td>
+      <td align="undefined" valign="undefined">Very
+dangerous winds will produce some damage</td>
+    </tr>
+    <tr>
+      <td align="undefined" valign="undefined">2</td>
+      <td align="undefined" valign="undefined">96 - 110</td>
+      <td align="undefined" valign="undefined">Extremely
+dangerous winds will cause extensive damage</td>
+    </tr>
+    <tr>
+      <td align="undefined" valign="undefined">3</td>
+      <td align="undefined" valign="undefined">111 - 129</td>
+      <td align="undefined" valign="undefined">Devastating
+damage will occur</td>
+    </tr>
+    <tr>
+      <td align="undefined" valign="undefined">4</td>
+      <td align="undefined" valign="undefined">130 - 156</td>
+      <td align="undefined" valign="undefined">Catastrophic
+damage will occur</td>
+    </tr>
+    <tr>
+      <td align="undefined" valign="undefined">5</td>
+      <td align="undefined" valign="undefined">&gt; 156</td>
+      <td align="undefined" valign="undefined">Catastrophic
+damage will occur</td>
+    </tr>
+  </tbody>
+</table>
+<br>
+
+A detailed description of the Saffir-Simpson Hurricane Wind Scale is available at <a href="/aboutsshws.php">http://www.nhc.noaa.gov/aboutsshws.php</a>.
+</dd><br><br>
+
+<dt><a name="SURGE"></a> <b>Storm Surge:</b></dt>
+<dd>An abnormal rise in sea level accompanying a 
+<a href="#HURRICANE">hurricane</a> or other
+intense storm, and whose height is the difference between the observed
+level of the sea surface and the level that would have occurred in the
+absence of the cyclone. Storm surge is usually estimated by
+subtracting the normal or astronomic high tide from the observed storm
+tide.</dd><br><br>
+
+<dt><a name="SURGEWARNING"></a> <b>Storm Surge Warning:</b></dt>
+<dd>The danger of life-threatening inundation from rising water moving inland from the shoreline somewhere within the specified area, 
+generally within 36 hours, in association with an ongoing or <a href="#POTENTIALTC">potential</a> <a href="#TROPCYC">tropical cyclones</a>, a <a href="#SUBCYC">subtropical cyclone</a> 
+or a <a href="#PTC">post-tropical cyclone</a>.
+The warning may be issued earlier when other conditions, such as the onset of <a href="#TROPSTRM">tropical-storm</a>-force winds are expected to limit the time available to take 
+protective actions for <a href="#SURGE">surge</a> (e.g., evacuations).  The warning may also be issued for locations not expected to receive 
+life-threatening inundation but which could potentially be isolated by inundation in adjacent areas.
+</dd><br><br>
+
+
+<dt><a name="SURGEWATCH"></a> <b>Storm Surge Watch:</b></dt>
+<dd>The possibility of life-threatening inundation from rising water moving inland from the shoreline somewhere within the specified area,
+generally within 48 hours, in association with an ongoing or <a href="#POTENTIALTC">potential</a> <a href="#TROPCYC">tropical cyclones</a>, a <a href="#SUBCYC">subtropical cyclone</a> 
+or a <a href="#PTC">post-tropical cyclone</a>.
+The watch may be issued earlier when other conditions, such as the onset of <a href="#TROPSTRM">tropical-storm</a>-force winds are expected to limit the time available to take
+protective actions for <a href="#SURGE">surge</a> (e.g., evacuations).  The warning may also be issued for locations not expected to receive
+life-threatening inundation but which could potentially be isolated by inundation in adjacent areas.
+
+</dd><br><br>
+
+<dt><a name="TIDE"></a> <b>Storm Tide:</b></dt>
+<dd>The actual level of sea water resulting from the astronomic tide
+combined with the 
+<a href="#SURGE">storm surge</a>. </dd><br><br>
+
+<dt><a name="STORM"></a> <b>Storm Warning:</b></dt>
+<dd>A warning of 1-minute sustained surface winds of 48 kt (55 mph or
+88 km/hr) or greater, either predicted or occurring, not directly
+associated with <a href="#TROPCYC">tropical cyclones</a>.</dd><br><br>
+
+<dt><a name="STRIKE"></a> <b>Strike:</b></dt>
+<dd>
+
+<a href="/gifs/strikezone.gif">
+<img src="/gifs/strikezone_sm.gif" width="95" height="120"
+alt="strike zone diagram" align="right"></a>
+
+For any particular location, a <a href="#STRIKE">hurricane</a>
+strike occurs if that location passes within the hurricane's strike
+circle, a circle of 125 n mi diameter, centered 12.5 n mi to the right
+of the hurricane <a href="#CENTER">center</a> (looking in the
+direction of motion).  This circle is meant to depict the typical
+extent of hurricane force winds, which are approximately 75 n mi to
+the right of the center and 50 n mi to the left.  
+
+</dd><br><br>
+
+<dt><a name="SUBCYC"></a> <b>Subtropical Cyclone:</b></dt>
+<dd>
+A non-frontal low-pressure system that has characteristics of both 
+tropical and extratropical cyclones.  Like tropical cyclones, they 
+are non-frontal, synoptic-scale cyclones that originate over tropical 
+or subtropical waters, and have a closed surface wind circulation 
+about a well-defined center.  In addition, they have organized moderate 
+to deep convection, but lack a central dense overcast.  Unlike tropical 
+cyclones, subtropical cyclones derive a significant proportion of their 
+energy from baroclinic sources, and are generally cold-core in the upper 
+troposphere, often being associated with an upper-level low or trough.  
+In comparison to <a href="#TROPCYC">tropical cyclones</a>, these systems generally have a radius 
+of maximum winds occurring relatively far from the center (usually greater 
+than 60 n mi), and generally have a less symmetric wind field and 
+distribution of convection.
+</dd><br><br>
+
+<dt><a name="SUBDEP"></a> <b>Subtropical Depression:</b></dt>
+<dd>A <a href="#SUBCYC">subtropical cyclone</a> 
+in which the maximum sustained surface wind
+speed (using the U.S. 1-minute average) is 33 kt (38 mph or 62 km/hr)
+or less.</dd><br><br>
+
+<dt><a name="SUBSTRM"></a> <b>Subtropical Storm:</b></dt>
+<dd>A <a href="#SUBCYC">subtropical cyclone</a> 
+in which the maximum sustained surface wind
+speed (using the U.S. 1-minute average) is 34 kt (39 mph or 63 km/hr)
+or more.</dd><br><br>
+
+<dt><a name="SYN"></a> <b>Synoptic Track:</b></dt>
+<dd><a href="recon.php">Weather reconnaissance</a> 
+mission flown to provide vital
+meteorological information in data sparse ocean areas as a supplement
+to existing surface, radar, and satellite data. Synoptic flights
+better define the upper atmosphere and aid in the prediction of
+<a href="#TROPCYC">tropical cyclone</a> 
+development and movement.</dd><br><br>
+
+<dt><a name="t"><a name="TROPCYC"></a> <b>Tropical Cyclone:</b></dt>
+<dd>A warm-core non-frontal synoptic-scale cyclone, originating over
+tropical or subtropical waters, with organized deep convection and a
+closed surface wind circulation about a well-defined 
+<a href="#CENTER">center</a>. Once
+formed, a tropical cyclone is maintained by the extraction of heat
+energy from the ocean at high temperature and heat export at the low
+temperatures of the upper troposphere.  In this they differ from
+<a href="#EXTRA">extratropical</a> cyclones, 
+which derive their energy from horizontal
+temperature contrasts in the atmosphere (baroclinic
+effects).</dd><br><br>
+
+<dt><a name="POD"></a> <b>Tropical Cyclone Plan of the Day:</b></dt>
+<dd>A coordinated mission plan that tasks operational 
+<a href="recon.php">weather reconnaissance</a> 
+requirements during the next 1100 to 1100 UTC day or as
+required, describes reconnaissance flights committed to satisfy both
+operational and research requirements, and identifies possible
+reconnaissance requirements for the succeeding 24-hour
+period.</dd><br><br>
+
+<dt><a name="TROPDEP"></a> <b>Tropical Depression:</b></dt>
+<dd>A <a href="#TROPCYC">tropical cyclone</a> 
+in which the maximum sustained surface wind
+speed (using the U.S. 1-minute average) is 33 kt (38 mph or 62 km/hr)
+or less.</dd><br><br>
+
+<dt><a name="TROPDIST"></a> <b>Tropical Disturbance:</b></dt>
+<dd>A discrete tropical weather system of apparently organized
+convection -- generally 100 to 300 nmi in diameter -- originating in the
+tropics or subtropics, having a nonfrontal migratory character, and
+maintaining its identity for 24 hours or more. It may or may not be
+associated with a detectable perturbation of the wind
+field.
+</dd><br><br>
+
+<dt><a name="TROPSTRM"></a> <b>Tropical Storm:</b></dt>
+<dd>A <a href="#TROPCYC">tropical cyclone</a> in which the maximum 
+sustained surface wind speed (using the U.S. 1-minute average) ranges 
+from 34 kt (39 mph or 63 km/hr) to 63 kt (73 mph or 118 km/hr).
+</dd><br><br>
+
+<dt><a name="TSWARN"></a> <b>Tropical Storm Warning:</b></dt>
+<dd>An announcement that sustained winds of 34 to 63 knots (39 to 73 mph 
+or 63 to 118 km/hr) are <span style="font-style:italic;">expected</span> 
+somewhere within the specified area within 36 hours in association with 
+a <a href="#TROPCYC">tropical</a>, <a href="#SUBCYC">subtropical</a>, or 
+<a href="#PTC">post-tropical</a> cyclone.
+</dd><br><br>
+
+<dt><a name="TSWATCH"></a> <b>Tropical Storm Watch:</b></dt>
+<dd>An announcement that sustained winds of 34 to 63 knots (39 to 73 mph 
+or 63 to 118 km/hr) are <span style="font-style:italic;">possible</span> 
+within the specified area within 48 hours in association with a 
+<a href="#TROPCYC">tropical</a>, <a href="#SUBCYC">subtropical</a>, or 
+<a href="#PTC">post-tropical</a> cyclone.
+</dd><br><br>
+
+<dt><a name="TWAVE"></a> <b>Tropical Wave:</b></dt>
+<dd>A trough or cyclonic curvature maximum in the trade-wind
+easterlies. The wave may reach maximum amplitude in the lower middle
+troposphere.</dd><br><br> 
+</dl>
+</p>
+
+
+
+          <br><br>
+        <div class="footer">
+          <div class="footer-content">
+            <div class='footer-header'>
+               Quick Links and Additional Resources<br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/cyclones/'>Tropical Cyclone Forecasts</a><br>
+              <a class="usa-link" href='/cyclones'>Tropical Cyclone Advisories</a><br>
+              <a class="usa-link" href='/gtwo.php'>Tropical Weather Outlook</a><br>
+              <a class="usa-link" href='/audio'>Audio/Podcasts</a><br>
+              <a class="usa-link" href='/aboutnhcprod.shtml'>About Advisories</a><br>
+              <br>
+              <a class='footer-column-head' href='/marine'>Marine Forecasts</a><br>
+              <a class="usa-link" href='/marine/offshores.php'>Offshore Waters Forecasts</a><br>
+              <a class="usa-link" href='/marine/grids.php'>Gridded Forecasts</a><br>
+              <a class="usa-link" href='/marine/graphicast.php'>Graphicast</a><br>
+              <a class="usa-link" href='/abouttafbprod.shtml'>About Marine</a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/socialmedia'>Social Media</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.facebook.com/NWSNHC"
+              >
+                <img src="/css/images/f_logo.png" alt="Follow the National Hurricane Center on Facebook" width="15" height="15"> &nbsp; NHC on Facebook
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/x.php"
+              >
+                <img src="/css/images/x-logo.png" alt="Follow the National Hurricane Center on X" height="13" width="15"> &nbsp; NHC on X
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.youtube.com/user/NWSNHC"
+              >
+                <img src="/css/images/youtube_logo.png" alt="Subscribe the National Hurricane Center on YouTube" height="12" width="15"> &nbsp; NHC on YouTube
+              </a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://noaanhc.wordpress.com/"
+              >
+                <img src="/css/images/w_logo.png" alt="Read the National Hurricane Center Inside the Eye blog on WordPress" height="15" width="15"> &nbsp; NHC Blog:<br>&nbsp; &nbsp; &nbsp; "Inside the Eye"
+              </a><br>
+              <br>
+              <a class='footer-column-head' href="/prepare">Hurricane Preparedness</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="https://www.weather.gov/safety/hurricane-plan"
+              >
+                Preparedness Guide
+              </a><br>
+              <a class="usa-link" href="/prepare/hazards.php">Hurricane Hazards</a><br>
+              <a
+                class="usa-link usa-link--external" 
+                rel="noreferrer"
+                href="https://www.weather.gov/safety/hurricane-ww"
+              >
+                Watches and Warnings
+              </a><br>
+              <a class="usa-link" href="/prepare/marine.php">Marine Safety</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.ready.gov/hurricanes"
+              >
+                Ready.gov Hurricanes
+              </a><br>
+              <a class="usa-link" href="https://www.weather.gov/wrn/force">Weather-Ready Nation</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.fema.gov/emergency-management-agencies"
+              >
+                Emergency Management Offices
+              </a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href='/aboutresearch.shtml'>Research and Development</a><br>
+              <a 
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/hrd/"
+              >
+                NOAA Hurricane Research Division
+              </a><br>
+              <a class="usa-link" href="/hot/">Hurricane and Ocean Testbed</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.hfip.org"
+              >
+                Hurricane Forecast Improvement Program
+              </a><br>
+              <br>
+              <a class='footer-column-head' href='/aboutintro.shtml'>Other Resources</a><br>
+              <a class="usa-link" href="/qa/">Q & A with NHC</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/general/lib/lib1/nhclib/"
+              >
+                NHC/AOML Library Branch
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.aoml.noaa.gov/hrd/tcfaq/tcfaqHED.html"
+              >
+                NOAA: Hurricane FAQs
+              </a><br>
+              <a class="usa-link" href="/nhop">National Hurricane Operations Plan</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://www.wx4nhc.org"
+              >
+                WX4NHC Amateur Radio
+              </a><br>
+            </div>
+            <div class='footer-column'>
+              <a class='footer-column-head' href="http://www.ncep.noaa.gov">NWS Forecast Offices</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.wpc.ncep.noaa.gov"
+              >
+                Weather Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.spc.noaa.gov"
+              >
+                Storm Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="https://ocean.weather.gov"
+              >
+                Ocean Prediction Center
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="http://www.weather.gov"
+              >
+                Local Forecast Offices
+              </a><br>
+              <br>
+              <a class='footer-column-head' href="/aboutrsmc.shtml">Worldwide Tropical Cyclone Centers</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=https://www.canada.ca/hurricanes"
+              >
+                Canadian Hurricane Centre
+              </a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=https://www.metoc.navy.mil/jtwc/jtwc.html"
+              >
+                Joint Typhoon Warning Center
+              </a><br>
+              <a class="usa-link" href="/aboutrsmc.shtml">Other Tropical Cyclone Centers</a><br>
+              <a
+                class="usa-link usa-link--external"
+                rel="noreferrer"
+                href="/nhcexit.php?outurl=http://severe.worldweather.org"
+              >
+                WMO Severe Weather Info Centre
+              </a>
+            </div>
+          </div>
+        </div>
+        
+
+  <!-- legal footer area -->
+<div class="footer-legal">
+  <div class="footer-legal-content">
+    <div class="footer-legal-gov">
+      <a href="http://www.usa.gov"><img src="/css/images/usa_gov.png" alt="usa.gov" width="110" height="30"></a>
+    </div> 
+    <div class="footer-legal-column" style="width:200px;">
+      <p> 
+          <a 
+            class="usa-link usa-link--external"
+            rel="noreferrer"
+            href="http://www.commerce.gov"
+          >
+            US Dept of Commerce
+          </a><br>
+          <a 
+            class="usa-link usa-link--external"
+            rel="noreferrer"
+            href="http://www.noaa.gov"
+          >
+            National Oceanic and Atmospheric Administration
+          </a><br>
+          National Hurricane Center<br>
+          11691 SW 17th Street<br>
+          Miami, FL, 33165<br>
+          <a href='mailto:nhcwebmaster@noaa.gov'>nhcwebmaster@noaa.gov</a>
+      </p>
+    </div>
+    <div class="footer-legal-column2">
+      <p>
+        <a href="http://www.weather.gov/disclaimer">Disclaimer</a><br>
+        <a href="http://www.cio.noaa.gov/Policy_Programs/info_quality.html">Information Quality</a><br>
+        <a href="http://www.weather.gov/help">Help</a><br>
+        <a href="http://www.weather.gov/glossary">Glossary</a>
+      </p>
+    </div>
+
+    <div class="footer-legal-column3">
+      <p>
+        <a href="http://www.weather.gov/privacy">Privacy Policy</a><br>
+        <a href="https://www.noaa.gov/information-technology/foia">Freedom of Information Act (FOIA)</a><br>
+        <a href="http://www.weather.gov/about">About Us</a><br>
+        <a href="http://www.weather.gov/careers">Career Opportunities</a>
+      </p>
+    </div>
+  </div>
+</div><!-- end of <div class="footer-legal"> -->
+
+      </div><!-- End of content div -->
+    </div><!-- End of center div -->
+    <div id="wrap"> </div>
+    <script async src="/assets/js/uswds.min.js"></script>
+  </body>
+</html>
+
+  
+
+
+

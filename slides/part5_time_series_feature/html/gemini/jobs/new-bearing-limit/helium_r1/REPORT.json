@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app/d67e14ee87e7c45b",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\new-bearing-limit\\helium_r1"
+}

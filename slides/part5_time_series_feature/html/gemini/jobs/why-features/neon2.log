@@ -1,0 +1,3 @@
+pre-send https://gemini.google.com/app Open mode picker, currently Neon High
+chat https://gemini.google.com/app/0b777bd6ef48cabe
+{"target": "pc", "port": 9343, "chat": "https://gemini.google.com/app/0b777bd6ef48cabe", "timeout": false, "zip": [], "files": [], "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\why-features\\neon2"}

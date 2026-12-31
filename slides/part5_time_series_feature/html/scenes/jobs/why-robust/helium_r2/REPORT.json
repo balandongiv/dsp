@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app/9b72e26c7be9950b",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\why-robust\\helium_r2"
+}

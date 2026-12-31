@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app/0cf9e5f9484efaba",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\struck-bell\\helium_r2"
+}

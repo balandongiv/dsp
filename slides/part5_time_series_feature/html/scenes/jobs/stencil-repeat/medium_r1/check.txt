@@ -1,0 +1,3 @@
+{'shapes': 246, 'groups': 53, 'svg_kb': 31.4, 'js_kb': 12.3} made in script: 0
+RETURN: the script looks for ids that do not exist: ['stencil-repeat-notch-', 'stencil-repeat-sm-']
+1 faults

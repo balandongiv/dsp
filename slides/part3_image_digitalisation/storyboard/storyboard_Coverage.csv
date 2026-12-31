@@ -1,0 +1,281 @@
+﻿Lesson plan,Item,Why learn it (slide),Source of the reason,Analogy,Slides (as generated)
+LO1,Explain how digital images and multidimensional signals are represented.,,,"11. The same bell can sound different at different times.
+14. Numbered seats tell each fan where to hold a card.
+18. Two matching spots can sit in different layers.
+21. A flipbook keeps the pages in time order.
+25. Different windows pass different parts of the light.
+32. Buckets collect different amounts during the same shower.
+35. Water can move to one tap or leave by each bucket’s tap.
+55. Two card choices can miss a useful shade.
+60. Three lamps can shine on the same spot.","1. images-as-signals
+8. dimensions-outline
+9. find-the-address
+11. clock-cards
+12. one-time-address
+14. stadium-cards
+15. pixel-address
+16. leaf-values-in-space
+18. layered-sandwich
+19. voxel-address
+21. flipbook-pages
+22. frames-per-second
+23. follow-the-frame-address
+25. coloured-windows
+26. wavelength-range
+27. multispectral-planes
+28. hyperspectral-planes
+29. address-labels-matter
+30. camera-outline
+32. rain-buckets
+33. photosite-collector
+35. buckets-to-taps
+36. ccd-readout
+37. cmos-readout
+40. sampling-leaf-grid
+45. intensity-code
+48. quantise-leaf
+50. bit-combinations
+53. representation-outline
+55. two-card-rules
+56. binary-mask
+58. one-grey-number
+60. three-stage-lamps
+61. rgb-triplet
+63. colour-planes
+65. leaf-matrix
+69. hsv-coordinates
+92. raw-image-size"
+LO2,"Analyse the effects of spatial resolution, intensity resolution and colour representation on image quality.",,,"39. Two fences can make a wider pattern appear.
+42. Large tiles can hide a small gap in a mosaic.
+47. A short paint set makes some shades share a pot.
+67. A colour dial gives each colour family a direction.
+80. A marked window can put specks over a steady view.
+83. Stretching a rubber band moves its marks farther apart.
+87. Nudging a card rack shifts all its cards together.
+91. Twice as many rows and columns need four times the slots.
+96. Sorting tiles by shade shows which shade is common.
+106. A height bar puts visitors into two groups.
+110. A picture frame and a smaller copy keep different things.","4. scanner-numbers
+39. two-fences
+40. sampling-leaf-grid
+42. mosaic-tile-detail
+43. detail-at-capture
+45. intensity-code
+47. paint-pot-greys
+48. quantise-leaf
+50. bit-combinations
+51. levels-change-grid-stays
+52. capture-limits
+67. compass-of-colours
+68. hue-angle
+69. hsv-coordinates
+71. grey-colour-limit
+72. quality-outline
+74. choose-scale-for-hole
+76. visible-code-step
+78. large-visible-tiles
+80. speckled-glass
+81. unwanted-image-variation
+83. marked-rubber-band
+84. contrast-around-centre
+85. leaf-contrast-comparison
+87. sliding-tone-cards
+88. brightness-offset
+89. leaf-offset-comparison
+91. crate-of-packets
+92. raw-image-size
+93. detail-capture-limit
+94. analysis-outline
+96. sort-grey-tiles
+97. leaf-shade-distribution
+99. shade-count-chart
+101. whole-leaf-or-region
+103. stretch-leaf-range
+104. leaf-before-after-stretch
+106. playground-height-bar
+107. threshold-leaf
+108. leaf-mask-compromise
+110. paper-frame-and-copy
+111. crop-central-square
+112. resize-the-grid
+113. same-counts-different-picture"
+LO3,Evaluate suitable digital image representations for intelligent sensing applications.,,,,"3. why-images
+5. screening-detection
+6. automatic-capture
+7. thermal-measurement-limit
+70. choose-picture-representation
+74. choose-scale-for-hole
+108. leaf-mask-compromise
+114. applications-outline
+115. decision-first
+117. rover-design-choice
+119. inspection-design-choice
+121. surveillance-design-choice
+123. field-design-choice
+125. thermal-design-choice
+127. ai-design-choice
+128. six-image-choices
+129. application-verification-limit
+130. keep-the-needed-cue"
+3.1,Introduction to multidimensional signals,,,,"2. route-through-imaging
+8. dimensions-outline
+9. find-the-address"
+3.1.1,One-dimensional time-series signals.,10. Why learn time series? InSight recorded Mars shaking.,https://www.jpl.nasa.gov/edu/resources/teachable-moment/how-insight-revealed-the-heart-of-mars/,11. The same bell can sound different at different times.,"10. why-time-series
+11. clock-cards
+12. one-time-address"
+3.1.2,Two-dimensional images.,13. Why learn 2-D images? A computer stored a baby picture.,https://www.nist.gov/news-events/news/2007/05/fiftieth-anniversary-first-digital-image-marked,14. Numbered seats tell each fan where to hold a card.,"13. why-flat-picture
+14. stadium-cards
+15. pixel-address
+16. leaf-values-in-space"
+3.1.3,Three-dimensional volumetric data.,17. Why learn volumes? Fewer people died of lung cancer after CT screening.,https://pmc.ncbi.nlm.nih.gov/articles/PMC4356534/,18. Two matching spots can sit in different layers.,"17. why-volume
+18. layered-sandwich
+19. voxel-address
+29. address-labels-matter"
+3.1.4,Video as spatiotemporal data.,20. Why learn video over time? A vehicle dropped its tracking history.,https://www.ntsb.gov/investigations/accidentreports/reports/har1903.pdf,21. A flipbook keeps the pages in time order.,"20. why-video-time
+21. flipbook-pages
+22. frames-per-second
+23. follow-the-frame-address
+29. address-labels-matter"
+3.1.5,Multispectral and hyperspectral signals.,24. Why learn wavelength bands? Infrared makes vegetation stand out.,https://www.usgs.gov/faqs/what-do-different-colors-a-color-infrared-aerial-photograph-represent,25. Different windows pass different parts of the light.,"24. why-wavelength
+25. coloured-windows
+26. wavelength-range
+27. multispectral-planes
+28. hyperspectral-planes
+29. address-labels-matter"
+3.2,Digital image acquisition,,,,"2. route-through-imaging
+30. camera-outline"
+3.2.1,Digital camera sensors.,31. Why learn camera sensors? Light could be recorded electronically.,https://www.nobelprize.org/prizes/physics/2009/press-release/,32. Buckets collect different amounts during the same shower.,"31. why-camera-sensor
+32. rain-buckets
+33. photosite-collector"
+3.2.2,CCD and CMOS concepts.,34. Why learn about readout? Phone cameras needed lower power.,https://spinoff.nasa.gov/Spinoff2017/cg_1.html,35. Water can move to one tap or leave by each bucket’s tap.,"34. why-charge-readout
+35. buckets-to-taps
+36. ccd-readout
+37. cmos-readout"
+3.2.3,Image sampling.,38. Why learn image sampling? An X-ray grid can leave false stripes.,https://pmc.ncbi.nlm.nih.gov/articles/PMC3045157/,39. Two fences can make a wider pattern appear.,"38. why-space-sampling
+39. two-fences
+40. sampling-leaf-grid
+52. capture-limits"
+3.2.4,Spatial resolution.,41. Why learn spatial resolution? Fire maps record different ground detail.,https://wiki.earthdata.nasa.gov/spaces/FIRMS/blog/2022/09/29/266967967/Characteristics%2Bof%2BVIIRS%2BMODIS%2Band%2BOLI%2BSensors%2Band%2BTheir%2BEffects%2Bon%2Bthe%2BSpatial%2BExtent%2Bof%2BDaily%2BActive%2BFire%2BData,42. Large tiles can hide a small gap in a mosaic.,"41. why-camera-detail
+42. mosaic-tile-detail
+43. detail-at-capture
+52. capture-limits"
+3.2.5,Pixel intensity.,44. Why learn pixel intensity? Landsat codes can be calibrated.,https://www.usgs.gov/landsat-missions/using-usgs-landsat-level-1-data-product,32. Buckets collect different amounts during the same shower.,"32. rain-buckets
+44. why-stored-intensity
+45. intensity-code"
+3.2.6,Image quantisation.,46. Why learn quantisation? CT measurements changed with grey grouping.,https://www.nature.com/articles/s41598-021-87598-w.pdf,47. A short paint set makes some shades share a pot.,"46. why-grey-groups
+47. paint-pot-greys
+48. quantise-leaf
+51. levels-change-grid-stays"
+3.2.7,Bit depth.,49. Why learn bit depth? Landsat records subtler surface differences.,https://science.nasa.gov/mission/landsat-8/,47. A short paint set makes some shades share a pot.,"47. paint-pot-greys
+49. why-level-count
+50. bit-combinations
+51. levels-change-grid-stays"
+3.3,Image representation,3. Why should I learn about digital images?,"https://www.dkriesel.com/en/blog/2013/0802_xerox-workcentres_are_switching_written_numbers_when_scanning
+https://pubmed.ncbi.nlm.nih.gov/39904652/",,"2. route-through-imaging
+3. why-images
+4. scanner-numbers
+53. representation-outline"
+3.3.1,Binary images.,54. Why learn binary images? Clean text can use two scan values.,https://www.archives.gov/records-mgmt/initiatives/scanned-textual.html,55. Two card choices can miss a useful shade.,"54. why-two-values
+55. two-card-rules
+56. binary-mask
+70. choose-picture-representation"
+3.3.2,Grayscale images.,57. Why learn grayscale images? Medical monitors need similar shades.,https://www.dicomstandard.org/News-dir/ftsup/docs/sups/sup33.pdf,55. Two card choices can miss a useful shade.,"55. two-card-rules
+57. why-grey-display
+58. one-grey-number
+70. choose-picture-representation"
+3.3.3,RGB colour images.,59. Why learn RGB? NASA used three filtered views of Mars.,https://science.nasa.gov/resource/using-false-color-from-curiositys-mast-camera/,60. Three lamps can shine on the same spot.,"59. why-rgb-assignment
+60. three-stage-lamps
+61. rgb-triplet
+70. choose-picture-representation"
+3.3.4,Colour channels.,62. Why learn colour channels? Green carried the strongest pulse trace.,https://pmc.ncbi.nlm.nih.gov/articles/PMC2717852/,60. Three lamps can shine on the same spot.,"60. three-stage-lamps
+62. why-separated-colour
+63. colour-planes"
+3.3.5,Image matrices.,64. Why learn image matrices? Wrong orientation data can flip an MRI.,https://pmc.ncbi.nlm.nih.gov/articles/PMC7263312/,,"64. why-matrix-order
+65. leaf-matrix"
+3.3.6,RGB versus HSV colour spaces.,66. Why learn HSV? A tomato camera still needed enough light.,https://www.cetjournal.it/cet/24/114/139.pdf,67. A colour dial gives each colour family a direction.,"66. why-colour-coordinates
+67. compass-of-colours
+68. hue-angle
+69. hsv-coordinates
+71. grey-colour-limit"
+3.4,Image quality and resolution,,,,"2. route-through-imaging
+4. scanner-numbers
+6. automatic-capture
+72. quality-outline"
+3.4.1,Spatial resolution.,73. Why learn spatial resolution? Small buildings can disappear.,https://pubs.usgs.gov/unnumbered/70157214/report.pdf,42. Large tiles can hide a small gap in a mosaic.,"42. mosaic-tile-detail
+73. why-feature-scale
+74. choose-scale-for-hole
+93. detail-capture-limit"
+3.4.2,Intensity resolution.,75. Why learn intensity resolution? A narrower display revealed strokes.,https://pubmed.ncbi.nlm.nih.gov/10540655/,,"75. why-small-shade-step
+76. visible-code-step"
+3.4.3,Pixelation.,77. Why learn pixelation? Blocks did not reliably hide identity.,https://arxiv.org/pdf/1609.00408,42. Large tiles can hide a small gap in a mosaic.,"42. mosaic-tile-detail
+77. why-large-blocks
+78. large-visible-tiles
+93. detail-capture-limit"
+3.4.4,Image noise.,79. Why learn image noise? Curiosity recorded streaks and specks.,https://science.nasa.gov/photojournal/curiosity-sees-streaks-and-specks-during-2024-solar-storm/,80. A marked window can put specks over a steady view.,"79. why-detector-specks
+80. speckled-glass
+81. unwanted-image-variation"
+3.4.5,Contrast.,82. Why learn contrast? Processing made Mars tracks easier to see.,https://science.nasa.gov/photojournal/mardi-peeks-under-curiosity/,83. Stretching a rubber band moves its marks farther apart.,"82. why-separate-shades
+83. marked-rubber-band
+84. contrast-around-centre
+85. leaf-contrast-comparison"
+3.4.6,Brightness.,86. Why learn brightness? Crash results differed on unlit roads.,https://www.iihs.org/news/detail/pedestrian-crash-avoidance-systems-cut-crashes--but-not-in-the-dark,87. Nudging a card rack shifts all its cards together.,"86. why-image-lightness
+87. sliding-tone-cards
+88. brightness-offset
+89. leaf-offset-comparison"
+3.4.7,Relationship between resolution and storage.,90. Why learn image storage? A satellite can send fewer values.,https://web.archive.org/web/20210423015846/https://avdc.gsfc.nasa.gov/pub/DSCOVR/EPIC_NISTAR_Documents/EPIC_Instrument_Description.pdf,91. Twice as many rows and columns need four times the slots.,"90. why-file-volume
+91. crate-of-packets
+92. raw-image-size"
+3.5,Basic image analysis,,,,"2. route-through-imaging
+94. analysis-outline"
+3.5.1,Pixel intensity distribution.,95. Why learn intensity distributions? Typical CT levels helped a model.,https://arxiv.org/abs/2307.05804,96. Sorting tiles by shade shows which shade is common.,"95. why-typical-levels
+96. sort-grey-tiles
+97. leaf-shade-distribution"
+3.5.2,Image histogram.,98. Why learn histograms? A camera can show the preview’s shades.,https://helpguide.sony.net/ilc/2220/v1/en/print.pdf,96. Sorting tiles by shade shows which shade is common.,"96. sort-grey-tiles
+98. why-count-bars
+99. shade-count-chart
+113. same-counts-different-picture"
+3.5.3,Histogram interpretation.,100. Why interpret a histogram? A white plate should look light.,https://www.nps.gov/subjects/museums/upload/22-04_508.pdf,,"100. why-reading-histograms
+101. whole-leaf-or-region
+113. same-counts-different-picture"
+3.5.4,Contrast adjustment.,102. Why learn contrast adjustment? An enhancement did not improve a test.,https://www.frontiersin.org/journals/cell-and-developmental-biology/articles/10.3389/fcell.2022.1067914/full,83. Stretching a rubber band moves its marks farther apart.,"83. marked-rubber-band
+102. why-expand-levels
+103. stretch-leaf-range
+104. leaf-before-after-stretch"
+3.5.5,Image thresholding.,105. Why learn thresholding? NASA made two-value cloud masks.,https://eol.jsc.nasa.gov/FAQ/,106. A height bar puts visitors into two groups.,"105. why-threshold-score
+106. playground-height-bar
+107. threshold-leaf
+108. leaf-mask-compromise"
+3.5.6,Image resizing and cropping.,109. Why learn resizing and cropping? Resizing affected recognition.,https://arxiv.org/pdf/2103.09950,110. A picture frame and a smaller copy keep different things.,"109. why-change-image-size
+110. paper-frame-and-copy
+111. crop-central-square
+112. resize-the-grid"
+3.6,Applications,,,,"2. route-through-imaging
+3. why-images
+5. screening-detection
+114. applications-outline
+115. decision-first
+128. six-image-choices
+129. application-verification-limit
+130. keep-the-needed-cue"
+3.6.1,Machine vision in robotics.,116. Why learn robot vision? Perseverance drove around a rock.,https://www.jpl.nasa.gov/images/pia26073-perseverance-autonav-avoids-a-boulder/,,"116. why-robot-vision
+117. rover-design-choice
+128. six-image-choices"
+3.6.2,Automated product inspection.,118. Why learn product inspection? A camera-module test ran in a factory.,https://ph01.tci-thaijo.org/index.php/ecticit/article/view/253854,,"118. why-product-inspection
+119. inspection-design-choice
+128. six-image-choices"
+3.6.3,Smart surveillance.,120. Why learn surveillance image quality? A wrong match led to an arrest.,https://www.aclu.org/press-releases/civil-rights-advocates-achieve-the-nations-strongest-police-department-policy-on-facial-recognition-technology,,"120. why-surveillance-evidence
+121. surveillance-design-choice
+128. six-image-choices"
+3.6.4,Agricultural crop monitoring.,122. Why learn crop imaging? A trial sprayer used less herbicide.,https://onlinelibrary.wiley.com/doi/full/10.1111/wre.70087,,"122. why-crop-monitoring
+123. field-design-choice
+128. six-image-choices"
+3.6.5,Thermal imaging.,124. Why learn thermal imaging? A reference changed bench readings.,https://www.fda.gov/science-research/fda-science-forum/impact-external-factors-accuracy-infrared-thermographs-measuring-elevated-body-temperature,,"7. thermal-measurement-limit
+124. why-thermal-reference
+125. thermal-design-choice
+128. six-image-choices"
+3.6.6,AI-based object recognition.,126. Why learn image cues? A model can prefer texture over shape.,https://arxiv.org/abs/1811.12231,,"126. why-ai-object-cues
+127. ai-design-choice
+128. six-image-choices"
+,,,,,
+Open warnings,,,,,
+,none,,,,

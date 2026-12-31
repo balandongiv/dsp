@@ -1,0 +1,44 @@
+[
+  {
+    "slide": "18f58d",
+    "fps": 58.28,
+    "min_rolling_fps": 57,
+    "p95_draw_ms": 16.66
+  },
+  {
+    "slide": "df76d7",
+    "fps": 59.37,
+    "min_rolling_fps": 58,
+    "p95_draw_ms": 12.06
+  },
+  {
+    "slide": "c3ad7d",
+    "fps": 45.93,
+    "min_rolling_fps": 40,
+    "p95_draw_ms": 37.56
+  },
+  {
+    "slide": "c1ef3f",
+    "fps": 54.62,
+    "min_rolling_fps": 42,
+    "p95_draw_ms": 21.36
+  },
+  {
+    "slide": "8d6bff",
+    "fps": 60.11,
+    "min_rolling_fps": 59,
+    "p95_draw_ms": 10.26
+  },
+  {
+    "slide": "b3db99",
+    "fps": 59.13,
+    "min_rolling_fps": 58,
+    "p95_draw_ms": 15.06
+  },
+  {
+    "slide": "156b9e",
+    "fps": 40.51,
+    "min_rolling_fps": 26,
+    "p95_draw_ms": 53.56
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app/78f1f42adea111a0",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\equal-noise\\helium_r2"
+}

@@ -1,0 +1,639 @@
+[
+  {
+    "id": "quality",
+    "topic": 2,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Judge signal quality",
+    "text": [
+      "Compare readings with a known reference.",
+      "Listen for what competes with the signal.",
+      "Inspect the raw time record before trusting it."
+    ],
+    "labels": [],
+    "visual": "Current road-map card in blue with a dartboard and a time strip under it.",
+    "animation": [
+      "Move the dartboard and time strip from the topic card into the foreground before the first example."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The outline ties repeat measurements, noise and visible record faults to one job.",
+    "talk": [
+      "A stable-looking record can still be wrong.",
+      "We will compare with a reference when one is available.",
+      "Then we look at what the record itself can show."
+    ],
+    "plan_refs": [
+      "4.1",
+      "4.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "target",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "target-errors",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "A tight group of darts can miss the centre.",
+    "text": [],
+    "labels": [
+      "Centre",
+      "Wide group",
+      "Tight group"
+    ],
+    "visual": "Two shuttered dartboards with exposed dart layers. Left offsets −2, 0, +2 rings. Right offsets +2, +2.1, +1.9 rings. Use blue circles and amber crosses.",
+    "animation": [
+      "On arrival both dartboard shutters are closed, the boards are blank and two groups of darts wait in separate cups below their boards.",
+      "Land the three blue darts across the left shutter while keeping its centre hidden from the audience.",
+      "Land three amber darts tightly on the right and shrink a bracket around them to show their spread.",
+      "Raise both shutters. Draw a line from each group centre to its bullseye and leave both distances visible."
+    ],
+    "controls": "",
+    "data": "illustration; dart locations are example values",
+    "rationale": "The bullseye is the reference, each dart a repeat, its spread the repeatability, and its group displacement a persistent error.",
+    "talk": [
+      "Which group repeats its position more tightly?",
+      "Once the centres appear we can judge closeness separately.",
+      "A real sensor's reference can itself have uncertainty."
+    ],
+    "plan_refs": [
+      "4.1.1",
+      "4.1.2",
+      "4.1.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "accuracy-distance",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "target-errors",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Accuracy means closeness to a trusted reference.",
+    "text": [
+      "Error = reading − reference.",
+      "12 − 10 = +2 mm/s. Smaller error magnitude means closer."
+    ],
+    "labels": [
+      "Example",
+      "Reference 10",
+      "Reading 12"
+    ],
+    "visual": "Zoom into a horizontal 8–14 mm/s ruler with black reference tick and amber dart-mark reading above it.",
+    "animation": [
+      "Put the black reference pin at 10 first so students can see what the measurement is judged against.",
+      "Land the amber mark at 12 and stretch an arrow from the pin towards it on the same ruler.",
+      "Sweep an empty measurement bracket from the 10 tick to the 12 mark before showing the result.",
+      "Lift 12 and 10 into the subtraction line and drop the +2 tag onto the arrow."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative reference and reading",
+    "rationale": "Students can photograph a complete test for the closeness of a single reading.",
+    "talk": [
+      "The sign tells the direction of the error.",
+      "Absolute error describes the size of the miss.",
+      "For repeated readings we will also inspect spread."
+    ],
+    "plan_refs": [
+      "4.1.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "precision-spread",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "target-errors",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Precision means repeated readings agree closely.",
+    "text": [
+      "One spread measure is maximum − minimum.",
+      "12.1 − 11.9 = 0.2 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Same test conditions"
+    ],
+    "visual": "Use a focused 9–13 mm/s ruler with three amber crosses at 11.9, 12.0 and 12.1 and a grey reference at 10.",
+    "animation": [
+      "Drop the amber crosses one at a time until the three repeats form a visible narrow stack.",
+      "Move short end brackets in to touch the two outer crosses and pin the middle cross in place.",
+      "Transfer the endpoint values into the range calculation and place the answer back over the group."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative repeated readings",
+    "rationale": "A visible narrow range defines repeatability even with all readings away from the reference.",
+    "talk": [
+      "Precision concerns agreement under the same conditions.",
+      "Here range is an easy measure of spread. SD is another.",
+      "Precision does not tell us which reference to use."
+    ],
+    "plan_refs": [
+      "4.1.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "random-error",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "target-errors",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Random error varies between repeated measurements.",
+    "text": [
+      "At reference 10 mm/s, readings 8, 10, 12 give errors −2, 0, +2 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Fixed reference"
+    ],
+    "visual": "Three blue darts line up above one 8–12 mm/s ruler. One black reference sits at 10; a lower line displays signed errors.",
+    "animation": [
+      "Keep the black reference fixed as the three blue darts land at 8, 10 and 12 in turn.",
+      "Draw one directed arrow from 10 to each landing position and send each signed difference to its row below.",
+      "Hold all three differences on the lower ruler while the group centre stays over zero in this example."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative repeat readings",
+    "rationale": "A fixed reference makes changing errors visible without confusing them with a real change of speed.",
+    "talk": [
+      "The signs can vary and the repeated object can stay the same.",
+      "Random errors need not sum to zero in a short record.",
+      "A longer set may estimate their spread better."
+    ],
+    "plan_refs": [
+      "4.1.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "systematic-error",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "target-errors",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Systematic error is a consistent measurement bias.",
+    "text": [
+      "At 10 mm/s, errors +1.9, +2.0, +2.1 average +2.0 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Reference 10"
+    ],
+    "visual": "Use black reference and three amber crosses at 11.9, 12 and 12.1 on the same magnified 9–13 ruler.",
+    "animation": [
+      "Land the three crosses on the same side of the reference, leaving separate rows so every cross is legible.",
+      "Gather copies of the three signed differences into a single arithmetic mean directly below the crosses.",
+      "Carry the mean error back as a long arrow from the reference to the group centre."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative repeat readings",
+    "rationale": "The consistent displacement shows why averaging repeats can leave a wrong answer.",
+    "talk": [
+      "The repeat-to-repeat wiggle is small here.",
+      "The main miss is the group displacement.",
+      "A bias can also depend predictably on conditions such as temperature."
+    ],
+    "plan_refs": [
+      "4.1.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "repeat-trials",
+    "topic": 2,
+    "kind": "signal",
+    "concept": "target-errors",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Repeated tests separate spread from a persistent miss.",
+    "text": [
+      "Same reference, 10 mm/s.",
+      "Means 10 and 12. Spreads 4 and 0.2 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Wide repeats",
+      "Tight repeats"
+    ],
+    "visual": "Stack two test-order strips on equal axes from trials 1–3 and 7–13 mm/s. Use blue round points 8, 10, 12 and amber crosses 11.9, 12, 12.1.",
+    "animation": [
+      "Plot the three blue repeats in order against the black line at 10, retaining each marked trial.",
+      "Plot the three amber repeats against the same reference on the lower strip as its narrow span bracket closes.",
+      "Reveal the two mean lines and place the difference arrows between each line and the shared black reference."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative constant-speed bench measurement",
+    "rationale": "The dart positions transfer to a sequence of measurements with explicit units and a test reference.",
+    "talk": [
+      "The time or trial axis records when each reading happened.",
+      "One group has more spread and the other has more bias.",
+      "A known reference supports a check of both causes of poor reliability."
+    ],
+    "plan_refs": [
+      "4.1.2",
+      "4.1.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "cafe-voice",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "competing-sounds",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 3,
+    "headline": "The same voice gets harder to hear in a busy café.",
+    "text": [],
+    "labels": [
+      "Friend",
+      "Nearby tables",
+      "Listener"
+    ],
+    "visual": "A friend on the left sends a blue pulse ribbon carrying a short word towards a listener at right. Grey wavefront bands come from small café tables. Use no graph axes.",
+    "animation": [
+      "On arrival the friend and listener face each other across a table. The quiet café tables are visible and the word tile at the listener is blank.",
+      "In a quiet café one steady blue ribbon carries “hello” across the table and the listener's word tile becomes clear.",
+      "Animate grey wavefronts from two nearby tables while the same blue pulse shape and spacing cross the foreground unchanged.",
+      "Add more grey bands until they overlap the whole ribbon near the listener; the word tile falls into indistinct pieces."
+    ],
+    "controls": "",
+    "data": "illustration; silent visual scene",
+    "rationale": "The blue ribbon is the wanted voice, grey bands are interfering sound, and the listener receives their combination.",
+    "talk": [
+      "Keep your eye on the blue ribbon. Its size never changes.",
+      "The listener's job determines which voice counts as wanted.",
+      "A real recording contains mixed sound. The colours let us see components separately."
+    ],
+    "plan_refs": [
+      "4.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "wanted-and-noise",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "competing-sounds",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Noise is unwanted variation in a measurement.",
+    "text": [
+      "Observed = wanted signal + noise here.",
+      "3 + (−1) = 2 sample units."
+    ],
+    "labels": [
+      "Example",
+      "Wanted signal",
+      "Noise",
+      "Observed"
+    ],
+    "visual": "Use one frozen café pulse cross-section with a blue upward segment of 3 units, grey downward segment of 1 unit and black result ruler.",
+    "animation": [
+      "Place the blue example segment on zero and highlight its tip at 3 on the small ruler.",
+      "Attach the grey segment at the blue tip and let it extend down one unit towards the origin.",
+      "Bring the black observation tag to the new endpoint and transfer 2 below the addition."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative additive samples",
+    "rationale": "One addition makes the relationship between the two components and the recorded sample explicit.",
+    "talk": [
+      "What counts as wanted depends on the task.",
+      "This example assumes additive noise.",
+      "The recorder sees the final value. Simulation gives us both components."
+    ],
+    "plan_refs": [
+      "4.1.1",
+      "4.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "signal-power",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "competing-sounds",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "Signal power is the mean of squared samples.",
+    "text": [
+      "Samples 2, 0, −2, 0 m/s².",
+      "Power = (4 + 0 + 4 + 0) ÷ 4 = 2 (m/s²)²."
+    ],
+    "labels": [
+      "Example"
+    ],
+    "visual": "Four blue stems on a −2 to +2 m/s² ruler above a row of square tiles. A green output box sits under the tiles.",
+    "animation": [
+      "Show the positive and negative sample stems and circle both zeros without giving the zeros visible height.",
+      "Move copies of each stem into its own square, giving the two nonzero samples areas of four each.",
+      "Pour those eight unit squares into four equal piles and place the resulting height of two in the output box."
+    ],
+    "controls": "",
+    "data": "synthetic: four teaching samples",
+    "rationale": "The square areas make it obvious why opposite signs contribute equal power.",
+    "talk": [
+      "For this course this is average squared amplitude.",
+      "Count the zeros in the divisor too.",
+      "The squared sample unit here is not watts.",
+      "We use the same operation on the unwanted component."
+    ],
+    "plan_refs": [
+      "4.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "power-ratio",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "competing-sounds",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "SNR tells how strong the wanted signal is beside noise.",
+    "text": [
+      "Signal-to-noise ratio = signal power ÷ noise power.",
+      "2 ÷ 0.02 = 100. Larger ratios favour the signal."
+    ],
+    "labels": [
+      "Example"
+    ],
+    "visual": "Blue and grey power tiles at left feed a ratio tray at right. Use separate numeric tags and a schematic area comparison with a 100-cell blue block.",
+    "animation": [
+      "Place the blue 2 tile and the grey 0.02 tile above and below the divider in the empty tray.",
+      "Unfold the blue tile into one hundred grey-sized cells, keeping the original grey unit alongside for scale.",
+      "Move the count 100 to the ratio result and outline the blue contribution that outruns the grey one."
+    ],
+    "controls": "",
+    "data": "synthetic: example power pair in the same squared units",
+    "rationale": "Dividing powers gives a unitless comparison before students meet the logarithmic scale.",
+    "talk": [
+      "One means equal average squared strengths.",
+      "A larger ratio generally makes the wanted shape easier to see.",
+      "The denominator is a power, not the signed noise reading.",
+      "Next we learn to read the same ratio in decibels."
+    ],
+    "plan_refs": [
+      "4.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "decibel-ladder",
+    "topic": 2,
+    "kind": "method",
+    "concept": "competing-sounds",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Every tenfold power ratio adds ten decibels.",
+    "text": [
+      "SNR in dB = 10 log₁₀(power ratio).",
+      "20 dB means signal power is 100 times noise power."
+    ],
+    "labels": [
+      "1 → 0 dB",
+      "10 → 10 dB",
+      "100 → 20 dB"
+    ],
+    "visual": "A three-rung ladder with ratio to the left and decibels to the right. Each rung has a single grey comparison cell and a blue 1, 10 or 100 cell inset.",
+    "animation": [
+      "Set one blue cell beside one grey cell and place the cursor on the bottom rung at 0 dB.",
+      "Multiply the blue group by ten while moving the cursor up exactly one rung to 10 dB.",
+      "Unfold a blue hundred-cell square at the third rung and transfer its ratio into the formula to give 20 dB.",
+      "Hold all three rungs and draw the grey unit beside every blue block to make the denominator visible again."
+    ],
+    "controls": "",
+    "data": "synthetic: mathematical benchmark ratios",
+    "rationale": "The grouped cells link the compressed dB scale directly to the ordinary numerical ratio.",
+    "talk": [
+      "Log base ten counts powers of ten.",
+      "One is ten to the zero and one hundred is ten squared.",
+      "The answer for 20 dB is one hundred times the noise power.",
+      "A ratio below one has a negative dB value."
+    ],
+    "plan_refs": [
+      "4.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "motor-trace",
+    "topic": 2,
+    "kind": "signal",
+    "concept": "competing-sounds",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 3,
+    "headline": "The motor wave gets harder to see as noise grows.",
+    "text": [
+      "25.2 dB: clear cycles. Near 0 dB: similar signal and noise powers."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (ms)",
+      "Acceleration (m/s²)",
+      "Signal power",
+      "Noise power",
+      "SNR (dB)"
+    ],
+    "visual": "A 0–200 ms plot, −4 to 4 m/s². Keep the clean 25 Hz sine as dashed blue, the observed sum as solid black, and the unwanted component as thin grey when revealed. Cards use (m/s²)².",
+    "animation": [
+      "Begin with the dashed five-cycle sine and the black observation at noise gain 1; show 0.500, 0.00150 and 25.2 dB.",
+      "Reveal the grey sample component under an identical ruler and move the gain to about 1.83 for 20 dB and 0.0050 noise power.",
+      "Move the gain to about 18.26; the black trace becomes jagged as grey power reaches 0.500 and SNR reaches about 0 dB."
+    ],
+    "controls": "Noise gain slider 1.00–20.00, start 1.00, step 0.01. Snap bookmarks 1.83 and 18.26. Update observed and grey traces, noise power and dB in one frame. Signal power stays 0.500.",
+    "data": "synthetic: A; 101 plotted samples, first 100 for power, gain applied to the same seeded noise",
+    "rationale": "At equal power the visual loss of a clear shape answers what the ratio means for this record.",
+    "talk": [
+      "The blue sine has the same strength in all slider positions.",
+      "Noise gain multiplies amplitude. Its square multiplies power.",
+      "At 0 dB the noise can hide a cycle locally.",
+      "With real observations, individual components generally need a reference or an estimate."
+    ],
+    "plan_refs": [
+      "4.1.5",
+      "4.1.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "ceiling-stamp",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "range-ceiling",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Tall stamps hit the same ceiling.",
+    "text": [],
+    "labels": [
+      "Input height",
+      "Recorded height",
+      "Ceiling"
+    ],
+    "visual": "Three vertical plungers with intended heights 0.6, 1.0 and 1.4 on transparent tracks. One horizontal physical ceiling is at 0.8 with strips to record the contact heights.",
+    "animation": [
+      "On arrival all three plungers rest on the same lower stop, with the shared ceiling visible at 0.8 and the recording strip empty.",
+      "Raise the short plunger to 0.6 and let the contact marker record its final position below the ceiling.",
+      "Raise the second and third plungers until both strike the bar at 0.8 while ghost arrows show their intended travel.",
+      "Carry their contact marks to adjacent slots of one strip so the two different inputs leave equal recorded heights."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Plunger intentions stand for input sizes, the ceiling for the sensor range and the contact marks for stored values.",
+    "talk": [
+      "Both tall inputs leave the same mark.",
+      "The ghost arrows are what the sensor could not report.",
+      "An instrument may cap both positive and negative values."
+    ],
+    "plan_refs": [
+      "4.2.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "saturation",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "range-ceiling",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Saturation caps readings at the instrument limit.",
+    "text": [
+      "Clipping records both 1.0 and 1.4 m/s² as 0.8 m/s² at a +0.8 limit."
+    ],
+    "labels": [
+      "Example",
+      "Upper limit",
+      "Recorded readings"
+    ],
+    "visual": "Place two input arrows and two output columns across a 0–1.5 m/s² ruler. Use a common gold line at +0.8.",
+    "animation": [
+      "Show the two input arrows ending at different heights above the line after both begin at zero.",
+      "Lower both output columns until their tops land on the single gold line at exactly the same height.",
+      "Transfer their equal outputs into the worked text and grey the excess sections above the limit."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative instrument ceiling",
+    "rationale": "Two distinct inputs producing the same observation make the lost information concrete.",
+    "talk": [
+      "The saturated output marks the range edge.",
+      "This is a simple hard cap model.",
+      "Above the cap, the exact peaks cannot be read back from these values."
+    ],
+    "plan_refs": [
+      "4.2.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "range-test",
+    "topic": 2,
+    "kind": "before_after",
+    "concept": "range-ceiling",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A capped motor trace loses its rounded peaks.",
+    "text": [
+      "At ±0.8 m/s², 8 of 21 samples are capped."
+    ],
+    "labels": [
+      "Simulation",
+      "Original range",
+      "Capped range",
+      "Time (ms)"
+    ],
+    "visual": "Stack paired traces of the first 21 A samples with identical 0–40 ms and −1.2 to 1.2 m/s² axes.",
+    "animation": [
+      "Draw the first cycle in the upper strip and copy it into the lower strip while retaining the timing of each dot.",
+      "Bring the two gold lines in to ±0.8 and slide only the eight lower-strip dots outside them to the nearer line.",
+      "Hold the original rounded shapes above the capped flats and bracket each affected cluster without drawing replacement curves."
+    ],
+    "controls": "",
+    "data": "synthetic: A first 21 samples with symmetric clipping",
+    "rationale": "Matching axes show the damage of limited range and why one flat cap cannot reveal the hidden tops.",
+    "talk": [
+      "Eight points were changed by the simulated range limit.",
+      "A flat run at the limit is a useful clue.",
+      "For reacquisition we would inspect the range setting and sensor selection."
+    ],
+    "plan_refs": [
+      "4.2.6",
+      "4.1.3",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "fault-hunt",
+    "topic": 2,
+    "kind": "limits",
+    "concept": "",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 2,
+    "headline": "The raw record reveals faults a smooth line can hide.",
+    "text": [
+      "Inspect time stamps, value codes and unexpected jumps."
+    ],
+    "labels": [
+      "Simulation",
+      "Repeated time",
+      "Invalid code",
+      "Empty slot",
+      "Uneven interval",
+      "Sharp spike"
+    ],
+    "visual": "Show a 0–40 ms, −1.5 to 3.5 m/s² scatter. Under it place a magnified row ledger. Repeat index 2, put ERR at index 4, omit index 5, move index 8 to 17 ms, set index 12 to 3.",
+    "animation": [
+      "At arrival draw time-stamped dots without a line. The 24 ms point is already at 3 m/s² with a blue circular marker.",
+      "Open the ledger under 4–10 ms. Fan the two 4 ms entries apart without altering either time, then reveal ERR and a hollow 10 ms slot.",
+      "Expand the spacing around 17 ms with two brackets and change only the 24 ms value marker to an amber triangle.",
+      "Keep those marks on the raw chart and hide the diagnostic magnifier so students see the whole record again."
+    ],
+    "controls": "",
+    "data": "synthetic: altered first cycle of A; fault codes and index edits specified above",
+    "rationale": "The row ledger exposes time and validity problems that a connected curve can conceal.",
+    "talk": [
+      "Two readings can share a time stamp without proving they are the same measurement.",
+      "ERR and an absent row are different observations.",
+      "A single tall point deserves a flag and a look at its context.",
+      "Next we consider which blanks might be estimated."
+    ],
+    "plan_refs": [
+      "4.1.1",
+      "4.1.3",
+      "4.1.6",
+      "4.2.1",
+      "4.2.2",
+      "4.2.3",
+      "4.2.4",
+      "4.2.7",
+      "LO1"
+    ],
+    "evidence": []
+  }
+]

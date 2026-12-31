@@ -1,0 +1,679 @@
+[
+  {
+    "id": "resampling-outline",
+    "topic": 4,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Move between time grids",
+    "text": [
+      "A new time grid may need estimates or fewer values. Protect the slower grid before dropping points."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Open the grid card to show one pair of blue dots over two time rulers with different tick spacing.",
+    "animation": [
+      "Bring forward the two rulers and line up their left edges while leaving the later cards at 40%."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The outline groups estimates between readings and deliberate changes to the recording grid.",
+    "talk": [
+      "Keep the original time row visible.",
+      "Mark where the new clock asks for a value.",
+      "Then choose how to produce that value."
+    ],
+    "plan_refs": [
+      "2.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "interp-why",
+    "topic": 4,
+    "kind": "why",
+    "concept": "between",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn interpolation? Pulse curves helped estimate beat timing.",
+    "text": [
+      "Researchers reduced pulse records from eight volunteers from 64 readings/s.",
+      "Curve estimates improved beat timing at 32, 16 and 8 readings/s."
+    ],
+    "labels": [
+      "Schematic",
+      "Eight volunteers"
+    ],
+    "remember": "",
+    "visual": "A study path lists original 64 above the three reductions and a generic curve-over-points icon at the side.",
+    "animation": [
+      "Drop the original 64 tag at the study's starting point and divide its path into three labelled test branches. [Text 1]",
+      "Carry the curve icon beside the 32, 16 and 8 branches and reveal the reported improvement at each. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E25",
+    "rationale": "New. A reported timing improvement shows a purpose for estimating between recorded moments.",
+    "talk": [
+      "The study involved eight healthy volunteers.",
+      "They protected the lower record with a filter before reduction.",
+      "Their curve-fitting results establish one specific use."
+    ],
+    "plan_refs": [
+      "2.4.1"
+    ],
+    "evidence": [
+      "E25"
+    ]
+  },
+  {
+    "id": "stepping-stones",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "between",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A plank suggests a path between stepping stones.",
+    "text": [],
+    "labels": [],
+    "remember": "Interpolation estimates between known readings using a stated rule.",
+    "visual": "Two stepping stones stand at different heights above water, with a straight plank and an alternate short step pattern hanging above them.",
+    "animation": [
+      "Lower the flat plank onto the two stones and place a footprint on it between their positions.",
+      "Switch to the step pattern while keeping the stone heights fixed and compare the new footprint height. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Stone positions are observed times and heights, the plank is an estimation rule and the footprint is a proposed value.",
+    "talk": [
+      "The stones carry both possible paths.",
+      "A person tests a plank physically, while we cannot test an unmeasured value using only two dots.",
+      "The same anchors can support several rules."
+    ],
+    "plan_refs": [
+      "2.4.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "interpolation",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "between",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Interpolation estimates a value between known readings.",
+    "text": [
+      "We measured 2 V at 0 s and 10 V at 4 s.",
+      "At 1 s we need an estimate."
+    ],
+    "labels": [
+      "Time (s)",
+      "Voltage (V)",
+      "Measured dots"
+    ],
+    "remember": "Label calculated intermediate points as estimates.",
+    "visual": "A 0–4 s, 0–12 V plot has blue dots at (0,2) and (4,10), with a dashed vertical guide at 1 s.",
+    "animation": [
+      "Transfer the two observed time-and-voltage pairs to solid dots and pin their values beside them. [Text 1]",
+      "Slide the query guide to 1 s and use an open marker to show an unknown height. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching voltage points",
+    "rationale": "New. The unsolved guide makes the distinction between querying a time and knowing its value.",
+    "talk": [
+      "The input has no measurement at 1 s.",
+      "The estimate needs a rule.",
+      "First use a straight line, then use the closest dot."
+    ],
+    "plan_refs": [
+      "2.4.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "linear-why",
+    "topic": 4,
+    "kind": "why",
+    "concept": "straight",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Why learn linear interpolation? Researchers joined glucose readings across gaps.",
+    "text": [
+      "They spread the difference between the two readings evenly over the missed times.",
+      "They suggest marking gaps of 60 minutes or more."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "A report diagram uses two endpoint dots without invented glucose values and a gap-length scale beneath.",
+    "animation": [
+      "Draw a straight join from the left reading towards the right and place the equal-step guides along the join. [Text 1]",
+      "Highlight the 60-minute mark on the separate scale and attach the recommendation as a note. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E26",
+    "rationale": "New. The study both describes the arithmetic rule and identifies a reason to mark long gaps.",
+    "talk": [
+      "The drawing describes their method.",
+      "Values in the gap are estimates.",
+      "Part 4 considers gap handling in records."
+    ],
+    "plan_refs": [
+      "2.4.2"
+    ],
+    "evidence": [
+      "E26"
+    ]
+  },
+  {
+    "id": "slope-walk",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "straight",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Even steps along a ramp give even rises.",
+    "text": [],
+    "labels": [],
+    "remember": "Linear interpolation gives equal rises for equal moves in time.",
+    "visual": "A doll moves along a straight plank with four equal floor marks and matching height guides on a wall.",
+    "animation": [
+      "Align the plank ends to the two stone heights and mark four equal floor intervals beneath it.",
+      "Advance the doll one interval and move one of four equal vertical rise blocks onto the first guide. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Floor distance maps to elapsed time, plank height to value and the equal rise blocks to proportional changes.",
+    "talk": [
+      "A truly straight ramp follows this rule throughout.",
+      "A real voltage may curve between measurements.",
+      "Now calculate one intermediate height."
+    ],
+    "plan_refs": [
+      "2.4.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "linear-interpolation",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "straight",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "Linear interpolation reads a straight line between samples.",
+    "text": [
+      "From 0 to 4 s, voltage rises from 2 to 10 V.",
+      "At 1 s, use one quarter of the rise.",
+      "2 + (1/4) × (10 − 2) = 4 V."
+    ],
+    "labels": [
+      "Time (s)",
+      "Voltage (V)"
+    ],
+    "remember": "Use the starting value plus the elapsed fraction of the change.",
+    "visual": "Draw the 0–4 s and 0–12 V graph with blue endpoints at (0,2) and (4,10) and a calculation shelf.",
+    "animation": [
+      "Set the two solid readings and extend a straight dashed line between them as the chosen rule. [Text 1]",
+      "Move the 1 s query one quarter along the 4 s brace and carry that fraction into the expression. [Text 2]",
+      "Carry the 8 V rise to the formula, add the 2 V start and drop the open 4 V result at 1 s. [Text 3] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching endpoints and query",
+    "rationale": "New. The movement of a fraction of the total rise supplies the hand calculation and maps its result back to the graph.",
+    "talk": [
+      "Start at the left reading's level.",
+      "A falling line uses a negative change.",
+      "We can apply a different rule with the same input points."
+    ],
+    "plan_refs": [
+      "2.4.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "nearest-why",
+    "topic": 4,
+    "kind": "why",
+    "concept": "closest",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn the nearest rule? A mining system paired scans with pictures.",
+    "text": [
+      "The system corrected about 32 ms of clock shift, leaving under 3 ms.",
+      "Each laser scan was paired with the closest camera picture in time."
+    ],
+    "labels": [
+      "Schematic",
+      "Camera",
+      "Laser scan"
+    ],
+    "remember": "",
+    "visual": "Two clocks feed the camera and scan lanes. A reported-offset card sits between the clocks.",
+    "animation": [
+      "Move the correction card between the clocks and replace the reported 32 ms shift with the residual offset label. [Text 1]",
+      "Draw a pairing arrow between one scan icon and the nearest camera icon without specifying a frame rate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E27",
+    "rationale": "New. For matching a scan to an actual image, choosing an existing nearest item can answer the task.",
+    "talk": [
+      "This report is a preprint.",
+      "The team corrected the clock shift before pairing.",
+      "The matching rule does not require blending pictures."
+    ],
+    "plan_refs": [
+      "2.4.3"
+    ],
+    "evidence": [
+      "E27"
+    ]
+  },
+  {
+    "id": "closest-stop",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "closest",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A traveller chooses the nearer of two stops.",
+    "text": [],
+    "labels": [],
+    "remember": "Nearest-neighbour interpolation copies a known value from the closest time.",
+    "visual": "Two bus shelters stand at opposite ends of four tiled intervals and a traveller stands on the first internal tile.",
+    "animation": [
+      "Stretch measuring ribbons from the traveller to both shelter doors and leave each ribbon's starting point attached.",
+      "Retract the longer ribbon and pin the selected shelter's sign beside the traveller. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Stops are measured times, the traveller is the query and the selected sign is the copied reading.",
+    "talk": [
+      "On a real route you can also decide based on service.",
+      "Here distance in time is the entire rule.",
+      "Choose a convention at equal distance."
+    ],
+    "plan_refs": [
+      "2.4.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "nearest-interpolation",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "closest",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "Nearest-neighbour interpolation copies the closest reading.",
+    "text": [
+      "Query: 1 s. The readings at 0 and 4 s are 1 and 3 s away.",
+      "Copy 2 V from 0 s."
+    ],
+    "labels": [
+      "Time (s)",
+      "Voltage (V)"
+    ],
+    "remember": "At a tie, state a rule such as choosing the earlier reading.",
+    "visual": "Reuse the linear example's endpoints. Under the axis leave room for blue and amber distance arrows from 1 s.",
+    "animation": [
+      "Slide the guide to 1 s and measure left and right, returning 1 s and 3 s onto the two arrows. [Text 1]",
+      "Lift the earlier reading's 2 V tag and lower an open estimate at that height on the 1 s guide. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching endpoints (0 s, 2 V) and (4 s, 10 V)",
+    "rationale": "New. The common inputs make the two estimates directly comparable and let students calculate both methods by hand.",
+    "talk": [
+      "This rule copies an observed value.",
+      "Linear gave 4 V at the same time.",
+      "At 2 s our tie convention would copy the earlier value."
+    ],
+    "plan_refs": [
+      "2.4.3",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "reduction-why",
+    "topic": 4,
+    "kind": "why",
+    "concept": "grid-change",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 2,
+    "headline": "Why learn rate reduction? An activity study used fewer readings.",
+    "text": [
+      "The team reduced 512 readings/s to 50, 25 and 13, with filtering first.",
+      "Mean activity scores were 0.92, 0.91 and 0.87 respectively."
+    ],
+    "labels": [
+      "Schematic",
+      "25 people"
+    ],
+    "remember": "",
+    "visual": "A pipeline feeds three labelled test rows and three aligned scores on a 0–1 scale.",
+    "animation": [
+      "Move the 512 rate tile through the filter marker into the three comparison rows, leaving the filters connected. [Text 1]",
+      "Slide bars out to the three reported scores and keep each fixed to its tested output rate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E28",
+    "rationale": "New. A real rate change prepares students to inspect the order of operations and the task-dependent effect.",
+    "talk": [
+      "The study assessed 25 people.",
+      "The paper reports these filtered versions without a matched unfiltered comparison.",
+      "The motor demonstration next is a controlled teaching example."
+    ],
+    "plan_refs": [
+      "2.4.4"
+    ],
+    "evidence": [
+      "E28"
+    ]
+  },
+  {
+    "id": "notebook-grid",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "grid-change",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A new notebook may have more or fewer slots.",
+    "text": [],
+    "labels": [],
+    "remember": "An added slot needs an estimate, and removing slots can lose information.",
+    "visual": "Show a row of dated labels above two spare paper strips, one with tight slots and one with wider slots.",
+    "animation": [
+      "Copy all original labels into matching tight slots and leave additional slots open with outlined boxes.",
+      "Draw the wider strip underneath and transfer only labels that reach its sparse slots. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The slots represent desired times, filled labels are stored values and empty boxes require a rule.",
+    "talk": [
+      "The paper analogy only shows changing the grid.",
+      "It cannot show why frequencies can appear falsely after dropping values.",
+      "Use the signal demonstration for that."
+    ],
+    "plan_refs": [
+      "2.4.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "upsampling",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "grid-change",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Upsampling puts readings on a faster grid.",
+    "text": [
+      "Doubling 1 reading/s gives 2 readings/s.",
+      "The new times need estimated values."
+    ],
+    "labels": [
+      "Original grid",
+      "Faster grid"
+    ],
+    "remember": "New dots are estimates and add no measured detail.",
+    "visual": "Two time strips show 0, 1 and 2 s above and 0, 0.5, 1, 1.5 and 2 s below.",
+    "animation": [
+      "Transfer solid points to identical times on the faster grid, revealing openings halfway between each original pair. [Text 1]",
+      "Insert open estimates in the two gaps and leave original points and estimate outlines distinct. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching regular grids",
+    "rationale": "New. Matching colours and outlines distinguish a denser representation from a fresh measurement.",
+    "talk": [
+      "One common method computes estimates for the new times.",
+      "Those values are constrained by what we already know.",
+      "The reverse direction needs another kind of protection."
+    ],
+    "plan_refs": [
+      "2.4.4",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "downsampling",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "grid-change",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Downsampling puts readings on a slower grid.",
+    "text": [
+      "Filter for the new band before keeping every fifth value.",
+      "1,000 readings/s becomes 200, with a 100 Hz Nyquist frequency."
+    ],
+    "labels": [
+      "Old clock",
+      "New clock"
+    ],
+    "remember": "Filter first to reduce components that would fold at the lower rate.",
+    "visual": "One 0–20 ms strip displays the dense grid and a second strip shows every fifth tick below an indicated filter.",
+    "animation": [
+      "Pass the old record through the filter block, then connect every fifth filtered dot to its new-grid partner. [Text 1]",
+      "Move the quotient of 1,000 ÷ 5 onto the new grid and halve it into the marked 100 Hz boundary. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching integer reduction by five",
+    "rationale": "New. The sequence shows the arithmetic of the new rate and the required protective order in a single path.",
+    "talk": [
+      "A different ratio can require interpolation as well.",
+      "This filter operates on an existing digital file.",
+      "Protection for the original capture was analogue."
+    ],
+    "plan_refs": [
+      "2.4.4",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "filtered-reduction",
+    "topic": 4,
+    "kind": "before_after",
+    "concept": "grid-change",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "Filtering before reduction keeps out a false 20 Hz wave.",
+    "text": [
+      "Original: 10 Hz at amplitude 0.30 and 180 Hz at amplitude 0.65.",
+      "Reducing 1,000 to 200 readings/s can move 180 Hz to 20 Hz."
+    ],
+    "labels": [
+      "Original record",
+      "Drop only",
+      "Filter then drop",
+      "Time (s)"
+    ],
+    "remember": "Protect the new lower rate while the unwanted fast component is still identifiable.",
+    "visual": "Use three common 0–300 ms and ±1 relative amplitude axes. Start with a 0–50 ms zoom at the deck’s original span, then widen to show the slow components.",
+    "animation": [
+      "Draw the original simulated sum and light both component labels beside the first strip. [Text 1]",
+      "Keep every fifth dot on the middle path, then overlay the supported 10 plus 20 Hz curve only as an explanation. [Text 2]",
+      "Suppress 180 Hz in the dense record on the lower path, then drop dots and compare both outputs at identical scales. [Remember]"
+    ],
+    "controls": "Mode buttons Drop only and Filter then drop; comparison keeps the first path visible.",
+    "data": "Simulated 10 Hz sine at 0.30 plus 180 Hz cosine at 0.65. Use ideal prefiltering for the teaching comparison.",
+    "rationale": "From deck slide 22. The same 10 and 180 Hz mixture splits into two matched reduction paths to show what changes at the new clock.",
+    "talk": [
+      "A real prefilter can leave residual motion according to its attenuation.",
+      "A changed trace by itself does not diagnose a mechanical problem.",
+      "The controlled example knows which input component produced the false 20 Hz."
+    ],
+    "plan_refs": [
+      "2.4.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "different-rates-why",
+    "topic": 4,
+    "kind": "why",
+    "concept": "align",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn about different rates? Wearables can report on different clocks.",
+    "text": [
+      "Common AI models can struggle with mixed rates.",
+      "One study improved several models by treating fast and slow information separately."
+    ],
+    "labels": [
+      "Schematic",
+      "Fast input",
+      "Slow input"
+    ],
+    "remember": "",
+    "visual": "Two differently spaced timing rows feed a shared model illustration with a second study path held below.",
+    "animation": [
+      "Light both timing rows beside the original model and make their unequal spacing explicit. [Text 1]",
+      "Reveal the reported alternative as two separate processing paths and retain qualitative result tags. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E29",
+    "rationale": "New. This study motivates the mixed-clock problem and provides a genuine alternative to a shared grid.",
+    "talk": [
+      "The abstract and introduction support the qualitative result.",
+      "The study handles fast and slow inputs separately.",
+      "A shared grid is useful when the task actually needs aligned rows."
+    ],
+    "plan_refs": [
+      "2.4.5"
+    ],
+    "evidence": [
+      "E29"
+    ]
+  },
+  {
+    "id": "two-clocks",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "align",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Two workers mark the same belt at different times.",
+    "text": [],
+    "labels": [],
+    "remember": "A shared timing grid gives records from different clocks common comparison times.",
+    "visual": "Two workers tap coloured marks onto a moving belt at two regular speeds, with a spare paper grid below the belt.",
+    "animation": [
+      "Move the belt past both workers and keep each line of marks linked to the time guide above.",
+      "Lift the marks onto the spare grid, exposing positions where a worker has no matching original mark. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The workers are independent clocks, their marks are readings and the spare grid is the comparison schedule.",
+    "talk": [
+      "Assume the workers started together in the drawing.",
+      "Real clocks may have an offset or drift.",
+      "Align the time bases before comparing values."
+    ],
+    "plan_refs": [
+      "2.4.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "resampling",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "align",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Resampling represents existing readings on a new time grid.",
+    "text": [
+      "Align the clocks first.",
+      "For a shared 2 readings/s grid, a 1 reading/s input needs intermediate estimates."
+    ],
+    "labels": [
+      "Clock A",
+      "Clock B",
+      "Common grid"
+    ],
+    "remember": "Reduce faster streams with protection before dropping values.",
+    "visual": "On 0–2 s time strips draw 1 Hz and 2 Hz readings with different shapes and a blank common grid.",
+    "animation": [
+      "Line up the clock origins and follow matching half-second tick positions from the faster row to the bottom. [Text 1]",
+      "Transfer both rows' same-time readings and draw open estimates for the slower row at intermediate times. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching grids and aligned origins",
+    "rationale": "New. The same comparison grid illustrates what alignment solves and where it still needs assumptions about each input.",
+    "talk": [
+      "Confirm both records refer to the same start time.",
+      "If reducing a faster stream, remove unwanted fast components before selecting fewer points.",
+      "A joint model can sometimes keep the native clocks."
+    ],
+    "plan_refs": [
+      "2.4.5",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "grid-limits",
+    "topic": 4,
+    "kind": "limits",
+    "concept": "grid-change",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Protecting a new clock cannot restore the first recording.",
+    "text": [
+      "For the original ADC, filter the analogue input first.",
+      "For later reduction, filter the stored values before dropping points."
+    ],
+    "labels": [
+      "Original clock",
+      "Later clock"
+    ],
+    "remember": "Each clock needs protection before it acts.",
+    "visual": "One flow starts at the sensor and ends in two successive grids. A warning tile can enter at either grid.",
+    "animation": [
+      "Route an unprotected 20 Hz apparent tile past the first clock and hold it among the existing stored dots. [Text 1]",
+      "Insert a second filter upstream of the slower grid and show the older false tile can remain in band. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching two-clock sequence",
+    "rationale": "From deck slide 21 and 22. The two protection points show why a correct rate change cannot guarantee a valid acquisition.",
+    "talk": [
+      "Protect each rate boundary in its own units.",
+      "A stored false component might look like desired motion.",
+      "If the first record is ambiguous, acquire again under known conditions when possible."
+    ],
+    "plan_refs": [
+      "2.4.4",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

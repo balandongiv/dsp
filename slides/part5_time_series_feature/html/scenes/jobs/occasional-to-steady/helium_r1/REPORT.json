@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/e7a4350cf4b1e95c",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\occasional-to-steady\\helium_r1"
+}

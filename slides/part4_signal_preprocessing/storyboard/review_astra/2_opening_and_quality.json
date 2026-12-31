@@ -1,0 +1,162 @@
+[
+  {
+    "slides": [
+      "fault-hunt"
+    ],
+    "action": "rewrite",
+    "area": "truth",
+    "problem": "A 3 m/s² spike passes a ±0.8 limit.",
+    "why_it_matters": "Students cannot tell which faults can coexist in this recorder.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "fault-hunt",
+        "topic": 1,
+        "kind": "apply",
+        "concept": "inspection",
+        "stage": "Understand",
+        "format": "I",
+        "minutes": 4,
+        "headline": "What went wrong in the motor record?",
+        "text": [],
+        "labels": [
+          "Time (ms)",
+          "Acceleration (m/s²)",
+          "Original range",
+          "Limited replay",
+          "Simulation"
+        ],
+        "visual": "One full-width 0–40 ms plot, −1.5 to 3.5 m/s². Above it a magnified ledger for 4, 4, 6, 8, 12 ms. Swap layers in place on phones.",
+        "animation": [
+          "Show blue samples with 24 ms at 3. Stack duplicate 4 ms entries and show a dash at 8 ms.",
+          "Circle both 4s, box the dash and outline the absent 10 ms slot between 8 and 12.",
+          "Fold the ledger away and ring the high point at 24 ms. Ask if the recorder could show it with a limit of 0.8.",
+          "Slide black rails to ±0.8. Stop every outside dot at its rail, including the spike. Leave grey ghosts at the previous heights."
+        ],
+        "controls": "",
+        "data": "synthetic: A indices 0–20, duplicate 2, invalid 4, omit 5, set 12 to 3. Clip all valid values on replay.",
+        "rationale": "A second pass makes clipping erase evidence that the first pass preserved.",
+        "talk": [
+          "Which times need checking before plotting?",
+          "Verify the duplicate packet. Eight has an invalid entry and ten has no entry.",
+          "Three is unusual. Its cause is still unknown.",
+          "A limited replay hides its height. The original stays saved.",
+          "Now inspect the room clock. We will check its drift against a reference later."
+        ],
+        "plan_refs": [
+          "4.2.1",
+          "4.2.2",
+          "4.2.3",
+          "4.2.4",
+          "4.2.6",
+          "LO1"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  },
+  {
+    "slides": [
+      "ai-objection"
+    ],
+    "action": "rewrite",
+    "area": "truth",
+    "problem": "The unmarked card could mean untested.",
+    "why_it_matters": "Only the spoken explanation limits the AI claim.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "ai-objection",
+        "topic": 0,
+        "kind": "why",
+        "concept": "imputation",
+        "stage": "Understand",
+        "format": "C",
+        "minutes": 2.5,
+        "headline": "Can AI fill every gap better?",
+        "text": [
+          "Wearable study"
+        ],
+        "labels": [
+          "Frequent changes",
+          "One direction",
+          "Transformer ahead",
+          "No advantage"
+        ],
+        "visual": "Stack two wearable strips. Use five arrows per strip, alternating up and down above and all up below. A white shutter covers arrow three. Put the result on each strip.",
+        "animation": [
+          "Show both shutters closed. Ask which pattern rewards the more complex model.",
+          "Slide a hollow upward arrow onto each shutter. Lift the shutters to expose the original arrows behind the outlines.",
+          "Slide the study verdict onto each strip separately. Keep both verdicts visible."
+        ],
+        "controls": "",
+        "data": "E3. Arrow patterns illustrate signal types.",
+        "rationale": "Matching a single arrow cannot establish the winner across a study. Both results must travel with the picture.",
+        "talk": [
+          "Would you pay for a more complex fill here?",
+          "These arrows illustrate patterns. They cannot score a model.",
+          "Across ten signals the study found an advantage over baselines for frequent changes, with no such advantage for monotonic signals.",
+          "Later we will test whether a better fill helps a decision."
+        ],
+        "plan_refs": [
+          "LO2",
+          "LO3"
+        ],
+        "evidence": [
+          "E3"
+        ]
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  },
+  {
+    "slides": [
+      "preprocessing"
+    ],
+    "action": "rewrite",
+    "area": "story",
+    "problem": "The cover gives us hardware without a decision.",
+    "why_it_matters": "The tour needs an unanswered question.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "preprocessing",
+        "topic": 0,
+        "kind": "cover",
+        "concept": "",
+        "stage": "Understand",
+        "format": "V",
+        "minutes": 1.5,
+        "headline": "Signal Preprocessing and Data Quality",
+        "text": [],
+        "labels": [
+          "Keep this peak?",
+          "Review pending"
+        ],
+        "visual": "Blue motor and bolted sensor at left. Cable to a recorder with a single amber peak icon on a removable paper ticket. Stack vertically on phones.",
+        "animation": [
+          "Light the recorder and feed out the ticket as the motor turns.",
+          "Bring an eraser to the peak and stop just above it. Stamp the corner for review."
+        ],
+        "controls": "",
+        "data": "illustration",
+        "rationale": "The suspended edit gives the last two strips a reason to exist.",
+        "talk": [
+          "A technician wants to erase this peak. Would you agree?",
+          "Keep your first answer in mind. What would change it?",
+          "We will follow this motor and a room logger."
+        ],
+        "plan_refs": [
+          "LO1",
+          "LO3"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  }
+]

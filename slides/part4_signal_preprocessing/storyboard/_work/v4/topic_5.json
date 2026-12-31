@@ -1,0 +1,381 @@
+[
+  {
+    "id": "baseline",
+    "topic": 5,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Correct the baseline",
+    "text": [
+      "Use a known zero to correct a constant error.",
+      "Remove a measured trend when it comes from the sensor.",
+      "Keep a real change in the quantity."
+    ],
+    "labels": [],
+    "visual": "Show the fifth topic card with a kitchen scale and a tilted reference.",
+    "animation": [
+      "Pull the card's zero mark forward and keep it fixed while the record line moves."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The topic starts by asking where a correction comes from.",
+    "talk": [
+      "One error can be the same on every reading.",
+      "Another can grow with time.",
+      "A real change can look like either until we check a reference."
+    ],
+    "plan_refs": [
+      "4.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "tare",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "fixed-baseline",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "An empty scale can already show a reading.",
+    "text": [],
+    "labels": [
+      "Empty pan",
+      "Known zero",
+      "Added mass"
+    ],
+    "visual": "An analogue kitchen scale with no bowl and a dial marked 0, 20 and 100 g. The needle rests at 20 g. A labelled 80 g weight sits beside it.",
+    "animation": [
+      "On arrival the scale pan is completely empty, its needle rests at 20 g and the separate 80 g mass sits beside the base.",
+      "Show the empty pan and move a pointer from the black zero mark to the amber needle at 20 g.",
+      "Place the 80 g weight into the pan and let the needle sweep up to the 100 g tick.",
+      "Remove the mass, return the needle to 20 and turn the tare knob to bring it to the black zero.",
+      "Replace the same mass and let the needle rise by the same distance to show 80 g."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The empty pan is a known zero, the needle error is the constant shift and the added mass is the wanted quantity.",
+    "talk": [
+      "The pan supplies the reference before the mass arrives.",
+      "The amount of motion stayed 80 g in this example.",
+      "A real sensor can also have a gain error that a single tare will miss."
+    ],
+    "plan_refs": [
+      "4.5.1",
+      "4.5.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "constant-offset",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "fixed-baseline",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "An offset adds the same error to every reading.",
+    "text": [
+      "Offset = observed − reference.",
+      "Empty: 20−0=20 g. Corrected load: 100−20=80 g."
+    ],
+    "labels": [
+      "Example",
+      "Empty pan",
+      "Loaded pan"
+    ],
+    "visual": "Two enlarged dials on a common 0–110 g ruler. Show empty and loaded needle positions and an amber 20 g thickness strip.",
+    "animation": [
+      "Place the empty needle at 20 and stretch the amber strip back to zero to measure its displacement.",
+      "Carry a copy of the same strip to the loaded needle at 100 with its far edge ending at 80.",
+      "Send the displacement and the loaded value into the subtraction line, then drop the corrected marker at 80."
+    ],
+    "controls": "",
+    "data": "synthetic: scale example with constant 20 g error",
+    "rationale": "The matched strip teaches what is measured first and what is subtracted from each observation.",
+    "talk": [
+      "Separate the known zero from the reading at that zero.",
+      "We apply the same difference to all readings only while the error remains constant.",
+      "The reading unit remains grams here."
+    ],
+    "plan_refs": [
+      "4.5.1",
+      "4.5.3",
+      "4.5.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "offset-result",
+    "topic": 5,
+    "kind": "before_after",
+    "concept": "fixed-baseline",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Subtracting a known offset moves the whole motor trace.",
+    "text": [
+      "Subtract 0.50 m/s².",
+      "At 10 ms, 1.435 → 0.935 m/s²."
+    ],
+    "labels": [
+      "Simulation",
+      "Raw",
+      "Corrected",
+      "Time (ms)",
+      "Acceleration (m/s²)"
+    ],
+    "visual": "Stack 0–40 ms plots on identical −1.5 to 1.6 m/s² axes. Plot A indices 0–20 plus 0.50 above, then subtract 0.50 below.",
+    "animation": [
+      "Draw the same biased cycle in both panels and place a separate known-zero calibration marker at +0.50.",
+      "Slide all lower dots down by the height of the calibration strip with no horizontal movement.",
+      "Show the 10 ms pair and move a peak-to-peak bracket between panels without changing its height."
+    ],
+    "controls": "",
+    "data": "synthetic: first cycle of A plus known constant 0.50 m/s²",
+    "rationale": "Using the same axes shows the preserved wave span and isolates the otherwise confusing vertical translation.",
+    "talk": [
+      "The reference marker is a separate known-zero calibration observation.",
+      "Subtracting this term leaves the simulated motor wave and noise.",
+      "If the sensor gain is wrong, subtracting a constant will not repair that larger problem."
+    ],
+    "plan_refs": [
+      "4.5.3",
+      "4.5.6",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "mean-removal",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "fixed-baseline",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Mean removal subtracts the record’s mean from every reading.",
+    "text": [
+      "Centred = reading − mean.",
+      "9 − 5 = 4 mm/s. The centred record has mean zero."
+    ],
+    "labels": [
+      "Example",
+      "Original mean 5",
+      "New mean 0"
+    ],
+    "visual": "Show the shared eight columns on a signed −4 to 10 mm/s ruler with same positions. Retain raw heights faintly and animate outlined centred heights.",
+    "animation": [
+      "Draw the dashed mean line at 5 across the raw columns and show signed arrows from it to their tops.",
+      "Slide a copy of the columns down by five while keeping the original tick marks visible in place.",
+      "Move the dashed line to zero on the copied record and place the 4 tag on the last copied column."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings",
+    "rationale": "The example distinguishes a computed centre from the independently measured correction in the previous slide.",
+    "talk": [
+      "The mean of the new columns is zero by construction.",
+      "A nonzero original mean can be part of what we want to measure.",
+      "The room logger next shows a shift that a single fixed mean cannot model."
+    ],
+    "plan_refs": [
+      "4.5.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "swing-reference",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "slow-baseline",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "A swing can keep its motion as its frame rises.",
+    "text": [],
+    "labels": [
+      "Swing arc",
+      "Frame height",
+      "Ground reference"
+    ],
+    "visual": "A small playground model on an adjustable platform. The swing seat moves between two identical end positions relative to the frame. Place a fixed post beside the platform.",
+    "animation": [
+      "On arrival the seat is still and the platform is at its lowest notch beside the black post. No ghost trace or copy is visible.",
+      "Rock the seat through two cycles while the platform is level with the first notch on the fixed post.",
+      "Raise the platform slowly during the next two cycles so the end points climb but the swing arc stays the same size.",
+      "Show a ghost copy of the swing on a platform fixed at the first notch for direct comparison."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The swing arc is the wanted variation, the rising platform is a changing baseline and the post supplies an independent reference.",
+    "talk": [
+      "Watch the arc relative to its frame and then relative to the ground.",
+      "A moving platform can be something you want to measure in another question.",
+      "The instrument example needs evidence about which motion belongs to the sensor."
+    ],
+    "plan_refs": [
+      "4.5.2",
+      "4.5.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "drift",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "slow-baseline",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Drift is a slow change in measurement error.",
+    "text": [
+      "At a fixed reference, error rises 1 → 3 °C in 20 h.",
+      "Average drift rate: (3−1)/20 = 0.10 °C/h."
+    ],
+    "labels": [
+      "Example",
+      "Error at reference",
+      "Elapsed time"
+    ],
+    "visual": "Show a fixed reference mark above a small 0–20 h, 0–4 °C error plot. Use a black 0 h reference and an amber error curve.",
+    "animation": [
+      "Place the two error readings at hours 0 and 20 while the independent reference icon stays visibly fixed.",
+      "Draw a horizontal run of 20 h and a vertical rise of 2 °C between the two error readings.",
+      "Move the rise and run into the rate expression. Hold a straight line and faint curved path to show possible shapes."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative constant reference and sensor error",
+    "rationale": "The rising error at a fixed reference separates drift in a sensor from a room actually getting warmer.",
+    "talk": [
+      "A straight error rise has a constant rate.",
+      "Curved error can have a changing rate.",
+      "When the reference changes too, compare with it again before calling the change drift."
+    ],
+    "plan_refs": [
+      "4.2.5",
+      "4.5.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "trend-subtraction",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "slow-baseline",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Detrending subtracts an estimated trend from each reading.",
+    "text": [
+      "Corrected = reading − trend at that time.",
+      "27.97 − 2.60 = 25.37 °C."
+    ],
+    "labels": [
+      "Simulation",
+      "Reading at 16 h",
+      "Estimated error"
+    ],
+    "visual": "Show an amber trend strip changing from 1 to 2.60 °C over 0–16 h and a separate tall raw-reading bar for 27.97 °C at 16 h.",
+    "animation": [
+      "Move a cursor along the error strip to 16 h and carry its 2.60 °C value to the raw-reading bar.",
+      "Cut a matching amber piece off a copy of the blue reading bar while keeping the raw bar standing.",
+      "Place the remaining 25.37 tag at the top of the green bar and return the cursor to its time location."
+    ],
+    "controls": "",
+    "data": "synthetic: B logger with bias 1+0.10t °C",
+    "rationale": "The changing height of the cut reinforces that different times can receive different corrections.",
+    "talk": [
+      "The trend is a model indexed by time.",
+      "A fit to independent reference errors is safer when the wanted signal also moves slowly.",
+      "Now apply the estimated error to many times."
+    ],
+    "plan_refs": [
+      "4.5.3",
+      "4.5.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "detrend",
+    "topic": 5,
+    "kind": "before_after",
+    "concept": "slow-baseline",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "Removing sensor drift can keep the daily temperature cycle.",
+    "text": [
+      "Subtract 1+0.10t °C, with t in hours.",
+      "At 16 h: 27.97 → 25.37 °C."
+    ],
+    "labels": [
+      "Simulation",
+      "Raw logger",
+      "Corrected",
+      "Reference checks"
+    ],
+    "visual": "Stack matched 0–24 h, 20–31 °C room charts. Use amber logger line, green corrected line, black reference checks at 0, 16 and 20 h.",
+    "animation": [
+      "Reveal both logger curves and lay black reference crosses at the three comparison hours without connecting them.",
+      "Stretch orange error brackets rising from 1.00 to 2.60 and 3.00 °C at the check times.",
+      "Slide each point of the lower curve down by its local orange height until it meets the checks, preserving the daily arc."
+    ],
+    "controls": "",
+    "data": "synthetic: B and B + 1 + 0.10t; reference checks use B at 0, 16, 20 h",
+    "rationale": "The room case shows subtraction of the error model without losing daily warming and cooling.",
+    "talk": [
+      "The simulated reference checks know the imposed error.",
+      "In a real room the checks have uncertainty and only sample a few times.",
+      "If we remove a trend directly from the observed temperature, we could remove part of a real daily cycle."
+    ],
+    "plan_refs": [
+      "4.5.2",
+      "4.5.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "curvature",
+    "topic": 5,
+    "kind": "limits",
+    "concept": "slow-baseline",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 3,
+    "headline": "A straight correction can miss curved sensor error.",
+    "text": [
+      "At 10 h, checked error 1 °C. Straight estimate 2 °C.",
+      "Keep real warming when reference checks agree."
+    ],
+    "labels": [
+      "Example",
+      "Reference checks",
+      "Straight estimate",
+      "Curved model"
+    ],
+    "visual": "Use a 0–20 h, 0–4 °C reference-error chart with points (0,0), (10,1), (20,4). Below it show a separate small schematic of a room and reference warming together.",
+    "animation": [
+      "Place only the endpoint checks and stretch a straight orange line between them for the first estimate.",
+      "Bring in the middle check at 1 °C and draw its gap below the straight line at 2 °C.",
+      "Draw the illustrative curved model through the three checks and then reveal the separate chart where raw and reference both warm together."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative sensor error 0.01t²; separate schematic real warming",
+    "rationale": "The intermediate check tests the assumed straight model and the room sketch shows when trend removal would remove something real.",
+    "talk": [
+      "A line through two points cannot check its own shape between them.",
+      "A curve through three points illustrates a model, with more checks needed to judge it.",
+      "When the reference warms too and follows the record, keep that change.",
+      "Next we change units and scales without mistaking the change for calibration."
+    ],
+    "plan_refs": [
+      "4.5.2",
+      "4.5.5",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

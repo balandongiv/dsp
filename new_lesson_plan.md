@@ -11,8 +11,8 @@ IoT, intelligent sensors, robotics, artificial intelligence and automated monito
 | Component           | Description                                                                                             |
 | ------------------- | ------------------------------------------------------------------------------------------------------- |
 | Duration            | 14 parts                                                                                                |
-| Lecture duration    | 120 minutes per part                                                                                    |
-| Total contact hours | 28 hours                                                                                                |
+| Lecture duration    | 180 minutes per part                                                                                    |
+| Total contact hours | 42 hours                                                                                                |
 | Teaching approach   | Application-oriented and conceptual                                                                     |
 | Mathematics         | Essential equations and intuitive explanations                                                          |
 | Programming         | Not required                                                                                            |
@@ -118,18 +118,12 @@ By the end of this lecture, students should be able to:
 
 | Duration    | Learning activity                               |
 | ----------- | ----------------------------------------------- |
-| 10 min      | Introduction and discussion of everyday signals |
-| 25 min      | Signal classification                           |
-| 20 min      | Fundamental signal characteristics              |
-| 10 min      | Break                                           |
-| 25 min      | DSP system architecture                         |
-| 20 min      | Modern application case studies                 |
-| 10 min      | Learning assessment                             |
-| **120 min** |                                                 |
-
-### **In-class activity**
-
-Provide students with ECG, temperature, vibration, image and acoustic signal examples. Ask them to classify each signal and propose suitable processing objectives.
+| 15 min      | Introduction and discussion of everyday signals |
+| 45 min      | Signal classification                           |
+| 40 min      | Fundamental signal characteristics              |
+| 45 min      | DSP system architecture                         |
+| 35 min      | Modern application case studies                 |
+| **180 min** |                                                 |
 
 ## **Part 2 — Sampling, Digitisation and Aliasing of 1D Signals**
 
@@ -205,18 +199,12 @@ Sampled points
 
 | Duration    | Learning activity                                 |
 | ----------- | ------------------------------------------------- |
-| 10 min      | Introduction to sensor time-series data           |
-| 20 min      | ADC and quantisation                              |
-| 25 min      | Sampling theorem and aliasing                     |
-| 10 min      | Break                                             |
-| 20 min      | Reconstruction, interpolation and resampling      |
-| 25 min      | Interactive sampling simulations and applications |
-| 10 min      | Assessment                                        |
-| **120 min** |                                                   |
-
-### **In-class activity**
-
-Determine suitable sampling frequencies for temperature monitoring, human movement, motor vibration and audio recording. Discuss the trade-off between signal quality, storage and energy consumption. Predict the apparent frequency of an undersampled motor vibration.
+| 15 min      | Introduction to sensor time-series data           |
+| 40 min      | ADC and quantisation                              |
+| 45 min      | Sampling theorem and aliasing                     |
+| 40 min      | Reconstruction, interpolation and resampling      |
+| 40 min      | Interactive sampling simulations and applications |
+| **180 min** |                                                   |
 
 ## **Part 3 — Digitalisation of Images and Multidimensional Signals**
 
@@ -297,18 +285,12 @@ Determine suitable sampling frequencies for temperature monitoring, human moveme
 
 | Duration    | Learning activity                               |
 | ----------- | ----------------------------------------------- |
-| 10 min      | Introduction to multidimensional signals        |
-| 25 min      | Image acquisition and digitisation              |
-| 25 min      | Image representation and colour spaces          |
-| 10 min      | Break                                           |
-| 20 min      | Image histogram and quality assessment          |
-| 20 min      | Industrial and intelligent imaging applications |
-| 10 min      | Assessment                                      |
-| **120 min** |                                                 |
-
-### **In-class activity**
-
-Compare images with different spatial resolutions, bit depths and colour representations. Determine the most appropriate image configuration for automated defect detection.
+| 15 min      | Introduction to multidimensional signals        |
+| 45 min      | Image acquisition and digitisation              |
+| 45 min      | Image representation and colour spaces          |
+| 40 min      | Image histogram and quality assessment          |
+| 35 min      | Industrial and intelligent imaging applications |
+| **180 min** |                                                 |
 
 # **Module 2 — Clean, Analyse and Filter**
 
@@ -340,6 +322,8 @@ Compare images with different spatial resolutions, bit depths and colour represe
 - Random and systematic errors.
 - Signal-to-noise ratio (SNR).
 - Visual inspection of raw signals.
+- Overview of the five common preprocessing steps. Filtering is detailed in Part 7, alignment in Parts 10 and 12, segmentation windows in Part 5.
+- Basic descriptive statistics: minimum, maximum, mean, median and standard deviation.
 
 **4.2 Common signal quality issues**
 
@@ -358,6 +342,7 @@ Compare images with different spatial resolutions, bit depths and colour represe
 - Linear interpolation.
 - Mean and median replacement.
 - Limitations of missing-data reconstruction.
+- Placing irregular samples on a regular time grid.
 
 **4.4 Outlier detection and correction**
 
@@ -383,6 +368,7 @@ Compare images with different spatial resolutions, bit depths and colour represe
 - Amplitude scaling.
 - Unit conversion.
 - Selecting suitable scaling methods.
+- Splitting a recording at a changepoint before scaling. First look only; windows follow in Part 5.
 
 **4.7 Applications**
 
@@ -395,18 +381,13 @@ Compare images with different spatial resolutions, bit depths and colour represe
 
 | Duration    | Learning activity                              |
 | ----------- | ---------------------------------------------- |
-| 10 min      | Investigation of poor-quality sensor data      |
-| 20 min      | Signal quality problems and measurement errors |
-| 20 min      | Missing data and outlier correction            |
-| 10 min      | Break                                          |
-| 25 min      | Baseline correction, detrending and scaling    |
-| 25 min      | Comparative preprocessing case studies         |
-| 10 min      | Assessment                                     |
-| **120 min** |                                                |
-
-### **In-class activity**
-
-Provide a temperature sensor dataset containing missing measurements, unrealistic values, baseline offsets and sensor drift. Ask students to identify each problem and recommend a suitable preprocessing method. Retain an original and a corrected motor vibration segment for Part 5.
+| 15 min      | Investigation of poor-quality sensor data      |
+| 25 min      | Describing a record in numbers                 |
+| 35 min      | Signal quality problems and measurement errors |
+| 55 min      | Missing data and outlier correction            |
+| 35 min      | Baseline correction, detrending and scaling    |
+| 15 min      | Comparative preprocessing case studies         |
+| **180 min** |                                                |
 
 **Scope:** This part focuses on data integrity. Systematic smoothing and digital filter design are reserved for Part 7.
 
@@ -435,18 +416,12 @@ Provide a temperature sensor dataset containing missing measurements, unrealisti
 
 | Duration | Learning activity |
 | --- | --- |
-| 10 min | From waveforms to features |
-| 20 min | Segmentation, mean and spread |
-| 25 min | RMS and crest factor calculations |
-| 10 min | Break |
-| 20 min | Skewness and kurtosis |
-| 25 min | Motor vibration comparison |
-| 10 min | Assessment |
-| **120 min** | |
-
-### **In-class activity**
-
-Compare equal-length motor recordings with similar RMS values. Calculate crest factor and examine skewness and kurtosis before and after removing a suspected glitch. Explain how preprocessing could erase a genuine impact. Save the feature values for Part 13.
+| | From waveforms to features |
+| 40 min | Segmentation, mean and spread |
+| 45 min | RMS and crest factor calculations |
+| 40 min | Skewness and kurtosis |
+| 40 min | Motor vibration comparison |
+| **180 min** | |
 
 ## **Part 6 — Frequency-Domain Signal Analysis**
 
@@ -530,18 +505,12 @@ Include second frequency component (8 Hz)
 
 | Duration    | Learning activity                                    |
 | ----------- | ---------------------------------------------------- |
-| 10 min      | Introduction to frequency components                 |
-| 25 min      | Fourier Transform, DFT and FFT                       |
-| 20 min      | Frequency spectrum interpretation                    |
-| 10 min      | Break                                                |
-| 25 min      | Frequency resolution, spectral leakage and windowing |
-| 20 min      | Real-world spectrum analysis                         |
-| 10 min      | Assessment                                           |
-| **120 min** |                                                      |
-
-### **In-class activity**
-
-Provide frequency spectra from normal and abnormal rotating machinery. Ask students to read the dominant frequency and the first two harmonic amplitudes, then compare power in a specified frequency band using a prepared PSD. Discuss how the window and record length affect the comparison. Save the harmonic amplitudes for Part 13.
+| 15 min      | Introduction to frequency components                 |
+| 45 min      | Fourier Transform, DFT and FFT                       |
+| 40 min      | Frequency spectrum interpretation                    |
+| 45 min      | Frequency resolution, spectral leakage and windowing |
+| 35 min      | Real-world spectrum analysis                         |
+| **180 min** |                                                      |
 
 ## **Part 7 — Digital Filtering: FIR and IIR**
 
@@ -650,18 +619,12 @@ Rejects a narrow frequency band
 
 | Duration    | Learning activity                                |
 | ----------- | ------------------------------------------------ |
-| 10 min      | Introduction to filtering                        |
-| 20 min      | Smoothing and weighted summation                 |
-| 25 min      | FIR and IIR operating principles                 |
-| 10 min      | Break                                            |
-| 25 min      | Frequency-selective filters                      |
-| 20 min      | Filter comparison using graphical demonstrations |
-| 10 min      | Assessment                                       |
-| **120 min** |                                                  |
-
-### **In-class activity**
-
-Present several noisy signals and ask students to select a suitable filter, justify its cut-off frequency or window size, and predict its effect on the signal.
+| 15 min      | Introduction to filtering                        |
+| 40 min      | Smoothing and weighted summation                 |
+| 45 min      | FIR and IIR operating principles                 |
+| 45 min      | Frequency-selective filters                      |
+| 35 min      | Filter comparison using graphical demonstrations |
+| **180 min** |                                                  |
 
 **Scope:** Detailed filter coefficient derivation, Z-transform calculations and pole-zero analysis are not required.
 
@@ -774,18 +737,12 @@ Repeated during the next measurement cycle
 
 | Duration    | Learning activity                                     |
 | ----------- | ----------------------------------------------------- |
-| 10 min      | Comparison with FIR and IIR filters                   |
-| 20 min      | State estimation and system models                    |
-| 20 min      | Noise and uncertainty concepts                        |
-| 10 min      | Break                                                 |
-| 25 min      | Kalman prediction–correction algorithm                |
-| 25 min      | Interactive parameter demonstrations and case studies |
-| 10 min      | Assessment                                            |
-| **120 min** |                                                       |
-
-### **In-class activity**
-
-Use a simulated moving robot with noisy position measurements. Students compare estimated positions under different process and measurement noise settings, explaining when the filter should trust the prediction or measurement.
+| 15 min      | Comparison with FIR and IIR filters                   |
+| 40 min      | State estimation and system models                    |
+| 40 min      | Noise and uncertainty concepts                        |
+| 45 min      | Kalman prediction–correction algorithm                |
+| 40 min      | Interactive parameter demonstrations and case studies |
+| **180 min** |                                                       |
 
 **Scope:** A simple one-dimensional Kalman filter can be introduced using numerical examples. Matrix-based derivations and nonlinear Kalman algorithms are introductory only.
 
@@ -878,18 +835,12 @@ Use a simulated moving robot with noisy position measurements. Students compare 
 
 | Duration    | Learning activity                            |
 | ----------- | -------------------------------------------- |
-| 10 min      | Problems involving changing noise conditions |
-| 20 min      | Adaptive filter architecture                 |
-| 25 min      | Error minimisation and LMS principles        |
-| 10 min      | Break                                        |
-| 20 min      | NLMS and RLS comparison                      |
-| 25 min      | Adaptive noise cancellation demonstrations   |
-| 10 min      | Assessment                                   |
-| **120 min** |                                              |
-
-### **In-class activity**
-
-Compare fixed filtering and adaptive filtering under changing noise conditions. Ask students to explain the effect of a small or large learning rate on convergence and signal quality.
+| 15 min      | Problems involving changing noise conditions |
+| 40 min      | Adaptive filter architecture                 |
+| 45 min      | Error minimisation and LMS principles        |
+| 40 min      | NLMS and RLS comparison                      |
+| 40 min      | Adaptive noise cancellation demonstrations   |
+| **180 min** |                                              |
 
 # **Module 4 — Detect and Integrate**
 
@@ -983,20 +934,12 @@ Use the same vibration and acoustic recordings throughout. In Part 10, estimate 
 
 | Duration    | Learning activity                                |
 | ----------- | ------------------------------------------------ |
-| 10 min      | Introduction to signal similarity                |
-| 20 min      | Autocorrelation                                  |
-| 20 min      | Cross-correlation and time-delay estimation      |
-| 10 min      | Break                                            |
-| 25 min      | Peak detection, thresholds and template matching |
-| 25 min      | Motor vibration and acoustic delay estimation              |
-| 10 min      | Assessment                                       |
-| **120 min** |                                                  |
-
-### **In-class activity**
-
-Provide a periodic signal and two time-shifted sensor signals. Students determine the repeating interval, estimate the time delay and identify suitable thresholds for detecting specific events.
-
-Use paired motor recordings on a common sampling grid. Define positive lag as sound arriving later than vibration. Divide the lag at the cross-correlation peak by the sampling rate to estimate the signed delay in seconds. Save the estimate for Part 12.
+| 15 min      | Introduction to signal similarity                |
+| 40 min      | Autocorrelation                                  |
+| 40 min      | Cross-correlation and time-delay estimation      |
+| 45 min      | Peak detection, thresholds and template matching |
+| 40 min      | Motor vibration and acoustic delay estimation              |
+| **180 min** |                                                  |
 
 ## **Part 11 — Time-Frequency Signal Analysis**
 
@@ -1099,20 +1042,12 @@ Analyses signal features across different time scales and resolutions.
 
 | Duration    | Learning activity                                  |
 | ----------- | -------------------------------------------------- |
-| 10 min      | Limitations of FFT for changing signals            |
-| 20 min      | STFT and spectrograms                              |
-| 20 min      | Wavelet principles and multiresolution analysis    |
-| 10 min      | Break                                              |
-| 25 min      | CWT, DWT and wavelet applications                  |
-| 25 min      | Compare motor spectrograms and locate bursts |
-| 10 min      | Assessment                                         |
-| **120 min** |                                                    |
-
-### **In-class activity**
-
-Provide a signal containing a sudden transient event and changing frequencies, together with its FFT spectrum, spectrogram and wavelet scalogram. Students estimate the transient
-
-Locate a short burst in each motor spectrogram. Mark onset, duration and frequency band on the original time axes. Compare the onset difference with the Part 10 estimate and retain the plots for Part 12.
+| 15 min      | Limitations of FFT for changing signals            |
+| 40 min      | STFT and spectrograms                              |
+| 40 min      | Wavelet principles and multiresolution analysis    |
+| 45 min      | CWT, DWT and wavelet applications                  |
+| 40 min      | Compare motor spectrograms and locate bursts |
+| **180 min** |                                                    |
 
 ## **Part 12 — Multisensor Signal Processing and Sensor Fusion**
 
@@ -1217,21 +1152,12 @@ Locate a short burst in each motor spectrogram. Mark onset, duration and frequen
 
 | Duration    | Learning activity                              |
 | ----------- | ---------------------------------------------- |
-| 10 min      | Limitations of individual sensors              |
-| 20 min      | Sensor technologies and characteristics        |
-| 20 min      | Calibration and synchronisation                |
-| 10 min      | Break                                          |
-| 25 min      | Fusion levels and common fusion algorithms     |
-| 25 min      | Motor alignment and orientation examples |
-| 10 min      | Assessment                                     |
-| **120 min** |                                                |
-
-### **In-class activity**
-
-For a second example, provide accelerometer and gyroscope orientation estimates with different noise and drift characteristics. Students compare the measurements and propose a complementary or Kalman-based fusion strategy.
-
-
-Use the Part 10 delay to align the recordings. For a positive delay, shift the acoustic recording earlier. Compare the Part 11 annotations on the aligned timeline and decide whether both sensors support the same event. Explain any disagreement and consider how window length affects timing precision.
+| 15 min      | Limitations of individual sensors              |
+| 40 min      | Sensor technologies and characteristics        |
+| 40 min      | Calibration and synchronisation                |
+| 45 min      | Fusion levels and common fusion algorithms     |
+| 40 min      | Motor alignment and orientation examples |
+| **180 min** |                                                |
 
 # **Module 5 — Interpret and Predict**
 
@@ -1269,18 +1195,12 @@ Use the Part 10 delay to align the recordings. For a positive delay, shift the a
 
 | Duration | Learning activity |
 | --- | --- |
-| 15 min | Signal classes and workflow |
-| 20 min | Feature selection and scatterplots |
-| 20 min | Supervised learning with K-nearest neighbours |
-| 10 min | Break |
-| 20 min | Unsupervised learning with K-means |
-| 25 min | Waveform and spectrogram CNN examples |
-| 10 min | Assessment |
-| **120 min** | |
-
-### **In-class activity**
-
-Use RMS and crest factor from Part 5, harmonic amplitudes from Part 6 and burst duration from Part 11. Choose two features, classify a new recording on a scatterplot and compare the labelled groups with unlabelled clusters. Use prepared model outputs to explain how smoothing or a change in spectrogram window length could obscure a burst.
+| 20 min | Signal classes and workflow |
+| 40 min | Feature selection and scatterplots |
+| 40 min | Supervised learning with K-nearest neighbours |
+| 40 min | Unsupervised learning with K-means |
+| 40 min | Waveform and spectrogram CNN examples |
+| **180 min** | |
 
 ## **Part 14 — Time-Series Forecasting and Predictive Monitoring**
 
@@ -1310,18 +1230,12 @@ Use RMS and crest factor from Part 5, harmonic amplitudes from Part 6 and burst 
 
 | Duration | Learning activity |
 | --- | --- |
-| 10 min | Monitoring vibration over time |
-| 20 min | Trends and operating changes |
-| 25 min | Last-value and moving average forecasts |
-| 10 min | Break |
-| 20 min | Exponential smoothing |
-| 25 min | Forecast errors and warning thresholds |
-| 10 min | Assessment |
-| **120 min** | |
-
-### **In-class activity**
-
-Provide chronological motor RMS readings and a warning threshold. Students forecast the next value using each method before revealing the actual reading. Repeat across several intervals, compare errors and explain how a change in load affects confidence in the warning.
+| 15 min | Monitoring vibration over time |
+| 40 min | Trends and operating changes |
+| 45 min | Last-value and moving average forecasts |
+| 40 min | Exponential smoothing |
+| 40 min | Forecast errors and warning thresholds |
+| **180 min** | |
 
 # **Summary of the overall course**
 
@@ -1369,23 +1283,23 @@ Automated monitoring
 
 Acquire and Represent
 
-6 hours
+9 hours
 
 Clean, Analyse and Filter
 
-8 hours
+12 hours
 
 Estimate and Adapt
 
-4 hours
+6 hours
 
 Detect and Integrate
 
-6 hours
+9 hours
 
 Interpret and Predict
 
-4 hours
+6 hours
 
 Lecture parts
 
@@ -1393,7 +1307,7 @@ Lecture parts
 
 Contact hours
 
-# **28**
+# **42**
 
 Learning outcomes
 
@@ -1463,7 +1377,7 @@ To maintain academic depth without excessive mathematical derivation:
 
 ## **6. Recommended scope adjustments**
 
-Although the plan provides detailed subtopics, covering every technique in equal depth within 120 minutes would be unrealistic. I suggest prioritising the following core methods and treating the remaining techniques as supplementary exposure.
+Although the plan provides detailed subtopics, covering every technique in equal depth within 180 minutes would be unrealistic. I suggest prioritising the following core methods and treating the remaining techniques as supplementary exposure.
 
 | Part | Core methods                                             | Supplementary exposure             |
 | ---- | -------------------------------------------------------- | ---------------------------------- |

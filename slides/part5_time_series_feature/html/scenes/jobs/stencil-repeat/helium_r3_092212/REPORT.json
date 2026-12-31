@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9342,
+  "chat": "https://gemini.google.com/app/775dbd1b17326139",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\stencil-repeat\\helium_r3_092212"
+}

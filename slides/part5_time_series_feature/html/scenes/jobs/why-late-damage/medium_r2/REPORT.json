@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/169354e170596a7d",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\why-late-damage\\medium_r2"
+}

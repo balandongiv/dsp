@@ -1,0 +1,462 @@
+[
+ {
+  "topic": 1,
+  "id": "centres-on-record",
+  "kind": "signal",
+  "concept": "centre-and-spread",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.4,
+  "headline": "One changed sample can separate the two centres.",
+  "text": [
+   "Record D: both centres are 0 m/s².",
+   "Replace the seventh value by 20: mean 2.25, median 0."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Two D traces on matched −2 to 20 m/s² axes, trailing eight-sample windows and centre indicators. Moves: both recorders feed left one stem per beat and their centre lines respond to each complete window.",
+  "animation": [
+   "[Text 1] The calm recordings feed until eight samples fill both frames, so students see the mean and median coincide at zero.",
+   "[Text 2] The changed seventh stem rises to 20 on the lower replay and pulls the mean up once the frame is full, while the median holds.",
+   "[Remember] Both streams replay and the spike enters again, so students can compare the two centres at the same position."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D and D with one spike",
+  "rationale": "A single substitution separates the centres with all other values held fixed.",
+  "talk": [
+   "The total grows by eighteen across eight samples.",
+   "The two central values are still −1 and +1.",
+   "Neither centre reports the new high point directly."
+  ],
+  "plan_refs": [
+   "5.1.3",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "If a replacement stays beyond the middle ranks, the median can remain fixed while the mean changes."
+ },
+ {
+  "topic": 1,
+  "id": "why-spread",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.15,
+  "headline": "Why learn spread? A study linked low beat-interval SD with risk.",
+  "text": [
+   "In a small sepsis study, SD of 17 ms or less in a 20-minute recording went with higher mortality risk.",
+   "Spread summarises how much the intervals between beats vary."
+  ],
+  "labels": [
+   "20-minute record",
+   "17 ms cut-off",
+   "Schematic"
+  ],
+  "visual": "A drawing of a heart beside an unscaled cursor and fixed reported SD cutoff. Moves: the schematic heart contracts and relaxes at a steady illustrative beat while the cursor travels right.",
+  "animation": [
+   "[Text 1] The heart keeps contracting while an unscaled recording cursor runs, so students distinguish the cohort statistic from the picture.",
+   "[Text 2] The cursor traverses the observation strip beside successive contractions, so students see why a spread of intervals describes a property a single beat cannot."
+  ],
+  "controls": "",
+  "data": "E37; cohort association from the abstract",
+  "rationale": "Spread answers whether intervals vary, even when their centre alone tells little.",
+  "talk": [
+   "The paper describes a cohort result.",
+   "The uncertainty was wide.",
+   "A single patient’s outcome cannot be inferred from this number."
+  ],
+  "plan_refs": [
+   "5.1.4"
+  ],
+  "evidence": [
+   "E37"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 1,
+  "id": "window-variance",
+  "kind": "definition",
+  "concept": "centre-and-spread",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.75,
+  "headline": "Variance is the mean squared distance from the mean.",
+  "text": [
+   "D: squared distances total 20 (m/s²)².",
+   "Variance = 20 ÷ 8 = 2.5 (m/s²)²."
+  ],
+  "labels": [
+   "Mean 0",
+   "Eight samples"
+  ],
+  "visual": "D on ±2 m/s² with a complete-window bracket and squares rooted at the mean line. Moves: the eight stems feed left one per beat and the squared distances flow downward during the calculation.",
+  "animation": [
+   "[Text 1] D runs into the bracket and the distances from its mean grow into area squares, so students can count the total area.",
+   "[Text 2] The areas flow into the numerator and the sample count into the denominator, and the average returns beneath the complete window.",
+   "[Remember] The recorder starts another pass while the area squares contract and reform, keeping the squared unit visible."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D, population calculation",
+  "rationale": "The square tiles show why large departures have more influence and why the units change.",
+  "talk": [
+   "The centre is zero for this record.",
+   "Every sample supplies one squared departure.",
+   "We describe the entire window, so divide by eight."
+  ],
+  "plan_refs": [
+   "5.1.4",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Population variance divides total squared departures by the number of samples N."
+ },
+ {
+  "topic": 1,
+  "id": "window-sd",
+  "kind": "definition",
+  "concept": "centre-and-spread",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.45,
+  "headline": "Standard deviation puts spread back in the original unit.",
+  "text": [
+   "SD = √variance.",
+   "For D, SD = √2.5 = 1.58 m/s²."
+  ],
+  "labels": [
+   "Square area 2.5",
+   "Side 1.58"
+  ],
+  "visual": "D window and its variance square beside the original-unit ruler. Moves: the D recorder feeds left at one sample per beat while the variance square projects its side down onto the ruler.",
+  "animation": [
+   "[Text 1] The window fills as the mean-square area grows from its distances, then the square projects its side to show the root operation.",
+   "[Text 2] The area value feeds into the root and its result travels back to the original-unit scale beside the trace.",
+   "[Remember] A new sweep redraws the distances as the side guide follows the same spread, so students see the return to m/s²."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D, population calculation",
+  "rationale": "Changing the area into its side length gives a reason for the square root.",
+  "talk": [
+   "You know standard deviation from Part 4. Here it measures spread within the selected window.",
+   "The units return to acceleration.",
+   "Hold this value for comparison with an offset record."
+  ],
+  "plan_refs": [
+   "5.1.4",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Take the square root of variance to express spread in the signal’s unit."
+ },
+ {
+  "topic": 1,
+  "id": "spread-with-offset",
+  "kind": "signal",
+  "concept": "centre-and-spread",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.45,
+  "headline": "Lifting the whole record keeps the same spread.",
+  "text": [
+   "D and D + 4 both have SD 1.58 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Two D strips on a shared −2 to 6 m/s² scale and complete-window centre guides. Moves: each stream feeds left at one stem per beat and the upper replay rises by four units with its centre.",
+  "animation": [
+   "The original stems advance under their centre guide so students can track an individual distance.",
+   "[Text 1] The translated replay rises with its centre as the eight stems arrive, so the attached distance arrows retain their lengths.",
+   "[Remember] Both streams replay side by side and recalculation returns the same spread despite their different centres."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D and its +4 offset variant",
+  "rationale": "The stable arrow lengths separate the effect of a shift from a change in spread.",
+  "talk": [
+   "Every distance to the record’s own mean is unchanged.",
+   "Variance stays 2.5 too.",
+   "An absolute measurement from zero will behave differently."
+  ],
+  "plan_refs": [
+   "5.1.4",
+   "LO1",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "A constant offset moves the mean while preserving every departure from that mean."
+ },
+ {
+  "topic": 1,
+  "id": "why-extremes",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "I",
+  "minutes": 1.1,
+  "headline": "Why learn peaks? A dam and its ridge gave different values.",
+  "text": [
+   "At Pacoima Dam in 1971, one record reached 1.17 g.",
+   "Removing the ridge effect in a calculation gave 0.4 g.",
+   "A peak records the largest motion at its location."
+  ],
+  "labels": [
+   "Recorded 1.17 g",
+   "Calculated 0.4 g",
+   "Schematic"
+  ],
+  "visual": "Schematic sectional ridge and fixed measured and calculated peak markers. Moves: a schematic survey cursor travels left to right across the ridge at constant display speed.",
+  "animation": [
+   "[Text 1] The cursor traverses the ridge profile towards the marked station, so students locate the measurement setting.",
+   "[Text 2] It continues across the ridge as the fixed hollow and filled marks are compared, so students distinguish derived and recorded amplitudes.",
+   "[Text 3] The cursor retraces the ridge slope, so students see why peak size needs measurement context."
+  ],
+  "controls": "",
+  "data": "E32; historical report, schematic ridge",
+  "rationale": "Paired marks foreground the distinction between what the instrument recorded and a derived estimate.",
+  "talk": [
+   "The smaller value is a calculation.",
+   "Mounting location affects what is measured.",
+   "Here the reported number is a peak. We next compare two ways to describe extremes.",
+   "The cursor scans a schematic ridge. The solid and hollow marks report measured and calculated values respectively."
+  ],
+  "plan_refs": [
+   "5.1.5"
+  ],
+  "evidence": [
+   "E32"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 1,
+  "id": "tallest-and-shortest",
+  "kind": "analogy",
+  "concept": "extremes",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1,
+  "headline": "Lowering one platform changes the span under the roof.",
+  "text": [
+   "The roof height stays fixed."
+  ],
+  "labels": [
+   "Roof",
+   "Lowest platform"
+  ],
+  "visual": "Three parcel platforms and a fixed top beam at height 4. Moves: the lowest platform descends at a steady lift speed while the top beam stays fixed.",
+  "animation": [
+   "[Text 1] The bottom platform lowers as the ruler between it and the roof lengthens, so students see the span grow from only one end.",
+   "[Remember] The platform rises back at the same speed and the span shortens, so students see the roof height need not change."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Roof and low platform stand for highest and lowest values. The floor is a reference that this analogy keeps below all objects.",
+  "talk": [
+   "The same roof height can sit above different clearances.",
+   "The span uses two endpoints.",
+   "Real readings may fall below their zero reference too."
+  ],
+  "plan_refs": [
+   "5.1.5"
+  ],
+  "evidence": [],
+  "remember": "An extreme from zero and the span between two extremes answer different questions."
+ },
+ {
+  "topic": 1,
+  "id": "peak-span",
+  "kind": "definition",
+  "concept": "extremes",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.65,
+  "headline": "Peak-to-peak measures the full span between extremes.",
+  "text": [
+   "Minimum = smallest value. Maximum = largest value.",
+   "D: 2 − (−2) = 4 m/s². Absolute peak = max of magnitudes = 2 m/s²."
+  ],
+  "labels": [
+   "Acceleration m/s²",
+   "Full span"
+  ],
+  "visual": "D on ±2 m/s², with two rulers for the full span and the distance from zero. Moves: stems stream left one per beat while the guides extend from the extremes of the completed frame.",
+  "animation": [
+   "[Text 1] The D stems file into the bracket, then the extreme guides travel to the lowest and highest stems, so students locate both endpoints.",
+   "[Text 2] The endpoints feed into the subtraction as the full-span ruler expands and the separate zero-based ruler extends to magnitude two.",
+   "[Remember] The record replays as both rulers follow the completed frame, separating the full span from the maximum magnitude."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D",
+  "rationale": "Showing both arrows on one scale prevents confusion between the full span and an absolute peak.",
+  "talk": [
+   "You know minimum and maximum from Part 4. Use only this window here.",
+   "The largest magnitude could be a negative reading.",
+   "A negative lowest reading is subtracted with its sign."
+  ],
+  "plan_refs": [
+   "5.1.5",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Peak-to-peak subtracts the minimum from the maximum. Absolute peak uses the largest magnitude from zero."
+ },
+ {
+  "topic": 1,
+  "id": "extremes-with-offset",
+  "kind": "signal",
+  "concept": "extremes",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.4,
+  "headline": "A shift changes the absolute peak but keeps the span.",
+  "text": [
+   "D + 4 has an absolute peak of 6 m/s².",
+   "The peak-to-peak span stays 4 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "D and D + 4 on common −2 to 6 m/s² axes, zero line and a translating span bracket. Moves: stems feed left once per beat while the offset view lifts steadily.",
+  "animation": [
+   "[Text 1] The replay rises as its new top approaches 6, so students track the growing distance from fixed zero.",
+   "[Text 2] The interval bracket rises at the same rate as the stems beneath it, so students see its length stay fixed.",
+   "[Remember] Both replays advance with the two rulers recalculating at complete windows, so students compare which measurement shifts."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D and +4 variant",
+  "rationale": "Students can see one arrow change length while the other changes position only.",
+  "talk": [
+   "The difference between any pair is unchanged by the shift.",
+   "The largest magnitude now lies farther from zero.",
+   "That reference choice will matter for comparing peaks with level."
+  ],
+  "plan_refs": [
+   "5.1.5",
+   "LO2",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "A constant offset preserves peak-to-peak but can change absolute peak."
+ },
+ {
+  "topic": 1,
+  "id": "why-rms",
+  "kind": "why",
+  "concept": "",
+  "stage": "Apply",
+  "format": "I",
+  "minutes": 1.25,
+  "headline": "Why learn RMS? A vibration law defines action and limit values.",
+  "text": [
+   "Great Britain: hand-arm vibration action value 2.5 m/s², limit 5 m/s².",
+   "Both values use 8-hour exposure.",
+   "RMS measures vibration size for comparison with exposure limits."
+  ],
+  "labels": [
+   "Action 2.5 m/s²",
+   "Limit 5 m/s²",
+   "Schematic"
+  ],
+  "visual": "Schematic handheld tool beside a static regulatory comparison. Moves: its eccentric rotor turns clockwise at a steady illustrative rate, making the housing tremble around its centre.",
+  "animation": [
+   "[Text 1] The eccentric rotor drives a small oscillation in the handle while students read the action and limit values.",
+   "[Text 2] The rotor continues turning beside an exposure clock that sweeps steadily, so students see the role of exposure duration.",
+   "[Text 3] The housing keeps moving around its centre as the clock advances, illustrating why a size measure belongs in the comparison."
+  ],
+  "controls": "",
+  "data": "E10; Regulation 4 and Schedule 1 as originally made",
+  "rationale": "A standard gives a use for the magnitude measure, and its time label prevents mixing daily values with a single reading.",
+  "talk": [
+   "These are Great Britain’s daily exposure values as originally made.",
+   "The rule uses RMS acceleration in three directions and exposure duration.",
+   "Our classroom calculation uses one short trace in one direction."
+  ],
+  "plan_refs": [
+   "5.1.6"
+  ],
+  "evidence": [
+   "E10"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 1,
+  "id": "walking-out-and-back",
+  "kind": "analogy",
+  "concept": "rms",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.2,
+  "headline": "Walking out and back takes effort at zero net distance.",
+  "text": [
+   "Two metres out. Two metres back."
+  ],
+  "labels": [
+   "Start",
+   "Turnaround"
+  ],
+  "visual": "A walker on a marked two-metre floor strip with outlined return footprints. Moves: the walker paces right to the turnaround then left to the start at the same walking speed.",
+  "animation": [
+   "[Text 1] The walker steps two metres out, turns and retraces the route, so students see activity in both directions.",
+   "[Remember] Another out-and-back pass consumes the same effort on the return, so students distinguish signed change from movement size."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Opposing trips map to signed swings and the footprints preserve both contributions. Effort makes cancellation intuitive before the formula.",
+  "talk": [
+   "The two legs of the trip cancel as displacement.",
+   "Both legs still happened.",
+   "Walking effort is not a square-law measurement. The calculation comes next."
+  ],
+  "plan_refs": [
+   "5.1.6"
+  ],
+  "evidence": [],
+  "remember": "Large swings can cancel in the mean while still contributing to overall vibration."
+ },
+ {
+  "topic": 1,
+  "id": "root-mean-square",
+  "kind": "definition",
+  "concept": "rms",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 2.2,
+  "headline": "RMS measures the size of swings around zero.",
+  "text": [
+   "RMS = √(mean of squared samples).",
+   "B: √((16 + 16) ÷ 8) = 2.00 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "B on ±4 m/s² and an eight-sample window above the square and root calculation. Moves: B advances left one stem per beat and unsigned areas descend from the filled frame.",
+  "animation": [
+   "[Text 1] Each signed stem runs in and projects a square with positive area, so students see both swing directions count.",
+   "[Text 2] The two equal areas flow into the sum after the last stem and the root result returns to B on the acceleration scale.",
+   "[Remember] B replays with the complete-window readout beside it, showing zero crossings and sign cannot cancel RMS."
+  ],
+  "controls": "",
+  "data": "synthetic: shared B, population calculation",
+  "rationale": "Separating area from length makes the calculation visible while returning acceleration units at the end.",
+  "talk": [
+   "The negative stem contributes sixteen, just like the positive stem.",
+   "Include all six zeros in the divisor.",
+   "RMS² equals mean² plus SD². At mean zero, RMS equals SD."
+  ],
+  "plan_refs": [
+   "5.1.6",
+   "LO1",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "RMS keeps the original unit and equals SD when the mean is zero."
+ }
+]

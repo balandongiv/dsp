@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/0f798da4de418447",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\swing-middle\\helium_r1"
+}

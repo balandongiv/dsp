@@ -1,0 +1,145 @@
+[
+  {
+    "slide": "angle-offset",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "text": [
+        "Investigators found a 21° misalignment in a replacement sensor on Lion Air flight 610.",
+        "It was one of several factors in the accident."
+      ],
+      "animation": [
+        "On arrival the dial shows only the black calibration reference and the separate replacement sensor body.",
+        "The amber pointer moves into view and stops 21° from the reference. Draw the arc between the pointers. [Text 1]",
+        "Hold both pointers in place as a small diagram shows the amber reading going to the flight system. [Text 2]"
+      ]
+    }
+  },
+  {
+    "slide": "ozone-flag",
+    "new_scene": true,
+    "why": "Students see why the measurements were doubted and can distinguish the later finding from the original flag.",
+    "new_row": {
+      "text": [
+        "NASA flagged Antarctic ozone readings below 180 Dobson units (DU) as doubtful.",
+        "A ground station also disagreed with them.",
+        "In 1985 other researchers announced the ozone hole. The low readings were real."
+      ],
+      "visual": "Vertical ozone ruler in DU at left with an amber 180 cutoff. Blue satellite marks and a grey ground marker share the ruler. A dated report sits face down at right.",
+      "labels": [
+        "180 DU cutoff",
+        "Satellite",
+        "Ground station",
+        "About 300 DU",
+        "1985 report"
+      ],
+      "controls": "",
+      "animation": [
+        "Draw the ruler and lock the amber line at 180 DU.",
+        "Slide blue readings below 180 and clip amber flags to them without moving the readings. [Text 1]",
+        "Lower the grey ground marker to about 300 DU. Span the disagreement with a bracket. [Text 2]",
+        "Turn over the separate 1985 report on the right. Keep both readings and the flags visible. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "wearable-loss",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "text": [
+        "Classification means sorting examples into groups.",
+        "Researchers estimated the missing sensor input.",
+        "Across seven tasks, performance stayed within 5% of the complete-data result. Individual estimates could still be wrong."
+      ],
+      "animation": [
+        "Run both blue cards into the classifier. Pin its result above the exit. [Text 1]",
+        "Unplug the lower lane. Leave its slot visibly empty as the next upper card arrives.",
+        "Slide a dashed green card into that slot. Run the pair and dock the result beneath the first. [Text 2]",
+        "Join the two results with a bracket carrying the study comparison. Keep the green card dashed. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "ai-objection",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "text": [
+        "Researchers tested AI models called transformers against simpler ways to estimate missing readings.",
+        "Transformers helped when the signal changed direction often.",
+        "They showed no advantage when it moved in one direction."
+      ],
+      "animation": [
+        "Both gaps are open. Keep the study results hidden. [Text 1]",
+        "Trace the upper strip to each turn, reversing the direction arrow each time. Attach the first result to those arrows. [Text 2]",
+        "Follow the lower strip with one unchanged arrow. Attach the second result and leave both gaps open. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "preprocessing-cleanup",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A spike may record a real event. Check its cause before removing it.",
+      "text": [
+        "Denoise and filter (Part 7).",
+        "Remove offset and drift.",
+        "Handle gaps and outliers."
+      ],
+      "animation": [
+        "Show the complete schematic with each transparent layer still lying over the same blue trace.",
+        "Lift the grey ripple layer and park it above the bench while the blue shape remains below. [Text 1]",
+        "Lift the orange baseline layer in the same direction and return the blue centreline to its reference. [Text 2]",
+        "Lift the amber overlay halfway, keeping the gap and spike outlined to leave their treatment open. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "preprocessing-organisation",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Matching clocks lets us compare sensors at the same instant. Separate sections let us study each operating state.",
+      "text": [
+        "Resample, align and scale (alignment in Parts 10 and 12).",
+        "Separate artifacts and segment.",
+        "Part 5 covers windows."
+      ],
+      "animation": [
+        "Bring the two channel strips under one clock and stretch their rulers to a common displayed scale. [Text 1]",
+        "Peel the translucent interference layer away from the second strip before placing a divider at its marked change. [Text 2]",
+        "Keep the resulting sequence of sections in order as the section at the right is moved forward for analysis. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "recap-route",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "text": [
+        "Inspect the record. Flag the peak.",
+        "Check a reference or log.",
+        "Record the decision."
+      ],
+      "animation": [
+        "Bring the cover's peak back from the upper trace and attach its time and value to a review card. [Text 1]",
+        "Open the tray with a calibration check, a gap test and an event log symbol, then align the event time with the peak. [Text 2]",
+        "Move a decision tag to the copy and leave the raw amber point visible in the upper panel. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "handover",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "animation": [
+        "Slide a timestamped impact report beside the amber point so its time aligns with the point's vertical guide.",
+        "Move the eraser away from the trace and stamp the review card, leaving the amber point at its original height. [Text 1]"
+      ]
+    }
+  }
+]

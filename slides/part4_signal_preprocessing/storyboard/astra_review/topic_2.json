@@ -1,0 +1,277 @@
+[
+  {
+    "slide": "quality",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The three checks give a clear route.",
+    "animation": "The target and time strip anticipate distinct comparisons.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-error-sources",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Say the timing result was faulty. Avoid an absolute claim about calculations.",
+    "animation": "Move the measured marker on a clock rather than racing actual particles.",
+    "case": "Excellent chain example. A loose connection and exact tie exceed the checked description.",
+    "trim": "shorten",
+    "new_row": {
+      "animation": [
+        "Advance the two timing markers until the recorded neutrino time appears earlier. Add a question mark. [Text 1]",
+        "Follow the lamp from the clock to the fibre. Outline the faulty element and freeze the stopwatch. [Text 2]",
+        "Trace the timing path backwards to the clock and leave the fibre highlighted. [Text 3]"
+      ],
+      "talk": [
+        "The apparent speed depended on measured time.",
+        "CERN traced the result to the fibre timing system.",
+        "Follow the whole measurement path."
+      ]
+    }
+  },
+  {
+    "slide": "error-sources",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The examples locate faults without requiring electronics vocabulary beyond the labels.",
+    "animation": "Keeping each intermediate trace helps isolate where damage starts.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-accuracy-precision",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Smoothness is a surface property. Precision requires repeats.",
+    "animation": "Replace the magic second ruler with the displaced lens that caused the error.",
+    "case": "Strong accuracy example. The link to precision needs qualification.",
+    "trim": "shorten",
+    "new_row": {
+      "animation": [
+        "Sweep a light spot along the smooth blue curve. [Text 1]",
+        "Overlay the planned curve. Enlarge the lens displacement of 1.3 mm beside it and blur the star. [Text 2]",
+        "Trace the gap between the two curves from centre to edge. [Text 3]"
+      ],
+      "talk": [
+        "The mirror was very smooth.",
+        "The testing lens was misplaced.",
+        "Smoothness does not measure repeatability. The darts show that next."
+      ]
+    }
+  },
+  {
+    "slide": "target",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The hidden centre separates grouping from truth.",
+    "animation": "The shutters work if the darts stay fixed as the covers rise.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "accuracy-distance",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The sign explanation supports independent revision.",
+    "animation": "Moving the bracket into the subtraction prevents sign reversal.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "precision-spread",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Same conditions is the essential qualification.",
+    "animation": "Keeping the middle cross while the ends move to the equation preserves the sample.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-error-types",
+    "verdict": "wrong",
+    "gain": 3,
+    "wording": "State the denominator condition first. Random scatter can differ across groups.",
+    "animation": "Five invented repeat readings replace the actual comparison. Hold the two rates instead.",
+    "case": "Relevant evidence of unequal miss rates. It cannot isolate random and systematic components.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Consider only oximeter readings of 92–96%.",
+        "Blood oxygen was below 88% in 11.7% of tests in Black patients and 3.6% in White patients.",
+        "Learn to check for patterns in errors."
+      ],
+      "animation": [
+        "Bracket 92–96% on the clip scale. [Text 1]",
+        "Mark the blood threshold below 88%. Shade about 12 of 100 dots above and 4 below. [Text 2]",
+        "Align the two rows at the left and bracket the difference in shaded lengths. [Text 3]"
+      ],
+      "talk": [
+        "Both groups use the same oximeter interval.",
+        "These are rates in the first cohort.",
+        "The rates alone cannot show how much scatter each group had."
+      ]
+    }
+  },
+  {
+    "slide": "random-error",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The warning about a coincidental zero is valuable.",
+    "animation": "Use the zero dot as written. It distinguishes no error from missing data.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "systematic-error",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Separate the common shift from the small random differences.",
+    "animation": "The arrow to the group centre carries the systematic component clearly.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "remember": "The errors vary slightly around +2 mm/s. Averaging reduces scatter but leaves the common shift."
+    }
+  },
+  {
+    "slide": "repeat-trials",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "This comparison repeats the previous two sets.",
+    "animation": "The converging marks work but duplicate the arithmetic. Cut this replay first.",
+    "case": "",
+    "trim": "drop first",
+    "new_row": null
+  },
+  {
+    "slide": "why-reliability",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Agreement alone cannot select a correct probe.",
+    "animation": "Leave all three dials unresolved when they disagree.",
+    "case": "Strong reliability trigger. The report supports disconnection and a wider sequence of causes.",
+    "trim": "shorten",
+    "new_row": {
+      "animation": [
+        "Settle ice on the probes while the three needles initially agree. [Text 1]",
+        "Spread the needles apart and switch off the autopilot lamp. [Text 2]",
+        "Draw one question mark across the whole group. Leave every needle visible. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "reliable-record",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Avoid implying a calibrated overall reliability score.",
+    "animation": "Replace the lowest gauge rule with a visible failed comparison.",
+    "case": "",
+    "trim": "keep",
+    "new_row": {
+      "animation": [
+        "Fill 18 of 20 slots. Leave two hollow and raise the first gauge to 90%. [Text 1]",
+        "Overlay the repeat run and highlight the matching traces. [Text 2]",
+        "Slide the reference underneath and bracket the shared miss. [Text 3]",
+        "Keep the bracket amber and the matching traces visible. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "why-snr",
+    "verdict": "wrong",
+    "gain": 3,
+    "wording": "Explain the different SNR definition on screen.",
+    "animation": "A zero counter implies no possible false alarms. Keep the reported rate visible.",
+    "case": "Relevant detection example with a different statistic. Avoid converting 24 to dB.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "LIGO detected a gravitational wave in 2015.",
+        "Matched-filter SNR was 24. Estimated false alarm rate was below one per 203,000 years.",
+        "Learn to compare signal and noise. Our power ratio uses a different definition."
+      ],
+      "animation": [
+        "Trace the noisy record as the two discs merge above it. [Text 1]",
+        "Highlight the short wave and raise the gauge to 24. Hold the rate beside it. [Text 2]",
+        "Dim the discs and overlay the wave on the same noise. Keep 24 attached to the detection. [Text 3]"
+      ],
+      "talk": [
+        "This is a matched-filter result.",
+        "The rate is an estimate.",
+        "Our next example uses a simple power ratio."
+      ]
+    }
+  },
+  {
+    "slide": "cafe-voice",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The unchanged voice isolates the role of background noise.",
+    "animation": "The disappearing word works visually. Perception is only an analogy for power.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "wanted-and-noise",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The word here confines addition to this model.",
+    "animation": "The descending grey segment shows signed noise clearly.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "signal-power",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Squared units and equal weighting are both explicit.",
+    "animation": "Sharing eight squares among four slots explains the average.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "power-ratio",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Clarify why the tenth-height relationship holds here.",
+    "animation": "Scaled copies make the matched shapes visible.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Signal-to-noise ratio (SNR) = signal power ÷ noise power.",
+        "Here every noise sample is one tenth of its signal sample. Noise power = 2 ÷ 100 = 0.02.",
+        "SNR = 2 ÷ 0.02 = 100."
+      ]
+    }
+  },
+  {
+    "slide": "decibel-ladder",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The zero dB warning prevents the most likely mistake.",
+    "animation": "The fixed grey denominator anchors the ladder.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "motor-trace",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The three numerical landmarks agree with the power calculation.",
+    "animation": "Hold the sine fixed as gain rises. The final jagged trace earns the slider.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  }
+]

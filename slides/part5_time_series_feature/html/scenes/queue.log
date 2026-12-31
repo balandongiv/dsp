@@ -1,0 +1,177 @@
+23:22:23 9343 why-robust medium round 1 failed 237s I seem to be encountering an error. Can I try something else for you?
+23:22:23 9341 why-muscle-magnitudes medium round 1 failed 237s I encountered an error doing what you asked. Could you try again?
+23:22:34 9342 small-and-big-parcels medium round 1 OK 248s 
+23:23:09 9342 parcel-middle medium round 1 failed 35s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+23:26:29 9341 why-muscle-magnitudes helium round 1 failed 245s I seem to be encountering an error. Can I try something else for you?
+23:27:01 9343 why-robust helium round 1 failed 278s I encountered an error doing what you asked. Could you try again?
+23:27:09 9342 parcel-middle helium round 1 failed 240s I encountered an error doing what you asked. Could you try again?
+23:34:44 9341 why-crest medium round 1 failed 495s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 0 characters']
+23:38:26 9341 why-crest helium round 1 failed 222s I encountered an error doing what you asked. Could you try again?
+23:38:45 9343 group-height medium round 1 failed 703s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+23:39:37 9342 why-other-ratios medium round 1 failed 747s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 45 characters']
+23:42:13 9343 group-height helium round 1 failed 209s I seem to be encountering an error. Can I try something else for you?
+23:43:52 9342 why-other-ratios helium round 1 failed 255s I encountered an error doing what you asked. Could you try again?
+23:48:41 9341 why-clipping medium round 1 OK 615s 
+23:52:03 9341 swing-middle medium round 1 failed 201s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+23:52:47 9342 why-crossings medium round 1 failed 534s I encountered an error doing what you asked. Could you try again?
+23:56:18 9341 swing-middle helium round 1 OK 256s 
+23:56:41 9343 doorway-limit medium round 1 failed 867s I seem to be encountering an error. Can I try something else for you?
+23:59:15 9342 why-crossings helium round 1 failed 388s I seem to be encountering an error. Can I try something else for you?
+00:01:47 9343 doorway-limit helium round 1 OK 306s 
+00:04:18 9343 why-hjorth medium round 1 failed 150s I encountered an error doing what you asked. Could you try again?
+00:05:06 9341 why-tkeo medium round 1 OK 527s 
+00:07:30 9342 struck-bell medium round 1 failed 495s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 0 characters']
+00:08:08 9343 why-hjorth helium round 1 OK 230s 
+00:11:36 9342 struck-bell helium round 1 failed 245s I seem to be encountering an error. Can I try something else for you?
+00:12:41 9341 why-muscle-magnitudes medium round 2 failed 455s I seem to be encountering an error. Can I try something else for you?
+00:16:29 9342 parcel-middle medium round 2 failed 293s I encountered an error doing what you asked. Could you try again?
+00:16:46 9341 why-muscle-magnitudes helium round 2 failed 245s I seem to be encountering an error. Can I try something else for you?
+00:18:49 9341 why-crest medium round 2 failed 122s ['ERROR: mode picker button not found']
+00:19:02 9343 why-robust medium round 2 failed 654s ['ERROR: WebSocketTimeoutException: Connection timed out']
+00:19:47 9343 why-robust helium round 2 failed 44s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+00:21:24 9342 parcel-middle helium round 2 failed 295s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+00:22:25 9341 why-crest helium round 2 failed 217s I seem to be encountering an error. Can I try something else for you?
+00:26:53 9343 group-height medium round 2 failed 426s I seem to be encountering an error. Can I try something else for you?
+00:31:17 9343 group-height helium round 2 failed 264s I encountered an error doing what you asked. Could you try again?
+00:31:20 9342 why-other-ratios medium round 2 failed 596s ['ERROR: WebSocketTimeoutException: Connection timed out']
+00:36:00 9342 why-other-ratios helium round 2 failed 280s I encountered an error doing what you asked. Could you try again?
+00:37:06 9343 struck-bell medium round 2 failed 348s I encountered an error doing what you asked. Could you try again?
+00:37:49 9341 why-crossings medium round 2 OK 923s 
+00:41:29 9343 struck-bell helium round 2 failed 264s I seem to be encountering an error. Can I try something else for you?
+00:48:10 9343 parcel-middle medium round 3 failed 400s I encountered an error doing what you asked. Could you try again?
+00:50:03 9342 why-muscle-magnitudes medium round 3 failed 842s I encountered an error doing what you asked. Could you try again?
+00:52:21 9341 why-robust medium round 3 OK 871s 
+00:52:42 9343 parcel-middle helium round 3 failed 272s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+00:54:43 9342 why-muscle-magnitudes helium round 3 failed 280s I seem to be encountering an error. Can I try something else for you?
+00:57:06 9343 group-height medium round 3 failed 264s I seem to be encountering an error. Can I try something else for you?
+01:00:50 9341 why-crest medium round 3 failed 509s I seem to be encountering an error. Can I try something else for you?
+01:02:29 9343 group-height helium round 3 failed 323s I encountered an error doing what you asked. Could you try again?
+01:05:03 9341 why-crest helium round 3 OK 253s 
+01:10:24 9342 why-other-ratios medium round 3 failed 940s ['GEMINI ERROR, job ended early: Gemini said An error occurred Try again']
+01:14:33 9342 why-other-ratios helium round 3 failed 249s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+01:16:04 9343 struck-bell medium round 3 failed 814s I encountered an error doing what you asked. Could you try again?
+01:21:57 9343 struck-bell helium round 3 failed 353s I encountered an error doing what you asked. Could you try again?
+01:21:58 queue finished
+01:36:40 9343 why-turns medium round 1 OK 779s 
+01:37:06 9342 pencil-route medium round 1 failed 805s I seem to be encountering an error. Can I try something else for you?
+01:37:31 9341 why-waveform-length medium round 1 failed 830s I seem to be encountering an error. Can I try something else for you?
+01:38:06 9341 why-waveform-length helium round 1 failed 35s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+01:38:38 9341 why-shannon medium round 1 failed 32s I seem to be encountering an error. Can I try something else for you?
+01:40:12 9343 why-large-steps medium round 1 failed 211s I seem to be encountering an error. Can I try something else for you?
+01:41:54 9342 pencil-route helium round 1 OK 288s 
+01:43:29 9341 why-shannon helium round 1 failed 290s I seem to be encountering an error. Can I try something else for you?
+01:44:07 9343 why-large-steps helium round 1 OK 235s 
+01:49:15 9342 cups-and-balls medium round 1 failed 441s I seem to be encountering an error. Can I try something else for you?
+01:49:57 9343 drum-orders medium round 1 OK 350s 
+01:52:19 9341 why-pattern-entropy medium round 1 failed 530s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+01:53:09 9343 why-repetition medium round 1 failed 192s I seem to be encountering an error. Can I try something else for you?
+01:54:10 9342 cups-and-balls helium round 1 failed 294s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+01:57:31 9341 why-pattern-entropy helium round 1 failed 312s I encountered an error doing what you asked. Could you try again?
+01:58:53 9343 why-repetition helium round 1 failed 345s I seem to be encountering an error. Can I try something else for you?
+02:02:05 9341 why-preprocessing medium round 1 failed 273s I seem to be encountering an error. Can I try something else for you?
+02:02:25 9342 stencil-repeat medium round 1 failed 495s , 'svg_kb': 31.4, 'js_kb': 12.3} made in script: 0 RETURN: the script looks for ids that do not exist: ['stencil-repeat-notch-', 'stencil-repeat-sm-'] 1 faults 
+02:06:31 9341 why-preprocessing helium round 1 failed 266s I encountered an error doing what you asked. Could you try again?
+02:06:36 9342 stencil-repeat helium round 1 failed 251s I seem to be encountering an error. Can I try something else for you?
+02:10:44 9343 raised-shelf medium round 1 OK 711s 
+02:11:18 9342 cook-several-tastes medium round 1 failed 281s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:13:13 9341 why-combine medium round 1 failed 402s I encountered an error doing what you asked. Could you try again?
+02:16:44 9343 why-step-summary medium round 1 failed 359s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:18:08 9342 cook-several-tastes helium round 1 OK 410s 
+02:18:20 9341 why-combine helium round 1 failed 307s I seem to be encountering an error. Can I try something else for you?
+02:20:40 9341 why-waveform-length medium round 2 failed 140s I encountered an error doing what you asked. Could you try again?
+02:21:49 9343 why-step-summary helium round 1 failed 305s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:25:30 9341 why-waveform-length helium round 2 failed 290s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:26:39 9342 recipe-stages medium round 1 failed 511s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:31:41 9343 why-shannon medium round 2 failed 592s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:34:53 9342 recipe-stages helium round 1 failed 494s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 0 characters']
+02:35:33 9343 why-shannon helium round 2 failed 232s I encountered an error doing what you asked. Could you try again?
+02:37:09 9341 cups-and-balls medium round 2 failed 699s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 61 characters']
+02:39:06 9342 why-pattern-entropy medium round 2 failed 252s I encountered an error doing what you asked. Could you try again?
+02:42:34 9341 cups-and-balls helium round 2 failed 324s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:43:19 9343 why-repetition medium round 2 failed 465s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+02:44:10 9342 why-pattern-entropy helium round 2 failed 304s I encountered an error doing what you asked. Could you try again?
+02:47:20 9343 why-repetition helium round 2 failed 241s I encountered an error doing what you asked. Could you try again?
+02:56:48 9341 why-preprocessing medium round 2 OK 854s 
+02:56:55 9343 why-combine medium round 2 OK 575s 
+02:59:50 9342 stencil-repeat medium round 2 failed 940s ['GEMINI ERROR, job ended early: Gemini said JavaScript FILE: scene.svg.js const ART = `<svg xmlns="http://www.w3.org/20
+03:04:42 9342 stencil-repeat helium round 2 failed 292s I seem to be encountering an error. Can I try something else for you?
+03:07:15 9341 why-step-summary medium round 2 failed 626s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 53 characters']
+03:10:30 9342 recipe-stages medium round 2 failed 348s I encountered an error doing what you asked. Could you try again?
+03:11:34 9341 why-step-summary helium round 2 failed 259s I encountered an error doing what you asked. Could you try again?
+03:15:27 9342 recipe-stages helium round 2 failed 297s I encountered an error doing what you asked. Could you try again?
+03:16:03 9342 cups-and-balls medium round 3 failed 35s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+03:16:31 9343 why-waveform-length medium round 3 failed 1175s 
+03:17:16 9341 why-shannon medium round 3 OK 342s 
+03:20:47 9343 why-waveform-length helium round 3 failed 256s I seem to be encountering an error. Can I try something else for you?
+03:21:44 9341 why-pattern-entropy medium round 3 OK 268s 
+03:23:16 9342 cups-and-balls helium round 3 failed 433s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+03:28:59 9342 why-step-summary medium round 3 OK 342s 
+03:30:01 9341 stencil-repeat medium round 3 failed 496s I seem to be encountering an error. Can I try something else for you?
+03:35:16 9341 stencil-repeat helium round 3 failed 315s I encountered an error doing what you asked. Could you try again?
+03:36:27 9343 why-repetition medium round 3 failed 939s ['GEMINI ERROR, job ended early: Gemini said JavaScript FILE: scene.svg.js const ART = `<svg viewBox="0 236 1920 628" wi
+03:37:38 9342 recipe-stages medium round 3 OK 520s 
+03:39:43 9343 why-repetition helium round 3 failed 196s ['ERROR: ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host mac
+03:39:46 queue finished
+06:58:56 9342 concise-handover medium round 1 failed 625s I encountered an error doing what you asked. Could you try again?
+07:01:04 9341 why-on-sensor medium round 1 failed 753s I encountered an error doing what you asked. Could you try again?
+07:01:27 9341 why-on-sensor helium round 1 failed 22s ['ERROR: RuntimeError: Runtime.evaluate: Cannot find default execution context']
+07:04:24 9342 concise-handover helium round 1 failed 328s I encountered an error doing what you asked. Could you try again?
+07:04:25 9343 why-motor-case medium round 1 failed 954s ['GEMINI ERROR, job ended early: Gemini said An error occurred Try again']
+07:05:10 9341 bearing-mechanism medium round 1 failed 220s ['ERROR: WebSocketTimeoutException: Connection timed out']
+07:07:00 9341 bearing-mechanism helium round 1 failed 110s ['ERROR: mode picker button not found']
+07:07:43 9341 occasional-to-steady medium round 1 failed 42s ['ERROR: WebSocketTimeoutException: Connection timed out']
+07:09:00 9343 why-motor-case helium round 1 OK 275s 
+07:10:18 9342 why-late-damage medium round 1 failed 352s ['ERROR: WebSocketTimeoutException: Connection timed out']
+07:12:34 9341 occasional-to-steady helium round 1 failed 290s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+07:15:36 9342 why-late-damage helium round 1 failed 317s I seem to be encountering an error. Can I try something else for you?
+07:17:04 9343 why-order-blind medium round 1 OK 482s 
+07:23:44 9341 mixed-up-sentence medium round 1 OK 669s 
+07:25:54 9343 road-surface medium round 1 OK 529s 
+07:29:42 9341 why-averaging medium round 1 OK 357s 
+07:30:20 9342 why-new-load medium round 1 failed 883s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 9722 characters']
+07:34:48 9342 why-new-load helium round 1 failed 268s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+07:35:49 9343 stamp-on-stack medium round 1 failed 595s I encountered an error doing what you asked. Could you try again?
+07:38:45 9341 why-waveform-length medium round 1 failed 543s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 76 characters']
+07:39:50 9343 stamp-on-stack helium round 1 OK 241s 
+07:42:30 9342 cups-and-balls medium round 1 failed 461s I encountered an error doing what you asked. Could you try again?
+07:44:21 9341 why-waveform-length helium round 1 failed 336s I seem to be encountering an error. Can I try something else for you?
+07:47:58 9342 cups-and-balls helium round 1 failed 328s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+07:52:35 9341 stencil-repeat medium round 1 failed 494s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 0 characters']
+07:52:37 9343 why-repetition medium round 1 failed 767s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+07:55:56 9341 stencil-repeat helium round 1 failed 200s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+07:57:23 9343 why-repetition helium round 1 failed 286s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:01:23 9342 why-on-sensor medium round 2 failed 805s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:05:10 9342 why-on-sensor helium round 2 failed 226s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:06:26 9343 bearing-mechanism medium round 2 failed 542s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 69 characters']
+08:06:52 9341 concise-handover medium round 2 failed 656s I encountered an error doing what you asked. Could you try again?
+08:11:32 9341 concise-handover helium round 2 failed 280s I encountered an error doing what you asked. Could you try again?
+08:13:16 9342 occasional-to-steady medium round 2 failed 486s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:13:39 9343 bearing-mechanism helium round 2 failed 433s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:15:58 9341 why-late-damage medium round 2 failed 266s I seem to be encountering an error. Can I try something else for you?
+08:18:12 9342 occasional-to-steady helium round 2 OK 296s 
+08:20:13 9341 why-late-damage helium round 2 failed 255s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:22:50 9343 why-new-load medium round 2 failed 551s I seem to be encountering an error. Can I try something else for you?
+08:27:32 9343 why-new-load helium round 2 failed 282s I seem to be encountering an error. Can I try something else for you?
+08:31:13 9342 why-waveform-length medium round 2 OK 781s 
+08:31:31 9341 cups-and-balls medium round 2 failed 677s I encountered an error doing what you asked. Could you try again?
+08:36:38 9341 cups-and-balls helium round 2 failed 308s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+08:39:47 9341 why-on-sensor medium round 3 failed 189s I encountered an error doing what you asked. Could you try again?
+08:41:59 9343 stencil-repeat medium round 2 failed 866s I encountered an error doing what you asked. Could you try again?
+08:43:40 9341 why-on-sensor helium round 3 OK 233s 
+08:45:56 9342 why-repetition medium round 2 OK 883s 
+08:50:17 9343 stencil-repeat helium round 2 failed 498s encil-repeat-film-clip', 'stencil-repeat-print-1', 'stencil-repeat-print-2', 'stencil-repeat-svg', 'stencil-repeat-table-legs', 'stencil-repeat-wall'] 1 faults 
+08:53:05 9341 concise-handover medium round 3 failed 564s I seem to be encountering an error. Can I try something else for you?
+08:58:02 9341 concise-handover helium round 3 failed 297s I'm having a hard time fulfilling your request. Can I help you with something else instead?
+09:00:19 9343 why-late-damage medium round 3 failed 602s ['GEMINI ERROR, job ended early: no new text for 8 minutes at 86 characters']
+09:00:54 9343 why-late-damage helium round 3 failed 35s I seem to be encountering an error. Can I try something else for you?
+09:01:35 9342 bearing-mechanism medium round 3 failed 939s ['GEMINI ERROR, job ended early: Gemini said An error occurred Try again']
+09:06:33 9342 bearing-mechanism helium round 3 failed 298s I seem to be encountering an error. Can I try something else for you?
+09:11:01 9341 why-new-load medium round 3 failed 779s I seem to be encountering an error. Can I try something else for you?
+09:15:54 9341 why-new-load helium round 3 failed 293s I encountered an error doing what you asked. Could you try again?
+09:17:43 9343 cups-and-balls medium round 3 failed 1009s ['ERROR: WebSocketTimeoutException: Connection timed out']
+09:22:12 9342 stencil-repeat medium round 3 failed 939s ['GEMINI ERROR, job ended early: Gemini said JavaScript FILE: scene.svg.js const ART = ` <svg id="stencil-repeat-svg" vi
+09:24:43 9343 cups-and-balls helium round 3 failed 420s I seem to be encountering an error. Can I try something else for you?
+09:25:55 9342 stencil-repeat helium round 3 OK 223s 
+09:25:59 queue finished
+09:35:52 9342 why-late-damage medium round 1 failed 356s ['ERROR: WebSocketTimeoutException: Connection timed out']
+09:36:59 9342 why-late-damage helium round 1 failed 66s I seem to be encountering an error. Can I try something else for you?

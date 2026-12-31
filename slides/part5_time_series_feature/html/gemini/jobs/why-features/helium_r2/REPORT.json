@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/8e45f646b7508278",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\why-features\\helium_r2"
+}

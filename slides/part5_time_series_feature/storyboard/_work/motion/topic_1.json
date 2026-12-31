@@ -1,0 +1,1414 @@
+[
+  {
+    "topic": 1,
+    "id": "segment-and-level",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Windows and level",
+    "text": [
+      "Choose a span before calculating. Compare centre, spread, extremes and vibration level."
+    ],
+    "labels": [],
+    "visual": "Eight-card blue outline. Keep covered and current cards at full opacity and future cards at 40%. Enlarge the frame drawing on the active card.",
+    "animation": [
+      "Bring the frame forward and brighten its border where it encloses a short strip."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Students need to see that every summary begins with a choice of samples.",
+    "talk": [
+      "First mark the part of the record we will use.",
+      "Then ask a question that one number can answer.",
+      "Some answers ignore rare events."
+    ],
+    "plan_refs": [
+      "5.1"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "why-fixed",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.1,
+    "headline": "Why learn fixed windows? A sleep stage gets one 30-second label.",
+    "text": [
+      "WHO describes 30 s scoring epochs.",
+      "A stage occupying more than half the epoch supplies its label.",
+      "Fixed windows give the scorer a consistent unit to label."
+    ],
+    "labels": [
+      "30 s epoch",
+      "Schematic"
+    ],
+    "visual": "Sleep-scoring strip and fixed epoch rails. Moves: an unscaled recording cursor travels uniformly from left to right through each 30 s epoch.",
+    "animation": [
+      "[Text 1] The cursor sweeps from one fixed boundary to the next so students see an epoch as a complete segment.",
+      "[Text 2] The same sweep traces the schematic majority span inside its rails, so students can locate the part that decides the label.",
+      "[Text 3] The cursor crosses into the next bounded interval, so students see how a fixed window supplies one scoring decision."
+    ],
+    "controls": "",
+    "data": "E36; guideline and schematic majority rule",
+    "rationale": "Sleep scoring needs a repeatable unit of time before it produces a label.",
+    "talk": [
+      "An epoch is one scoring segment.",
+      "The rule uses duration within the segment.",
+      "Notice who sets the boundaries before the label is computed."
+    ],
+    "plan_refs": [
+      "5.1.1"
+    ],
+    "evidence": [
+      "E36"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "train-frame",
+    "kind": "analogy",
+    "concept": "windows",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "One train pane frames only part of the view.",
+    "text": [
+      "Posts outside the pane stay out of the count."
+    ],
+    "labels": [
+      "Train pane",
+      "Passing posts"
+    ],
+    "visual": "Blue train pane passing an amber line of evenly spaced posts, four visible per stop. Moves: the carriage rolls left to right at an even illustrative pace between stops.",
+    "animation": [
+      "[Text 1] The carriage rolls past the poles so students see entries at the leading edge and departures at the rear.",
+      "[Remember] It rolls a full pane width to the next stop so students see a fresh group of four poles."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The pane is sample membership, posts are samples and the width sets how many can enter.",
+    "talk": [
+      "Count the posts you can see at each stop.",
+      "Real samples have values as well as positions.",
+      "We set the step size ourselves when calculating."
+    ],
+    "plan_refs": [
+      "5.1.1"
+    ],
+    "evidence": [],
+    "remember": "A window selects a contiguous part of the record for one calculation."
+  },
+  {
+    "topic": 1,
+    "id": "fixed-window",
+    "kind": "definition",
+    "concept": "windows",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "A window is a consecutive group of samples.",
+    "text": [
+      "Fixed blocks move by one full block each time.",
+      "At 4 samples/s, 4 samples cover a 1 s block."
+    ],
+    "labels": [
+      "Sample index",
+      "Block width N"
+    ],
+    "visual": "Twelve index dots on one line under a blue four-position bracket. Moves: a recorder feeds dots left at four dots per display second while the bracket advances by a full block.",
+    "animation": [
+      "[Text 1] The first four dots stream underneath the bracket, which advances a complete block after the fourth dot, so students see the contiguous grouping.",
+      "[Text 2] The next four dots feed in while the first block sends its count and sample rate into the division, making one second.",
+      "[Remember] The last block advances into place while its duration drops over the indices it covers, showing equal block lengths."
+    ],
+    "controls": "",
+    "data": "synthetic: twelve teaching positions",
+    "rationale": "The exact end indices show adjacent blocks share no samples, avoiding an inclusive-boundary error.",
+    "talk": [
+      "A block contains four samples here.",
+      "Its duration is four sample periods, although the first and last timestamps are three periods apart.",
+      "A short event can straddle a block boundary."
+    ],
+    "plan_refs": [
+      "5.1.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Nonoverlapping fixed blocks assign each included sample to exactly one block."
+  },
+  {
+    "topic": 1,
+    "id": "fixed-window-signal",
+    "kind": "signal",
+    "concept": "windows",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "A short event can fall across two blocks.",
+    "text": [
+      "Samples 4 and 5 belong to different blocks."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Blue eight-stem replay over indices 1–8, −1 to 4 m/s². Block boundaries after indices 4 and 8. Moves: samples feed left at one per display beat and the fixed-block cursor advances with them.",
+    "animation": [
+      "The first stems travel left under the advancing cursor so students see the first block fill.",
+      "[Text 1] The two tall stems arrive on either side of the boundary, so students see one event split across blocks.",
+      "[Remember] The second block keeps filling beyond the tall stems as the first exits, showing what the boundary leaves apart."
+    ],
+    "controls": "",
+    "data": "synthetic: two adjacent event samples",
+    "rationale": "The divided stems give a reason to move by less than one block.",
+    "talk": [
+      "The boundary is set by our computation.",
+      "There is no physical break between the two event samples.",
+      "A smaller step gives another view of this pair."
+    ],
+    "plan_refs": [
+      "5.1.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A fixed boundary can split one event across two calculations."
+  },
+  {
+    "topic": 1,
+    "id": "why-slide",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.1,
+    "headline": "Why learn sliding windows? Wearable activity labels need a suitable span.",
+    "text": [
+      "A body-sensor study found that 1–2 s balanced speed and accuracy best in its tests.",
+      "Sporadic activities were harder to capture this way.",
+      "A sliding window must span enough of the movement to support a label."
+    ],
+    "labels": [
+      "Tested balance",
+      "1–2 s",
+      "Schematic"
+    ],
+    "visual": "Walking wearer beside an unscaled recording strip and fixed 1–2 s study annotation. Moves: the wearer walks left to right at a steady pace and an unscaled cursor advances alongside.",
+    "animation": [
+      "[Text 1] The wearer walks while a cursor advances through a schematic recording, so students identify the span studied.",
+      "[Text 2] The walker continues at the same pace while the strip scrolls, so students distinguish the study limitation from the schematic.",
+      "[Text 3] The cursor sweeps onward as the walking continues, so students see why a span must represent the activity."
+    ],
+    "controls": "",
+    "data": "E6; body-worn activity study",
+    "rationale": "A real implementation chose its duration from a trade-off rather than treating all segment sizes as equal.",
+    "talk": [
+      "The recommendation came from the activities and sensors in that study.",
+      "The paper questions use for sporadic activities.",
+      "We now separate frame width from how far it moves."
+    ],
+    "plan_refs": [
+      "5.1.2"
+    ],
+    "evidence": [
+      "E6"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "moving-window",
+    "kind": "definition",
+    "concept": "windows",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.9,
+    "headline": "A sliding window can keep samples from its previous position.",
+    "text": [
+      "Overlap is the sample count shared by consecutive frames.",
+      "Length N = 4, step h = 2, overlap = N − h = 2."
+    ],
+    "labels": [
+      "Old frame",
+      "New frame",
+      "Shared pair"
+    ],
+    "visual": "Indices 1–6, a solid four-dot bracket and a dashed previous position. Amber marks the shared pair. Moves: the sample stream advances one position per beat and the bracket steps right after every second addition.",
+    "animation": [
+      "[Text 1] Four dots enter the bracket and the next two push it to indices 3–6, so students see which two stayed inside.",
+      "[Text 2] The sliding frame carries its width and step into the subtraction, and the result lands on the shared pair.",
+      "[Remember] The dots keep feeding as the sweep repeats, so students notice a half-window step preserves half the membership."
+    ],
+    "controls": "",
+    "data": "synthetic: six teaching positions",
+    "rationale": "Holding the old frame in place makes overlap a count of shared samples rather than a visual impression.",
+    "talk": [
+      "The same pane now moves less than its width.",
+      "When the step equals the length there is no overlap.",
+      "Repeated samples mean neighbouring results are related."
+    ],
+    "plan_refs": [
+      "5.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "With step h smaller than length N, consecutive windows share N − h samples."
+  },
+  {
+    "topic": 1,
+    "id": "moving-window-signal",
+    "kind": "signal",
+    "concept": "windows",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A two-sample step can keep the short event together.",
+    "text": [
+      "Samples 4 and 5 both fit in the frame from 3 to 6.",
+      "Shared readings make adjacent results related."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Eight-stem event replay on −1 to 4 m/s² with dashed previous positions. Moves: the waveform feeds right to left one stem per beat and the bracket advances in two- or four-stem steps.",
+    "animation": [
+      "The stems feed into the first bracket so students can count the distance to its next position.",
+      "[Text 1] The next two arrivals push the bracket to indices 3–6, so students see the two tall stems together.",
+      "[Text 2] The next step carries two earlier readings onward, making the shared membership visible.",
+      "[Remember] The recorder replays under the selected step size so students compare how the event travels through the frames."
+    ],
+    "controls": "Step mode buttons: 2 or 4 samples; start at 2",
+    "data": "synthetic: same two-sample event",
+    "rationale": "Reusing the same trace isolates the effect of the step size.",
+    "talk": [
+      "The event itself has not moved.",
+      "Only the membership of the frame changes.",
+      "The step button shows the earlier split again."
+    ],
+    "plan_refs": [
+      "5.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Overlap can capture an event together, but neighbouring summaries then reuse some samples."
+  },
+  {
+    "topic": 1,
+    "id": "feature-definition",
+    "kind": "definition",
+    "concept": "windows",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A feature is one number that describes a chosen property of a window.",
+    "text": [
+      "Samples 3 to 6 hold 0, 4, 4, 0 m/s².",
+      "Largest reading: 4 m/s². It does not say when the event came."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Feature"
+    ],
+    "visual": "Eight-stem event plot, indices 1–8 and −1 to 4 m/s², with a blue four-sample bracket and a peak readout. Moves: the recorder advances one stem per beat and the bracket advances by two once it has a complete group.",
+    "animation": [
+      "[Text 1] The bracket moves onto samples 3–6 as the second tall stem arrives, so students see the complete group.",
+      "[Text 2] Both tall stems sweep under the maximum ruler and one value travels to the readout, so students see how the location disappears.",
+      "[Remember] The next stems enter and the complete-window peak is recalculated, showing how the summary follows the window."
+    ],
+    "controls": "",
+    "data": "synthetic: same two-sample event",
+    "rationale": "Students need the central word of the lecture before they meet the first feature, and this window already lies on the screen. The fading positions show at once what a feature leaves out.",
+    "talk": [
+      "The property comes first: here we asked how large the readings get.",
+      "A different question gives a different feature from the same four samples.",
+      "A person or a small chip can compare one number much faster than a whole record.",
+      "Keep the record, because the number has lost the timing."
+    ],
+    "plan_refs": [
+      "5.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A feature describes one property of a window and drops the rest. Keep the source record."
+  },
+  {
+    "topic": 1,
+    "id": "why-centre",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Why learn the mean and median? A gust cannot name a hurricane.",
+    "text": [
+      "The hurricane threshold is a 1-minute mean wind of 64 knots.",
+      "A short gust alone does not decide the name.",
+      "The mean describes sustained wind. The median offers a separate typical-value summary."
+    ],
+    "labels": [
+      "1 minute",
+      "64 knots",
+      "Schematic"
+    ],
+    "visual": "Schematic windsock with a separate minute-average threshold reference. Moves: air ribbons stream left to right at a steady illustrative pace while the windsock flutters.",
+    "animation": [
+      "[Text 1] Wind streams through the windsock as the reference stays fixed so students read the averaging interval.",
+      "[Text 2] The fabric flutters in the continuing flow so students distinguish an instantaneous movement from the threshold rule.",
+      "[Text 3] The ribbons keep travelling as the clock hand sweeps through its schematic interval, so students see why the definition needs a mean."
+    ],
+    "controls": "",
+    "data": "E31; glossary rule, schematic icons",
+    "rationale": "The standard gives a concrete choice of centre and purpose before students compare two definitions.",
+    "talk": [
+      "The glossary specifies a one-minute mean, not a median.",
+      "The median comparison is our teaching question.",
+      "Keep the time span attached to the reported number.",
+      "The hurricane definition uses the mean. The comparison with a median is our classroom link."
+    ],
+    "plan_refs": [
+      "5.1.3"
+    ],
+    "evidence": [
+      "E31"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "sharing-parcels",
+    "kind": "analogy",
+    "concept": "centre-and-spread",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Sharing blocks and sorting stacks answer different questions.",
+    "text": [
+      "Sharing keeps the total. Sorting keeps every original stack."
+    ],
+    "labels": [
+      "Equal share",
+      "Middle pair"
+    ],
+    "visual": "Two benches each hold stacks of 1, 1, 3 and 7. Moves: blocks travel one per beat across the left bench while right-hand stacks roll into height order.",
+    "animation": [
+      "[Text 1] High stacks give blocks to low stacks on the left as whole stacks roll into rank on the right, so students compare which objects change height.",
+      "[Remember] The left reaches equal height as the right middle stacks slide together, letting students compare an equal share with the middle pair."
+    ],
+    "controls": "",
+    "data": "illustration: block heights for comparison",
+    "rationale": "Blocks are values, the level line is equal sharing and the central pair is ordered rank. The two benches keep the operations distinct.",
+    "talk": [
+      "You know these centres from Part 4.",
+      "The tall stack supplies many blocks but only one rank.",
+      "The analogy uses whole positive blocks. Readings can be negative and fractional."
+    ],
+    "plan_refs": [
+      "5.1.3"
+    ],
+    "evidence": [],
+    "remember": "Mean preserves the total in an equal share. Median depends on ordered position."
+  },
+  {
+    "topic": 1,
+    "id": "window-mean",
+    "kind": "definition",
+    "concept": "centre-and-spread",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.55,
+    "headline": "The mean gives each sample an equal share of the total.",
+    "text": [
+      "Mean = sum of samples ÷ sample count.",
+      "For −2, −1, +1, +2, the mean is 0 m/s²."
+    ],
+    "labels": [
+      "Acceleration m/s²",
+      "Equal share"
+    ],
+    "visual": "Four signed stems at ±2 m/s², with a blue trailing bracket and a tray for signed unit chips. Moves: stems feed left one per beat while chips travel down from the complete frame.",
+    "animation": [
+      "[Text 1] Positive and negative chips descend from the four run-in stems and pair off, so students see the addition.",
+      "[Text 2] The remaining total travels into the division by the sample count and zero returns as an overlay at the centre.",
+      "[Remember] The recorder replays behind the complete frame so students can see the same balance form again."
+    ],
+    "controls": "",
+    "data": "synthetic: four teaching readings",
+    "rationale": "Opposite chips expose cancellation in a signal, which the stack analogy could not show.",
+    "talk": [
+      "You know the mean from Part 4. Here its inputs come from one window.",
+      "All four samples get equal weight.",
+      "Zero mean leaves the swing amplitudes unknown."
+    ],
+    "plan_refs": [
+      "5.1.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A zero mean can result from cancellation between large positive and negative readings."
+  },
+  {
+    "topic": 1,
+    "id": "window-median",
+    "kind": "definition",
+    "concept": "centre-and-spread",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.6,
+    "headline": "The median is the middle of the ordered sample values.",
+    "text": [
+      "Odd count: middle value. Even count: halfway between the two middle values.",
+      "(−1 + 1) ÷ 2 = 0 m/s²."
+    ],
+    "labels": [
+      "Sorted values",
+      "Middle pair"
+    ],
+    "visual": "A four-stem running strip above a sorted row and a mark midway between the middle ranks. Moves: the four values arrive at one per beat and their copies slide horizontally into rank.",
+    "animation": [
+      "[Text 1] Each arriving stem sends a copy down into rank, so students see which positions count as the middle.",
+      "[Text 2] The middle pair rolls together and its values travel into the average, which drops back between the two stems.",
+      "[Remember] Another sweep sends the same values into rank in recorder order, so students see why position in the recording is irrelevant."
+    ],
+    "controls": "",
+    "data": "synthetic: same four teaching values",
+    "rationale": "Sorting copies preserves time order and separates a rank-based answer from sharing.",
+    "talk": [
+      "You know the median from Part 4. Sort the values of this window only.",
+      "The middle can be a value nobody recorded.",
+      "The next comparison keeps these centres and changes one reading."
+    ],
+    "plan_refs": [
+      "5.1.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A very large sample can move the mean while leaving the median’s middle ranks unchanged."
+  },
+  {
+    "topic": 1,
+    "id": "centres-on-record",
+    "kind": "signal",
+    "concept": "centre-and-spread",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "One changed sample can separate the two centres.",
+    "text": [
+      "Record D: both centres are 0 m/s².",
+      "Replace the seventh value by 20: mean 2.25, median 0."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Two D traces on matched −2 to 20 m/s² axes, trailing eight-sample windows and centre indicators. Moves: both recorders feed left one stem per beat and their centre lines respond to each complete window.",
+    "animation": [
+      "[Text 1] The calm recordings feed until eight samples fill both frames, so students see the mean and median coincide at zero.",
+      "[Text 2] The changed seventh stem rises to 20 on the lower replay and pulls the mean up once the frame is full, while the median holds.",
+      "[Remember] Both streams replay and the spike enters again, so students can compare the two centres at the same position."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and D with one spike",
+    "rationale": "A single substitution separates the centres with all other values held fixed.",
+    "talk": [
+      "The total grows by eighteen across eight samples.",
+      "The two central values are still −1 and +1.",
+      "Neither centre reports the new high point directly."
+    ],
+    "plan_refs": [
+      "5.1.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "If a replacement stays beyond the middle ranks, the median can remain fixed while the mean changes."
+  },
+  {
+    "topic": 1,
+    "id": "why-spread",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.15,
+    "headline": "Why learn spread? A study linked low beat-interval SD with risk.",
+    "text": [
+      "In a small sepsis study, SD of 17 ms or less in a 20-minute recording went with higher mortality risk.",
+      "Spread summarises how much the intervals between beats vary."
+    ],
+    "labels": [
+      "20-minute record",
+      "17 ms cut-off",
+      "Schematic"
+    ],
+    "visual": "A drawing of a heart beside an unscaled cursor and fixed reported SD cutoff. Moves: the schematic heart contracts and relaxes at a steady illustrative beat while the cursor travels right.",
+    "animation": [
+      "[Text 1] The heart keeps contracting while an unscaled recording cursor runs, so students distinguish the cohort statistic from the picture.",
+      "[Text 2] The cursor traverses the observation strip beside successive contractions, so students see why a spread of intervals describes a property a single beat cannot."
+    ],
+    "controls": "",
+    "data": "E37; cohort association from the abstract",
+    "rationale": "Spread answers whether intervals vary, even when their centre alone tells little.",
+    "talk": [
+      "The paper describes a cohort result.",
+      "The uncertainty was wide.",
+      "A single patient’s outcome cannot be inferred from this number."
+    ],
+    "plan_refs": [
+      "5.1.4"
+    ],
+    "evidence": [
+      "E37"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "window-variance",
+    "kind": "definition",
+    "concept": "centre-and-spread",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.75,
+    "headline": "Variance is the mean squared distance from the mean.",
+    "text": [
+      "D: squared distances total 20 (m/s²)².",
+      "Variance = 20 ÷ 8 = 2.5 (m/s²)²."
+    ],
+    "labels": [
+      "Mean 0",
+      "Eight samples"
+    ],
+    "visual": "D on ±2 m/s² with a complete-window bracket and squares rooted at the mean line. Moves: the eight stems feed left one per beat and the squared distances flow downward during the calculation.",
+    "animation": [
+      "[Text 1] D runs into the bracket and the distances from its mean grow into area squares, so students can count the total area.",
+      "[Text 2] The areas flow into the numerator and the sample count into the denominator, and the average returns beneath the complete window.",
+      "[Remember] The recorder starts another pass while the area squares contract and reform, keeping the squared unit visible."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D, population calculation",
+    "rationale": "The square tiles show why large departures have more influence and why the units change.",
+    "talk": [
+      "The centre is zero for this record.",
+      "Every sample supplies one squared departure.",
+      "We describe the entire window, so divide by eight."
+    ],
+    "plan_refs": [
+      "5.1.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Population variance divides total squared departures by the number of samples N."
+  },
+  {
+    "topic": 1,
+    "id": "window-sd",
+    "kind": "definition",
+    "concept": "centre-and-spread",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.45,
+    "headline": "Standard deviation puts spread back in the original unit.",
+    "text": [
+      "SD = √variance.",
+      "For D, SD = √2.5 = 1.58 m/s²."
+    ],
+    "labels": [
+      "Square area 2.5",
+      "Side 1.58"
+    ],
+    "visual": "D window and its variance square beside the original-unit ruler. Moves: the D recorder feeds left at one sample per beat while the variance square projects its side down onto the ruler.",
+    "animation": [
+      "[Text 1] The window fills as the mean-square area grows from its distances, then the square projects its side to show the root operation.",
+      "[Text 2] The area value feeds into the root and its result travels back to the original-unit scale beside the trace.",
+      "[Remember] A new sweep redraws the distances as the side guide follows the same spread, so students see the return to m/s²."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D, population calculation",
+    "rationale": "Changing the area into its side length gives a reason for the square root.",
+    "talk": [
+      "You know standard deviation from Part 4. Here it measures spread within the selected window.",
+      "The units return to acceleration.",
+      "Hold this value for comparison with an offset record."
+    ],
+    "plan_refs": [
+      "5.1.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Take the square root of variance to express spread in the signal’s unit."
+  },
+  {
+    "topic": 1,
+    "id": "spread-with-offset",
+    "kind": "signal",
+    "concept": "centre-and-spread",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.45,
+    "headline": "Lifting the whole record keeps the same spread.",
+    "text": [
+      "D and D + 4 both have SD 1.58 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Two D strips on a shared −2 to 6 m/s² scale and complete-window centre guides. Moves: each stream feeds left at one stem per beat and the upper replay rises by four units with its centre.",
+    "animation": [
+      "The original stems advance under their centre guide so students can track an individual distance.",
+      "[Text 1] The translated replay rises with its centre as the eight stems arrive, so the attached distance arrows retain their lengths.",
+      "[Remember] Both streams replay side by side and recalculation returns the same spread despite their different centres."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and its +4 offset variant",
+    "rationale": "The stable arrow lengths separate the effect of a shift from a change in spread.",
+    "talk": [
+      "Every distance to the record’s own mean is unchanged.",
+      "Variance stays 2.5 too.",
+      "An absolute measurement from zero will behave differently."
+    ],
+    "plan_refs": [
+      "5.1.4",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A constant offset moves the mean while preserving every departure from that mean."
+  },
+  {
+    "topic": 1,
+    "id": "why-extremes",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Why learn peaks? A dam and its ridge gave different values.",
+    "text": [
+      "At Pacoima Dam in 1971, one record reached 1.17 g.",
+      "Removing the ridge effect in a calculation gave 0.4 g.",
+      "A peak records the largest motion at its location."
+    ],
+    "labels": [
+      "Recorded 1.17 g",
+      "Calculated 0.4 g",
+      "Schematic"
+    ],
+    "visual": "Schematic sectional ridge and fixed measured and calculated peak markers. Moves: a schematic survey cursor travels left to right across the ridge at constant display speed.",
+    "animation": [
+      "[Text 1] The cursor traverses the ridge profile towards the marked station, so students locate the measurement setting.",
+      "[Text 2] It continues across the ridge as the fixed hollow and filled marks are compared, so students distinguish derived and recorded amplitudes.",
+      "[Text 3] The cursor retraces the ridge slope, so students see why peak size needs measurement context."
+    ],
+    "controls": "",
+    "data": "E32; historical report, schematic ridge",
+    "rationale": "Paired marks foreground the distinction between what the instrument recorded and a derived estimate.",
+    "talk": [
+      "The smaller value is a calculation.",
+      "Mounting location affects what is measured.",
+      "Here the reported number is a peak. We next compare two ways to describe extremes.",
+      "The cursor scans a schematic ridge. The solid and hollow marks report measured and calculated values respectively."
+    ],
+    "plan_refs": [
+      "5.1.5"
+    ],
+    "evidence": [
+      "E32"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "tallest-and-shortest",
+    "kind": "analogy",
+    "concept": "extremes",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Lowering one platform changes the span under the roof.",
+    "text": [
+      "The roof height stays fixed."
+    ],
+    "labels": [
+      "Roof",
+      "Lowest platform"
+    ],
+    "visual": "Three parcel platforms and a fixed top beam at height 4. Moves: the lowest platform descends at a steady lift speed while the top beam stays fixed.",
+    "animation": [
+      "[Text 1] The bottom platform lowers as the ruler between it and the roof lengthens, so students see the span grow from only one end.",
+      "[Remember] The platform rises back at the same speed and the span shortens, so students see the roof height need not change."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Roof and low platform stand for highest and lowest values. The floor is a reference that this analogy keeps below all objects.",
+    "talk": [
+      "The same roof height can sit above different clearances.",
+      "The span uses two endpoints.",
+      "Real readings may fall below their zero reference too."
+    ],
+    "plan_refs": [
+      "5.1.5"
+    ],
+    "evidence": [],
+    "remember": "An extreme from zero and the span between two extremes answer different questions."
+  },
+  {
+    "topic": 1,
+    "id": "peak-span",
+    "kind": "definition",
+    "concept": "extremes",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.65,
+    "headline": "Peak-to-peak measures the full span between extremes.",
+    "text": [
+      "Minimum = smallest value. Maximum = largest value.",
+      "D: 2 − (−2) = 4 m/s². Absolute peak = max of magnitudes = 2 m/s²."
+    ],
+    "labels": [
+      "Acceleration m/s²",
+      "Full span"
+    ],
+    "visual": "D on ±2 m/s², with two rulers for the full span and the distance from zero. Moves: stems stream left one per beat while the guides extend from the extremes of the completed frame.",
+    "animation": [
+      "[Text 1] The D stems file into the bracket, then the extreme guides travel to the lowest and highest stems, so students locate both endpoints.",
+      "[Text 2] The endpoints feed into the subtraction as the full-span ruler expands and the separate zero-based ruler extends to magnitude two.",
+      "[Remember] The record replays as both rulers follow the completed frame, separating the full span from the maximum magnitude."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D",
+    "rationale": "Showing both arrows on one scale prevents confusion between the full span and an absolute peak.",
+    "talk": [
+      "You know minimum and maximum from Part 4. Use only this window here.",
+      "The largest magnitude could be a negative reading.",
+      "A negative lowest reading is subtracted with its sign."
+    ],
+    "plan_refs": [
+      "5.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Peak-to-peak subtracts the minimum from the maximum. Absolute peak uses the largest magnitude from zero."
+  },
+  {
+    "topic": 1,
+    "id": "extremes-with-offset",
+    "kind": "signal",
+    "concept": "extremes",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "A shift changes the absolute peak but keeps the span.",
+    "text": [
+      "D + 4 has an absolute peak of 6 m/s².",
+      "The peak-to-peak span stays 4 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "D and D + 4 on common −2 to 6 m/s² axes, zero line and a translating span bracket. Moves: stems feed left once per beat while the offset view lifts steadily.",
+    "animation": [
+      "[Text 1] The replay rises as its new top approaches 6, so students track the growing distance from fixed zero.",
+      "[Text 2] The interval bracket rises at the same rate as the stems beneath it, so students see its length stay fixed.",
+      "[Remember] Both replays advance with the two rulers recalculating at complete windows, so students compare which measurement shifts."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and +4 variant",
+    "rationale": "Students can see one arrow change length while the other changes position only.",
+    "talk": [
+      "The difference between any pair is unchanged by the shift.",
+      "The largest magnitude now lies farther from zero.",
+      "That reference choice will matter for comparing peaks with level."
+    ],
+    "plan_refs": [
+      "5.1.5",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A constant offset preserves peak-to-peak but can change absolute peak."
+  },
+  {
+    "topic": 1,
+    "id": "why-rms",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn RMS? A vibration law defines action and limit values.",
+    "text": [
+      "Great Britain: hand-arm vibration action value 2.5 m/s², limit 5 m/s².",
+      "Both values use 8-hour exposure.",
+      "RMS measures vibration size for comparison with exposure limits."
+    ],
+    "labels": [
+      "Action 2.5 m/s²",
+      "Limit 5 m/s²",
+      "Schematic"
+    ],
+    "visual": "Schematic handheld tool beside a static regulatory comparison. Moves: its eccentric rotor turns clockwise at a steady illustrative rate, making the housing tremble around its centre.",
+    "animation": [
+      "[Text 1] The eccentric rotor drives a small oscillation in the handle while students read the action and limit values.",
+      "[Text 2] The rotor continues turning beside an exposure clock that sweeps steadily, so students see the role of exposure duration.",
+      "[Text 3] The housing keeps moving around its centre as the clock advances, illustrating why a size measure belongs in the comparison."
+    ],
+    "controls": "",
+    "data": "E10; Regulation 4 and Schedule 1 as originally made",
+    "rationale": "A standard gives a use for the magnitude measure, and its time label prevents mixing daily values with a single reading.",
+    "talk": [
+      "These are Great Britain’s daily exposure values as originally made.",
+      "The rule uses RMS acceleration in three directions and exposure duration.",
+      "Our classroom calculation uses one short trace in one direction."
+    ],
+    "plan_refs": [
+      "5.1.6"
+    ],
+    "evidence": [
+      "E10"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "walking-out-and-back",
+    "kind": "analogy",
+    "concept": "rms",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "Walking out and back takes effort at zero net distance.",
+    "text": [
+      "Two metres out. Two metres back."
+    ],
+    "labels": [
+      "Start",
+      "Turnaround"
+    ],
+    "visual": "A walker on a marked two-metre floor strip with outlined return footprints. Moves: the walker paces right to the turnaround then left to the start at the same walking speed.",
+    "animation": [
+      "[Text 1] The walker steps two metres out, turns and retraces the route, so students see activity in both directions.",
+      "[Remember] Another out-and-back pass consumes the same effort on the return, so students distinguish signed change from movement size."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Opposing trips map to signed swings and the footprints preserve both contributions. Effort makes cancellation intuitive before the formula.",
+    "talk": [
+      "The two legs of the trip cancel as displacement.",
+      "Both legs still happened.",
+      "Walking effort is not a square-law measurement. The calculation comes next."
+    ],
+    "plan_refs": [
+      "5.1.6"
+    ],
+    "evidence": [],
+    "remember": "Large swings can cancel in the mean while still contributing to overall vibration."
+  },
+  {
+    "topic": 1,
+    "id": "root-mean-square",
+    "kind": "definition",
+    "concept": "rms",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.2,
+    "headline": "RMS measures the size of swings around zero.",
+    "text": [
+      "RMS = √(mean of squared samples).",
+      "B: √((16 + 16) ÷ 8) = 2.00 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "B on ±4 m/s² and an eight-sample window above the square and root calculation. Moves: B advances left one stem per beat and unsigned areas descend from the filled frame.",
+    "animation": [
+      "[Text 1] Each signed stem runs in and projects a square with positive area, so students see both swing directions count.",
+      "[Text 2] The two equal areas flow into the sum after the last stem and the root result returns to B on the acceleration scale.",
+      "[Remember] B replays with the complete-window readout beside it, showing zero crossings and sign cannot cancel RMS."
+    ],
+    "controls": "",
+    "data": "synthetic: shared B, population calculation",
+    "rationale": "Separating area from length makes the calculation visible while returning acceleration units at the end.",
+    "talk": [
+      "The negative stem contributes sixteen, just like the positive stem.",
+      "Include all six zeros in the divisor.",
+      "RMS² equals mean² plus SD². At mean zero, RMS equals SD."
+    ],
+    "plan_refs": [
+      "5.1.6",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "RMS keeps the original unit and equals SD when the mean is zero."
+  },
+  {
+    "topic": 1,
+    "id": "same-rms",
+    "kind": "signal",
+    "concept": "rms",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.8,
+    "headline": "The same RMS can hide very different peaks.",
+    "text": [
+      "A smooth and B two impacts both read 2.00 m/s² RMS.",
+      "Their absolute peaks are 2.83 and 4.00 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Smooth A",
+      "Two impacts B"
+    ],
+    "visual": "A and B on common ±4 m/s² axes, matched eight-sample frames and RMS and peak guides. A marked shaft sits beside A. Moves: the shaft turns clockwise once per eight sample beats and draws one cycle of A while both recorders feed left one stem per beat.",
+    "animation": [
+      "[Text 1] A undulates while B enters as isolated tall stems, so students see equal RMS once both windows fill.",
+      "[Text 2] The peak guides extend from zero as standout stems pass the cursor, so students compare their heights.",
+      "[Remember] The two traces replay together as the feature lines settle again, making the difference between level and peak visible."
+    ],
+    "controls": "",
+    "data": "synthetic: shared A and B, illustrative acceleration",
+    "rationale": "The matched scale reveals an information loss that gives the next topic a purpose.",
+    "talk": [
+      "Both sums of squares equal thirty-two.",
+      "The larger peak can still matter mechanically.",
+      "A level badge cannot tell you whether the peaks repeat."
+    ],
+    "plan_refs": [
+      "5.1.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Two records can have equal RMS even when one has substantially larger peaks."
+  },
+  {
+    "topic": 1,
+    "id": "why-muscle-magnitudes",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.05,
+    "headline": "Why learn magnitude summaries? A prosthesis study used two.",
+    "text": [
+      "Researchers used 200 ms muscle-signal windows.",
+      "They calculated mean absolute value and the log detector among several inputs.",
+      "The two features summarise how much muscle activity is in each window."
+    ],
+    "labels": [
+      "200 ms",
+      "Inputs",
+      "Schematic"
+    ],
+    "visual": "A schematic prosthesis beside an unscaled muscle-signal recorder and a 200 ms method annotation. Moves: the prosthetic fingers open and close at a gentle demonstration pace while the cursor sweeps right.",
+    "animation": [
+      "[Text 1] The fingers flex as the unscaled recorder runs through the labelled interval, illustrating the method input.",
+      "[Text 2] The fingers extend while the cursor sweeps onward, so students connect the same window to two summaries.",
+      "[Text 3] The hand closes again as another trace segment moves past, showing how magnitudes can be summarised in more than one way."
+    ],
+    "controls": "",
+    "data": "E15; method, no gain assigned to either input",
+    "rationale": "This case explains why two magnitude summaries might enter the same design.",
+    "talk": [
+      "The study used both among several candidates.",
+      "We look at what they calculate.",
+      "The source provides no isolated advantage for either here."
+    ],
+    "plan_refs": [
+      "5.1.7"
+    ],
+    "evidence": [
+      "E15"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "small-and-big-parcels",
+    "kind": "analogy",
+    "concept": "magnitude",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "A nearly empty parcel can change a combined score.",
+    "text": [
+      "A simple total and a linked product react differently to one small parcel."
+    ],
+    "labels": [
+      "Filled parcels",
+      "Nearly empty parcel"
+    ],
+    "visual": "Two matching sets of transparent parcels drain into an addition vessel and a product pictogram. Moves: one parcel in each set drains downward at an even trickle while both outputs track its fill.",
+    "animation": [
+      "[Text 1] One parcel drains as the sum vessel falls slightly and the product volume contracts, so students compare the influence of a nearly empty parcel.",
+      "[Remember] The same parcel refills and the product volume grows back, so students see why one small input weighs more in the product."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Fill levels represent magnitudes. The linked string stands for a product, while the stacked card stands for a sum.",
+    "talk": [
+      "An empty parcel contributes nothing to the total but collapses a product.",
+      "The picture only shows the direction of change.",
+      "The square-root or log steps need their own numerical example."
+    ],
+    "plan_refs": [
+      "5.1.7"
+    ],
+    "evidence": [],
+    "remember": "A geometric summary gives near-zero magnitudes more influence than an ordinary average does."
+  },
+  {
+    "topic": 1,
+    "id": "mav-definition",
+    "kind": "definition",
+    "concept": "magnitude",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.45,
+    "headline": "Mean absolute value averages the magnitudes.",
+    "text": [
+      "MAV = mean of absolute sample values.",
+      "B: (4 + 4) ÷ 8 = 1.00 m/s²."
+    ],
+    "labels": [
+      "Magnitude",
+      "Eight samples"
+    ],
+    "visual": "B on ±4 m/s² above a magnitude lane and eight-sample bracket. Moves: stems feed in from the right one per beat and negatives pivot about zero into the magnitude lane.",
+    "animation": [
+      "[Text 1] The negative pulse pivots up as B fills the window, so students see it contributes the same magnitude as its positive counterpart.",
+      "[Text 2] The two heights travel into the sum when the frame fills, and the divided result returns beside the magnitude lane.",
+      "[Remember] The replay feeds another set beneath the same bracket and the full-frame average updates, showing the contribution from zeros."
+    ],
+    "controls": "",
+    "data": "synthetic: shared record B",
+    "rationale": "Reflecting the negative stem distinguishes rectification from squaring.",
+    "talk": [
+      "The sign is gone before averaging.",
+      "All zero readings remain in the count.",
+      "Compare the result with RMS 2.00 from the same samples."
+    ],
+    "plan_refs": [
+      "5.1.7",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "MAV keeps the sensor unit and cannot cancel positive and negative readings."
+  },
+  {
+    "topic": 1,
+    "id": "log-detector-definition",
+    "kind": "definition",
+    "concept": "magnitude",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.8,
+    "headline": "The log detector averages on a log scale.",
+    "text": [
+      "Take ln of each magnitude, average, then apply exp.",
+      "Magnitudes 1 and 4 give exp(ln(4) ÷ 2) = 2 m/s²."
+    ],
+    "labels": [
+      "Log scale",
+      "Magnitude m/s²"
+    ],
+    "visual": "Two teaching magnitudes on paired original and log rulers with a return arrow from the average. Moves: the two sample heights feed left one per beat and their numerical values travel down the paired scales.",
+    "animation": [
+      "[Text 1] The two readings enter the frame and project onto the log ruler, where their marks slide to their log positions.",
+      "[Text 2] The log positions converge on their midpoint and the exponential carries the result back to the original magnitude scale.",
+      "[Remember] Both sample heights run in again, and students see the transformed midpoint sets the returned value."
+    ],
+    "controls": "",
+    "data": "synthetic: two assigned teaching magnitudes",
+    "rationale": "The midpoint on the log ruler shows where the geometric mean comes from.",
+    "talk": [
+      "Use the numbers expressed in one unit and return the result in that unit.",
+      "ln of zero is undefined. Use a small positive floor before taking logs.",
+      "The result can depend on which floor you choose."
+    ],
+    "plan_refs": [
+      "5.1.7",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "The log detector reports magnitude in the original unit. A zero magnitude needs a positive floor."
+  },
+  {
+    "topic": 1,
+    "id": "magnitudes-on-record",
+    "kind": "signal",
+    "concept": "magnitude",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Equal RMS can give different mean magnitudes.",
+    "text": [
+      "A smooth: MAV 1.71. B two impacts: MAV 1.00. C one-sided: MAV 1.50 m/s².",
+      "Each has RMS 2.00 m/s²."
+    ],
+    "labels": [
+      "Absolute acceleration m/s²",
+      "Sample index"
+    ],
+    "visual": "A, B and C magnitude plots from 0 to 4 m/s², indices 1–8, with matched windows and live MAV and RMS. Moves: all three records feed left one stem per beat as negative values fold up at entry.",
+    "animation": [
+      "[Text 1] The three different magnitude profiles fill their windows and drive distinct average heights, so students compare the MAV readouts.",
+      "[Text 2] The same profiles replay as their squared contributions accumulate, returning equal RMS on each completed frame.",
+      "[Remember] The streams keep advancing and both summaries recalculate from complete frames, so students see what each responds to."
+    ],
+    "controls": "",
+    "data": "synthetic: shared A, B and C",
+    "rationale": "Three records expose the information that a choice of magnitude summary retains.",
+    "talk": [
+      "The two impacts leave six zeros in B.",
+      "Those zeros pull down its MAV.",
+      "A squared calculation gives large readings more weight."
+    ],
+    "plan_refs": [
+      "5.1.7",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "At the same RMS, a sparse impact record can have a lower MAV than a smoother record."
+  },
+  {
+    "topic": 1,
+    "id": "why-robust",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.2,
+    "headline": "Why learn robust spread? Spikes can contaminate a noise estimate.",
+    "text": [
+      "A neural-recording method used the median absolute filtered voltage divided by 0.6745.",
+      "It used five one-second chunks to estimate noise for detection.",
+      "A robust spread measure reduces the effect of spikes on the noise estimate."
+    ],
+    "labels": [
+      "Five chunks",
+      "Noise estimate",
+      "Schematic"
+    ],
+    "visual": "Unscaled schematic filtered voltage strip divided into five chunks with a fixed method annotation. Moves: a sampling cursor travels left to right at an even display pace across the chunks.",
+    "animation": [
+      "[Text 1] The cursor sweeps through the unscaled strip beside the estimator, so students identify the voltage readings it summarises.",
+      "[Text 2] It crosses each of the five chunk boundaries in turn, so students see where the noise estimate draws its samples.",
+      "[Text 3] The cursor keeps advancing without an outcome marker, so students can focus on why the study used a median-based estimate."
+    ],
+    "controls": "",
+    "data": "E16; estimator as reported; a full centred MAD and IQR are classroom links",
+    "rationale": "The case puts a median-based number in its practical job of estimating typical background variation.",
+    "talk": [
+      "The method uses median absolute voltage after prior processing.",
+      "For our own definition we will subtract the median first.",
+      "Other preprocessing methods are covered in later parts.",
+      "Centred MAD and IQR are our classroom extensions of this median-based example."
+    ],
+    "plan_refs": [
+      "5.1.8"
+    ],
+    "evidence": [
+      "E16"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 1,
+    "id": "parcel-middle",
+    "kind": "analogy",
+    "concept": "robust-spread",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.3,
+    "headline": "An oversized parcel can leave the middle of the belt unchanged.",
+    "text": [
+      "The middle band stays where it was."
+    ],
+    "labels": [
+      "Ordered parcels",
+      "Middle band"
+    ],
+    "visual": "A left-to-right belt feeds eight ordered parcels under a middle-band bracket. Moves: the belt carries one parcel per beat and the tallest parcel extends vertically as it passes.",
+    "animation": [
+      "[Text 1] The tallest parcel stretches upward near the end of the belt while the middle parcels pass beneath the same bracket, so students track what stays in the band.",
+      "[Remember] The belt makes another pass and the middle heights travel unchanged under the band, showing how the extreme can escape the summary."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Parcel order maps to sorted values and the blue bracket to the middle half. The oversized parcel maps to a rare extreme.",
+    "talk": [
+      "The last parcel still ranks last after it grows.",
+      "This picture explains rank-based spread.",
+      "Raw samples can arrive in any order, unlike the sorted belt."
+    ],
+    "plan_refs": [
+      "5.1.8"
+    ],
+    "evidence": [],
+    "remember": "A measure tied to middle ranks can stay stable despite an extreme value."
+  },
+  {
+    "topic": 1,
+    "id": "mad-definition",
+    "kind": "definition",
+    "concept": "robust-spread",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.75,
+    "headline": "MAD is the median distance from the median.",
+    "text": [
+      "For D, the median is 0 m/s².",
+      "The two middle distances are 1 and 2. MAD = 1.5 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Distance from median"
+    ],
+    "visual": "D at ±2 m/s² above a lane of ordered absolute distances. Moves: D feeds left at one stem per beat and its distances slide from the filled window into rank.",
+    "animation": [
+      "[Text 1] D runs into a full frame and the median line settles where the signed stems split evenly.",
+      "[Text 2] Distances drop from the median line, slide into rank and send their middle pair into the average, which lands in the MAD readout.",
+      "[Remember] The D replay advances as each new complete frame recalculates the distance summary, so students see which part of the distribution counts."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D",
+    "rationale": "The first median centres distance, the second chooses a typical distance. Animating both keeps them distinct.",
+    "talk": [
+      "MAD means median absolute deviation in this lecture.",
+      "For Gaussian data, multiply MAD by 1.4826 to estimate SD.",
+      "This scale can stay low even when a rare impact is real."
+    ],
+    "plan_refs": [
+      "5.1.8",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Large MAD means a wider typical distance from the median, in the signal’s unit."
+  },
+  {
+    "topic": 1,
+    "id": "iqr-definition",
+    "kind": "definition",
+    "concept": "robust-spread",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.8,
+    "headline": "IQR spans the middle half of the ordered values.",
+    "text": [
+      "IQR = Q₃ − Q₁. Q₁ and Q₃ are the 25% and 75% points.",
+      "D: 1.25 − (−1.25) = 2.5 m/s²."
+    ],
+    "labels": [
+      "Lower quartile",
+      "Upper quartile"
+    ],
+    "visual": "D sorted on ranks 1–8 and heights −2 to 2 m/s², below its running window. Moves: samples feed left at one per beat and ranked copies travel horizontally into order.",
+    "animation": [
+      "[Text 1] Each stem copies down into the ordered row and the two quartile pointers slide to their rank fractions, so students locate the middle half.",
+      "[Text 2] Interpolated heights travel into the subtraction and the result returns to the bracket between them.",
+      "[Remember] On replay the copies sort again and the bracket follows the updated quartile positions, showing which spread is measured."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D with linear quartiles",
+    "rationale": "The worked interpolation fixes the convention and the interval arrow shows which part of the record it describes.",
+    "talk": [
+      "You know IQR from Part 4. Here we calculate it for the window.",
+      "We use linear quartiles at ranks one plus seven times the fraction.",
+      "Different software conventions may give different small-sample quartiles."
+    ],
+    "plan_refs": [
+      "5.1.8",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "IQR uses two quartiles and says little about values far outside them."
+  },
+  {
+    "topic": 1,
+    "id": "robust-before-after",
+    "kind": "before_after",
+    "concept": "robust-spread",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.85,
+    "headline": "One large sample can leave both robust spreads unchanged.",
+    "text": [
+      "D with sample 7 raised to 20: MAD 1.5, IQR 2.5 m/s², both unchanged.",
+      "RMS rises from 1.58 to 7.21 m/s². SD rises from 1.58 to 6.85 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Original and edited D on matched −2 to 20 m/s² axes, with eight-sample brackets and four live summaries. Moves: the two streams feed left at one stem per beat while the edited seventh grows to 20.",
+    "animation": [
+      "[Text 1] Both windows fill and the rising seventh stem leaves the ranked middle positions intact, so MAD and IQR settle at the same values.",
+      "[Text 2] As the spike feeds through again, its square expands and pulls both RMS and SD upwards on the full frame.",
+      "[Remember] Both streams keep advancing while the robust bracket and squared summaries track the complete frames, showing their different responses."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and one-sample spike",
+    "rationale": "The matched plots connect the change in just one sample to the coexistence of stable and sensitive measures.",
+    "talk": [
+      "A robust measure helps when a glitch is not representative of background.",
+      "A real impact can also sit outside the middle ranks.",
+      "The changed sample is the place to inspect before interpreting the numbers."
+    ],
+    "plan_refs": [
+      "5.1.8",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Stable MAD and IQR tell us about typical spread. They can hide a rare real impact."
+  },
+  {
+    "topic": 1,
+    "id": "rare-event-limit",
+    "kind": "limits",
+    "concept": "robust-spread",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Typical spread cannot settle the cause of a large reading.",
+    "text": [
+      "Keep the sample and inspect its neighbours before choosing a treatment."
+    ],
+    "labels": [
+      "Unusual reading",
+      "Nearby samples"
+    ],
+    "visual": "Edited D with a highlighted stem, neighbouring samples and an eight-sample trailing bracket. Moves: the waveform scrolls evenly left while a second cursor replays the local neighbourhood from left to right.",
+    "animation": [
+      "[Text 1] The tall stem enters the bracket and travels past its two neighbours, so students inspect timing around the exceptional reading.",
+      "[Remember] The local cursor retraces the rise and fall while the full stream replays, so students see what typical spread leaves undecided."
+    ],
+    "controls": "",
+    "data": "synthetic: local crop of edited D, context placeholders",
+    "rationale": "The topic closes by separating description from diagnosis before students interpret large peaks.",
+    "talk": [
+      "The large sample might be a genuine strike.",
+      "A cable or logger event might also explain it.",
+      "The next topic compares that peak with the level of its own record."
+    ],
+    "plan_refs": [
+      "5.1.8",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A robust summary should be paired with the original trace when rare events matter."
+  }
+]

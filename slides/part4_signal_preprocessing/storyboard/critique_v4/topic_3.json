@@ -1,0 +1,197 @@
+[
+  {
+    "slide": "gaps",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The three actions lead naturally into estimation.",
+    "animation_critique": "The empty slot remains the focus.",
+    "new_row": null
+  },
+  {
+    "slide": "bridge",
+    "wording": "keep",
+    "animation": "improve",
+    "gain": 1,
+    "wording_critique": "‘Clues’ leaves room for an imperfect guess.",
+    "animation_critique": "The centre may be visible before the lid closes.",
+    "new_row": {
+      "animation": [
+        "Start with the opaque lid already covering the middle tile. Keep both coloured neighbours exposed.",
+        "Slide a copy of the left shade into the clear pocket. Exchange it for the right shade.",
+        "Blend the two neighbour shades in the pocket.",
+        "Slide the pocket above the centre and lift the lid. Hold the guess beside the actual tile."
+      ]
+    }
+  },
+  {
+    "slide": "unobserved-slot",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "‘Unobserved’ repeats ‘missing’. State the expected interval.",
+    "animation_critique": "Aligned rails make the missing slot unambiguous.",
+    "new_row": {
+      "text": [
+        "The logger should record every 2 ms. It recorded 0 and 4 ms. The interval spans two steps, so the reading due at 2 ms is missing."
+      ],
+      "headline": "A reading is missing when we expect one and have none."
+    }
+  },
+  {
+    "slide": "forward-value",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Give the assumption behind the flat line.",
+    "animation_critique": "A dashed copy protects the observation.",
+    "new_row": {
+      "text": [
+        "For 2, blank, 10 mm/s, use 2 mm/s in the gap. This assumes the value stayed near 2 until the missing time. The later rise could have started earlier."
+      ]
+    }
+  },
+  {
+    "slide": "backward-value",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "The clock needs a sentence on delayed availability.",
+    "animation_critique": "The wait and reverse motion show the cost.",
+    "new_row": {
+      "text": [
+        "For 2, blank, 10 mm/s, use 10 mm/s in the gap. This assumes the change had already happened. A live monitor must wait for that later reading."
+      ]
+    }
+  },
+  {
+    "slide": "straight-fill",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 2,
+    "wording_critique": "The fraction needs a physical interpretation.",
+    "animation_critique": "Track the estimate as the right endpoint moves. Otherwise the initial spacing does no work.",
+    "new_row": {
+      "text": [
+        "Linear interpolation assumes a straight line.",
+        "x=x₁+(x₂−x₁)(t−t₁)/(t₂−t₁).",
+        "At 1 s we are a quarter of the way from 0 to 4 s. Take a quarter of the rise. 2+(10−2)×¼ = 4 mm/s."
+      ],
+      "animation": [
+        "Join the blue endpoints at (0,2) and (2,10). Fix a vertical guide at 1 s. Put a dashed green diamond at 6 mm/s on the line.",
+        "Stretch the interval by sliding the right endpoint to (4,10). Keep the diamond on the intersection so it falls to 4.",
+        "Shade the first second of the four. Copy that fraction and the vertical rise of 8 into the formula.",
+        "Return 4 to the diamond. Keep both blue endpoints and the guide visible."
+      ]
+    }
+  },
+  {
+    "slide": "missing-peak",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "Specific times direct attention to the right pair.",
+    "animation_critique": "Putting the ring on the axis avoids inventing a height.",
+    "new_row": null
+  },
+  {
+    "slide": "peak-loss",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 2,
+    "wording_critique": "Describe the hiding procedure and rounding explicitly.",
+    "animation_critique": "A descending diamond could look like a measured point.",
+    "new_row": {
+      "text": [
+        "We hid the 10 ms reading to test the estimate. It lies halfway in time between 8 and 12 ms. Averaging the unrounded neighbours gives 0.905 m/s². The hidden reading was higher at 0.935 m/s²."
+      ],
+      "animation": [
+        "Leave both plots open at 10 ms. Pin blue dots at 8 and 12 ms.",
+        "Draw the green chord on the lower plot. Close equal time brackets from both ends to 10 ms.",
+        "Grow a dashed diamond at the intersection and attach 0.905.",
+        "Uncover the amber ring at 0.935 above it. Join them with a short vertical bracket and retain both marks."
+      ]
+    }
+  },
+  {
+    "slide": "centre-copy",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Identify the information these methods ignore.",
+    "animation_critique": "Resetting the blank makes the alternatives clear.",
+    "new_row": {
+      "text": [
+        "Use only the eight observed readings. Mean fill gives 40 ÷ 8 = 5 mm/s. Median fill gives (4 + 5) ÷ 2 = 4.5 mm/s. Neither method uses the time of the gap."
+      ]
+    }
+  },
+  {
+    "slide": "fill-centre-shift",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The two outcomes are easy to compare.",
+    "animation_critique": "The shared blank links this to the earlier extreme.",
+    "new_row": null
+  },
+  {
+    "slide": "noon-gap",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Explain where the estimate came from.",
+    "animation_critique": "The hidden arc makes the loss unmistakable.",
+    "new_row": {
+      "text": [
+        "A straight line between the morning and afternoon readings gives 25.40 °C at noon. The hidden noon reading was 26.95 °C. The line missed 1.55 °C of warming."
+      ]
+    }
+  },
+  {
+    "slide": "time-grid-analogy",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 2,
+    "wording_critique": "‘Puts’ implies moving actual arrivals.",
+    "animation_critique": "The four matching slots need cards too.",
+    "new_row": {
+      "animation": [
+        "Start with five blue pegs above the empty rail.",
+        "Lower each peg to its actual arrival position. Leave the middle peg right of its slot.",
+        "Drop solid blue copies into the four aligned slots. Keep every original peg fixed.",
+        "Slide a striped card into the empty middle slot. Advance the complete row beneath the original pegs."
+      ],
+      "headline": "An organiser makes an even row while keeping the original arrivals."
+    }
+  },
+  {
+    "slide": "regular-time",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The worked time step and estimate are distinct.",
+    "animation_critique": "Retaining the late peg prevents silent retiming.",
+    "new_row": null
+  },
+  {
+    "slide": "room-time-grid",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 2,
+    "wording_critique": "The fraction alone cannot reproduce the temperature.",
+    "animation_critique": "Make horizontal travel drive vertical rise on the same line.",
+    "new_row": {
+      "text": [
+        "In this run noon comes 10 of 15 minutes after 11:50. Use two thirds of the rise to 12:05.",
+        "26.798 + (10/15)×(26.954−26.798) ≈ 26.902 °C. Keep the original 12:05 reading."
+      ],
+      "animation": [
+        "Hold the blue raw dots at their acquisition times. Mark 26.798 at 11:50 and 26.954 at 12:05.",
+        "Transfer only exact matches to the lower grid. Join the two upper neighbours with a thin green segment.",
+        "Move a guide from 11:50 to noon. Track its intersection with the segment and shade the corresponding fraction of the rise.",
+        "Copy that height vertically to the lower noon tick as a dashed diamond at 26.902. Keep the late blue dot fixed."
+      ]
+    }
+  }
+]

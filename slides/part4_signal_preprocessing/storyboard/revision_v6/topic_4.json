@@ -1,0 +1,232 @@
+[
+  {
+    "slide": "parcel",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A tall parcel may contain a lamp. An outlier can be genuine even when it breaks a rule.",
+      "text": [],
+      "animation": [
+        "On arrival seven blue parcels and one much taller amber parcel wait at the conveyor entrance. An empty tray is beside the height gate.",
+        "Run the blue parcels past the gauge so they leave a narrow set of height marks on its white ruler.",
+        "Bring the tall parcel under the gauge and move it sideways into the review tray when it clears the gate.",
+        "Unfold the packing slip to show the outline of a tall lamp and keep the intact parcel visible in the tray. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "unusual-reading",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "An outlier depends on the comparison group. A value unusual in one group may be ordinary in another.",
+      "text": [
+        "Seven readings span 2 to 7 mm/s.",
+        "The eighth is 25 mm/s.",
+        "Flag it for review."
+      ],
+      "animation": [
+        "Bring up the first seven columns and put a slim bracket around their 2–7 mm/s heights. [Text 1]",
+        "Raise column eight to 25 on the same axis and run an arrow from the other group towards its top. [Text 2]",
+        "Attach an amber outline to the last column and move a copy of its label into the tray while leaving the column in place. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "threshold",
+    "new_scene": true,
+    "why": "Testing equality with the same moving probe makes the difference between reaching and crossing a cutoff visible.",
+    "new_row": {
+      "remember": "The sign in a threshold rule matters. A strict greater-than rule excludes equality.",
+      "text": [
+        "Let x be the reading. Flag x > 8 mm/s.",
+        "9 mm/s crosses the cutoff."
+      ],
+      "visual": "Eight blue columns at 2, 4, 4, 4, 5, 5, 7, 9 on a 0–10 mm/s ruler. A black gate at 8 spans the columns. A hollow probe follows column eight.",
+      "labels": [
+        "Example",
+        "Cutoff 8",
+        "Reading x",
+        "Test probe"
+      ],
+      "controls": "Cutoff slider 0–10 mm/s, start 8. Recheck every value with strict > as the gate moves.",
+      "animation": [
+        "Slide the gate to 8. Place the hollow probe at the foot of the last column. [Text 1]",
+        "Raise the probe to 9. Light an amber flag only as the probe passes 8. Keep the column fixed. [Text 2]",
+        "Lower the probe to exactly 8 and extinguish its flag. Return it to 9 and leave the flag on the original reading. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "standard-distance",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "The sign of a z-score gives direction. Its size gives distance in SD units, provided SD is positive.",
+      "animation": [
+        "Draw a four-unit arrow from the mean line at five to the top of the reading at nine.",
+        "Move two equal SD ruler blocks onto that arrow, filling 5→7 and 7→9 without gaps. [Text 1]",
+        "Drop the arrow length and the segment size into the equation and return the count 2 to the stacked blocks. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "self-masking",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "An outlier can raise the mean and SD enough to hide from its own z-score.",
+      "text": [
+        "Including 25 gives z = (25−7)/6.93 ≈ 2.60, below 3.",
+        "Original ruler gives z = (25−5)/2 = 10."
+      ],
+      "animation": [
+        "Start both plots at 9. Pin the upper ruler at mean 5 and SD 2.",
+        "Raise the lower 9 to 25. Project a hollow amber copy of 25 onto the upper ruler, retaining the original blue 9.",
+        "Slide the lower mean to 7 and stretch each lower interval to 6.93. Mark the three-SD boundary near 27.8 above the candidate. [Text 1]",
+        "Count ten short intervals on the upper ruler. Bracket 2.60 long intervals below. Keep both amber tips level. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "parcel-ranks",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Sorting parcels finds the middle height. Sorting distances from that height gives a measure of spread.",
+      "text": [],
+      "animation": [
+        "On arrival the eight parcels wait on the conveyor and the inspection shelf is empty, with three movable separators parked at the left.",
+        "Walk the parcels from the conveyor onto the shelf in increasing height and slide three separators across their rank rail.",
+        "Attach a tag to each parcel by stretching a tape from the shelf's middle-height marker to its top.",
+        "Sort the detached lengths on a second rail so a new middle can be found without taking the parcels off the shelf. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "quartiles",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A fractional rank lies between sorted positions. Use its fractional part to interpolate between their values.",
+      "text": [
+        "Rank = 1+(count−1)×fraction.",
+        "Q1=4 and Q2=4.5 mm/s.",
+        "Q3 rank = 1+7×0.75 = 6.25.",
+        "Q3=5+¼×(7−5)=5.5 mm/s."
+      ],
+      "animation": [
+        "Draw the rank rail from 1 to 8. Highlight its seven gaps in blue. [Text 1]",
+        "Divide the rail into quarters. Drop guides to the two equal 4s at rank 2.75 and the middle pair at rank 4.5. [Text 2]",
+        "Move the last guide to 6.25 as the rank calculation appears. Join tops six and seven by a thin amber segment. [Text 3]",
+        "Trace a quarter of that segment and project the intersection sideways to 5.5 mm/s. Keep position and height on separate axes. [Text 4] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "iqr-width",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "The IQR ignores how far the most extreme readings extend beyond the quartiles.",
+      "animation": [
+        "Raise the bottom divider to Q1 and lower the top divider to Q3 while the column heights stand fixed. [Text 1]",
+        "Bring the two numbers into the subtraction beneath the plot and grow a bracket only across the middle band.",
+        "Tag that bracket with 1.5 mm/s while the tallest column remains well above it. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "quartile-fences",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "An extreme can move farther outside an IQR fence without moving either quartile.",
+      "text": [
+        "Flag readings outside the fences.",
+        "Lower fence = Q1−1.5×IQR = 1.75 mm/s. Upper fence = Q3+1.5×IQR = 7.75 mm/s.",
+        "Both 9 and 25 exceed 7.75."
+      ],
+      "animation": [
+        "Draw the middle band at 4–5.5 and pull out a length of 2.25 from each end in opposite directions. [Text 1]",
+        "Fix both fence markers on the axis and tag the last column at 9 above the upper fence. [Text 2]",
+        "Raise that last column to 25 without moving either cut height, then transfer the same flag to the enlarged top. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "median-distance",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Ignore direction before sorting distances. MAD depends on the middle distances, so one large distance has limited influence.",
+      "text": [
+        "For median absolute deviation (MAD), measure from 4.5 mm/s.",
+        "Sort the distances.",
+        "MAD = (0.5+0.5)/2 = 0.5 mm/s."
+      ],
+      "animation": [
+        "Stretch an unsigned tape from the 4.5 line to each top and copy the tape lengths to a lower rail. [Text 1]",
+        "Sort the length tags, with the five half-unit tags first, without changing the columns on the upper ruler. [Text 2]",
+        "Move a brace to the fourth and fifth sorted distances and return their midpoint tag to the result. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "local-median",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "The Hampel limit uses nearby spread, so the same departure can be flagged in a quieter window.",
+      "text": [
+        "Include 25 among all eight readings.",
+        "Distance = 25−4.5 = 20.5 mm/s.",
+        "Scale MAD by 1.4826. Limit = 3×1.4826×0.5 ≈ 2.22 mm/s.",
+        "20.5 exceeds 2.22."
+      ],
+      "animation": [
+        "Frame all eight columns. Draw a black median line at 4.5 and outline 25 in amber. [Text 1]",
+        "Extend a vertical tape from 4.5 to 25. Feed both heights into the subtraction and pin 20.5 to the tape. [Text 2]",
+        "Copy MAD from the distance rail into the product. Grow a blue bracket upward from 4.5 by 2.22 beside the tape. [Text 3]",
+        "Flag the longer amber tape. Leave the reading unchanged. [Text 4] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "repair",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A fault log can confirm an error without revealing the true value. Label the replacement as an estimate.",
+      "text": [
+        "The log confirms a fault at 24 ms.",
+        "Replace 3.00 with −0.270 m/s².",
+        "Hidden value ≈ −0.584 m/s²."
+      ],
+      "animation": [
+        "Show both 16–32 ms plots. Start with a nine-sample frame centred at 22 ms, its left edge outside the crop.",
+        "Advance the frame one sample to centre on 24 ms. Draw the distance 3.27 beside the local limit 2.92 m/s².",
+        "Align the fault log time with the flag. Lower only the copy to the median −0.270. [Text 1] [Text 2]",
+        "Reveal the hidden simulation value near −0.584 as a separate hollow marker. Keep the estimate visibly distinct. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "rule-choice",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Several rules can flag the same real event. Check independent evidence before changing the record.",
+      "text": [
+        "The 8 mm/s cutoff, IQR and Hampel flag 25 mm/s.",
+        "Including 25 keeps its z-score below 3.",
+        "The log confirms an impact. Keep 25."
+      ],
+      "animation": [
+        "Raise 25 past the fixed-cutoff, IQR and local limits; leave the z-score marker above the column. [Text 1]",
+        "Move copies of the three flag symbols into the review tray while the original observation remains at 25. [Text 2]",
+        "Reveal a separate matching impact log and let the working copy retain the amber-marked reading. [Text 3] [Remember]"
+      ]
+    }
+  }
+]

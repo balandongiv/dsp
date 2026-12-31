@@ -1,0 +1,231 @@
+[
+  {
+    "id": "E31",
+    "claim": "Wind turbine power-performance processing averages normalized wind speed and power in 10-minute intervals before grouping them into wind-speed bins.",
+    "role": "for",
+    "who": "Milan, Wächter and Peinke",
+    "source": "Power Performance and Application to Monitoring",
+    "year": 2014,
+    "type": "paper",
+    "url": "https://legi.grenoble-inp.fr/web/IMG/pdf/chapter_powerperformance_monitoring.pdf",
+    "quote": "the first step consists in averaging the measured data over time intervals of 10 minutes",
+    "slide_idea": "5.1.3: Wind turbine power-performance processing averages normalized wind speed and power in 10-minute intervals before grouping them into wind-speed bins.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote covers averaging only; binning is in the following sentence."
+  },
+  {
+    "id": "E32",
+    "claim": "A historical earthquake engineering report notes the 1971 San Fernando Pacoima Dam record had a peak acceleration of 1.17g, while a deconvolved record yielded 0.4g.",
+    "role": "for",
+    "who": "Chia-Ming Uang and Vitelmo V. Bertero",
+    "source": "Implications of Recorded Earthquake Ground Motions on Seismic Design of Building Structures",
+    "year": 1988,
+    "type": "field report",
+    "url": "https://nehrpsearch.nist.gov/static/files/NSF/PB91212548.pdf",
+    "quote": "the derived Pacoima Dam record (Fig. 2.6) had a peak acceleration of only 0.4g",
+    "slide_idea": "5.1.5: A historical earthquake engineering report notes the 1971 San Fernando Pacoima Dam record had a peak acceleration of 1.17g, while a deconvolved record yielded 0.4g.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote covers 0.4g only; 1.17g is in the preceding sentence."
+  },
+  {
+    "id": "E33",
+    "claim": "A bearing diagnosis study extracts impulse, shape and clearance factors, among other vibration features, from healthy and faulty induction-motor bearings.",
+    "role": "for",
+    "who": "Amit Shrivastava and S. Wadhwani",
+    "source": "Development of Fault Detection System for Ball Bearing of Induction Motor Using Vibration Signal",
+    "year": 2013,
+    "type": "paper",
+    "url": "https://scispace.com/pdf/development-of-fault-detection-system-for-ball-bearing-of-1ecxdkdmdh.pdf",
+    "quote": "impulse factor, shape factor, clearance factor, upper bound and lower bound value of histogram are used for feature extraction",
+    "slide_idea": "5.2.2: A bearing diagnosis study extracts impulse, shape and clearance factors, among other vibration features, from healthy and faulty induction-motor bearings.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote lists factors; the study conditions appear in the preceding sentence."
+  },
+  {
+    "id": "E34",
+    "claim": "A surface metrology manual explains that skewness helps distinguish surface profiles with the same average or RMS roughness.",
+    "role": "for",
+    "who": "Wyko",
+    "source": "Surface metrology manual",
+    "year": "undated",
+    "type": "paper",
+    "url": "https://erc.ncat.edu/Facilities/Manuals/Wyko.pdf",
+    "quote": "Skewness offers a convenient way to illustrate load carrying capacity, porosity, and characteristics of nonconventional machining processes.",
+    "slide_idea": "5.3.1: A surface metrology manual explains that skewness helps distinguish surface profiles with the same average or RMS roughness.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote supports an application of skewness; matching-Ra/Rq comparison is in the preceding paragraph."
+  },
+  {
+    "id": "E35",
+    "claim": "A 2007 hands-free voice-activity method uses adaptively thresholded zero-crossing information and spatial cues in noisy environments.",
+    "role": "for",
+    "who": "Denda and colleagues",
+    "source": "Noise-robust hands-free voice activity detection with adaptive zero crossing detection using talker direction estimation",
+    "year": 2007,
+    "type": "paper",
+    "url": "https://www.isca-archive.org/interspeech_2007/denda07_interspeech.html",
+    "quote": "the AZCD detects voice activity frames by robustly detecting zero crossing information of speech with adaptively controlled thresholds",
+    "slide_idea": "5.4.1: A 2007 hands-free voice-activity method uses adaptively thresholded zero-crossing information and spatial cues in noisy environments.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote omits the spatial inputs and office experiment."
+  },
+  {
+    "id": "E36",
+    "claim": "WHO’s 2009 night-noise guidelines describe sleep staging in 30-second epochs, with each epoch assigned the stage occupying more than half its duration.",
+    "role": "for",
+    "who": "World Health Organization",
+    "source": "Night noise guidelines for Europe",
+    "year": 2009,
+    "type": "paper",
+    "url": "https://windfarmliving.com/wp-content/uploads/2023/11/4b-Ref-WHO-Night-Guidelines.pdf",
+    "quote": "Scoring of sleep stages is usually done on an epoch-by-epoch basis, with a 30-second length used as a standard.",
+    "slide_idea": "5.1.1: WHO’s 2009 night-noise guidelines describe sleep staging in 30-second epochs, with each epoch assigned the stage occupying more than half its duration.",
+    "checked": "",
+    "check_note": ""
+  },
+  {
+    "id": "E37",
+    "claim": "A prospective sepsis cohort measured 24-hour heart rate variability using SDNN, the standard deviation of normal-to-normal beat intervals, and compared patients by survival.",
+    "role": "for",
+    "who": "Study authors",
+    "source": "Heart rate variability as predictor of mortality in sepsis: A prospective cohort study",
+    "year": 2017,
+    "type": "paper",
+    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0180060",
+    "quote": "standard deviation of the NN interval (SDNN)",
+    "slide_idea": "5.1.4: A prospective sepsis cohort measured 24-hour heart rate variability using SDNN, the standard deviation of normal-to-normal beat intervals, and compared patients by survival.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote gives the SDNN definition; the 24-hour cohort and survival comparison require adjoining methods and results."
+  },
+  {
+    "id": "E38",
+    "claim": "At station RC01 during the magnitude 7.1 Anchorage earthquake, a broadband seismometer clipped while the co-located strong-motion sensor recorded the shaking on scale.",
+    "role": "for",
+    "who": "Alaska Earthquake Center",
+    "source": "Not all ground-motion sensors are created equal",
+    "year": 2019,
+    "type": "paper",
+    "url": "https://earthquake.alaska.edu/not-all-ground-motion-sensors-are-created-equal",
+    "quote": "the broadband sensor clips, causing it to look very different from the accurately recorded signal on the strong-motion sensor.",
+    "slide_idea": "5.2.3: At station RC01 during the magnitude 7.1 Anchorage earthquake, a broadband seismometer clipped while the co-located strong-motion sensor recorded the shaking on scale.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote omits earthquake magnitude and station, named immediately before it. Source compares velocity seismometers; crest-factor change is not measured."
+  },
+  {
+    "id": "E39",
+    "claim": "A seizure-detection study used Hjorth activity, complexity and mobility among time-domain EEG features for 19 channels; it does not isolate their contribution.",
+    "role": "for",
+    "who": "Study authors",
+    "source": "Using Explainable Artificial Intelligence to Obtain Efficient Seizure-Detection Models Based on Electroencephalography Signals",
+    "year": 2023,
+    "type": "paper",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10747117/pdf/",
+    "quote": "The mentioned features, Activity, Complexity, and Mobility, known as Hjorth parameters [68], were used specifically to represent EEG signals.",
+    "slide_idea": "5.4.3: A seizure-detection study used Hjorth activity, complexity and mobility among time-domain EEG features for 19 channels; it does not isolate their contribution.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote names Hjorth parameters; the 19 channels occur in the preceding sentence."
+  },
+  {
+    "id": "E40",
+    "claim": "A 2011 wearable gait study used autocorrelation peaks of waist acceleration to characterize step and stride regularity; longer windows trade latency for precision.",
+    "role": "for",
+    "who": "Study authors",
+    "source": "Real-Time Gait Cycle Parameter Recognition Using a Wearable Accelerometry System",
+    "year": 2011,
+    "type": "paper",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3231731/pdf/",
+    "quote": "Longer window lengths can produce more precise gait cycle parameters because the data of more steps is included.",
+    "slide_idea": "5.6.3: A 2011 wearable gait study used autocorrelation peaks of waist acceleration to characterize step and stride regularity; longer windows trade latency for precision.",
+    "checked": "",
+    "check_note": "",
+    "note": "Quote addresses the window tradeoff; the autocorrelation and regularity connection appears earlier on the page."
+  },
+  {
+    "id": "E7",
+    "quote": "sensor readings and corresponding physical CD metrology of 114,774 wafers from a major 300-mm fab"
+  },
+  {
+    "id": "E8",
+    "quote": "foundation models often outperform traditional methods with minimal dataset-specific tuning"
+  },
+  {
+    "id": "E9",
+    "quote": "fine-tuned foundation models do not consistently yield substantially better results, relative to their increased parameter count and memory footprint, than smaller, dedicated models"
+  },
+  {
+    "id": "E11",
+    "quote": "the detection accuracy of the proposed method is as high as 98.10% for the measured data"
+  },
+  {
+    "id": "E14",
+    "quote": "The Waveform Length (WL) is the cumulative amount of change in the EMG signal"
+  },
+  {
+    "id": "E2",
+    "quote": "Near perfect correlations with the gold standard were found for the measurements of the 120s recording (r = 0.956 for SDNN",
+    "note": "Quote does not include the separate 10-second correlations; they occur in a different passage. Correct author to Munoz et al."
+  },
+  {
+    "id": "E6",
+    "quote": "The sliding window approach has been proven to be especially beneficial for the recognition of periodic",
+    "note": "Partial quote only; the comparison to sporadic activities is later in the same sentence beyond 25 words."
+  },
+  {
+    "id": "E12",
+    "quote": "When using fewer channels, however, autoregressive, Cepstral coefficients, Willison amplitude and sample entropy features all provided significant improvement during dynamic contractions",
+    "note": "Partial passage, p-value and eight-channel comparison are outside this quote."
+  },
+  {
+    "id": "E15",
+    "quote": "mean absolute value (MAV), number of zero crossings, waveform length (WL), and number of slope-sign changes",
+    "note": "Partial: the 25-feature and log-detector detail is elsewhere."
+  },
+  {
+    "id": "E17",
+    "quote": "this method can provide fault warning about 10 minutes in advance without generating false warnings for vehicles without faults."
+  },
+  {
+    "id": "E1",
+    "quote": "experimental data collected during gait (55 vs. 124 ms, p < 0.001)",
+    "note": "Partial passage; context identifies the TKEO comparison. Opened same article at https://www.researchgate.net/profile/Stanislaw-Solnik/publication/44652500_Teager-Kaiser_energy_operator_signal_conditioning_improves_EMG_onset_detection/links/00b4951b5af3fcd52d000000/Teager-Kaiser-energy-operator-signal-conditioning-improves-EMG-onset-detection.pdf"
+  },
+  {
+    "id": "E3",
+    "quote": "",
+    "note": "Original MLC-Examples page did not load; AN5392 is a different document, not a replacement quote: https://www.st.com/resource/en/application_note/dm00651838-ism330dhcx-machine-learning-core-stmicroelectronics.pdf"
+  },
+  {
+    "id": "E4",
+    "quote": "However, in the last phase of damage, the value of the peak factor may decrease.",
+    "note": "Partial quote; peak-to-RMS definition is in the preceding sentence."
+  },
+  {
+    "id": "E5",
+    "quote": "",
+    "note": "Could not verify a continuous passage supporting both rise and subsequent decline; checked PMC HTML, PDF and indexed article."
+  },
+  {
+    "id": "E10",
+    "quote": "4 m/sec² rms, used regularly for 4 hours a day, there may be an occurrence of symptoms of (finger) blanching in about 10%",
+    "url": "https://stacks.cdc.gov/view/cdc/11176/cdc_11176_DS1.pdf",
+    "note": "Same NIOSH document, p. 124. Quote omits the eight-year period to stay within 25 words; original URL not available."
+  },
+  {
+    "id": "E13",
+    "quote": "For surface EMG, zero crossings (ZC) and slope sign changes (SSC) require no threshold",
+    "note": "Original author manuscript opened via indexed PDF; direct curl access needs checking."
+  },
+  {
+    "id": "E16",
+    "quote": "The standard deviation is computed with a robust estimator, median(|V|)/.6745, to avoid contamination by spike waveforms.",
+    "note": "Five one-second chunks occur in previous sentence; UCL PDF text extraction mangles V."
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/7de879b45964afb4",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\why-on-sensor\\medium_r1"
+}

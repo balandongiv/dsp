@@ -138,10 +138,10 @@ if (window.dressTopicCards) window.dressTopicCards(dspStage);
   // ==================== WHY LEARN DSP DEMO ====================
   function updateP2() {
     const c = parseInt($('p2Clean').value, 10), rest = ((100 - c) / 100).toFixed(2);
-    $('p2Badge').textContent = `DSP: ${c}%`;
+    $('p2Badge').textContent = `Removed ${c}%`;
     $('p2EqMain').innerHTML = `y[n] = Signal[n] + <strong style="color:${c===100?'#00694e':'#b42332'}">${rest}</strong> &middot; Noise[n]`;
-    $('p2EqSub').textContent = c === 0 ? 'Raw digitized recording: heavy static hides the clean wave.' : (c === 100 ? 'Full DSP cleanup: pure signal recovered cleanly in software!' : `DSP removed ${c}% of the unwanted interference.`);
-    $('p2DynEffect').innerHTML = c === 100 ? `<strong>Right now (100% DSP):</strong> <span class="is-good">Crystal clear!</span> Same hardware—just software math!` : `<strong>Right now (${c}% DSP):</strong> Drag the slider to <strong>100%</strong> to watch software erase the noise!`;
+    $('p2EqSub').textContent = 'This simulation models a pump vibration signal with added noise.';
+    $('p2DynEffect').textContent = 'Move the slider to see how reducing noise reveals the repeating vibration pattern.';
     drawP2();
   }
   function drawP2() {
@@ -157,7 +157,7 @@ if (window.dressTopicCards) window.dressTopicCards(dspStage);
       i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
     }
     ctx.stroke();
-    $('p2Caption').innerHTML = caption([`Noise remaining: ${100 - c}%`, `Noise Remaining: ${100 - c}%`], c === 100 ? ['Pure signal ✓', 'Pure Signal Recovered ✓'] : ['Noisy signal', 'Noisy Digitized Signal']);
+    $('p2Caption').textContent = `Simulated pump vibration · ${100 - c}% noise left`;
   }
 
   // ==================== ANIMATED REAL-WORLD APPS () ====================

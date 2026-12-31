@@ -1,0 +1,624 @@
+[
+  {
+    "id": "outline-taper",
+    "topic": 5,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Explore",
+    "format": "D",
+    "minutes": 0.8,
+    "headline": "Soften the record edges",
+    "text": [],
+    "labels": [],
+    "visual": "Blue panel and taper card marked current, with preceding topics at full opacity.",
+    "animation": [
+      "Reveal the taper card with the drawing of a record fading at both ends."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Start with why edge weights change both what is visible and what is separable.",
+    "talk": [
+      "We will keep the same recorded samples.",
+      "We multiply them by different weight shapes.",
+      "Then we compare what happens to both distant and nearby lines."
+    ],
+    "plan_refs": [
+      "6.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "why-hard-cut",
+    "topic": 5,
+    "kind": "why",
+    "concept": "edge-weights",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn a rectangular window? A hard cut can leave a false stripe.",
+    "text": [
+      "An MRI study reproduced a spinal-cord stripe by truncating spatial-frequency data.",
+      "An abrupt cutoff can create structure that was absent in the object."
+    ],
+    "labels": [
+      "Schematic",
+      "Truncated data",
+      "Artifact"
+    ],
+    "visual": "A diagram of finite spatial-frequency data feeding a test-object image with an annotated schematic stripe. Moves: A measured-data diagram strip translates left to right into a sharp crop in two screen seconds; the schematic image fills across from left to right.",
+    "animation": [
+      "Feed the spatial-frequency strip under the square cutoff mask and let only its retained portion enter the reconstruction block.",
+      "Sweep the schematic image into view column by column and attach the stripe artifact annotation as the column crosses it. [Text 1]",
+      "Repeat the schematic reconstruction sweep while tracing the hard cutoff input edge up to the stripe location. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E38",
+    "rationale": "The image example gives an abrupt cut a visible consequence without claiming an identical time acquisition.",
+    "talk": [
+      "It can resemble a syrinx on the image.",
+      "The abstract reports a calculation and test-object reproduction.",
+      "Our analogy to a hard time cut is the course's link."
+    ],
+    "plan_refs": [
+      "6.5.1"
+    ],
+    "evidence": [
+      "E38"
+    ]
+  },
+  {
+    "id": "shade-the-strip",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "edge-weights",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A soft stencil makes the ends of a strip count less.",
+    "text": [],
+    "labels": [
+      "Printed strip",
+      "Opacity stencil",
+      "Result"
+    ],
+    "visual": "A striped blue paper strip underneath a transparent stencil whose opacity falls to zero at the ends. Moves: The stencil descends over two screen seconds and stripes progressively change intensity under their local weights, without sliding sideways.",
+    "animation": [
+      "Slide the coloured paper strip below the raised stencil, making both edges and the centre visible as it comes to rest.",
+      "Lower the fade stencil onto the same strip and lighten each stripe according to the local stencil weight.",
+      "Lift a dashed copy of each original edge stripe upward beside its faint weighted stripe; leave the full-strength centre stripe aligned. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Strip models samples, opacity models multiplying weights and the result models the tapered record.",
+    "talk": [
+      "The positive weight scales every local stripe without moving it.",
+      "The stencil reduces the contribution of the ends.",
+      "In an actual transform, this can widen a peak. Paper does not give us that second picture."
+    ],
+    "plan_refs": [
+      "6.5.1"
+    ],
+    "evidence": [],
+    "remember": "A window softens an edge by weighting existing samples, at the cost of using the ends less."
+  },
+  {
+    "id": "window-function",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "edge-weights",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A window function assigns a weight to each sample.",
+    "text": [
+      "Weighted sample = sample × weight. At an edge: 1 × 0 = 0."
+    ],
+    "labels": [
+      "Original sample",
+      "Weight",
+      "Weighted sample"
+    ],
+    "visual": "Three aligned rows with untouched stem, sample-aligned weight, then product stem. Show example end and unchanged centre. Moves: Weights advance downward by one row in a screen second while the leading aligned product value moves right along the output record.",
+    "animation": [
+      "Align a weight tile over each illustrated sample without moving the original sample horizontally.",
+      "Stack the end sample and zero weight in the product box and return the zero-height reading below the original. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: exact zero and unit weights, draft_values.py",
+    "rationale": "The aligned product makes clear that multiplication affects sample size rather than sample timing.",
+    "talk": [
+      "Weights can be near one in the middle.",
+      "A tapered weight is smaller near the edges.",
+      "A rectangular weight also fits the definition."
+    ],
+    "plan_refs": [
+      "6.5.1"
+    ],
+    "evidence": [],
+    "remember": "Apply each weight at its matching time before computing the transform."
+  },
+  {
+    "id": "rectangular-weight",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "edge-weights",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.3,
+    "headline": "A rectangular window gives every retained sample weight one.",
+    "text": [
+      "Inside the record: 1 × sample = sample."
+    ],
+    "labels": [
+      "Time (s)",
+      "Weight",
+      "Cut edges",
+      "Slowed playback"
+    ],
+    "visual": "Weight strip over 0–1 s with value one inside; E samples underneath, original and weighted paths coincide inside. Moves: The multiplication cursor advances from sample to sample at a uniform pace across the one-second strip in three screen seconds.",
+    "animation": [
+      "Drop the flat weight strip onto the sample times and draw vertical edges at the two record limits.",
+      "Pass each sample unchanged through the multiply panel and stop the result at the same two edges. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: E, rectangular weights",
+    "rationale": "Students see that taking a finite record already applies a weighting choice.",
+    "talk": [
+      "All kept samples contribute equally.",
+      "The cut still creates a sudden change at the edges.",
+      "This is our baseline for comparing a soft taper."
+    ],
+    "plan_refs": [
+      "6.5.1"
+    ],
+    "evidence": [],
+    "remember": "The rectangular window retains the full contribution of every measured sample and cuts off abruptly outside."
+  },
+  {
+    "id": "why-sanctuary",
+    "topic": 5,
+    "kind": "why",
+    "concept": "edge-weights",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn Hann? A marine sound dataset used this taper.",
+    "text": [
+      "NOAA and the US Navy used a 48,000-sample Hann window with 1 Hz frequency spacing.",
+      "The taper is part of the processing setup for reading this sound record."
+    ],
+    "labels": [
+      "Marine sanctuary",
+      "Processing history",
+      "Schematic"
+    ],
+    "visual": "Sanctuary record schematic feeds a processing card with both published settings. Moves: A schematic hydrophone lowers vertically over two screen seconds; a recording icon then moves horizontally to the processing card.",
+    "animation": [
+      "Lower the hydrophone into the sanctuary diagram, then send a record token to the processing history card for a 48,000-sample Hann window.",
+      "Move the documented output setting rightward with the spectrum icon and attach the 1 Hz resolution label to its ruler. [Text 1]",
+      "Keep the hydrophone icon bobbing at its schematic level while a weighted record token flows toward the output card. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E39",
+    "rationale": "A documented processing choice makes the named taper worth recognising.",
+    "talk": [
+      "This is a processing record for a particular dataset.",
+      "It states the Hann window settings.",
+      "The page does not establish a motivation for those settings."
+    ],
+    "plan_refs": [
+      "6.5.2"
+    ],
+    "evidence": [
+      "E39"
+    ]
+  },
+  {
+    "id": "hann-weights",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "edge-weights",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "The Hann window fades from near zero at the ends.",
+    "text": [
+      "Weight = 0.5 − 0.5 × cosine of position around one turn.",
+      "At the start: 0.5 − 0.5 × 1 = 0."
+    ],
+    "labels": [
+      "Record position",
+      "Weight"
+    ],
+    "visual": "Periodic Hann shape over a full turn, weights 0–1, with last real sample before the 360° boundary. Moves: A moving dot traces the sampled cosine from left to right in three screen seconds and the transformed weight point runs underneath at the same pace.",
+    "animation": [
+      "Show a position cursor passing through one cosine turn along the finite record.",
+      "Take the start cosine value into the weight formula and return zero to the weight axis, then sweep the rest of the curve. [Text 1] [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: periodic Hann convention from E",
+    "rationale": "The start calculation identifies the edge action while the whole curve shows the other weights.",
+    "talk": [
+      "The middle weight is one.",
+      "The periodic convention samples the curve before the right boundary.",
+      "Multiplying these weights into the record reduces edge contributions."
+    ],
+    "plan_refs": [
+      "6.5.2"
+    ],
+    "evidence": [],
+    "remember": "Hann gives most weight near the middle and fades the record edges."
+  },
+  {
+    "id": "why-speech-standard",
+    "topic": 5,
+    "kind": "why",
+    "concept": "edge-weights",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn Hamming? A speech standard gives its exact weights.",
+    "text": [
+      "The 2003 European speech front-end standard applies Hamming weights to 25 ms frames at 8 and 16 kHz.",
+      "Fixed weights make the operation reproducible for each input frame."
+    ],
+    "labels": [
+      "25 ms speech frame",
+      "Hamming weights",
+      "Schematic"
+    ],
+    "visual": "Standards-method card with speech frame icon moving through a separate weight card. Moves: A schematic speech-frame token travels from left to right through the weights in two screen seconds, showing the prescribed multiplication without simulating a measured clip.",
+    "animation": [
+      "Advance the 25 ms frame under the listed sample-rate settings and align its left edge with the weight track.",
+      "Move the multiplication cursor rightward across the frame and slide the weighted frame out to the processing lane. [Text 1]",
+      "Run a second schematic frame through the same weights and align the two output paths without changing the weighting rule. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E40",
+    "rationale": "A published method shows that the taper can be specified as part of an interface.",
+    "talk": [
+      "This is one standard from 2003.",
+      "Both sampling rates use the stated frame duration.",
+      "We will compare the formula's edge weight with Hann."
+    ],
+    "plan_refs": [
+      "6.5.3"
+    ],
+    "evidence": [
+      "E40"
+    ]
+  },
+  {
+    "id": "hamming-weights",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "edge-weights",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "The Hamming window leaves a small weight at the ends.",
+    "text": [
+      "Weight = 0.54 − 0.46 × cosine of position around one turn.",
+      "At the start: 0.54 − 0.46 × 1 = 0.08."
+    ],
+    "labels": [
+      "Record position",
+      "Weight"
+    ],
+    "visual": "Hamming curve on the same 0–1 weight range as Hann; show beginning and middle markers. Moves: Two leading dots traverse the Hann reference and Hamming curve together in about two screen seconds, separating most at the ends.",
+    "animation": [
+      "Trace the first portion of the faint Hann curve, then move the Hamming start point up from the original zero position.",
+      "Move the start cosine into the expression, put 0.08 on the dot and draw the Hamming curve through its middle. [Text 1] [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: periodic Hamming, coefficients in spectrum_values.py; edge in draft_values.py",
+    "rationale": "The comparison gives the small coefficient changes a visible meaning.",
+    "talk": [
+      "Both weight curves peak at one in the middle.",
+      "Our comparisons use the periodic version stated in the calculation.",
+      "A higher edge weight here does not predict every nearby line height."
+    ],
+    "plan_refs": [
+      "6.5.3"
+    ],
+    "evidence": [],
+    "remember": "Hamming still tapers both ends but leaves a small weight when the cosine is one."
+  },
+  {
+    "id": "why-harris-tones",
+    "topic": 5,
+    "kind": "why",
+    "concept": "edge-weights",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.3,
+    "headline": "Why change windows? Harris showed a strong tone hiding a weak one.",
+    "text": [
+      "Harris placed a 0.01-amplitude tone at bin 16 beside a unit tone at bin 10.5. The rectangular case hid the weak tone.",
+      "Changing the window can help uncover a weak neighbour."
+    ],
+    "labels": [
+      "Calculated example",
+      "Bins 10.5 and 16",
+      "Schematic"
+    ],
+    "visual": "Case setup cards and schematic outcome toggles matching the report; no new peak heights. Moves: Two schematic component markers move right into the calculated comparison in one screen second, after which the result cursor crosses the weak-tone location.",
+    "animation": [
+      "Move the 10.5 and 16 bin input tags from their cards to the frequency ruler, keeping the reported heights attached to the inputs.",
+      "Advance the result cursor across bin 16 for the rectangular case, then across the reported alternative case where the weak tone appears. [Text 1]",
+      "Sweep the comparison cursor past the weak location again, making the two source-supported visibility states travel with it. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E41",
+    "rationale": "The source establishes a concrete problem before students try the separate course simulation.",
+    "talk": [
+      "The source example is calculated, not recorded.",
+      "The weak input in Harris is 0.01.",
+      "Our next simulations will use a different weak input of 0.02."
+    ],
+    "plan_refs": [
+      "6.5.4"
+    ],
+    "evidence": [
+      "E41"
+    ]
+  },
+  {
+    "id": "taper-leakage",
+    "topic": 5,
+    "kind": "before_after",
+    "concept": "edge-weights",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.8,
+    "headline": "Hann reduces distant leakage and widens the central peak.",
+    "text": [
+      "At 10 and 11 Hz: 0.85 each with Hann. At 9 and 12 Hz: 0.17 each. Next: about 0.02."
+    ],
+    "labels": [
+      "Time (s)",
+      "Weight",
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Slowed playback"
+    ],
+    "visual": "E 10.5 Hz, 0–1 s inset and 6–16 Hz, 0–1 unit plot. Untapered faint outline and tapered solid blue. Moves: The trace tip advances through the same captured second in three screen seconds, dragging both unweighted and selected weighted trace tips together.",
+    "animation": [
+      "Trace the untapered record from left to right with its tip aligned to the passing time cursor and grow the rectangular spectrum when it reaches the edge.",
+      "Switch to Hann, multiply the time samples visibly at the ends and update the plot using amplitude normalisation by weight sum.",
+      "Sweep the frequency cursor from the central pair outward, stopping at each follower pair as its value tag moves to the tip. [Text 1] [Remember]"
+    ],
+    "controls": "Rectangular/Hann switch starts Rectangular; update both plots on the same step.",
+    "data": "synthetic: E, coherent-gain-corrected amplitude",
+    "rationale": "The paired views connect a visible edge fade to a different distribution of matches.",
+    "talk": [
+      "Notice the edges get less weight.",
+      "At the middle of the spectrum the affected peak region is wider.",
+      "Distant bins drop by more than the nearest neighbours."
+    ],
+    "plan_refs": [
+      "6.5.4"
+    ],
+    "evidence": [],
+    "remember": "Tapering changes where leakage is strongest, reducing far-away levels while broadening the peak."
+  },
+  {
+    "id": "weak-sixteen",
+    "topic": 5,
+    "kind": "signal",
+    "concept": "edge-weights",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 2,
+    "headline": "Lower leakage can make a weak 16 Hz tone visible.",
+    "text": [
+      "Weak tone alone: −34 dB. Strong-tone leakage at 16 Hz: −26 rectangular, −54 Hann, −45 Hamming."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (dB re 1)",
+      "Strong only",
+      "Both tones"
+    ],
+    "visual": "F, 13–19 Hz and −70 to −15 dB; use dashed blue strong-only, black both, orange weak reference at 16 Hz. Moves: A comparison cursor sweeps right through the displayed frequency interval in two screen seconds, and the strong-only and combined lines redraw at each taper change.",
+    "animation": [
+      "Show the rectangular comparison, where the dashed trace passes above the orange reference and both traces nearly overlap.",
+      "Switch to Hann then Hamming and redraw the passing traces under the cursor, while the fixed orange reference exposes the visible peak in black. [Text 1] [Remember]"
+    ],
+    "controls": "Rectangular/Hann/Hamming selector, starts Rectangular. Strong-only dashed trace always visible.",
+    "data": "synthetic: F, 10.5 Hz at 1 plus 16 Hz at 0.02; dB re unit amplitude",
+    "rationale": "The fixed weak target and moving leakage show when it becomes interpretable.",
+    "talk": [
+      "Our weak input is 0.02, twice the amplitude used by Harris.",
+      "This is not two powers stacked in dB: the transform contributions add before taking magnitude.",
+      "At the same measurement frequency both soft tapers expose the weak tone here."
+    ],
+    "plan_refs": [
+      "6.5.4"
+    ],
+    "evidence": [],
+    "remember": "Compare the weak component with the strong component's leakage at that frequency."
+  },
+  {
+    "id": "why-window-trade",
+    "topic": 5,
+    "kind": "why",
+    "concept": "lobe-shapes",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why compare windows? A technical report describes a trade-off.",
+    "text": [
+      "A gravitational-wave laboratory report gives a Hann peak width of 1.44 bins at −3 dB.",
+      "A window can improve leakage while making the central peak wider."
+    ],
+    "labels": [
+      "Schematic",
+      "Hann peak",
+      "−3 dB width"
+    ],
+    "visual": "One schematic response curve with −3 dB crossing bracket; no additional widths or lobe values. Moves: The schematic Hann curve draws from left to right in two screen seconds, then the width gauge descends to the reported −3 dB level and spreads horizontally.",
+    "animation": [
+      "Draw the report's Hann response schematic with the peak centred on the test frequency.",
+      "Lower a guide to minus three decibels and span the two intersections with the reported width. [Text 1]",
+      "Keep the central response trace visible and move the bracket between its two half-power crossings to emphasise the measured width. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E42",
+    "rationale": "Naming the measurement level sets up why other width conventions give other numbers.",
+    "talk": [
+      "The report discusses height accuracy and leakage too.",
+      "This value uses half-power crossings.",
+      "The next slides will compare a different width, out to the first minimum."
+    ],
+    "plan_refs": [
+      "6.5.5"
+    ],
+    "evidence": [
+      "E42"
+    ]
+  },
+  {
+    "id": "lamp-spill",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "lobe-shapes",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.3,
+    "headline": "A light pattern can have a bright centre and faint outer patches.",
+    "text": [],
+    "labels": [
+      "Centre patch",
+      "Outer patches"
+    ],
+    "visual": "Schematic lamp with central patch and dimmer separate outer patches on floor strip. Moves: The lamp's middle patch expands outward over one screen second; the separated outer patches fade as a second illustrated lamp setting takes effect.",
+    "animation": [
+      "Switch on the lamp and draw outward from the centre until the growing patch reaches the first dark stripe.",
+      "Fade the outer patches independently and expand the centre patch in a second schematic light setting. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Centre patch models the main response; outer patches model separated side responses.",
+    "talk": [
+      "We judge the centre width and outer height separately.",
+      "The floor painting is a visual analogy, not a calculation for a lamp.",
+      "The actual plot shows a frequency response with minima between lobes."
+    ],
+    "plan_refs": [
+      "6.5.5"
+    ],
+    "evidence": [],
+    "remember": "The main lobe and side lobes describe different parts of one peak's spread."
+  },
+  {
+    "id": "central-lobe",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "lobe-shapes",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.4,
+    "headline": "The main lobe is the central peak around the tested tone.",
+    "text": [
+      "Centre to first zero: 1 bin for rectangular, 2 bins for Hann and Hamming."
+    ],
+    "labels": [
+      "Offset (bins)",
+      "Relative amplitude",
+      "First zero"
+    ],
+    "visual": "G, central response curves −3 to 3 bins with unit peak, blue solid and alternative dashed styles. Moves: Three offset cursors move from each curve's centre toward its first zero in two screen seconds, extending the distance brackets behind them.",
+    "animation": [
+      "Grow each central curve from its centre out toward the first zero and move a cursor ahead of the growing right-hand edge.",
+      "Slide each centre-to-minimum bracket down to the offset ruler and keep the three compared distances aligned at zero. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: G; periodic windows and first-null half-widths",
+    "rationale": "The bracket direction fixes the definition and separates the width measurement from side height.",
+    "talk": [
+      "Here half-width is defined by the first zero.",
+      "The report's 1.44 bins was a different, full −3 dB width.",
+      "A broader central response may merge nearby components."
+    ],
+    "plan_refs": [
+      "6.5.5"
+    ],
+    "evidence": [],
+    "remember": "A wider main lobe can make two nearby tones harder to distinguish."
+  },
+  {
+    "id": "outer-lobes",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "lobe-shapes",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A side lobe is a smaller response peak beyond the main lobe.",
+    "text": [
+      "Highest: rectangular −13 dB; Hann −31 dB; Hamming −43 dB."
+    ],
+    "labels": [
+      "Offset (bins)",
+      "Relative level (dB)",
+      "Highest side lobe"
+    ],
+    "visual": "G, small multiples of 0–12 bins offset, common 0 to −65 dB vertical range. Moves: Guides descend from the common central level over two screen seconds in each panel, then slide horizontally to the highest peak beyond the first minimum.",
+    "animation": [
+      "Sweep each cursor right from the zero-decibel main peak and extend the shaded outer comparison region when it passes the first minimum.",
+      "Sweep a level guide down to each highest remaining peak and attach its rounded level. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: G highest side lobe relative to unit peak",
+    "rationale": "Common decibel axes make it possible to compare a different criterion from width.",
+    "talk": [
+      "These are responses of the weights alone.",
+      "Levels of particular leakage bins depend on offset.",
+      "The highest side lobe gives one summary of distant masking risk."
+    ],
+    "plan_refs": [
+      "6.5.5"
+    ],
+    "evidence": [],
+    "remember": "Lower side lobes reduce how strongly a large tone can show up away from its centre."
+  },
+  {
+    "id": "close-versus-weak",
+    "topic": 5,
+    "kind": "limits",
+    "concept": "lobe-shapes",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 1.8,
+    "headline": "A taper can expose a weak tone and blur close tones.",
+    "text": [
+      "At 1 s with Hann, true tones at 10 and 11 Hz give peaks near 9.5 and 11.5 Hz in this display."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "True tones",
+      "Read peaks",
+      "Slowed playback"
+    ],
+    "visual": "H Hann 1 s dense guide, 8–13 Hz and 0–1.5 units; solid line and dashed true-rate markers. Moves: A blue cursor makes a three-screen-second playback pass through the known tones before a separate cursor draws the spectral guide left to right.",
+    "animation": [
+      "Run the two known tone tips right across their inset and drop markers from their rate labels to 10 and 11 Hz before tracing the estimate.",
+      "Draw the Hann curve and drop its two nearby maxima to the ruler, leaving both true-rate guides visible. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: H, dense visualisation, observed maxima rounded to 0.5 Hz",
+    "rationale": "A student can see how a clean-looking peak can still be misplaced.",
+    "talk": [
+      "This is the specific two-tone, equal-size simulation.",
+      "The Hann response gave lower distant leakage in the earlier weak-tone case.",
+      "If close rates matter, record longer and compare window choices."
+    ],
+    "plan_refs": [
+      "6.5.5"
+    ],
+    "evidence": [],
+    "remember": "Choose a taper for the measurement goal and check that close frequency estimates stay credible."
+  }
+]

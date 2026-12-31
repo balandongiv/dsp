@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app/c297a2fe352c59da",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\why-hjorth\\helium_r1"
+}

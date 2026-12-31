@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9342,
+  "chat": "https://gemini.google.com/app/09505fb2e137a6ad",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\parcel-middle\\medium_r2"
+}

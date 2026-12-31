@@ -1,0 +1,310 @@
+[
+  {
+    "id": "cover",
+    "topic": 0,
+    "kind": "cover",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1,
+    "headline": "Sampling, Digitisation and Aliasing of 1D Signals",
+    "text": [],
+    "labels": [
+      "Motor motion",
+      "Stored values"
+    ],
+    "remember": "",
+    "visual": "A motor cross-section sits left with an accelerometer, and its sparse row of readings sits right.",
+    "animation": [
+      "Bring the motor housing into view, then send the sensor's row of readings into the recorder."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "From deck slide 1 and 2. Open with the split between the physical event and the record the technician can inspect.",
+    "talk": [
+      "Point to the place the probe touches.",
+      "The file is the other end of the chain.",
+      "Today's choices determine what survives the trip."
+    ],
+    "plan_refs": [],
+    "evidence": []
+  },
+  {
+    "id": "roadmap",
+    "topic": 0,
+    "kind": "roadmap",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "How a signal becomes a record",
+    "text": [
+      "Read time records",
+      "Turn readings into codes",
+      "Choose how often to measure",
+      "Move between time grids",
+      "Budget the measurement",
+      "Choose a setup"
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Six blue-panel cards show a clock, a staircase, two waves, a grid, a memory chip and a probe.",
+    "animation": [
+      "Reveal the six cards in order from the first clock through to the probe on the final card."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The sequence gives students six places to locate a decision from the measurement chain.",
+    "talk": [
+      "Start with the order of the values.",
+      "Separate the time choices from the code choices.",
+      "We will make both decisions in applications."
+    ],
+    "plan_refs": [],
+    "evidence": []
+  },
+  {
+    "id": "opening-question",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why should I learn how a signal becomes numbers?",
+    "text": [
+      "A computer sees only the numbers we keep.",
+      "How often we measure and how finely we write values decides what we see, lose or falsely see."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "One signal enters a recorder with a clock arrow above and a value ruler beside its output.",
+    "animation": [
+      "Send a moving trace into the recorder and let individual tiles emerge into the empty file. [Text 1]",
+      "Space out the clock marks and widen the ruler divisions, holding the original trace in place. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E1 and E2, conceptual diagram only",
+    "rationale": "New. The two measurement choices form the argument that the opening reports make concrete.",
+    "talk": [
+      "The computer works with the file.",
+      "The clock determines the moments that make it into the file.",
+      "Start with the grid engineers' surprising reading."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "2.2.6"
+    ],
+    "evidence": [
+      "E1",
+      "E2"
+    ]
+  },
+  {
+    "id": "opening-grid",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 2,
+    "headline": "A 22 Hz grid oscillation looked like 8 Hz.",
+    "text": [
+      "Dominion Energy saw about 8 Hz at 30 readings per second.",
+      "Faster records showed about 22 Hz.",
+      "Report: false frequency from slow sampling (2.3.6)."
+    ],
+    "labels": [
+      "Schematic",
+      "Reported rates"
+    ],
+    "remember": "",
+    "visual": "Three report strips headed 30, 60 and 960 readings per second, each with room for a frequency tag.",
+    "animation": [
+      "Slide the 8 Hz tag from the report into the 30-per-second strip and hold it there. [Text 1]",
+      "Uncover the 60 and 960 strips and place a shared 22 Hz bracket over the two faster records. [Text 2]",
+      "Draw a brace between the conflicting tags and stop on the frequency discrepancy. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E1",
+    "rationale": "New. The report puts different apparent speeds on the same physical event, so students can see why the clock matters.",
+    "talk": [
+      "The source traces the oscillation to solar power plants.",
+      "The approximate numbers fit 22 − 30 = −8, with magnitude 8.",
+      "How can storing a value imprecisely also change a result?"
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": [
+      "E1"
+    ]
+  },
+  {
+    "id": "opening-patriot",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "A computer lost precision when it converted time.",
+    "text": [
+      "Dhahran, 1991: after about 100 hours, the time error was 0.3433 s.",
+      "The tracking window shifted 687 m. The missile went untracked and 28 soldiers died.",
+      "Report: computer rounding during time conversion (2.2.4, 2.2.6)."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "A report timeline with date, equipment runtime and two positions on a schematic distance strip.",
+    "animation": [
+      "Move the runtime marker to about 100 hours and attach the reported time error to the conversion block. [Text 1]",
+      "Shift the tracking-window outline 687 m on the diagram, then hold on the written report finding. [Text 2]",
+      "Place the remark beside the computer conversion block and dim the timeline around it. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E2",
+    "rationale": "New. This report connects numerical precision to a consequence while keeping the calculation in its actual setting.",
+    "talk": [
+      "The loss of precision happened inside the guidance computation. The measurement converter was separate from this failure.",
+      "Stay with the tracking diagram and state the deaths soberly.",
+      "Can a team ever gain by keeping fewer values?"
+    ],
+    "plan_refs": [
+      "2.2.4",
+      "2.2.6",
+      "LO1"
+    ],
+    "evidence": [
+      "E2"
+    ]
+  },
+  {
+    "id": "opening-balance",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2,
+    "headline": "A balance study used fewer values with nearly the same result.",
+    "text": [
+      "Eight motion sensors: 100 to 20 values per second.",
+      "The study used 80% less data. Training time fell 67.7% and mean accuracy fell 0.2%.",
+      "Study: choosing rate and storage (2.3.1, 2.5)."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "Two report columns carry the original and reduced rates, with three labelled change bars beneath them.",
+    "animation": [
+      "Move the 100 and 20 tags to paired columns and draw the rate arrow between them. [Text 1]",
+      "Extend separate bars to the reported changes and keep their units beside each endpoint. [Text 2]",
+      "Underline the rate change and the data bar together while the other results stay visible. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E3",
+    "rationale": "New. The measured benefit shows why choosing a rate can matter even when the record already works.",
+    "talk": [
+      "The researchers tested one dataset and one model.",
+      "The results worsened more below 20 values per second.",
+      "What if the converter already handles the filter?"
+    ],
+    "plan_refs": [
+      "2.3.1",
+      "2.5",
+      "LO3"
+    ],
+    "evidence": [
+      "E3"
+    ]
+  },
+  {
+    "id": "opening-built-in",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "The chip filters for me. Why learn it?",
+    "text": [
+      "Texas Instruments builds the protection into one audio converter family.",
+      "The maker says this family needs no external filter.",
+      "Maker: built-in filtering (2.3.7)."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "A block diagram puts a shaded protection stage inside a labelled converter case and a socket outside it.",
+    "animation": [
+      "Assemble the shaded stage inside the converter boundary and connect the path through the case. [Text 1]",
+      "Slide the empty external-filter position aside as the manufacturer's stated recommendation appears. [Text 2]",
+      "Trace the exact family boundary with a blue outline so the claim stays attached to it. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E4",
+    "rationale": "New. This is a genuine objection because the manufacturer says the chip saves design work in this case.",
+    "talk": [
+      "Read the recommendation for this particular family.",
+      "Built-in protection can be a good reason to select a part.",
+      "Which input can still defeat filtering inside some converters?"
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": [
+      "E4"
+    ]
+  },
+  {
+    "id": "opening-front-filter",
+    "topic": 0,
+    "kind": "why",
+    "concept": "motivation",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A filter inside the converter can still miss a threat.",
+    "text": [
+      "Near multiples of the internal clock, fast motion can appear slow in the data.",
+      "A simple filter at the input often suffices.",
+      "Maker: check protection before conversion (2.3.7)."
+    ],
+    "labels": [
+      "Schematic",
+      "Input",
+      "Internal clock"
+    ],
+    "remember": "",
+    "visual": "A clock feeds a converter block. Nearby input-frequency markers sit above the block and an output band sits below.",
+    "animation": [
+      "Move one marker near a clock multiple through the conversion block into the low output band. [Text 1]",
+      "Reveal the maker's suggested input filter as a separate block, leaving the first result unchanged. [Text 2]",
+      "Trace its position before conversion and hold the low-band marker from the first path. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E5",
+    "rationale": "New. The input problem establishes the decision the engineer still needs to make after choosing an integrated device.",
+    "talk": [
+      "A digital stage receives values after the clock has acted.",
+      "The maker says a simple resistor and capacitor often suffice here.",
+      "Now follow what each stored reading tells us."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": [
+      "E5"
+    ]
+  }
+]

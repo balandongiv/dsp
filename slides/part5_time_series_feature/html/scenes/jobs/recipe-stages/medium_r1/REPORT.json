@@ -1,0 +1,9 @@
+{
+  "target": "pc",
+  "port": 9342,
+  "chat": "https://gemini.google.com/app/3fc079b442d00986",
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\recipe-stages\\medium_r1"
+}

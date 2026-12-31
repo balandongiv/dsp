@@ -1,0 +1,500 @@
+[
+  {
+    "id": "application-outline",
+    "topic": 6,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Choose a setup",
+    "text": [
+      "Choose rate, bit depth and input filtering for the physical change you need to measure."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Open the sixth card above a wrist tag, recorder, fridge, robot and motor on five small cards.",
+    "animation": [
+      "Raise the five object drawings into a single column of application cards and keep the sixth topic highlighted."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Five tasks exercise the same design decisions with different measurement aims.",
+    "talk": [
+      "Keep units attached to the desired quantity.",
+      "Choose the necessary time and voltage detail.",
+      "Then check the filter position."
+    ],
+    "plan_refs": [
+      "2.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "wearable-why",
+    "topic": 6,
+    "kind": "why",
+    "concept": "wearables",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn wearable sampling? Over 100,000 wrist records came back.",
+    "text": [
+      "UK Biobank recorded wrist acceleration at 100 readings/s for seven days within ±8 g.",
+      "103,712 records came back. The study accepted 96,600 as valid."
+    ],
+    "labels": [
+      "Schematic",
+      "UK Biobank"
+    ],
+    "remember": "",
+    "visual": "A wrist sensor drawing sits beside a seven-day strip and two nested study-count bars.",
+    "animation": [
+      "Attach the rate and range badges to the wrist sensor before advancing the strip through the seven days. [Text 1]",
+      "Grow a returned-record bar and a shorter valid-record bar on the same ruler, ending at the reported counts. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E35",
+    "rationale": "New. A large deployment supplies a real design point while leaving open what different motions would require.",
+    "talk": [
+      "The range covers acceleration along the measurement axes.",
+      "The verified passage does not establish its bit depth.",
+      "Choose the recorder settings for a declared movement task."
+    ],
+    "plan_refs": [
+      "2.6.1"
+    ],
+    "evidence": [
+      "E35"
+    ]
+  },
+  {
+    "id": "wearable-apply",
+    "topic": 6,
+    "kind": "innovate",
+    "concept": "wearables",
+    "stage": "Innovate",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Which rate, bit depth and filter fit a wrist motion tag?",
+    "text": [
+      "Set the rate from the movement band.",
+      "Pick a step small enough for useful motion.",
+      "Reduce unwanted fast motion before conversion."
+    ],
+    "labels": [
+      "Wrist",
+      "Capture",
+      "Motion estimate"
+    ],
+    "remember": "A rate used for everyday movement may miss a short impact.",
+    "visual": "A three-axis wrist tag feeds a converter and a movement classifier below three parameter drawers.",
+    "animation": [
+      "Sort the slow gesture and quick impact icons beside the desired motion band drawer and attach the clock decision. [Text 1]",
+      "Pair the smallest desired motion with the range and voltage-step drawer. [Text 2]",
+      "Place the filter before the converter, then send the resulting record to the motion estimate. [Text 3] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching design reasoning; use the study's 100 readings/s only as a reference design",
+    "rationale": "New. The wrist example turns a specified motion into three independent equipment requirements without guessing the study's missing code width.",
+    "talk": [
+      "Do we need arm movement, impacts or both?",
+      "Choose span to hold plausible peaks and bits from the smallest useful change.",
+      "The onboard filter and battery budget must match the intended mode."
+    ],
+    "plan_refs": [
+      "2.6.1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "audio-why",
+    "topic": 6,
+    "kind": "why",
+    "concept": "audio",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Why learn audio sampling? Archives specify what copies should keep.",
+    "text": [
+      "IASA recommends at least 48,000 readings/s for preservation copies and names 96,000 as a higher rate.",
+      "For analogue originals it recommends at least 24 bits."
+    ],
+    "labels": [
+      "Schematic",
+      "Preservation guidance"
+    ],
+    "remember": "",
+    "visual": "A physical recording sits beside two recommended rate cards and a separate bit-depth card, with a tape-to-file arrow.",
+    "animation": [
+      "Slide the 48,000 and 96,000 rate cards onto their labelled positions in the archive guidance strip. [Text 1]",
+      "Place the 24-bit card on a different lane under the analogue source and trace the transfer to the file. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E36",
+    "rationale": "New. Preservation has an explicit reason to specify both time and amplitude detail, beyond choosing ordinary playback quality.",
+    "talk": [
+      "The source is IASA's archive guidance.",
+      "It also notes that 16-bit conversion may be insufficient for damaged discs.",
+      "The whistle isolates the choice of clock."
+    ],
+    "plan_refs": [
+      "2.6.2"
+    ],
+    "evidence": [
+      "E36"
+    ]
+  },
+  {
+    "id": "whistle-apply",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "audio",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "Which rate, bit depth and filter fit this audio recorder?",
+    "text": [
+      "A 3,500 Hz whistle recorded at 4,000 readings/s appears at 500 Hz.",
+      "Choose above 7,000 with margin. Set bits from the needed level detail and filter before conversion."
+    ],
+    "labels": [
+      "Air wave",
+      "Recorded dots",
+      "Time (ms)"
+    ],
+    "remember": "A false low tone can sound convincing when the true tone exceeded the clock boundary.",
+    "visual": "Stack actual pressure shape and sampled dots on matched ±1 relative-pressure axes. Start at the deck’s 0–2 ms zoom, then widen to 0–10 ms to show the apparent trace.",
+    "animation": [
+      "Draw the fixed 3,500 Hz waveform and the initial recorder dots, then trace the compatible 500 Hz shape through them. [Text 1]",
+      "Raise the recorder clock, place the input filter upstream and reveal a separate step ruler that controls stored amplitude detail. [Text 2] [Remember]"
+    ],
+    "controls": "Recorder rate 4,000–40,000 readings/s, start 4,000. Air wave, Recorded dots, Both, Overlay. Simulated motion speed 0.1–1.5×, start 0.5×.",
+    "data": "Simulated constant-amplitude whistle, no calibration to pascals",
+    "rationale": "From deck slide 5 and 26. The familiar false pitch gives the rate choice a direct consequence, and the separate amplitude ruler makes the bit decision visible.",
+    "talk": [
+      "A 4,000 Hz clock has a 2,000 Hz boundary.",
+      "A real system needs an alias-free band covering all sound of interest.",
+      "Audio counts become pascals only with calibration. Check saturation and clock drift separately."
+    ],
+    "plan_refs": [
+      "2.6.2",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "temperature-why",
+    "topic": 6,
+    "kind": "why",
+    "concept": "temperature",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn temperature monitoring? Vaccine guidance sets a logging interval.",
+    "text": [
+      "CDC recommends measuring and recording at least every 30 minutes.",
+      "The guidance specifies a buffered probe, for example in glycol."
+    ],
+    "labels": [
+      "Schematic",
+      "CDC guidance"
+    ],
+    "remember": "",
+    "visual": "A vaccine refrigerator and an immersed probe connect to a 0–90 minute logging strip with unfilled positions.",
+    "animation": [
+      "Place four evenly spaced time tags at the left endpoint and each successive 30-minute mark. [Text 1]",
+      "Lower the pictured probe into its labelled buffer and connect its cable to the logger. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E37",
+    "rationale": "New. Here practical guidance makes the monitoring interval and the physical response of the probe part of one design.",
+    "talk": [
+      "This is the CDC guidance in the verified archive copy.",
+      "The buffer can smooth brief air temperature swings in our physical interpretation.",
+      "The buffered probe and logging interval describe different operations."
+    ],
+    "plan_refs": [
+      "2.6.3"
+    ],
+    "evidence": [
+      "E37"
+    ]
+  },
+  {
+    "id": "temperature-apply",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "temperature",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Which rate, bit depth and filter fit a fridge logger?",
+    "text": [
+      "Follow the required interval. Pick a step that distinguishes meaningful temperature changes.",
+      "Match probe smoothing and input filtering to the temperature you need."
+    ],
+    "labels": [
+      "Buffered probe",
+      "Logger",
+      "Temperature record"
+    ],
+    "remember": "A temperature logger can track the stored load while missing quick swings in air temperature.",
+    "visual": "Sketch a fridge with a probe in a bottle, a separate readout and a time ruler. Leave numerical resolution unspecified.",
+    "animation": [
+      "Connect the buffered probe to the logger's 30-minute timing row and place the step ruler beside the temperature display. [Text 1]",
+      "Indicate which fast air changes the buffer can smooth and show the electrical input protection before the converter. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching design reasoning based on E37 guidance; no claimed bit depth or cutoff",
+    "rationale": "New. The probe location and physical smoothing matter alongside the clock and code choices, which distinguishes the fridge from other applications.",
+    "talk": [
+      "The logged quantity should serve the specific monitoring task.",
+      "Choose range and verified accuracy as well as a small enough step.",
+      "A buffered probe is separate from the converter's electrical filter."
+    ],
+    "plan_refs": [
+      "2.6.3",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "robot-why",
+    "topic": 6,
+    "kind": "why",
+    "concept": "robot",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn robot sensing rates? Walking robots combine fast and slow reports.",
+    "text": [
+      "Motion sensors report 400–1,000 values/s.",
+      "Cameras and laser scanners report about 10 values/s.",
+      "A state estimator joins the streams even when slower data arrive late."
+    ],
+    "labels": [
+      "Schematic",
+      "Motion",
+      "Camera and laser"
+    ],
+    "remember": "",
+    "visual": "Two horizontal message lanes lead to an estimator next to a walking robot diagram.",
+    "animation": [
+      "Advance dense motion-sensor marks on the upper lane and attach the reported range to its clock badge. [Text 1]",
+      "Add spaced camera and laser reports beneath the first row and preserve the time scale. [Text 2]",
+      "Move a slow report to the estimator with its original time label still attached. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E38",
+    "rationale": "New. Concurrent rates and delayed arrival are real ingredients of sensor fusion rather than defects that require one hardware clock.",
+    "talk": [
+      "The paper describes the HyQ example using a 1 kHz motion-sensor stream.",
+      "The estimator tracks the robot's condition from multiple measurements.",
+      "The source does not report a fall from a low rate."
+    ],
+    "plan_refs": [
+      "2.6.4"
+    ],
+    "evidence": [
+      "E38"
+    ]
+  },
+  {
+    "id": "robot-apply",
+    "topic": 6,
+    "kind": "innovate",
+    "concept": "robot",
+    "stage": "Innovate",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Which rates, bit depths and filters fit a walking robot?",
+    "text": [
+      "Choose a fast motion clock for control and a suitable slower scene clock.",
+      "Choose motion resolution for feedback. Filter each input before conversion and keep its time."
+    ],
+    "labels": [
+      "Motion feedback",
+      "Scene update",
+      "Control"
+    ],
+    "remember": "Align measurement times when fast and slow streams guide the same robot.",
+    "visual": "Draw two acquisition paths and an estimator with a time strip beneath each input lane.",
+    "animation": [
+      "Move a rapid motion reading through its clock markers, then attach the slower scene clock strip with its own original stamps. [Text 1]",
+      "Add bit-step rulers to each path and place their input filters before the clocks, then align the reports at the estimator. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching design reasoning based on E38; no assumed bit depth or cutoff",
+    "rationale": "New. This example asks for separate design choices when two instruments support different parts of one decision.",
+    "talk": [
+      "Consider how much delay feedback tolerates.",
+      "The bits and range must distinguish changes relevant to each instrument.",
+      "A controller can use late information only if its original time is known."
+    ],
+    "plan_refs": [
+      "2.6.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "bearing-why",
+    "topic": 6,
+    "kind": "why",
+    "concept": "motor",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 2,
+    "headline": "Why learn high-frequency monitoring? A bearing test needed a much faster band.",
+    "text": [
+      "At 2,000 rpm the defect repeated about 121 times per second.",
+      "The clearest difference between good and damaged bearings was at 30–35 kHz."
+    ],
+    "labels": [
+      "Schematic",
+      "Siemens example"
+    ],
+    "remember": "",
+    "visual": "A bearing sketch leads to a repetition-rate clock and a separate frequency strip highlighting 30–35 kHz.",
+    "animation": [
+      "Turn the bearing sketch slowly and move its reported 121 Hz repetition tag beside the rotor speed badge. [Text 1]",
+      "Draw a separate bracket around 30–35 kHz and link it to the reported sensor resonance. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E39",
+    "rationale": "New. The strongest diagnostic difference can sit far above the defect's repetition rate, giving a direct reason to identify the band before buying a clock.",
+    "talk": [
+      "The reported band comes from this sensor's resonance.",
+      "Our rule implies above 70,000 readings/s to retain a 35 kHz edge, before practical margin.",
+      "The running motor example has a different measurement aim and band."
+    ],
+    "plan_refs": [
+      "2.6.5"
+    ],
+    "evidence": [
+      "E39"
+    ]
+  },
+  {
+    "id": "motor-apply",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "motor",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "Which rate, bit depth and filter fit this motor test?",
+    "text": [
+      "Keep 0–400 Hz.",
+      "At 800, equality risks loss. At 1,000, filter the 1,800 Hz rattle. At 5,000, the rattle stays separate.",
+      "Choose bits from the smallest useful vibration."
+    ],
+    "labels": [
+      "Rates in readings/s"
+    ],
+    "remember": "Verify attenuation and calibration before interpreting the motor record.",
+    "visual": "Set three decision cards over a common 0–2,500 Hz ruler with movable boundaries, a 400 Hz target and a rattle token.",
+    "animation": [
+      "Bracket the 0–400 Hz desired band and keep its edge fixed through all three rate comparisons. [Text 1]",
+      "Place boundaries at 400, 500 and 2,500 Hz. Move the rattle to 200 Hz for 800 and 1,000, and leave it at 1,800 for 5,000. [Text 2]",
+      "Snap a code-step ruler to the useful vibration span and retain the appropriate filter placements beside the defensible clocks. [Text 3] [Remember]"
+    ],
+    "controls": "Clock choices 800, 1,000 and 5,000 readings/s, start 800.",
+    "data": "Simulated running motor, teaching design choices; no specified production bit depth",
+    "rationale": "From deck slide 24. Three clocks put the strict boundary, useful transition room and in-band interference into a single acquisition decision.",
+    "talk": [
+      "Eight hundred leaves no transition room and fails the strict rule. Its unfiltered rattle also appears at 200 Hz.",
+      "At 1,000 use verified attenuation at the rattle, which otherwise appears at 200 Hz.",
+      "At 5,000 there is more room, and the wider input still needs suitable protection."
+    ],
+    "plan_refs": [
+      "2.6.5",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "application-goal",
+    "topic": 6,
+    "kind": "goal",
+    "concept": "overview",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 2,
+    "headline": "The task changes the rate, code and filter choices.",
+    "text": [
+      "Wearable: movement band. Audio: audible detail. Fridge: buffered temperature. Robot: feedback delay. Motor: vibration band.",
+      "For each, match rate, step and input filtering to the task."
+    ],
+    "labels": [
+      "Rate",
+      "Bit depth",
+      "Filter"
+    ],
+    "remember": "The measurement aim determines which compromise is acceptable.",
+    "visual": "A compact matrix has five application rows and three icons per row for clock, code and input filter. Stack rows on mobile.",
+    "animation": [
+      "Bring in the five task labels and sweep each row's measurement aim into its first cell. [Text 1]",
+      "Align clock, code and filter icons column by column while retaining differences in each row's captions. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching comparison of the previous five decisions",
+    "rationale": "New. A shared comparison returns students to the same decision axes and makes the different measurement goals explicit.",
+    "talk": [
+      "The wearable and robot both move but have different latency and energy budgets.",
+      "The fridge values slow changes, while an archive may retain a wide audio band.",
+      "The motor needs enough headroom and a verified response for its actual vibration band."
+    ],
+    "plan_refs": [
+      "2.6",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "diagnosis-limits",
+    "topic": 6,
+    "kind": "limits",
+    "concept": "motor",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 2,
+    "headline": "A sound recording supports an investigation of the cause.",
+    "text": [
+      "Check calibration, mounting, analogue filter response, operating load and a suitable reference recording.",
+      "A 20 Hz trace taken at 200 readings/s has multiple possible sources."
+    ],
+    "labels": [
+      "Motor housing",
+      "Acquisition evidence"
+    ],
+    "remember": "A physical fault needs evidence beyond the choice of recording clock.",
+    "visual": "Place a motor diagram above an evidence board with a low-frequency dot strip beside three supporting evidence slots.",
+    "animation": [
+      "Move calibration and mounting tags next to the probe, then add response, load and reference tags beside the acquisition path. [Text 1]",
+      "Split the 20 Hz record into two possible source cards at 20 and 180 Hz and leave both on the board. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching motor evidence checklist and simulation, not a field diagnosis",
+    "rationale": "From deck slide 25 and 29. The closing application distinguishes a defensible measurement from establishing the cause of the motion.",
+    "talk": [
+      "A good trace can become evidence when checked against operating conditions.",
+      "A 20 Hz record can have multiple origins under a slow clock.",
+      "Discuss what an independently measured reference might resolve."
+    ],
+    "plan_refs": [
+      "2.6.5",
+      "2.6",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

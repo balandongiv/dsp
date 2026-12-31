@@ -198,7 +198,7 @@ Envelope analysis needs **good band selection** to work.
 
 ---
 
-### Stop & Try #2 (5 minutes)
+### Stop & Try #2 
 
 Why does envelope analysis often detect faults **earlier** than RMS or raw FFT?
 
@@ -210,7 +210,7 @@ Expected reasoning:
 
 ---
 
-## 5) Demodulation — a general view of “signals riding on signals” (8 minutes)
+## 5) Demodulation — a general view of “signals riding on signals”
 
 Envelope analysis is actually a special case of **demodulation**.
 
@@ -250,47 +250,11 @@ This turns:
 
 ---
 
-## 6) Minimal Python examples (practical, not fancy) (8 minutes)
 
-### 6.1 Bandpower from PSD
-
-```python
-import numpy as np
-
-def bandpower(freqs, psd, f_low, f_high):
-    idx = (freqs >= f_low) & (freqs <= f_high)
-    return np.trapz(psd[idx], freqs[idx])
-```
-
-**Teaching narration:**
-
-* PSD = power per Hz
-* Integrating over Hz gives total power
 
 ---
 
-### 6.2 Envelope extraction (conceptual)
-
-```python
-from scipy import signal
-import numpy as np
-
-def envelope_signal(x):
-    analytic = signal.hilbert(x)
-    envelope = np.abs(analytic)
-    return envelope
-```
-
-Typical workflow:
-
-* Band-pass `x`
-* Compute envelope
-* Compute PSD of envelope
-* Extract bandpower or peaks
-
----
-
-## 7) Putting spectral features together (this is key) (7 minutes)
+## 7) Putting spectral features together (this is key) 
 
 Individually, features can mislead.
 Together, they reveal structure.
@@ -379,7 +343,7 @@ Different FFT/PSD parameters distort comparisons.
 
 ---
 
-## 10) Practical cheat sheet (4 minutes)
+## 10) Practical cheat sheet 
 
 ### Use bandpower when:
 
@@ -403,7 +367,7 @@ Different FFT/PSD parameters distort comparisons.
 
 ---
 
-## 11) Wrap-up: what learners should remember (2 minutes)
+## 11) Wrap-up: what learners should remember
 
 1. Spectral features turn FFT/PSD into usable numbers.
 2. Bandpower is the most robust frequency-domain feature.
@@ -413,8 +377,3 @@ Different FFT/PSD parameters distort comparisons.
 
 ---
 
-# Final check (as requested)
-
-**Do you think a reader with no strong mathematical background can understand these spectral features as written?**
-
-If any part (especially envelope analysis or demodulation) still feels abstract, tell me which one and I’ll rewrite it using an even more concrete analogy (radio tuning, shaking a bell, or waves riding on waves).

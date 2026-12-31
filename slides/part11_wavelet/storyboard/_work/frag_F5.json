@@ -1,0 +1,1245 @@
+{
+  "slides": [
+    {
+      "id": "compare-transforms-outline",
+      "topic": 5,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Comparing FFT, STFT and wavelets",
+      "text": [
+        "Choose the method by the question: global, local, or multi-scale.",
+        "Compare results on the same data and report the cost of the wavelet analysis."
+      ],
+      "labels": [],
+      "visual": "Use the house outline with topic 5 current, completed cards at full opacity and topic 6 at 40%. The current drawing pairs a full-record spectrum with a time-local map.",
+      "animation": [
+        "On arrival show the current card with its two approved take-home lines and keep the roadmap order."
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Connect the methods already taught to the questions students will use to choose among them.",
+      "talk": [
+        "Use one record to compare what each view answers.",
+        "Point to the spectrum and the time-local map.",
+        "Start by asking which view can tell what happened first."
+      ],
+      "plan_refs": [
+        "11.8.1",
+        "11.8.2",
+        "11.8.3",
+        "11.8.4",
+        "11.8.5",
+        "11.8.6",
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "global-local-replay",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "global-local-analysis",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "An average speed can hide a change along the route.",
+      "text": [
+        "Both carts travel the same distance in the same time.",
+        "The gate shows which cart moves faster there."
+      ],
+      "labels": [
+        "Schematic",
+        "Whole route",
+        "Midpoint gate"
+      ],
+      "visual": "A blue square cart and orange round cart enter separate left-to-right tracks, with midpoints and end flags aligned. A mechanical gate counter clocks each cart halfway along. Moves: on each replay the carts roll for 4 s, exchanging their faster and slower halves while their speed changes smoothly near the midpoint.",
+      "animation": [
+        "On arrival blue rolls fast and orange slow from the left flags toward the midpoint. Each nose trips its own gate arm and freezes its gate clock. Hold the unequal times.",
+        "Both carts continue, blue slowing and orange speeding up. Their axles reach the right flags together at 4 s and the whole-route indicators settle together. [Text 1]",
+        "Replay just the approach to the gate at half speed. Hold with the first arm down and the second still up, then let the second arm fall. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Whole-route average stands for a record summary. The midpoint gate stands for attaching a result to a part of the record.",
+      "talk": [
+        "Follow the front axle of each cart.",
+        "The same finish time gives the same average speed.",
+        "The speed gauge senses a cart directly. Signal analysis estimates frequency from several samples."
+      ],
+      "plan_refs": [
+        "11.8.1"
+      ],
+      "evidence": [],
+      "remember": "A whole-record summary can agree even when the order of events differs."
+    },
+    {
+      "id": "global-local-span",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "global-local-analysis",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Global analysis uses the full record. Local analysis uses a part.",
+      "text": [
+        "N samples at rate fₛ span T = N/fₛ.",
+        "At 32 samples/s, 64 samples span 2 s. A 32-sample window spans 1 s."
+      ],
+      "labels": [
+        "Samples",
+        "Time (s)",
+        "Schematic"
+      ],
+      "visual": "Place 64 navy sample ticks above a 0–2 s time ruler. Below, use an indigo whole-record bracket and teal movable local bracket. Moves: aligned jaws open to the ends of the selected span, and the counted ticks supply the numerator.",
+      "animation": [
+        "On arrival a sampling point draws the 64 navy ticks from 0 toward 2 s in 2 s.",
+        "Open the indigo jaws across the complete ruler, 0–2 s. Carry N and fₛ from the ruler into the fraction. [Text 1]",
+        "Close the teal jaws over the first 32 ticks, from 0 to 1 s. Carry 64 and 32 in turn to the numerator at the same rate, then place 2 s and 1 s under their brackets. [Text 2]",
+        "Slide the teal jaws from 0–1 s to 1–2 s in 1 s with the width locked. Keep the full bracket fixed. [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 64 sample positions at 32 samples/s.",
+      "rationale": "The movable bracket makes the span and its position two different properties.",
+      "talk": [
+        "T is the observation interval, with its right edge one sample step after the last selected sample.",
+        "N counts samples and fₛ is samples per second.",
+        "A local estimate has a time location even if the window width stays the same."
+      ],
+      "plan_refs": [
+        "11.8.1"
+      ],
+      "evidence": [],
+      "remember": "To locate a change, keep the position of each window with its result."
+    },
+    {
+      "id": "global-local-tone-order",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "global-local-analysis",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Reversing the tones preserves FFT magnitude and swaps their times.",
+      "text": [
+        "The full-record FFT magnitudes coincide.",
+        "The STFT puts each dominant tone in its own second."
+      ],
+      "labels": [
+        "Original",
+        "Reversed",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Schematic"
+      ],
+      "visual": "Stack original and reversed 0–2 s blue and orange traces at −1 to 1 units. At right, reuse one panel for FFT stems at 0–16 Hz and then STFT tone marks. Compare magnitudes with identical normalization. Moves: both sample heads advance at one signal second per wall second.",
+      "animation": [
+        "On arrival both heads advance from 0 to 2 s, drawing 4 then 8 Hz in blue and 8 then 4 Hz in orange.",
+        "After the final samples, raise blue magnitude stems at all FFT bins from their baseline over 1 s. Raise hollow orange stems around the same values. [Text 1]",
+        "Replace the right panel with the time plot. Step both non-overlapping rectangular windows from 0–1 s to 1–2 s and move each strongest positive-frequency dot from its first window centre at 0.5 s to the second at 1.5 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two one-second tones sampled at 32 Hz; x[n] = cos(2π f (n + 0.5)/32), f = 4 Hz for n = 0–31 and 8 Hz for n = 32–63.",
+      "rationale": "The reversal changes ordering while holding the whole-record magnitude constant, so the difference isolates what the time coordinate adds.",
+      "talk": [
+        "The FFT still contains phase. The comparison uses magnitude only.",
+        "Both records have the same sample count and are exact time reversals.",
+        "A window can time-stamp a result only as finely as the view supports."
+      ],
+      "plan_refs": [
+        "11.8.1"
+      ],
+      "evidence": [],
+      "remember": "Use a whole-record spectrum for overall content and a local view for when content changes."
+    },
+    {
+      "id": "fixed-scaled-aperture",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "fixed-versus-multiresolution",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "One frame stays fixed while another changes width.",
+      "text": [
+        "The rigid frame keeps its width.",
+        "The folding frame opens for the wide pattern and closes for the small one."
+      ],
+      "labels": [
+        "Schematic",
+        "Rigid frame",
+        "Folding frame"
+      ],
+      "visual": "A paper strip moves right to left beneath two charcoal stencils, one blue rigid rectangle and one teal hinged aperture. The strip carries a row of broad grey arcs followed by closely spaced orange arcs. Moves: the strip advances at one marked interval per second, with the teal hinge folding around its centre.",
+      "animation": [
+        "On arrival broad arcs pass the two closed frames. The rigid frame stays as drawn. [Text 1]",
+        "As another broad arc enters, turn the teal hinge outward so both sides of the arc fit. Hold the rigid frame fixed.",
+        "When the small orange arcs enter, fold the teal hinge inward toward its centre, stopping around one orange arc. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The strip stands for a record. The rigid and folding openings stand for a fixed window and for comparing wavelets of different time widths.",
+      "talk": [
+        "Track what fits inside each opening.",
+        "The aperture represents time extent.",
+        "A CWT tests several scales at each eligible location. This frame does not decide how a CWT samples scales."
+      ],
+      "plan_refs": [
+        "11.8.2"
+      ],
+      "evidence": [],
+      "remember": "With several widths, short and long structures can be inspected on their own time scales."
+    },
+    {
+      "id": "fixed-scaled-span",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "fixed-versus-multiresolution",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "The STFT keeps its window width. The CWT changes wavelet width.",
+      "text": [
+        "The STFT uses one chosen window length per run.",
+        "Doubling scale doubles the time width.",
+        "A wavelet 0.25 s wide at scale 1 is 0.50 s wide at scale 2."
+      ],
+      "labels": [
+        "Time (s)",
+        "Schematic"
+      ],
+      "visual": "Place a blue 0.50 s window and a compact schematic teal wavelet on separate 0–2 s rulers. Mark the teal wavelet’s width using the same feature of the shape at both scales. Moves: the window travels right unchanged and the teal wavelet stretches about its centre.",
+      "animation": [
+        "On arrival sweep the blue window from 0–0.50 s to 1.50–2 s in 2 s. Its jaws remain 0.50 s apart. [Text 1]",
+        "Centre the teal wavelet at 1 s. Extend its endpoints from 0.875 and 1.125 s to 0.75 and 1.25 s, drawing the whole wavelet wider in 1 s. [Text 2]",
+        "Carry the original width 0.25 s and scale factor 2 to a multiplication below the rulers. Land the 0.50 s result under the widened wavelet. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Showing feature-to-feature width separates dilation from translation without using a misleading rectangular CWT window.",
+      "talk": [
+        "All widths use the same width convention for the same mother wavelet.",
+        "The diagram describes time width. It leaves normalization of wavelet amplitude to the earlier CWT topic.",
+        "The same scale set is usually tested across the record."
+      ],
+      "plan_refs": [
+        "11.8.2"
+      ],
+      "evidence": [],
+      "remember": "Changing the wavelet scale gives a different time width at the same location."
+    },
+    {
+      "id": "fixed-scaled-slow-and-brief",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "fixed-versus-multiresolution",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A long window contains more slow cycles and more surrounding time.",
+      "text": [
+        "The 1 s window holds two slow cycles.",
+        "The 0.25 s span holds half a slow cycle and all four burst cycles."
+      ],
+      "labels": [
+        "Time (s)",
+        "Amplitude",
+        "Schematic"
+      ],
+      "visual": "Use a 0–2 s stack with a navy 2 Hz tone at amplitude 1 and a cyan 16 Hz burst from 1 to 1.25 s also at amplitude 1. Blue fixed and teal small/large width outlines share a centre. Moves: plotted heads advance right at 0.5 signal s per wall s, then widths change about 1.125 s.",
+      "animation": [
+        "On arrival draw both traces left to right, starting the cyan burst at 1 s and ending it at 1.25 s.",
+        "At 1.125 s extend the blue outline to 0.625–1.625 s; draw full-cycle arcs on the navy trace. Bring up the teal outline at 1–1.25 s and underline its half slow cycle. [Text 1]",
+        "Hold the long blue outline. Trace the four cyan cycles inside the short teal outline and leave both brackets aligned to the same centre. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 2 Hz unit tone and gated 16 Hz unit tone, illustrated continuously from 0 to 2 s.",
+      "rationale": "Counting cycles shows what extra time buys for the slow tone, while the burst makes that same extra time visible.",
+      "talk": [
+        "This is a span comparison, not a computed spectrogram or scalogram.",
+        "The narrow span isolates the burst in this illustration. Its suitability for estimating frequencies still depends on the wavelet and the task.",
+        "A fixed STFT can use a different length on another run."
+      ],
+      "plan_refs": [
+        "11.8.2"
+      ],
+      "evidence": [],
+      "remember": "Short spans favour timing. Longer spans give slow oscillations more time to show themselves."
+    },
+    {
+      "id": "compute-budget-why",
+      "topic": 5,
+      "kind": "why",
+      "concept": "transform-compute-budget",
+      "stage": "Evaluate",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn computational considerations? Motor analysis hit a resource limit.",
+      "text": [
+        "In a 2020 asynchronous-motor vibration study, scalogram calculation took considerably longer.",
+        "The computer ran short of training resources with 3,000 measurement samples.",
+        "Budget for preparing the transform and training on its outputs."
+      ],
+      "labels": [
+        "Schematic",
+        "Scalogram calculation",
+        "Training resources"
+      ],
+      "visual": "Show a grey sample stack on the left, a teal scalogram grid in the middle and a red outlined computer on the right. Draw a workflow schematic without time, memory or progress axes. Moves: the current workflow step is traced left to right, with the training path stopping at the computer.",
+      "animation": [
+        "On arrival move a teal trace along the sample-to-scalogram path over 2 s, then stop at the scalogram stack. Show the reported longer calculation without assigning a duration. [Text 1]",
+        "Move the study’s 3,000 label with the input stack along the workflow. At the computer, the red path stops at its outer border. Keep the raw count attached to the measurement inputs. [Text 2]",
+        "Send one annotation line back along the grid outline and another around the computer border, highlighting the two separate places to budget. Hold the reported limit. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E62",
+      "rationale": "This case identifies time spent preparing the transform and a separate training resource constraint.",
+      "talk": [
+        "The condition was the study’s asynchronous-motor vibration workflow.",
+        "The 3,000 count describes measurement samples in the study. It does not say each scalogram had 3,000 pixels.",
+        "No threshold for a different computer or training setup follows from the report."
+      ],
+      "plan_refs": [
+        "11.8.3"
+      ],
+      "evidence": [
+        "E62"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "compute-budget-trays",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "transform-compute-budget",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A tray needs one space for every row and column position.",
+      "text": [
+        "A new row adds another full strip of spaces.",
+        "Doubling the rows doubles the spaces at the same width."
+      ],
+      "labels": [
+        "Schematic",
+        "Time slots",
+        "Scale rows"
+      ],
+      "visual": "A navy tray with four moulded recesses across starts with two rows. Teal rails let a second two-row segment roll straight in from the right, stop at a latch and seat flush. Moves: a filling head steps across one recess at a time and drops a plug vertically before moving to the next row.",
+      "animation": [
+        "On arrival travel across the two original rows, putting one plug into each recess.",
+        "Roll the rail-mounted segment into the latch and fill its first added row from left to right. [Text 1]",
+        "Fill the final added row and hold the two equally sized groups of occupied recesses. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The recesses stand for stored transform values. Row count stands for the number of scales and columns stand for evaluated times.",
+      "talk": [
+        "Follow the fill head as it completes one row.",
+        "Adding a row adds a value at each time position.",
+        "Real transform computation has overheads and can reuse work. The tray counts outputs only."
+      ],
+      "plan_refs": [
+        "11.8.3"
+      ],
+      "evidence": [],
+      "remember": "At a fixed number of times, every added scale adds another full row of outputs."
+    },
+    {
+      "id": "compute-budget-grid",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "transform-compute-budget",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "A stored CWT grid grows with both time positions and scales.",
+      "text": [
+        "Grid entries = time positions × scales.",
+        "8 positions × 4 scales = 32 entries.",
+        "With 4 bytes per entry, the grid uses 128 bytes."
+      ],
+      "labels": [
+        "Time positions",
+        "Scales",
+        "Schematic"
+      ],
+      "visual": "A 0-to-8 horizontal time-position ruler and 4 scale rows sit left of a byte tally. Put teal cells in the grid and grey groups of four byte marks in the tally. Moves: one cursor scans across each row and deposits one group of four marks per entry.",
+      "animation": [
+        "On arrival the teal cursor passes along eight outlined time positions.",
+        "Repeat for four rows, shifting one row down at each turn. Carry the column count and row count to the multiplication. [Text 1]",
+        "Seat the product 32 beside the completed grid. [Text 2]",
+        "Move 32 teal counts to the storage tally in groups of eight, leaving 128 grey marks and the byte total. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 8 positions, 4 scales and one 32-bit float per entry.",
+      "rationale": "Output count gives a concrete memory estimate while leaving runtime to measurement.",
+      "talk": [
+        "This counts stored real values, for example a scalogram with one 32-bit float per cell.",
+        "Retained complex coefficients, temporary arrays and training state can add storage.",
+        "A finer grid may help the task and should be tested against the budget."
+      ],
+      "plan_refs": [
+        "11.8.3"
+      ],
+      "evidence": [],
+      "remember": "Multiply time positions by scales and bytes per value to estimate grid storage."
+    },
+    {
+      "id": "compute-budget-shared-record",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "transform-compute-budget",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "The same 64 samples can produce outputs of very different sizes.",
+      "text": [
+        "A real FFT can store 33 unique bins.",
+        "A decimated Haar DWT keeps 64 numbers.",
+        "A CWT magnitude grid with four scales stores 256 values."
+      ],
+      "labels": [
+        "Real FFT",
+        "Haar DWT",
+        "CWT grid",
+        "Schematic"
+      ],
+      "visual": "Draw the navy 0–2 s tone record across the top. Below, put three stacked output footprints: indigo bins 0 through 32, navy Haar tree with 32 detail and 32 approximation leaves for one level, and a 64-column teal grid with four rows. Moves: the trace head completes in 2 s before the scene visits each footprint in order.",
+      "animation": [
+        "On arrival draw the input from 0 to 2 s at amplitudes −1 to 1, with the two tones separated at 1 s.",
+        "Build the FFT footprint outward from bin 0 to bin 32. Let the rightmost bin seat at Nyquist, then hold. [Text 1]",
+        "Route each adjacent pair of input stems through the Haar split. One average and one difference per pair land side by side. [Text 2]",
+        "Sweep each CWT row of positions left to right in scale order, stacking all four rows. Keep the footprints visible with their own counts. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two one-second tones sampled at 32 Hz; x[n] = cos(2π f (n + 0.5)/32), f = 4 Hz for n = 0–31 and 8 Hz for n = 32–63.",
+      "rationale": "Counts under stated configurations make redundancy visible without comparing unlike outputs as if they occupied identical memory.",
+      "talk": [
+        "The FFT count includes DC and Nyquist and counts bins, which can be complex.",
+        "Haar can recurse on the approximation with the same total coefficient count.",
+        "These footprints mark stored positions, not calculated amplitudes. An STFT stores one set of bins per window and cost changes with hop and FFT length."
+      ],
+      "plan_refs": [
+        "11.8.3"
+      ],
+      "evidence": [],
+      "remember": "Compare bytes and measured runtime on the target hardware alongside the quality of the answer."
+    },
+    {
+      "id": "wavelet-limits-why",
+      "topic": 5,
+      "kind": "why",
+      "concept": "wavelet-benefit-limit",
+      "stage": "Evaluate",
+      "format": "C",
+      "minutes": 1,
+      "headline": "Why learn wavelet advantages and limitations? ECG quality varied.",
+      "text": [
+        "A 2021 study compressed ECGs using two algorithms, including wavelet-based SPIHT.",
+        "Across 125 CSE records, pathological ECGs generally reconstructed with lower quality.",
+        "Check which signal features survive compression."
+      ],
+      "labels": [
+        "Schematic",
+        "CSE records",
+        "Reconstruction quality"
+      ],
+      "visual": "Show one grey CSE record stack feeding a schematic compressor/reconstructor loop. After the loop, the assessment routes two grey stacks, one with a solid blue tab and one with a hatched amber tab, into a comparison tray. Moves: records feed to the study path, then the tray travels down to the quality comparison.",
+      "animation": [
+        "On arrival feed the grey record-stack icon through the compression and reconstruction loop from left to right over 2 s. Keep waveforms and performance scales off the slide. [Text 1]",
+        "Bring the labelled 125-record input into view at the loop entrance. At the output route the two labelled categories to the assessment stage, where the amber tab receives the lower-quality annotation. [Text 2]",
+        "Trace the path backwards from assessment to reconstruction in 1 s, holding on the reported comparison. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E49",
+      "rationale": "This case exposes the limit of a useful wavelet operation: keeping storage small can leave some records less faithful after reconstruction.",
+      "talk": [
+        "CSE is the Common Standards for Quantitative Electrocardiography database.",
+        "The wavelet-based algorithm is SPIHT. Quality differed on most tested metrics, with fixed compression efficiency in the SPIHT comparison.",
+        "The slide shows the grouped study result. It shows no individual ECG or clinical outcome."
+      ],
+      "plan_refs": [
+        "11.8.4"
+      ],
+      "evidence": [
+        "E49"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-limits-packing",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "wavelet-benefit-limit",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A reduced map can lose a small but important mark.",
+      "text": [
+        "The main route still fits on a small copy.",
+        "A small turn can fall below the copier’s detail."
+      ],
+      "labels": [
+        "Schematic",
+        "Full map",
+        "Small copy"
+      ],
+      "visual": "A flat paper map has a wide blue route with one short orange hairpin. A copier scans the paper from top to bottom and prints a reduced version on a short strip. Moves: the scanner sweeps down steadily, and the output strip advances from the slot as its coarse marks print.",
+      "animation": [
+        "On arrival the scanner travels down three quarters of the original map. Feed the first part of the small copy out with the broad blue route intact. [Text 1]",
+        "Run the scanner over the tiny orange hairpin. The printed stroke bridges that turn at the coarse resolution. Stop both sheets with the turn aligned. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The broad route stands for retained structure, the hairpin for a small task-relevant feature and reduced detail for changed reconstruction.",
+      "talk": [
+        "Track the orange turn from the original to the copy.",
+        "An output can preserve the main shape and still lose an important local detail.",
+        "A wavelet codec changes coefficients. It does not shrink a page or always erase fine details."
+      ],
+      "plan_refs": [
+        "11.8.4"
+      ],
+      "evidence": [],
+      "remember": "Judge a reduced representation by the details the task still needs."
+    },
+    {
+      "id": "wavelet-reconstruction-error",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "wavelet-benefit-limit",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Reconstruction error measures the change at each sample.",
+      "text": [
+        "Absolute error = |original value − reconstructed value|.",
+        "If 2 comes back as 1, the absolute error is 1 unit."
+      ],
+      "labels": [
+        "Original",
+        "Reconstruction",
+        "Amplitude",
+        "Schematic"
+      ],
+      "visual": "Draw navy and teal markers at the same time position on a vertical 0–2 amplitude ruler. A black measuring brace is folded at zero below the ruler. Moves: the teal marker descends from 2 to 1 and the brace extends between the sample values.",
+      "animation": [
+        "On arrival place both markers at 2, with the navy origin and teal return distinguished by filled and hollow shapes.",
+        "Drop the teal return to 1 and span the vertical gap with the brace. [Text 1]",
+        "Carry the two values into the absolute difference and move the result back beside the brace. [Text 2]",
+        "Replay the teal return rising to 2, closing the brace to zero at the matched sample. [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: original amplitude 2 units and reconstructed amplitude 1 unit at one sample.",
+      "rationale": "Measuring at the same time makes the cost of a lost peak concrete.",
+      "talk": [
+        "This is one simple error measure. Some applications also score the feature or shape explicitly.",
+        "Absolute error is nonnegative and uses the original amplitude unit.",
+        "Zero at one sample says nothing about another sample."
+      ],
+      "plan_refs": [
+        "11.8.4"
+      ],
+      "evidence": [],
+      "remember": "Check reconstruction error at the feature you need to preserve."
+    },
+    {
+      "id": "wavelet-limits-peak",
+      "topic": 5,
+      "kind": "before_after",
+      "concept": "wavelet-benefit-limit",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 2,
+      "headline": "The same coefficient rule can preserve a plateau and flatten a peak.",
+      "text": [
+        "Both first pairs have average 1.",
+        "Dropping both pair differences keeps the plateau and halves the sharp peak."
+      ],
+      "labels": [
+        "Sample index",
+        "Amplitude",
+        "Schematic"
+      ],
+      "visual": "Stack original sample stems [1,1,0,0] in blue and [0,2,0,0] in orange, indices 0–3, amplitudes 0–2. Use one-level Haar with pair average and half-difference. Moves: a time point traverses both records from sample 0 to 3 in 2 s, then hollow reconstructed stems move under the fixed originals.",
+      "animation": [
+        "On arrival draw the blue plateau and then the orange peak with the same axes.",
+        "Pull the equal averages from the first pairs into the centre above each pair. Hold the original zero second pairs. [Text 1]",
+        "Set the half-differences to zero. Slide the hollow orange stems at indices 0 and 1 to amplitude 1, while hollow blue stems remain at their matched heights. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two four-sample records [1,1,0,0] and [0,2,0,0]; one-level Haar pair averages and half-differences.",
+      "rationale": "An example with equal averages and two shapes isolates the reason why a shared coefficient rule is sometimes suitable and sometimes costly.",
+      "talk": [
+        "Both records reconstruct to [1,1,0,0] in this example.",
+        "DWT analysis and synthesis can recover the original with all coefficients retained. The change here comes from discarding all pair differences.",
+        "Discuss what peak height or pointwise error would say about this setting."
+      ],
+      "plan_refs": [
+        "11.8.4"
+      ],
+      "evidence": [],
+      "remember": "A compact wavelet result can preserve broad shape while losing a peak the task depends on."
+    },
+    {
+      "id": "wavelet-limits-comparison",
+      "topic": 5,
+      "kind": "limits",
+      "concept": "wavelet-benefit-limit",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Each representation trades away something the others can keep.",
+      "text": [
+        "FFT magnitude summarizes frequency without onset time.",
+        "STFT keeps timing with one chosen window width.",
+        "Wavelets use several widths. Shape, boundaries and retained coefficients affect interpretation."
+      ],
+      "labels": [
+        "Whole record",
+        "Fixed width",
+        "Several widths",
+        "Schematic"
+      ],
+      "visual": "Reuse the original 0–2 s record in a navy strip and place three vertically stacked result areas below. Use indigo spectrum, blue sliding window and teal wavelet outlines. Moves: the head completes the left-to-right trace in 2 s, then drives the three reading modes in sequence.",
+      "animation": [
+        "On arrival draw both tones with a visible switch at 1 s.",
+        "Collapse the FFT display’s time bracket onto the single whole-record magnitude view. Place the two target-frequency marks on the same frequency ruler. [Text 1]",
+        "Move a 1 s blue window from the first second to the second. Its result follows the window centre, with the bracket width locked. [Text 2]",
+        "Dilate the teal wavelet about the same centre, then sweep a wider outline toward the right edge and hatch the part extending beyond the record. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two one-second tones sampled at 32 Hz; x[n] = cos(2π f (n + 0.5)/32), f = 4 Hz for n = 0–31 and 8 Hz for n = 32–63.",
+      "rationale": "The common input shows what each choice keeps visible. The boundary hatch prompts caution instead of suggesting a perfect wavelet view.",
+      "talk": [
+        "This slide compares representational strengths. It does not compare timing accuracy on measured signals.",
+        "A local method still mixes behaviour inside its analysis span.",
+        "Padding and wavelet width determine how strongly the edge can influence coefficients."
+      ],
+      "plan_refs": [
+        "11.8.4"
+      ],
+      "evidence": [],
+      "remember": "Choose the representation that keeps the feature visible and check its limits on the same record."
+    },
+    {
+      "id": "method-selection-why",
+      "topic": 5,
+      "kind": "why",
+      "concept": "choose-transform-for-task",
+      "stage": "Evaluate",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn to select a method? A bearing study chose wavelets by dataset.",
+      "text": [
+        "A 2022 bearing study analysed vibration from two damage datasets.",
+        "One used artificial damage. The other used accelerated-life damage.",
+        "The authors selected a mother wavelet separately for each dataset."
+      ],
+      "labels": [
+        "Schematic",
+        "Artificial damage",
+        "Accelerated-life damage"
+      ],
+      "visual": "A schematic Paderborn bearing rig feeds two separate outlined data paths. Use a navy rotating shaft with one marked inner ring and two labelled dataset lanes downstream. Moves: the shaft rotates at one turn per animation second, while the dataset markers travel one at a time to their own selection endpoints.",
+      "animation": [
+        "On arrival turn the bearing in place and move both dataset markers toward their split as the rig sketch gives way to the data paths. [Text 1]",
+        "Route the square navy marker down the artificial-damage lane and the round teal marker down the accelerated-life lane. [Text 2]",
+        "Move each marker to its own wavelet symbol and halt the lane on that choice. Keep both paths separate and omit outcomes or performance scores. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E63",
+      "rationale": "Separate selection within one application shows why the analysis must fit the data and task.",
+      "talk": [
+        "The datasets came from the Paderborn test rig. The paper was published in 2022.",
+        "For these two sets the paper reports biorthogonal 3.1 for artificial damage and biorthogonal 2.2 for accelerated-life damage.",
+        "This case concerns mother wavelet selection within a method. The following slides broaden the decision to choice of transform."
+      ],
+      "plan_refs": [
+        "11.8.5"
+      ],
+      "evidence": [
+        "E63"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "method-selection-lens",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "choose-transform-for-task",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Choose the view that answers the question.",
+      "text": [
+        "A wide view keeps the whole platform in frame.",
+        "A close view follows the latch as it turns."
+      ],
+      "labels": [
+        "Schematic",
+        "Wide view",
+        "Close view"
+      ],
+      "visual": "A camera on a fixed tripod faces a small hinged gate on the right end of a broad train platform. Show the main simulated view through the camera: first the whole platform, then the gate. Moves: the gate pivots 90° on its hinge in 2 s, and a lens ring turns to narrow the camera view before the close replay.",
+      "animation": [
+        "On arrival open the gate through 90° while the wide view keeps the left and right platform ends visible. [Text 1]",
+        "Close the gate in reverse, turn the lens ring a quarter-turn, then open the gate again. Hold the closer frame with the latch visible. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The photographed subject stands for the record, the lens for analysis settings, and the required view for the task.",
+      "talk": [
+        "Choosing a wavelet is like choosing a camera lens. Start with a standard one.",
+        "Use the wide view to see the setting and the close view to see the motion of a small part.",
+        "The lens changes a field of view. Transforms change how signal features are represented and can be compared on the same stored data."
+      ],
+      "plan_refs": [
+        "11.8.5"
+      ],
+      "evidence": [],
+      "remember": "Start with a method that answers the task, then compare settings on representative records."
+    },
+    {
+      "id": "method-selection-timing-error",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "choose-transform-for-task",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Choose a score that measures the answer you need.",
+      "text": [
+        "For timing, error = |estimated time − reference time|.",
+        "An estimate of 1.50 s for an event at 1.25 s gives 0.25 s error."
+      ],
+      "labels": [
+        "Reference",
+        "Estimate",
+        "Time (s)",
+        "Schematic"
+      ],
+      "visual": "Set a 0–2 s ruler below a navy reference event and a teal estimated cursor. A lightweight black brace joins the two marks. Moves: the reference pointer reaches 1.25 s, then a second cursor stops at 1.50 s and pulls the brace open.",
+      "animation": [
+        "On arrival advance the reference cursor from 0 to 1.25 s over 1 s and lock it.",
+        "Bring the estimate cursor from 0 to 1.50 s, with the brace extending between the two stop points. [Text 1]",
+        "Move the two times into the expression and bring the 0.25 s result back to the brace. [Text 2]",
+        "On a reset check move the estimate back to 1.25 s and contract the brace to show a zero-error reference case. [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: event reference 1.25 s and estimated time 1.50 s.",
+      "rationale": "An explicit target lets students compare methods by a task outcome they can check.",
+      "talk": [
+        "Use a trusted event time, for example an independently logged trigger.",
+        "If you want overall power or reconstructed fidelity, use another score.",
+        "Compare error on several representative records and record time and memory separately."
+      ],
+      "plan_refs": [
+        "11.8.5"
+      ],
+      "evidence": [],
+      "remember": "Use a score tied to the task and a reference that can be checked."
+    },
+    {
+      "id": "method-selection-timing-replay",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "choose-transform-for-task",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Window width changes the time reported for the same impulse.",
+      "text": [
+        "The 1 s window reports 1.50 s. Error: 0.25 s.",
+        "The 0.50 s window reports 1.25 s. Error: 0 s here."
+      ],
+      "labels": [
+        "Time (s)",
+        "Reference 1.25 s",
+        "Schematic"
+      ],
+      "visual": "Plot 16 stems from n = 0 to 15 at 8 samples/s on a 0–2 s navy ruler, with one unit impulse at n = 10. Show blue one-second and teal half-second non-overlapping rectangular windows, aligned left at t = 0. Moves: each window scans one width per second and leaves a centre mark only where it captures signal energy.",
+      "animation": [
+        "On arrival draw the stems left to right with a point leading, setting the black reference at 1.25 s as the impulse is drawn.",
+        "Slide the blue window from 0–1 s to 1–2 s. When it covers the impulse, lower its centre flag to 1.50 s and extend the error brace. [Text 1]",
+        "Scan the teal window through 0–0.50, 0.50–1, 1–1.50 and 1.50–2 s. Keep the maximum-energy window’s centre at 1.25 s and let its brace shrink to zero. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: length-16 impulse record, fₛ = 8 samples/s, x[10] = 1 and zero elsewhere.",
+      "rationale": "A common event and scoring rule make it possible to compare two window settings without claiming one wins for every task.",
+      "talk": [
+        "Report the centre of the interval with the greatest sum of squared samples, which can also be computed from rectangular STFT frames by Parseval.",
+        "Here the impulse lands exactly at the half-second window centre. Moving it within the window changes its true time without moving the label.",
+        "A sample peak detector is a sensible reference method in this easy, noiseless example."
+      ],
+      "plan_refs": [
+        "11.8.5"
+      ],
+      "evidence": [],
+      "remember": "Time a known event, then repeat on moved events and representative noise before choosing a setting."
+    },
+    {
+      "id": "method-selection-workflow",
+      "topic": 5,
+      "kind": "method",
+      "concept": "choose-transform-for-task",
+      "stage": "Apply",
+      "format": "G",
+      "minutes": 1.5,
+      "headline": "Start with the question and compare settings on equal terms.",
+      "text": [
+        "Overall tones: FFT. Change over time: STFT. Several time widths: CWT.",
+        "Editing followed by reconstruction: try DWT.",
+        "Compare task score, runtime and memory on the same records."
+      ],
+      "labels": [
+        "Schematic",
+        "Whole record",
+        "Local",
+        "Several widths",
+        "Reconstruct"
+      ],
+      "visual": "A navy input ribbon leads to a four-way mechanical switch and a shared result area. Use indigo FFT stems, a blue fixed STFT window, a teal widening CWT outline and stacked grey DWT pairs. Moves: the switch arm locks on a route before that route animates and hands a result to the same evaluation position.",
+      "animation": [
+        "On arrival feed the same record into the inlet and stop it at the switch.",
+        "Turn the switch through the first three positions in order. Each route animates briefly: spectrum grows upward, window travels, wavelet widens. [Text 1]",
+        "Move to the reconstruction route, split one pair then bring both components back to the sample positions. [Text 2]",
+        "Return the switch to the inlet and move the same record along the tested routes again, leaving their evaluation marks in a common tray. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Students need initial choices and a fair comparison procedure that can overturn them.",
+      "talk": [
+        "For a power density question, add a PSD estimate in the next sequence.",
+        "CWT is a starting view for short and slow features together. DWT suits many editing and reconstruction tasks.",
+        "Use the same sampling, record splits and target metric. Tune on validation data and reserve an untouched test when you need a final estimate."
+      ],
+      "plan_refs": [
+        "11.8.5"
+      ],
+      "evidence": [],
+      "remember": "Choose on the answer and the budget using the same evaluation conditions."
+    },
+    {
+      "id": "complementary-views-scene",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "complementary-spectrum-views",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A tally and a timeline answer different questions.",
+      "text": [
+        "A tally groups objects by type.",
+        "The timeline keeps the order they arrived."
+      ],
+      "labels": [
+        "Schematic",
+        "Type tally",
+        "Arrival order"
+      ],
+      "visual": "Orange round parcels and blue square parcels travel down one belt into a scanner. Beneath it, a mechanical two-bin type tally grows upwards while the arrival strip advances to the right. Moves: the belt carries one parcel per second to the scanner and the two displays advance at that same instant.",
+      "animation": [
+        "On arrival scan two blue squares followed by two orange circles. Each scan raises its matching tally column. [Text 1]",
+        "Replay with the orange circles first. Advance the strip one slot per scan, building the reversed colour order, and hold both replays with equal final tallies. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The tally represents a whole-record summary and the strip represents retention of time. The coloured shapes stand for distinct components.",
+      "talk": [
+        "Watch the one parcel pass the scanner before its mark lands.",
+        "The same events answer both how many and in what order.",
+        "Frequency and power are estimated from signal values. Parcels can be counted exactly by type."
+      ],
+      "plan_refs": [
+        "11.8.6"
+      ],
+      "evidence": [],
+      "remember": "One record can support an overall summary and a separate time-local view."
+    },
+    {
+      "id": "psd-bin-density",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "complementary-spectrum-views",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Power spectral density expresses power per hertz.",
+      "text": [
+        "For one bin, PSD = bin power ÷ bin width.",
+        "0.50 units² ÷ 0.50 Hz = 1.00 units²/Hz.",
+        "Bin area gives power."
+      ],
+      "labels": [
+        "Frequency (Hz)",
+        "PSD (units²/Hz)",
+        "Schematic"
+      ],
+      "visual": "A navy 4 Hz cosine at 32 samples/s draws across 0–2 s in a narrow top panel. Below it, a teal one-sided rectangular power-density bin is centred at 4 Hz, spanning 3.75–4.25 Hz. Moves: the trace head draws eight cycles in 2 s, then the bin rises from zero to its density.",
+      "animation": [
+        "On arrival draw the eight navy cycles at amplitudes −1 to 1 and stop at the end of the record.",
+        "Move the bin width of 0.50 Hz from the axis and the bin power of 0.50 units² from the record calculation into the fraction. [Text 1]",
+        "Raise the teal bin to density 1.00 units²/Hz and attach the numeric result to its top. [Text 2]",
+        "Sweep a hatch across the filled 0.50 Hz base until it covers the whole bin and return 0.50 units² to the power tally. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: unit 4 Hz cosine, 64 samples at 32 samples/s, rectangular window and one-sided scaling.",
+      "rationale": "The bin area shows why density and power have different units.",
+      "talk": [
+        "This is a one-sided rectangular-window periodogram of a bin-centred tone.",
+        "The mean square of the unit cosine is 0.50 units², and the 2 s record sets bins 0.50 Hz apart.",
+        "Power here is mean-square signal amplitude. Other PSD estimators can average several windows to reduce variability."
+      ],
+      "plan_refs": [
+        "11.8.6"
+      ],
+      "evidence": [],
+      "remember": "Multiply density by bin width and add over a band to estimate the power in that band."
+    },
+    {
+      "id": "complementary-views-shared-signal",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "complementary-spectrum-views",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "The same record supports power, timing and scale comparisons.",
+      "text": [
+        "FFT shows tones. PSD shows their power distribution.",
+        "STFT places the tones in successive windows.",
+        "Wavelet scores depend on the width tested."
+      ],
+      "labels": [
+        "Time (s)",
+        "Frequency (Hz)",
+        "Schematic"
+      ],
+      "visual": "Draw the 0–2 s tone record above a changing result panel. This panel shows the 0–16 Hz spectrum and PSD, then the 1 s STFT windows, then 4-sample and 8-sample Haar outlines centred at 1 s. Navy shows samples, blue outlines the STFT windows and teal marks Haar weights. Moves: the shared trace head drives the sequence.",
+      "animation": [
+        "On arrival draw the two tones from left to right in 2 s and leave a vertical divider at 1 s as a teaching reference.",
+        "Raise the FFT stems, then expand the PSD rectangles around the same bins. Use the complete real FFT and one-sided scaling. [Text 1]",
+        "Bring the 1 s blue window from 0–1 to 1–2 s and move the dominant mark from 4 to 8 Hz. [Text 2]",
+        "Centre the 4-sample teal Haar outline at 1 s. Accumulate signed weighted samples left to right and stop the score at +0.65. Widen to 8 samples, repeat the sum and stop at 0.00. Hold both widths and scores. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two one-second tones sampled at 32 Hz; x[n] = cos(2π f (n + 0.5)/32), f = 4 Hz for n = 0–31 and 8 Hz for n = 32–63. Haar scores use widths 4 and 8 at the boundary between n = 31 and n = 32.",
+      "rationale": "Uses the shared input to distinguish a power distribution from event timing while fitting wavelets into the same workflow.",
+      "talk": [
+        "The one-sided periodogram estimates mean-square power per hertz. Its full-band integral here is 0.50 units².",
+        "The STFT assigns the two tones to separate analysis windows. The true switch at 1 s is marked for teaching.",
+        "This is a sampled Haar comparison at two scales, without decimation. Use +1/√w on the first w/2 samples and −1/√w on the rest. A zero score at one scale can come from cancellation."
+      ],
+      "plan_refs": [
+        "11.8.6"
+      ],
+      "evidence": [],
+      "remember": "Use frequency summaries for overall content and local transforms for time or scale."
+    },
+    {
+      "id": "pitfalls-analogy",
+      "topic": 5,
+      "kind": "analogy",
+      "concept": "wavelet-pitfalls",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A local bump is easier to see against the slope.",
+      "text": [
+        "The sloping road raises the whole cart.",
+        "A short ruler keeps the bump local. A long ruler blends it into the slope."
+      ],
+      "labels": [
+        "Schematic",
+        "Road slope",
+        "Bump",
+        "Reference road"
+      ],
+      "visual": "A blue cart rolls left to right up an inclined rail with one orange bump. A dashed rail directly below follows the same incline without the bump. A short hinged straightedge and long one pivot from the same centre above the rails. Moves: both cart wheels rotate with travel and the front wheel lifts when it meets the bump.",
+      "animation": [
+        "On arrival roll the cart up the incline over 2 s. Its axle climbs even before the bump. [Text 1]",
+        "Keep the dash-marked rail in view. As the front wheel reaches the bump, hinge the short straightedge down to frame only that local rise.",
+        "Pivot the longer straightedge down about the same centre until it spans the whole rail. Hold the bump and both spans together. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The incline stands for a trend, the bump for a feature, and the straightedge lengths for analysis time spans. The reference rail shows what the background alone would do.",
+      "talk": [
+        "Watch the axle climb before the front wheel touches the bump.",
+        "Keep a span short enough to see the bump you need to compare.",
+        "A signal trend usually must be estimated and can overlap a genuine feature. A rail can be inspected directly."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Account for the background and compare the event at a useful time span."
+    },
+    {
+      "id": "pitfalls-detrend",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "wavelet-pitfalls",
+      "stage": "Understand",
+      "format": "C",
+      "minutes": 2,
+      "headline": "Detrending subtracts an estimated slow background.",
+      "text": [
+        "Residual = measured value − estimated trend.",
+        "At sample 4, 8 − 4 leaves a residual of 4 units."
+      ],
+      "labels": [
+        "Sample index",
+        "Amplitude",
+        "Schematic"
+      ],
+      "visual": "Draw navy original stems [0,1,2,3,8,5,6,7] on indices 0–7 and amplitudes 0–8. The grey dashed line is the known teaching trend through (0,0) and (7,7). Show teal residual stems on the same axes. Moves: a point draws the input left to right in 2 s and the navy-to-grey gaps lower toward zero to seat the residuals.",
+      "animation": [
+        "On arrival draw the navy samples with the leading point, followed by the grey trend line.",
+        "At index 4 move a bracket between the original stem at 8 and trend at 4, then lower its base to zero without changing length. [Text 1]",
+        "Carry those two values to the subtraction and seat the result at the teal stem height 4. [Text 2]",
+        "Sweep the subtraction over the remaining indices in 1 s, seating each zero residual on the horizontal axis. [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight samples x[n] = n + 4δ[n−4] for n = 0–7, with known ramp n and a four-unit impulse at n = 4.",
+      "rationale": "Shows how subtracting a background differs from changing the event itself when the background is known.",
+      "talk": [
+        "In a real record, estimate the trend using a model and intervals that respect the event.",
+        "Check the raw and residual signals together. A poor estimate can subtract a real low-frequency component.",
+        "Use the residual for the depth and baseline comparisons."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Check that detrending removes background while keeping the event you need."
+    },
+    {
+      "id": "pitfalls-depth-definition",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "wavelet-pitfalls",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Each Haar averaging level doubles the sample span.",
+      "text": [
+        "Depth j gives blocks of 2ʲ samples in this Haar example.",
+        "Depths 1, 2 and 3 span 2, 4 and 8 samples."
+      ],
+      "labels": [
+        "Sample index",
+        "Level",
+        "Schematic"
+      ],
+      "visual": "Stack eight teal sample dots above three initially empty Haar averaging rows with lengths four, two and one. Use orange dashed outlines for blocks and carry teal average nodes to their block centres. Moves: adjacent groups close toward their shared midpoint one row at a time.",
+      "animation": [
+        "On arrival draw dots across n = 0–7 with equal spacing. Move an orange bracket over indices 4 and 5 and repeat the same grouping over the rest.",
+        "Bring each pair to a common centre on row 1. Combine neighbouring two-sample blocks into four-sample blocks on row 2. [Text 1]",
+        "Close both four-sample brackets into one eight-sample bracket on row 3, placing span counts beside all three rows. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight equally spaced sample positions with a three-level decimated Haar averaging tree.",
+      "rationale": "Only the averaging path is shown, to connect a deeper level with the time span it pools.",
+      "talk": [
+        "The split also produces detail coefficients at every level.",
+        "Haar has a simple block interpretation. Other wavelet filters can have longer effective supports.",
+        "Select depth using the event duration, useful bands, record length and boundary checks."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Check how much time each chosen level pools before using its approximation to time an event."
+    },
+    {
+      "id": "pitfalls-depth-signal",
+      "topic": 5,
+      "kind": "signal",
+      "concept": "wavelet-pitfalls",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "A deep approximation can hide the position of an impulse.",
+      "text": [
+        "Averaging spreads the impulse across 2, 4, then 8 samples.",
+        "The full coefficient set still allows reconstruction."
+      ],
+      "labels": [
+        "Sample index",
+        "Amplitude",
+        "Schematic"
+      ],
+      "visual": "Stack the teal residual [0,0,0,0,4,0,0,0] over three aligned return rows for Haar approximations, all at indices 0–7 and amplitudes 0–4. Moves: hinged block braces extend across the affected block and reconstructed stems settle to its mean.",
+      "animation": [
+        "On arrival trace the residual from n = 0 to 7 and hold its four-unit impulse at n = 4.",
+        "At level 1 bring index 4 and 5 stems to 2 each. At level 2 sweep the brace over indices 4–7 and settle those stems at 1 each.",
+        "At level 3 expand the brace over indices 0–7 and settle all stems to 0.50. [Text 1]",
+        "Add the retained detail contributions back row by row to the deepest approximation, driving all stems back to the residual trace. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight samples x[n] = n + 4δ[n−4] for n = 0–7, with known ramp n and a four-unit impulse at n = 4.",
+      "rationale": "Shows why approximation-only decisions can lose timing and distinguishes that choice from a lossless full decomposition.",
+      "talk": [
+        "The totals stay equal to 4 while peak height decreases as the same area spreads over more samples.",
+        "This is a check on what is retained or used, not a claim that decomposition by itself erases an event.",
+        "Keep a level or detail band appropriate for the event and compare it against a simple detector."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Limit depth to useful levels and keep the detail needed to time a short event."
+    },
+    {
+      "id": "pitfalls-baseline",
+      "topic": 5,
+      "kind": "definition",
+      "concept": "wavelet-pitfalls",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 2,
+      "headline": "A baseline gives a fair reference for judging a new method.",
+      "text": [
+        "A baseline is a reference method tested on the same records.",
+        "Gain = baseline error − new error.",
+        "0.25 s − 0.10 s = 0.15 s lower error."
+      ],
+      "labels": [
+        "Reference method",
+        "New method",
+        "Error (s)",
+        "Schematic"
+      ],
+      "visual": "Place one navy record strip above two lanes of an error ruler, 0–0.30 s. A square blue pointer and round teal pointer start at zero. Moves: route the identical input to each lane and advance each pointer to its scored error.",
+      "animation": [
+        "On arrival route the navy record from a common inlet to both lanes. [Text 1]",
+        "Move the blue square pointer to 0.25 s and the teal circle to 0.10 s along the same ruler. Bridge them with a black brace. [Text 2]",
+        "Carry both positions into the subtraction below the ruler and return 0.15 s to the brace.",
+        "Retract the result to the brace endpoints and freeze both source marks for a fair side-by-side read. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative timing errors 0.25 s and 0.10 s.",
+      "rationale": "Provides a simple comparison rule and establishes that a baseline method and a background trend are different reference choices.",
+      "talk": [
+        "Hold the records, labels and score fixed across methods.",
+        "A sampling peak or a fixed-window method can be the baseline.",
+        "The example shows a possible comparison with invented scores. Use several records for the actual decision."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Compare against a simple baseline using the same data, labels and metric."
+    },
+    {
+      "id": "pitfalls-baseline-replay",
+      "topic": 5,
+      "kind": "method",
+      "concept": "wavelet-pitfalls",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "A simple detector is an essential comparison.",
+      "text": [
+        "A fixed 3-unit limit on raw samples flags four points.",
+        "On residual samples it flags only the true event."
+      ],
+      "labels": [
+        "Sample index",
+        "Amplitude",
+        "3-unit limit",
+        "Schematic"
+      ],
+      "visual": "Stack the navy raw record and teal residual on identical axes n = 0–7 and amplitude 0–8. Put a dotted height-3 limit on both and mark the true event at n = 4. Moves: one advancing cursor reads both records from n = 0 through 7 with a quarter-second dwell at each sample.",
+      "animation": [
+        "On arrival draw the raw and residual stems, then sweep the cursor across indices 0–3, reaching 3 but stopping short of a flag at equality.",
+        "Advance through indices 4–7 on the raw track and drop orange flags at all four crossings above 3. [Text 1]",
+        "Replay the cursor on the residual track, dropping one orange flag at index 4, then hold both counts beside the marked event. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight samples x[n] = n + 4δ[n−4] for n = 0–7, with known ramp n and a four-unit impulse at n = 4.",
+      "rationale": "The comparison uses the same threshold and event label. It shows a reason to test a simple detrended detector before attributing a gain to wavelets.",
+      "talk": [
+        "This is a sample-by-sample limit, strictly above 3. It is not an event-grouping algorithm.",
+        "The ramp is known and subtraction is exact in this example. Real trend estimation can change the result.",
+        "Use the residual detector as the baseline for a wavelet detector with the same event labels. This toy example has no measured wavelet gain."
+      ],
+      "plan_refs": [
+        "11.8.7"
+      ],
+      "evidence": [],
+      "remember": "Keep a simple comparison on the same records and judge any wavelet gain against it."
+    }
+  ],
+  "terms": [
+    {
+      "term": "global and local analysis",
+      "meaning": "Global analysis uses the whole record. Local analysis estimates a property within a time interval.",
+      "maths": "T = N/fₛ, with N samples and fₛ samples/s.",
+      "example": "At 32 samples/s, 64 samples span 2 s and 32 samples span 1 s.",
+      "slide": "global-local-span"
+    },
+    {
+      "term": "fixed versus multiresolution analysis",
+      "meaning": "A fixed-window STFT uses one window width per run. A CWT compares the signal at several wavelet widths.",
+      "maths": "W(a) = a W(1), where W is time width and a is scale.",
+      "example": "A 0.25 s width at scale 1 becomes 0.50 s at scale 2.",
+      "slide": "fixed-scaled-span"
+    },
+    {
+      "term": "CWT grid storage",
+      "meaning": "The space occupied by the stored result depends on how many times and scales are evaluated and how each value is stored.",
+      "maths": "B = T × S × b, for T time positions, S scales and b bytes per stored value.",
+      "example": "8 × 4 × 4 bytes = 128 bytes.",
+      "slide": "compute-budget-grid"
+    },
+    {
+      "term": "reconstruction error",
+      "meaning": "A reconstruction error measures how far the reconstructed signal is from the original at a sample or over a record.",
+      "maths": "e = |x − x̂|, with x original, x̂ reconstructed and e absolute error.",
+      "example": "An original value of 2 and a reconstructed value of 1 differ by 1 unit.",
+      "slide": "wavelet-reconstruction-error"
+    },
+    {
+      "term": "timing error",
+      "meaning": "Timing error gives the size of the difference between an estimated event time and a reference time.",
+      "maths": "e = |t̂ − tᵣ|, with estimated time t̂ and reference time tᵣ.",
+      "example": "|1.50 − 1.25| = 0.25 s.",
+      "slide": "method-selection-timing-error"
+    },
+    {
+      "term": "PSD",
+      "meaning": "Power spectral density describes the distribution of mean-square signal amplitude per unit frequency.",
+      "maths": "PSD = P/Δf for a bin of power P and width Δf.",
+      "example": "0.50 units² in a 0.50 Hz bin gives 1.00 units²/Hz.",
+      "slide": "psd-bin-density"
+    },
+    {
+      "term": "detrending",
+      "meaning": "Detrending subtracts an estimated slow background to leave the residual signal.",
+      "maths": "r[n] = x[n] − b[n], for residual r, measured x and estimated background b.",
+      "example": "At sample 4 the measured value 8 minus trend 4 leaves 4 units.",
+      "slide": "pitfalls-detrend"
+    },
+    {
+      "term": "decomposition depth",
+      "meaning": "Decomposition depth is the number of successive levels in a transform.",
+      "maths": "In a dyadic Haar averaging path, a level-j block spans 2ʲ input samples.",
+      "example": "Depths 1, 2 and 3 give blocks of 2, 4 and 8 samples.",
+      "slide": "pitfalls-depth-definition"
+    },
+    {
+      "term": "baseline method",
+      "meaning": "A baseline method is a reference approach scored under the same conditions as the candidate.",
+      "maths": "For a lower-is-better score, gain = baseline error − candidate error.",
+      "example": "0.25 s − 0.10 s = 0.15 s lower timing error.",
+      "slide": "pitfalls-baseline"
+    }
+  ]
+}

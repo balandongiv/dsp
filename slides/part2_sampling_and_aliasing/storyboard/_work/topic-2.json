@@ -1,0 +1,889 @@
+[
+  {
+    "id": "adc-outline",
+    "topic": 2,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Turn readings into codes",
+    "text": [
+      "The clock chooses when. The converter chooses which voltage level and which code to store."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Open the staircase card and show a column of clock dots beside the numbered steps.",
+    "animation": [
+      "Bring the clock row and step drawing into the second outline card and retain the covered first card at full strength."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Two independent choices explain why a smooth signal becomes a row of codes.",
+    "talk": [
+      "Attend to the horizontal clock marks.",
+      "Then attend to the vertical steps.",
+      "Both decisions survive in the file."
+    ],
+    "plan_refs": [
+      "2.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sensor-why",
+    "topic": 2,
+    "kind": "why",
+    "concept": "sensor",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn sensor acquisition? Genesis switches missed the braking.",
+    "text": [
+      "In 2004 the capsule's switches were designed the wrong way round.",
+      "They failed to detect braking. The parachutes never started, and the capsule hit the ground."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "Draw a capsule cross-section with a switch and an arrow showing the direction of braking on descent.",
+    "animation": [
+      "Bring the braking arrow beside the installed switch and shade the reported design orientation. [Text 1]",
+      "Trace the interrupted switch-to-parachute path and stop at the written finding on the ground outline. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E12",
+    "rationale": "New. A signal chain has nothing useful to convert if the first component responds to the wrong physical direction.",
+    "talk": [
+      "Genesis used switches rather than analogue transducers.",
+      "The switches were meant to respond to braking on descent.",
+      "For a continuous measurement, the direction and mounting still matter."
+    ],
+    "plan_refs": [
+      "2.2.1"
+    ],
+    "evidence": [
+      "E12"
+    ]
+  },
+  {
+    "id": "interpreter",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "sensor",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "An interpreter carries meaning into another form.",
+    "text": [],
+    "labels": [],
+    "remember": "A sensor translates a physical quantity into a signal the recorder can receive.",
+    "visual": "An interpreter stands between a speaker and a listener, with a message card on each side.",
+    "animation": [
+      "Move a patterned card from the speaker to the interpreter and turn it into a written slip.",
+      "Deliver the slip to the listener and align the matching pieces of meaning on both cards. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The speaker is the measured object, the interpreter is the sensor and the slip is its output signal.",
+    "talk": [
+      "The listener can work with the written slip.",
+      "Human interpretation may change the meaning.",
+      "A calibrated device supplies a specified physical relation."
+    ],
+    "plan_refs": [
+      "2.2.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sensor",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "sensor",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A sensor turns a physical change into a usable signal.",
+    "text": [
+      "A transducer can turn acceleration into voltage.",
+      "At 2 V per m/s², 1 m/s² gives 2 V."
+    ],
+    "labels": [
+      "Acceleration",
+      "Voltage"
+    ],
+    "remember": "A known calibration links a voltage back to the physical quantity.",
+    "visual": "A motor probe has an input dial from 0–2 m/s² and an output dial from 0–4 V.",
+    "animation": [
+      "Move the motor arrow into the probe and line up the acceleration and voltage dials. [Text 1]",
+      "Carry 1 and the calibration factor into a multiply line, then move the output needle to 2 V. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching zero offset and sensitivity",
+    "rationale": "New. A calibration example maps the physical unit to a voltage before the clock or codes enter.",
+    "talk": [
+      "A particular transducer has a rated measurement range.",
+      "Direction and mounting affect what it feels.",
+      "The voltage goes into the rest of the acquisition chain."
+    ],
+    "plan_refs": [
+      "2.2.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "acquisition",
+    "topic": 2,
+    "kind": "method",
+    "concept": "overview",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Four stages carry a measurement into a file.",
+    "text": [
+      "Probe → analogue conditioning → converter → stored numbers."
+    ],
+    "labels": [
+      "Physical motion",
+      "Continuous voltage",
+      "Stored values"
+    ],
+    "remember": "Each stage must suit the physical change you want to record.",
+    "visual": "Stack four connected blocks with a motor icon above and a file below, sharing one vertical path on mobile.",
+    "animation": [
+      "Carry the motion arrow to the probe and draw a continuous wire towards the next two blocks.",
+      "Move one conditioned voltage pulse into the converter and send a number tile into the file. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of a motor acquisition chain",
+    "rationale": "From deck slide 8. The four stations show where each operation belongs before its individual lesson.",
+    "talk": [
+      "Conditioning may amplify the voltage and reduce unwanted fast motion.",
+      "We return to the protective filter in the next topic.",
+      "First decide when a reading is taken."
+    ],
+    "plan_refs": [
+      "2.2.1",
+      "2.2.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sampling-why",
+    "topic": 2,
+    "kind": "why",
+    "concept": "capture",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn sampling? The telephone standard specifies when to read speech.",
+    "text": [
+      "G.711 recommends 8,000 values per second.",
+      "Each value uses eight binary digits."
+    ],
+    "labels": [
+      "Schematic",
+      "ITU G.711"
+    ],
+    "remember": "",
+    "visual": "A handset points to a one-second bracket and an eight-cell code strip. Leave intermediate timings unplotted.",
+    "animation": [
+      "Slide the standard's 8,000-per-second tag under the full second bracket and light the handset. [Text 1]",
+      "Draw a line from one value tile to the eight-cell strip and expose its eight positions. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E13",
+    "rationale": "New. The standard gives two separate choices in a familiar system, and the first controls which moments are read.",
+    "talk": [
+      "Eight thousand is the number of moments per second.",
+      "Eight digits describe each reading.",
+      "G.711 uses unequal voltage steps, unlike the ideal classroom converter."
+    ],
+    "plan_refs": [
+      "2.2.2"
+    ],
+    "evidence": [
+      "E13"
+    ]
+  },
+  {
+    "id": "camera-flash",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "capture",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A flash catches the height of a moving toy.",
+    "text": [],
+    "labels": [],
+    "remember": "Sampling keeps the value at a selected moment.",
+    "visual": "A toy lift moves behind a shutter with a height scale, a camera and a row for snapshots.",
+    "animation": [
+      "Move the lift continuously while leaving the snapshot row blank between flashes on the camera.",
+      "Flash twice and slide one height slip from each frozen image into the row. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Toy height is voltage, each flash is a reading instant and its slip is the captured value.",
+    "talk": [
+      "The toy continues to move between flashes.",
+      "A real camera exposes for a short time.",
+      "Our first calculation treats capture as instantaneous."
+    ],
+    "plan_refs": [
+      "2.2.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sample-hold",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "capture",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Sampling keeps the signal value at selected moments.",
+    "text": [
+      "Sample-and-hold captures a voltage and briefly holds it.",
+      "x(1 ms) = 4 V gives x[1] = 4 V."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Voltage (V)"
+    ],
+    "remember": "This step chooses when to read the voltage.",
+    "visual": "On a 0–3 ms, 0–8 V graph with a changing trace, draw a separate hold shelf below the trace.",
+    "animation": [
+      "Sweep a clock hand to 1 ms, pause a 4 V dot on the trace and copy its height to the shelf. [Text 1]",
+      "Move the copied dot to slot 1 and carry its time, value and index into the notation. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching trace through 4 V at 1 ms",
+    "rationale": "New. Separate continuous and indexed notation gives a readable meaning to a captured voltage before rounding it.",
+    "talk": [
+      "The clock gives the index and instant.",
+      "The hold gives the later conversion circuit time to work.",
+      "The trace continues behind the selected dot."
+    ],
+    "plan_refs": [
+      "2.2.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "motor-snapshot",
+    "topic": 2,
+    "kind": "signal",
+    "concept": "capture",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "The same motor motion continues between readings.",
+    "text": [
+      "Each tick selects one point on the voltage trace."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Voltage (V)"
+    ],
+    "remember": "Many points can describe the motion, while every stored point belongs to one moment.",
+    "visual": "Use paired 0–20 ms and 0–8 V axes. Upper: complete voltage x(t)=4+2 cos(2π·100t). Lower: only measured blue dots at each 2 ms tick.",
+    "animation": [
+      "Scan guides upward from three consecutive clock marks until they touch the blue hum trace. [Text 1]",
+      "Deposit the measured dots on the aligned lower axes, then sweep a vertical cursor across both views so the absent lower detail is clear. [Remember]"
+    ],
+    "controls": "",
+    "data": "Simulated, offset and scaled 100 Hz motor component",
+    "rationale": "New. The voltages show how a clock turns a continuous sensor output into separate events without yet choosing levels.",
+    "talk": [
+      "The voltage offset keeps the demonstration within the ideal converter's range.",
+      "The record keeps the heights at the ticks.",
+      "Next we see how those heights become allowed levels."
+    ],
+    "plan_refs": [
+      "2.2.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "weather-rounding",
+    "topic": 2,
+    "kind": "why",
+    "concept": "levels",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Why learn quantisation? Weather stations round temperature to whole degrees.",
+    "text": [
+      "US automatic stations round the five-minute average to the nearest whole °F.",
+      "They then convert and round to the nearest 0.1 °C."
+    ],
+    "labels": [
+      "Schematic",
+      "Station procedure"
+    ],
+    "remember": "",
+    "visual": "Three unnumbered temperature-processing boxes stand under a five-minute clock, with °F and °C tick icons.",
+    "animation": [
+      "Run the clock through its five-minute bracket and step the °F ruler to its whole-number tick spacing. [Text 1]",
+      "Carry that rounded slot through the conversion arrow and reveal the finer °C ticks beside the last box. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E14",
+    "rationale": "New. A documented rule shows that rounding can happen in a device's processing after voltage conversion too.",
+    "talk": [
+      "Here the station rounds a computed temperature.",
+      "The °C unit conversion is a second step.",
+      "Our classroom voltage levels use the same idea of allowed values."
+    ],
+    "plan_refs": [
+      "2.2.3"
+    ],
+    "evidence": [
+      "E14"
+    ]
+  },
+  {
+    "id": "staircase",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "levels",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A staircase offers fixed heights beside a ramp.",
+    "text": [],
+    "labels": [],
+    "remember": "Quantisation assigns each reading to an allowed level.",
+    "visual": "A continuous ramp rises beside a staircase of equal steps with dashed horizontal guides at each tread.",
+    "animation": [
+      "Move a puck steadily up the ramp and draw a horizontal guide towards the nearest stair tread.",
+      "Snap a copied puck to the tread, then repeat just beyond a midpoint to show the next jump. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Ramp heights are input voltages, treads are allowed levels and snapping is the decision rule.",
+    "talk": [
+      "The ramp carries all intermediate heights.",
+      "A real converter has a finite top and bottom.",
+      "The next slide shows those limits explicitly."
+    ],
+    "plan_refs": [
+      "2.2.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "quantisation",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "levels",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Quantisation assigns a reading to an allowed level.",
+    "text": [
+      "The ideal 0–8 V converter offers levels 0 to 7 V.",
+      "To the nearest level: 3.2 V becomes 3 V."
+    ],
+    "labels": [
+      "Input (V)",
+      "Level (V)"
+    ],
+    "remember": "Nearby input values can share the same stored level.",
+    "visual": "An input ruler spans 0–8 V, an output ruler carries levels 0 through 7 V, and 3.2 is the input marker.",
+    "animation": [
+      "Lay down the eight level ticks and project the 3.2 V pointer horizontally towards the output ruler. [Text 1]",
+      "Compare the distances to levels 3 and 4 and snap the output marker to 3 V. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching ideal converter, nearest with ties rounded up and saturation",
+    "rationale": "New. The distance comparison introduces rounding as a visible choice and supplies a voltage level for the code example.",
+    "talk": [
+      "With these conventions the allowed voltages end at 7 V.",
+      "A value just above 7 V can still round to 7 V.",
+      "From 7.5 V the requested higher code saturates at 7 V."
+    ],
+    "plan_refs": [
+      "2.2.3",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "encoding-why",
+    "topic": 2,
+    "kind": "why",
+    "concept": "codes",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 2,
+    "headline": "Why learn digital encoding? Ariane's guidance conversion failed.",
+    "text": [
+      "A 64-bit number was too large for a signed 16-bit integer.",
+      "Both reference systems lost guidance. Ariane 501 broke up about 37 seconds after ignition."
+    ],
+    "labels": [
+      "Schematic",
+      "Guidance software"
+    ],
+    "remember": "",
+    "visual": "A source number box and narrower destination box lead to two guidance system blocks on a report timeline.",
+    "animation": [
+      "Move the source box towards the integer receiver, stop at its boundary and mark the failed conversion. [Text 1]",
+      "Flag both guidance branches and advance the timeline to the reported breakup, leaving only a text marker. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E15",
+    "rationale": "New. The inquiry illustrates a limit of code formats without conflating the guidance computer with an ADC.",
+    "talk": [
+      "A signed 16-bit integer can store numbers up to 32,767.",
+      "The conversion was in software and failed in both systems.",
+      "Our ideal converter assigns codes within a deliberately chosen range."
+    ],
+    "plan_refs": [
+      "2.2.4"
+    ],
+    "evidence": [
+      "E15"
+    ]
+  },
+  {
+    "id": "pigeonholes",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "codes",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A rack gives every compartment its own address.",
+    "text": [],
+    "labels": [],
+    "remember": "Digital encoding gives each allowed level its own code.",
+    "visual": "A numbered rack faces four envelopes and a label maker that starts blank.",
+    "animation": [
+      "Place two envelopes into separate compartments and turn the drawer tags towards the viewer.",
+      "Carry the selected compartment's tag to the outgoing receipt and keep the original drawer in place. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Compartments stand for voltage levels, their addresses for codes and a receipt for the saved bit pattern.",
+    "talk": [
+      "Two letters in one compartment share its address.",
+      "Actual codes have a fixed length in this example.",
+      "The next slide reads one from its digits."
+    ],
+    "plan_refs": [
+      "2.2.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "encoding",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "codes",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Digital encoding gives each level a binary code.",
+    "text": [
+      "Three positions have weights 4, 2 and 1.",
+      "3 = 0×4 + 1×2 + 1×1, so level 3 becomes 011."
+    ],
+    "labels": [
+      "Level number",
+      "Binary code"
+    ],
+    "remember": "The code identifies the selected level after rounding.",
+    "visual": "An eight-row rack pairs 0 through 7 with 000 through 111 and has weight cards above the digits.",
+    "animation": [
+      "Align the 4, 2 and 1 weight cards with three empty digit slots to build the code format. [Text 1]",
+      "Move the level-3 tag to the table, show the two contributing weights and stamp 011 into its row. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching straight binary code",
+    "rationale": "New. The weighted positions show how the number in the file can be decoded back to one level.",
+    "talk": [
+      "The leading zero keeps this code three positions long.",
+      "The stored pattern says level 3 rather than the original 3.2 V.",
+      "Enough positions are needed for every allowed level."
+    ],
+    "plan_refs": [
+      "2.2.4",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "seismic-why",
+    "topic": 2,
+    "kind": "why",
+    "concept": "precision",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn bit depth? Seismometers must record small and large shaking.",
+    "text": [
+      "USGS describes 24-bit digitisers with high-gain and low-gain sensors.",
+      "Both gains help keep different sizes of motion on scale."
+    ],
+    "labels": [
+      "Schematic",
+      "High gain",
+      "Low gain"
+    ],
+    "remember": "",
+    "visual": "Two USGS equipment paths sit beside small and large shaking icons and a shared 24-bit badge.",
+    "animation": [
+      "Join both gain paths to the digitiser badge without drawing an earthquake trace or inventing amplitude bounds. [Text 1]",
+      "Route the small and large motion icons to the intended gain paths and retain both labels. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E16",
+    "rationale": "New. The equipment choice shows that a large code space is only part of a useful measuring range.",
+    "talk": [
+      "Gain describes how much the sensor or circuit scales the input.",
+      "A stronger input scaling helps small motions stand out.",
+      "A lower gain can keep stronger motions from running off scale."
+    ],
+    "plan_refs": [
+      "2.2.5"
+    ],
+    "evidence": [
+      "E16"
+    ]
+  },
+  {
+    "id": "two-rulers",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "precision",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Two rulers divide the same length differently.",
+    "text": [],
+    "labels": [],
+    "remember": "More divisions can distinguish smaller differences over the same span.",
+    "visual": "One coarse ruler and one fine ruler span a block of equal length with two close pencil marks.",
+    "animation": [
+      "Lay both rulers against the block with their left and right ends aligned.",
+      "Move two pencils towards the marks, showing distinct fine ticks where the coarse ruler shares a tick. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Ruler span is the voltage range, ticks are levels and fineness is the spacing between levels.",
+    "talk": [
+      "The same ruler length can have many more marks.",
+      "Fine marks can still start at the wrong zero.",
+      "More divisions do not guarantee the device reads true."
+    ],
+    "plan_refs": [
+      "2.2.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "bit-depth",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "precision",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Bit depth counts digits in one sample code.",
+    "text": [
+      "b is bit depth. L is the number of levels.",
+      "L = 2ᵇ. Three bits give 2³ = 8 levels."
+    ],
+    "labels": [
+      "Bits b",
+      "Levels L"
+    ],
+    "remember": "Each added bit doubles the number of possible codes.",
+    "visual": "Grow a two-branch tree from one empty position to three digit positions and eight leaves.",
+    "animation": [
+      "Open the digit slots in order and split every current branch into a 0 branch and a 1 branch. [Text 1]",
+      "Count the eight leaves, group the three doublings into the power and return 8 to the rack. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching three-bit codes",
+    "rationale": "New. Doubling the tree connects the number of code positions to the number of distinguishable levels.",
+    "talk": [
+      "The eighth code is 111 because counting starts at zero.",
+      "A fourth bit would make sixteen codes.",
+      "The same voltage span would then have smaller steps."
+    ],
+    "plan_refs": [
+      "2.2.5",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "adc-definition",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "capture",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "An ADC turns analogue voltage into digital codes.",
+    "text": [
+      "An analogue-to-digital converter reads, rounds and encodes.",
+      "At 1 ms: 3.2 V → 3 V → 011."
+    ],
+    "labels": [
+      "Capture",
+      "Round",
+      "Encode"
+    ],
+    "remember": "The timing and voltage steps describe different choices in the conversion.",
+    "visual": "Three connected stations show the clock guide, the voltage stair and the code table from the previous examples.",
+    "animation": [
+      "Press the clock onto the first station and follow its reading as it passes through the rounding block. [Text 1]",
+      "Move the 3.2 V tag down to 3 V and stamp 011 into the slot labelled 1 ms. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching ideal converter and voltage",
+    "rationale": "New. The assembled chain ties the three conversion actions to the examples of a held input, a chosen level and a code.",
+    "talk": [
+      "This example uses one captured instant.",
+      "The voltage is already held before the rounding decision.",
+      "Next use the allowed code count to compute each voltage step."
+    ],
+    "plan_refs": [
+      "2.2.2",
+      "2.2.5",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "adc-resolution",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "precision",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "ADC resolution gives the voltage step size.",
+    "text": [
+      "Step = voltage range ÷ 2ᵇ, where b is bit depth.",
+      "8 V ÷ 2³ = 1 V per step."
+    ],
+    "labels": [
+      "Range",
+      "Adjacent levels"
+    ],
+    "remember": "More bits make smaller steps for a fixed voltage range.",
+    "visual": "Bracket 0–8 V on the common ruler and align eight one-volt cells with levels at their lower ends.",
+    "animation": [
+      "Carry the 8 V span into the numerator and the code tree's eight leaves into the denominator. [Text 1]",
+      "Slide the quotient back onto the adjacent 3 V and 4 V ticks and span them with a 1 V brace. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching ideal 0–8 V converter",
+    "rationale": "New. The cell picture distinguishes the nominal 8 V range from the last allowed level at 7 V.",
+    "talk": [
+      "Resolution measures how small a change can separate adjacent levels.",
+      "Real accuracy needs a reference check as well.",
+      "A different range changes the voltage step for the same number of bits."
+    ],
+    "plan_refs": [
+      "2.2.5",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rounding-why",
+    "topic": 2,
+    "kind": "why",
+    "concept": "round-error",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn quantisation error? Double rounding changed temperature records.",
+    "text": [
+      "A study found rounding bias in 63% of 644 million daily temperatures.",
+      "The average size of the correction was 0.018 °C."
+    ],
+    "labels": [
+      "Schematic",
+      "Temperature records"
+    ],
+    "remember": "",
+    "visual": "An archive icon feeds two rounding blocks, then a percent bar and a separate °C result tile.",
+    "animation": [
+      "Carry the archive size to the full bar and fill its 63% segment while keeping both rounding blocks visible. [Text 1]",
+      "Place the 0.018 °C result on its own scale card beside the proportion, preserving their different units. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E17",
+    "rationale": "New. A frequent rounding effect can have a small reported size, and students need both facts to interpret it.",
+    "talk": [
+      "This was rounding of stored records, outside a converter.",
+      "The authors considered global average trends unlikely to be affected.",
+      "We can calculate one difference exactly in the ideal converter."
+    ],
+    "plan_refs": [
+      "2.2.6"
+    ],
+    "evidence": [
+      "E17"
+    ]
+  },
+  {
+    "id": "shoe-fit",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "round-error",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "The nearest shoe size still leaves a gap.",
+    "text": [],
+    "labels": [],
+    "remember": "The rounding error is the difference left after selecting a level.",
+    "visual": "A foot outline lies between two equally spaced sole outlines on a horizontal sizing rack.",
+    "animation": [
+      "Move the foot outline along the sizing rack to a position just above the smaller outline.",
+      "Select the closer sole and draw a short arrow from the foot mark back to its size. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The foot is the input, the stocked sizes are levels and the arrow is the signed remainder after selection.",
+    "talk": [
+      "A comfortable shoe often needs extra room.",
+      "The voltage rule here uses numerical closeness.",
+      "Only a shoe within the stocked span can follow that rule well."
+    ],
+    "plan_refs": [
+      "2.2.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "quantisation-error",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "round-error",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Quantisation error is level minus input voltage.",
+    "text": [
+      "3.2 V becomes 3 V, so error = 3 − 3.2 = −0.2 V.",
+      "Nearest rounding without clipping gives at most half a step."
+    ],
+    "labels": [
+      "Input",
+      "Selected level"
+    ],
+    "remember": "Above the upper rounding threshold, clipping can exceed half a step.",
+    "visual": "Expand the 3–4 V ruler with midpoint 3.5 V and an arrow from 3.2 V back to 3 V.",
+    "animation": [
+      "Place the original and rounded pins, then drag both tags into the subtraction line and return −0.2 V to the arrow. [Text 1]",
+      "Swing the input arrow to the midpoint and place a half-volt brace over the longest normal rounding distance. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching 1 V steps, bound in unsaturated interval only",
+    "rationale": "New. A signed arrow marks what was lost by rounding and prepares students to distinguish normal error from overload.",
+    "talk": [
+      "The half-step bound applies within the nominal range up to 7.5 V. Top-code saturation can exceed that bound.",
+      "The ideal converter saturates at its highest code 111 for requested codes from 7.5 V upward.",
+      "At 7.8 V its error is −0.8 V."
+    ],
+    "plan_refs": [
+      "2.2.6",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "converter-goal",
+    "topic": 2,
+    "kind": "goal",
+    "concept": "overview",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Choose a voltage range that can hold the motion.",
+    "text": [
+      "Keep expected peaks inside the usable range and choose a step small enough for the changes of interest."
+    ],
+    "labels": [
+      "Input span",
+      "Allowed levels"
+    ],
+    "remember": "Range and step must suit both the largest and smallest changes you need.",
+    "visual": "A motor reading window and two converter rulers of the same bit depth but different spans sit on one volts scale.",
+    "animation": [
+      "Lay the narrow ruler over the faint expected-voltage strip and flag the exposed peaks outside its endpoints.",
+      "Replace it with the wider ruler and draw the now larger gaps between its ticks. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching range comparison",
+    "rationale": "New. Selecting the range creates the exact compromise that the arithmetic of the previous slides predicts.",
+    "talk": [
+      "A bigger span can prevent overload.",
+      "With the same number of codes its steps become larger.",
+      "The signal's small changes also matter."
+    ],
+    "plan_refs": [
+      "2.2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "converter-limits",
+    "topic": 2,
+    "kind": "limits",
+    "concept": "round-error",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Clipped peaks share the same top code.",
+    "text": [
+      "7.8 V and 8.4 V both give 111 in this converter.",
+      "Their heights can no longer be distinguished."
+    ],
+    "labels": [
+      "Voltage (V)",
+      "Top code"
+    ],
+    "remember": "Extra digits help only where the signal fits within the working range.",
+    "visual": "Two voltage markers on 0–9 V align above one output ruler with a hard cap at level 7.",
+    "animation": [
+      "Push the first high marker through rounding until the output stalls at 111, then do the same with the higher marker. [Text 1]",
+      "Stack their identical code tiles while leaving the original voltages at visibly different heights. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching inputs above the 7.5 V threshold",
+    "rationale": "New. Two physical voltages with identical codes demonstrate the loss caused by overload independently of timing.",
+    "talk": [
+      "Their errors are −0.8 V and −1.4 V under the taught convention.",
+      "Bits and input span must be chosen together.",
+      "A separate loss can come from the clock itself."
+    ],
+    "plan_refs": [
+      "2.2.6",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

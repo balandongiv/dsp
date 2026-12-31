@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9342,
+  "chat": "https://gemini.google.com/app/3d76bc4803fcf3a7",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js",
+    "scene.js",
+    "layout.json"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\decision-handover\\medium_r2"
+}

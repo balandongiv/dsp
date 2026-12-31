@@ -1,0 +1,237 @@
+[
+  {
+    "id": "applications",
+    "topic": 7,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Apply",
+    "format": "",
+    "minutes": 1,
+    "headline": "Applications",
+    "text": [
+      "Use a reference where one exists.",
+      "Validate estimates with held-back data.",
+      "Send unresolved signals for review."
+    ],
+    "labels": [],
+    "visual": "Show the final road-map card with a room logger, robot arm, wristband and review tray.",
+    "animation": [
+      "Pull the four small objects into the reading area and hold the review tray open."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The four cases transfer one decision sequence across different systems.",
+    "talk": [
+      "Each case has a purpose, a raw record and a decision.",
+      "Look for what provides an independent check.",
+      "We will finish with the point from the cover."
+    ],
+    "plan_refs": [
+      "4.7"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "room-logger-case",
+    "topic": 7,
+    "kind": "before_after",
+    "concept": "slow-baseline",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "The room logger needs both calibration and a gap marker.",
+    "text": [
+      "16 h: 27.97 → 25.37 °C. Keep the 08:00–16:00 gap visible."
+    ],
+    "labels": [
+      "Simulation",
+      "Raw logger",
+      "Corrected copy",
+      "Reference",
+      "No observations"
+    ],
+    "visual": "Stack two 0–24 h, 20–32 °C plots. Use B plus 1+0.10t as raw, omit B indices 49–95 and mark reference checks at 0, 16 and 20 h.",
+    "animation": [
+      "Draw the raw record above with no line bridging the open interval, and add the reference crosses below its curve.",
+      "Copy only the observed dots down and subtract the estimated error so the 16 h dot reaches its reference cross.",
+      "Extend the shaded gap through both panels without adding dots, and retain the working copy alongside the raw record."
+    ],
+    "controls": "",
+    "data": "synthetic: B logger simulation with known injected error and 47 missing interior observations",
+    "rationale": "An environmental logger can justify a correction at known checks while still lacking evidence about the daytime peak.",
+    "talk": [
+      "The references support the error model on observed times.",
+      "An estimated noon value could affect a heat alert, so the gap stays open.",
+      "A review dashboard should keep the gap and reference reasons visible."
+    ],
+    "plan_refs": [
+      "4.7.1",
+      "4.5.3",
+      "4.5.5",
+      "4.3.5",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "robot-encoder-case",
+    "topic": 7,
+    "kind": "before_after",
+    "concept": "fixed-baseline",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Physical stops give the encoder a way to check its zero.",
+    "text": [
+      "Reference 0° and 10°. Raw 2° and 12°. Subtract 2°."
+    ],
+    "labels": [
+      "Example",
+      "Physical stops",
+      "Raw angle",
+      "Corrected angle"
+    ],
+    "visual": "A robot arm stops against two known detents. Put two identical angle scales from −1 to 14° to the side, with raw triangles above and corrected circles below.",
+    "animation": [
+      "Move the arm to the left stop and then to the right stop, landing amber markers at 2° and 12°.",
+      "Draw and compare the two 2° gap brackets from the physical references to the raw markers.",
+      "Carry the same subtraction to both markers in the lower strip so they align with the two stops."
+    ],
+    "controls": "",
+    "data": "synthetic: encoder calibration example at two independent physical reference angles",
+    "rationale": "Two reference stops show an operational check and leave the robot movement itself intact.",
+    "talk": [
+      "A repeatable wrong angle can come from a constant error.",
+      "If the first stop agrees after correction and the second does not, look for a scale error or other calibration problem.",
+      "Confirm against the physical reference before changing the control input."
+    ],
+    "plan_refs": [
+      "4.7.2",
+      "4.5.6",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "wearable-mask-case",
+    "topic": 7,
+    "kind": "before_after",
+    "concept": "fill-gap",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A wearable gap test reveals what a model would receive.",
+    "text": [
+      "At 10 and 12 ms, estimates 0.833 and 0.813 hide readings 0.935 and 0.957 m/s²."
+    ],
+    "labels": [
+      "Simulation",
+      "Held-back values",
+      "Model inputs"
+    ],
+    "visual": "Stack identical 6–16 ms and 0.60–1.05 m/s² plots. Use A as an illustrative motion proxy with indices 5–6 masked below.",
+    "animation": [
+      "Show the fully observed upper test strip, then lower a shutter over the two middle dots in the working copy.",
+      "Connect the retained 8 and 14 ms points and place dashed estimates on the 10 and 12 ms target lines.",
+      "Reveal the held-back dots above their estimates and carry both lower estimates plus a gap flag to the model tile."
+    ],
+    "controls": "",
+    "data": "synthetic: A as a wearable-like motion proxy; E1 motivates testing real classification tasks",
+    "rationale": "A masked comparison shows the model-facing error and why signal quality and classification quality are both worth measuring.",
+    "talk": [
+      "A is only a test motion proxy, separate from the wearable study.",
+      "Check the error on withheld observations and then the effect on the intended classification task.",
+      "For training, preserve the gap indicator when it is useful to the model."
+    ],
+    "plan_refs": [
+      "4.7.3",
+      "4.3.3",
+      "4.3.5",
+      "LO3"
+    ],
+    "evidence": [
+      "E1"
+    ]
+  },
+  {
+    "id": "solar-loss",
+    "topic": 7,
+    "kind": "limits",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1,
+    "headline": "Removing too many readings can leave a misleading record.",
+    "text": [
+      "Solar monitoring guidance warns about cleaning records that already have very poor data quality."
+    ],
+    "labels": [
+      "Observation strip",
+      "Retained readings"
+    ],
+    "visual": "A schematic monitoring strip of 24 observation slots with clusters of missing and invalid marks concentrated near the centre, above a shorter clean-looking strip.",
+    "animation": [
+      "Reveal the faulty observations in the full strip, with a dense block of gaps during the centre hours.",
+      "Move only usable cards to corresponding time positions below and leave the large centre interval blank.",
+      "Hold the visible empty block beside the clean dots before opening a review marker for coverage."
+    ],
+    "controls": "",
+    "data": "E7; schematic example",
+    "rationale": "A strip of apparently good survivors can give a distorted impression of coverage, which sets up a reason to send records for review.",
+    "talk": [
+      "The guidance applies when raw quality is poor to start with.",
+      "The strip shows an illustrative pattern of loss.",
+      "Report coverage along with values that remain."
+    ],
+    "plan_refs": [
+      "4.7.4",
+      "4.1.3",
+      "LO3"
+    ],
+    "evidence": [
+      "E7"
+    ]
+  },
+  {
+    "id": "monitor-design",
+    "topic": 7,
+    "kind": "innovate",
+    "concept": "",
+    "stage": "Innovate",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Doubtful monitoring data can wait for a human decision.",
+    "text": [
+      "Keep raw readings, flags and edits. Send doubtful input with its context."
+    ],
+    "labels": [
+      "Raw record",
+      "Rules",
+      "Working copy",
+      "Review tray"
+    ],
+    "visual": "Four vertical stations connected by arrows. Use an intact blue record strip, a rule station issuing amber flags, a green working copy and a tray with the source time span and event log.",
+    "animation": [
+      "Route the blue strip into a read-only raw slot and send a tagged copy through the rule station.",
+      "Branch unclear flags into the tray along with the time span and independent log, keeping source tags attached.",
+      "Send a verified edit to the working copy with its old and new values visible, then leave the doubtful case pending review."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The design turns the lecture's scientific judgement into a system that a person can inspect.",
+    "talk": [
+      "Use separate fields for measured, estimated and flagged status.",
+      "Give review enough context to distinguish a genuine event from a sensor fault.",
+      "A monitored process can make a different decision after a new reference or fault report arrives."
+    ],
+    "plan_refs": [
+      "4.7.1",
+      "4.7.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

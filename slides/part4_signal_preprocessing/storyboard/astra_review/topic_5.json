@@ -1,0 +1,313 @@
+[
+  {
+    "slide": "outliers",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Flag before editing is the right sequence.",
+    "animation": "The intake tray holds the decision open.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-spikes",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Specify the region and strict comparison.",
+    "animation": "Avoid inventing a persistence test for the gauge.",
+    "case": "Direct spike case. The note specifies two thresholds without the proposed timing algorithm.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "North Pacific gauges report departures greater than 30 mm of water height from forecast.",
+        "A separate 100 mm threshold screens instrument spikes.",
+        "Learn why an isolated spike needs checking before an alarm."
+      ],
+      "animation": [
+        "Trace the forecast and open a band 30 mm either side. [Text 1]",
+        "Raise a single point beyond the band and bring the 100 mm screening marker beside it. [Text 2]",
+        "Hold the point under review between the gauge and report icon. [Text 3]"
+      ],
+      "talk": [
+        "The gauge measures pressure.",
+        "The distances are expressed as water height.",
+        "The two thresholds have different jobs."
+      ]
+    }
+  },
+  {
+    "slide": "parcel",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "A packing slip explains why height alone is insufficient.",
+    "animation": "The intact lamp parcel makes review different from rejection.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "unusual-reading",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The comparison group gives the word unusual meaning.",
+    "animation": "Moving only a label keeps the actual value intact.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-thresholds",
+    "verdict": "wrong",
+    "gain": 3,
+    "wording": "Limit the result to the checked alarms.",
+    "animation": "A perfect new threshold promises success. Show what a higher line can miss.",
+    "case": "Relevant setting problem. The study lists several causes and gives no successful retuning result.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "One hospital checked 12,671 heart rhythm alarms.",
+        "88.8% were false. Unsuitable settings were one cause.",
+        "Learn how a limit can miss real events too."
+      ],
+      "animation": [
+        "Light a row of ten lamps as the trace crosses the line. [Text 1]",
+        "Dim about nine lamps to illustrate the reported fraction. [Text 2]",
+        "In a schematic replay raise the line past the remaining event. Its lamp goes dark too. [Text 3]"
+      ],
+      "talk": [
+        "These are checked rhythm alarms.",
+        "Settings were one factor.",
+        "The last movement illustrates a risk."
+      ]
+    }
+  },
+  {
+    "slide": "threshold",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The strict inequality is explicit.",
+    "animation": "Returning to exactly eight tests the boundary visually.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-z-score",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Identify modified scores and include height in the denominator.",
+    "animation": "A second weighing fabricates confirmation. Leave the high values open for review.",
+    "case": "Strong reference population example with a different score definition.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Researchers checked children’s heights and weights using modified z-scores.",
+        "They flagged 2.7% of measurements. Many high values were probably correct.",
+        "Learn to compare with a group and question a flag."
+      ],
+      "animation": [
+        "Arrange the figures by size against the reference scale. [Text 1]",
+        "Highlight marks outside the limits and show the reported fraction. [Text 2]",
+        "Move a question mark above the high group. Leave the flags in place. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "standard-distance",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Direction and size both have meaning.",
+    "animation": "Two ruler blocks literally count the SDs.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "self-masking",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The two denominators explain the apparent contradiction.",
+    "animation": "Keeping the tips level makes the changing ruler impossible to miss.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-iqr",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "State the removal procedure without promising invariant ratings.",
+    "animation": "The fixed box works for one outer dot. Avoid guaranteeing unchanged star limits.",
+    "case": "Relevant regulation. Distinguish its multiplier from the classroom example.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "US health plan scores are flagged beyond a quartile by more than 3 × IQR.",
+        "These scores are removed before setting star ratings.",
+        "Learn how the middle half sets the limits."
+      ],
+      "talk": [
+        "The rule uses three IQRs.",
+        "Our worked example uses 1.5.",
+        "The multiplier changes which scores pass."
+      ],
+      "animation": [
+        "Close a box around the middle half and extend each fence three box widths. [Text 1]",
+        "Move the outside scores into a separate tray before showing the star limits. [Text 2]",
+        "Replay with one outside dot farther away. Keep the middle ranks fixed. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "parcel-ranks",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The sorted tape lengths prepare MAD as well as quartiles.",
+    "animation": "Detaching the tags preserves the first ordering while sorting a second quantity.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "quartiles",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "State that this is one quartile convention.",
+    "animation": "The quarter segment from rank six separates position from height.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Here rank = 1+(count−1)×fraction.",
+        "Q1=4 and Q2=4.5 mm/s.",
+        "Q3 rank = 1+7×0.75 = 6.25.",
+        "Q3=5+¼×(7−5)=5.5 mm/s."
+      ]
+    }
+  },
+  {
+    "slide": "iqr-width",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Subtraction and units are clear.",
+    "animation": "The central bracket correctly ignores the outer tails.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "quartile-fences",
+    "verdict": "wrong",
+    "gain": 3,
+    "wording": "The unchanged fences depend on which rank changes.",
+    "animation": "The last column moves without touching the ranks used here.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "remember": "Here replacing 9 with 25 leaves the quartile ranks and their values unchanged. Both readings cross the upper fence."
+    }
+  },
+  {
+    "slide": "why-hampel",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Keep the device and study scope visible.",
+    "animation": "Three imagined filter outcomes imply a perfect reconstruction. Zoom into one neighbourhood instead.",
+    "case": "Good direct comparison for one device. The supplied claim does not quantify individual distortions.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Researchers tested filters on a wearable skin oxygen sensor.",
+        "Hampel worked best in this comparison while preserving the data.",
+        "Learn how it uses nearby readings to check a point."
+      ],
+      "animation": [
+        "Follow the patch signal to a sharp dip on the trace. [Text 1]",
+        "Outline the dip and freeze the surrounding samples while the study result appears. [Text 2]",
+        "Slide a window over the dip and highlight neighbours on both sides. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "median-distance",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The five equal short distances explain the result.",
+    "animation": "Moving the middle brace after sorting makes the second median clear.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "queue-neighbours",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The local group changes the judgement.",
+    "animation": "The moving frame works. A genuine group boundary can also enter it.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "local-median",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Explain the scale factor and why the last point is included.",
+    "animation": "The full frame is a trailing example. Keep the later centred window distinct.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "talk": [
+        "This window ends at 25 and includes it.",
+        "The factor 1.4826 puts MAD on a spread scale comparable to SD for normally distributed noise.",
+        "The next signal uses a centred window. Flagging still leaves the value intact."
+      ]
+    }
+  },
+  {
+    "slide": "why-error-or-event",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Name the discovery instead of leaving it in a label.",
+    "animation": "Magnify the chart without adding a pulse period or traffic sources.",
+    "case": "Excellent reason to investigate. The checked note supports the discovery and tiny chart share.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "In 1967 Jocelyn Bell noticed a tiny mark on a telescope chart.",
+        "It occupied about one part in ten million of the charts.",
+        "Learn why unusual readings deserve review. This was the first pulsar."
+      ],
+      "animation": [
+        "Scroll the paper under a fixed lens and pause at the small mark. [Text 1]",
+        "Pull back to show how little space it occupies, keeping a leader attached. [Text 2]",
+        "Magnify the same mark and reveal its pulsar label. [Text 3]"
+      ],
+      "talk": [
+        "The unusual mark occupied very little chart space.",
+        "It turned out to be a pulsar.",
+        "A flag should start an investigation."
+      ]
+    }
+  },
+  {
+    "slide": "repair",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The hidden comparison prevents a false promise of exact repair.",
+    "animation": "Moving only the copy after the log appears is essential.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "rule-choice",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "This is the best reason to distinguish flagging from editing.",
+    "animation": "The three flags converge before the independent log enters.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "",
+  "error": "WebSocketTimeoutException: Connection timed out",
+  "exit_code": 2,
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\occasional-to-steady\\medium_r1"
+}

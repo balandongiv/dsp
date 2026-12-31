@@ -1,0 +1,163 @@
+[
+  {
+    "slide": "18f58d",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.105000138282776
+      },
+      {
+        "fps": 60.04,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.104999911785126
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 3.4000000953674316
+      }
+    ]
+  },
+  {
+    "slide": "b3db99",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.40500009059906
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 4.12000013589859
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.8999998688697817
+      }
+    ]
+  },
+  {
+    "slide": "156b9e",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 59.67,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.4100000858306885
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.710000050067902
+      },
+      {
+        "fps": 59.67,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.4100000858306885
+      }
+    ]
+  },
+  {
+    "slide": "00f523",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 59.67,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 2.6999998331069945
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 4.799999952316284
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 5.5050000071525576
+      }
+    ]
+  },
+  {
+    "slide": "83cec0",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.604999911785126
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 2.5
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 4.299999952316284
+      }
+    ]
+  },
+  {
+    "slide": "a34e8b",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 3.0
+      },
+      {
+        "fps": 59.66,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.7099998235702514
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 60,
+        "p95_draw_ms": 3.7050000429153442
+      }
+    ]
+  },
+  {
+    "slide": "6a69e8",
+    "layout": [],
+    "labels": [],
+    "errors": [],
+    "timings": [
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.7050000429153442
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.9000000953674316
+      },
+      {
+        "fps": 60.05,
+        "min_rolling_fps": 61,
+        "p95_draw_ms": 2.0
+      }
+    ]
+  }
+]

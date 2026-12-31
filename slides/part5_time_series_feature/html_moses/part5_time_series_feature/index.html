@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="slide-note-schema" content="2">
+  <meta name="slide-deck-id" content="part5-time-series-feature">
+  <link rel="icon" href="data:,">
+  <title>Time-Series Features and Signal Interpretation</title>
+  <link rel="stylesheet" href="shared/house-frame.css">
+  <link rel="stylesheet" href="shared/house-layouts.css">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <main class="house-stage" aria-label="Lecture slides"></main>
+  <template id="house-header-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-header-art" viewBox="0 0 1002 40" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="top-topBlue" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0%" stop-color="#26367d"/><stop offset="24%" stop-color="#2c4b9d"/><stop offset="70%" stop-color="#3571d5"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+</defs>
+<path d="M0 0 H600 L608 10 H0 Z" fill="url(#top-topBlue)"/>
+<path d="M0 0 H600 L608 10" fill="none" stroke="#16374a" stroke-width=".8"/>
+<path d="M612 0 H1002 V39 H878 C868 39 860 35 852 28 L840 15 C836 10 833 9 827 9 H622 Z" fill="#838786"/>
+<path class="number-tab" d="M976 9 H1002 V24 H976 L969 17 Z" fill="#bfc0c0"/></svg></template>
+  <template id="house-footer-svg"><svg xmlns="http://www.w3.org/2000/svg" class="house-footer-art" viewBox="0 510 1002 42" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="bottom-bottomBlue" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="52%" stop-color="#3264c1"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+<linearGradient id="bottom-leftTab" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="100%" stop-color="#304a9c"/>
+</linearGradient>
+<linearGradient id="bottom-lowerHighlight" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3571d5"/><stop offset="100%" stop-color="#a1b8e2"/>
+</linearGradient>
+</defs>
+<path d="M0 513 H145 Q158 513 166 524 L193 543 H835 L848 552 H0 Z" fill="url(#bottom-bottomBlue)"/>
+<path d="M0 513 H145 Q156 513 164 522 V552 H0 Z" fill="url(#bottom-leftTab)"/>
+<path d="M193 543 H835 L848 552 H193 Z" fill="url(#bottom-lowerHighlight)" opacity=".2"/>
+<path d="M965 543 H1002 V552 H975 Z" fill="#3571d5"/></svg></template>
+  <script src="js/slide-content.js"></script>
+  <script src="shared/house-frame.js"></script>
+  <script src="shared/house-deck.js"></script>
+  <script src="js/signals.js"></script>
+  <script src="js/motion-kit.js"></script>
+  <script src="js/deck-runtime.js"></script>
+  <script src="js/bodies/cover.js"></script>
+  <script src="js/bodies/why-features.js"></script>
+  <script src="js/bodies/turbine-warning.js"></script>
+  <script src="js/bodies/equal-noise.js"></script>
+  <script src="js/bodies/cell-lead.js"></script>
+  <script src="js/bodies/ai-question.js"></script>
+  <script src="js/bodies/new-bearing-limit.js"></script>
+  <script src="js/bodies/why-fixed.js"></script>
+  <script src="js/bodies/train-frame.js"></script>
+  <script src="js/bodies/fixed-window.js"></script>
+  <script src="js/bodies/fixed-window-signal.js"></script>
+  <script src="js/bodies/why-slide.js"></script>
+  <script src="js/bodies/moving-window.js"></script>
+  <script src="js/bodies/moving-window-signal.js"></script>
+  <script src="js/bodies/feature-definition.js"></script>
+  <script src="js/bodies/why-centre.js"></script>
+  <script src="js/bodies/sharing-parcels.js"></script>
+  <script src="js/bodies/window-mean.js"></script>
+  <script src="js/bodies/window-median.js"></script>
+  <script src="js/bodies/centres-on-record.js"></script>
+  <script src="js/bodies/why-spread.js"></script>
+  <script src="js/bodies/window-variance.js"></script>
+  <script src="js/bodies/window-sd.js"></script>
+  <script src="js/bodies/spread-with-offset.js"></script>
+  <script src="js/bodies/why-extremes.js"></script>
+  <script src="js/bodies/tallest-and-shortest.js"></script>
+  <script src="js/bodies/peak-span.js"></script>
+  <script src="js/bodies/extremes-with-offset.js"></script>
+  <script src="js/bodies/why-rms.js"></script>
+  <script src="js/bodies/walking-out-and-back.js"></script>
+  <script src="js/bodies/root-mean-square.js"></script>
+  <script src="js/bodies/same-rms.js"></script>
+  <script src="js/bodies/small-and-big-parcels.js"></script>
+  <script src="js/bodies/mav-definition.js"></script>
+  <script src="js/bodies/log-detector-definition.js"></script>
+  <script src="js/bodies/magnitudes-on-record.js"></script>
+  <script src="js/bodies/mad-definition.js"></script>
+  <script src="js/bodies/iqr-definition.js"></script>
+  <script src="js/bodies/robust-before-after.js"></script>
+  <script src="js/bodies/rare-event-limit.js"></script>
+  <script src="js/bodies/doorway-limit.js"></script>
+  <script src="js/bodies/why-skew.js"></script>
+  <script src="js/bodies/seesaw-tail.js"></script>
+  <script src="js/bodies/histogram-definition.js"></script>
+  <script src="js/bodies/skew-definition.js"></script>
+  <script src="js/bodies/skewness-signal.js"></script>
+  <script src="js/bodies/why-kurtosis.js"></script>
+  <script src="js/bodies/swell-and-hammer.js"></script>
+  <script src="js/bodies/kurtosis-definition.js"></script>
+  <script src="js/bodies/kurtosis-signal.js"></script>
+  <script src="js/bodies/why-one-spike.js"></script>
+  <script src="js/bodies/one-heavy-item.js"></script>
+  <script src="js/bodies/outlier-definition.js"></script>
+  <script src="js/bodies/single-glitch-signal.js"></script>
+  <script src="js/bodies/why-length.js"></script>
+  <script src="js/bodies/window-size-picture.js"></script>
+  <script src="js/bodies/length-definition.js"></script>
+  <script src="js/bodies/length-with-glitch.js"></script>
+  <script src="js/bodies/shape-limits.js"></script>
+  <script src="js/bodies/swing-middle.js"></script>
+  <script src="js/bodies/decision-handover.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

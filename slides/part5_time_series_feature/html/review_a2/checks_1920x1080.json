@@ -1,0 +1,152 @@
+[
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "controlBottom": 971.9666595458984,
+      "rememberBottom": 859.1999816894531,
+      "rememberTop": 575.066650390625,
+      "sceneBottom": 885.5,
+      "sceneLeft": 816.9500122070312,
+      "sceneRight": 1811.516662597656,
+      "sceneTop": 257.2833251953125,
+      "textBottom": 547.25,
+      "textRight": 777.7666625976562
+    },
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "layout_issues": [],
+    "changed_scene_percent": [
+      5.8,
+      4.13,
+      5.13,
+      5.18
+    ],
+    "slide": "c26403",
+    "steps": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 7.67,
+    "draw_ms_p95": 9.11999999999989,
+    "draw_ms_max": 9.539999999999054
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "controlBottom": 971.9666595458984,
+      "rememberBottom": 859.1999816894531,
+      "rememberTop": 575.066650390625,
+      "sceneBottom": 885.5,
+      "sceneLeft": 879.9666748046875,
+      "sceneRight": 1811.516662597656,
+      "sceneTop": 257.2833251953125,
+      "textBottom": 568.0166320800781,
+      "textRight": 840.7833251953125
+    },
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "layout_issues": [],
+    "changed_scene_percent": [
+      6.08,
+      1.06,
+      0.2,
+      6.34
+    ],
+    "slide": "b3e080",
+    "steps": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 5.17,
+    "draw_ms_p95": 8.200000000000728,
+    "draw_ms_max": 8.94000000000051
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "controlBottom": 971.9666595458984,
+      "rememberBottom": 859.2000274658203,
+      "rememberTop": 626.9000244140625,
+      "sceneBottom": 885.5,
+      "sceneLeft": 816.9500122070312,
+      "sceneRight": 1811.516662597656,
+      "sceneTop": 257.2833251953125,
+      "textBottom": 536.6833343505859,
+      "textRight": 777.7666625976562
+    },
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "layout_issues": [],
+    "changed_scene_percent": [
+      2.02,
+      1.93,
+      1.93
+    ],
+    "slide": "6b653b",
+    "steps": [
+      1,
+      2,
+      3
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 4.02,
+    "draw_ms_p95": 7.079999999999927,
+    "draw_ms_max": 8.960000000000036
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "controlBottom": 971.9666595458984,
+      "rememberBottom": 859.2000274658203,
+      "rememberTop": 626.9000244140625,
+      "sceneBottom": 885.5,
+      "sceneLeft": 816.9500122070312,
+      "sceneRight": 1811.516662597656,
+      "sceneTop": 257.2833251953125,
+      "textBottom": 418.5833129882813,
+      "textRight": 777.7666625976562
+    },
+    "pageWidth": 1920,
+    "viewport": [
+      1920,
+      1080
+    ],
+    "layout_issues": [],
+    "changed_scene_percent": [
+      11.25,
+      6.01
+    ],
+    "slide": "54f992",
+    "steps": [
+      1,
+      2
+    ],
+    "reading": false,
+    "frames": 100,
+    "draw_ms_median": 5.72,
+    "draw_ms_p95": 7.859999999999673,
+    "draw_ms_max": 9.039999999999964
+  }
+]

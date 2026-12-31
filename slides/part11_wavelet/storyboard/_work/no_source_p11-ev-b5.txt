@@ -1,0 +1,1 @@
+11.8.7: Hydrologic study covers decomposition depth and comparison, but no opened case established detrending, depth limits, and a baseline together.

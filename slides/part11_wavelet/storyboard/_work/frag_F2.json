@@ -1,0 +1,1236 @@
+{
+  "slides": [
+    {
+      "id": "reading-a-spectrogram",
+      "topic": 2,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Reading a spectrogram",
+      "text": [
+        "A spectrogram shows when each frequency is present and how strong it is.",
+        "Read onset, duration and band power from the picture before trusting a feature."
+      ],
+      "labels": [],
+      "visual": "Blue outline panel with the approved take-home lines. An adjacent picture has an amber burst in a blue time–frequency grid. Keep the graph under the message on narrow screens.",
+      "animation": [
+        "On arrival, show the outline name, blue panel and graph with the amber burst.",
+        "Reveal the first take-home line beside the grid. [Text 1]",
+        "Reveal the second take-home line as the graph holds. [Text 2]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The students see what they will read from the display before the first case.",
+      "talk": [
+        "We have built the display. Now we will read it.",
+        "Point left to right for when, then up the grid for frequency.",
+        "Finish by asking what number we could attach to a short patch."
+      ],
+      "plan_refs": [
+        "11.3.1",
+        "11.3.2",
+        "11.3.3",
+        "11.3.4",
+        "11.3.5",
+        "11.3.6",
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "why-time-axis",
+      "topic": 2,
+      "kind": "why",
+      "concept": "time-axis",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Why learn the time axis? Japan’s ground motion peaked twice.",
+      "text": [
+        "In Japan’s 2011 Tohoku-Oki earthquake, station MYG004 recorded two peaks.",
+        "They came about 50 s and 90 s after rupture began.",
+        "Use the horizontal axis to locate each peak."
+      ],
+      "labels": [
+        "Elapsed time (s)"
+      ],
+      "visual": "Use the original E23 Figure 2A and 2C stacked, with existing axes and a shared blue cursor, and no redrawn data. Moves: the cursor advances right at 25 record seconds per screen second while the recorded trace draws behind it.",
+      "animation": [
+        "At arrival the cursor sits at the first plotted time, with the aligned panels and station named. [Text 1]",
+        "Run the reveal to the first peak near 50 s, then to the larger peak near 90 s. Stop briefly on each and pin amber markers on the waveform. [Text 2]",
+        "Drop thin guides from both peaks through their spectrogram columns to the same elapsed-time axis. Hold with both ticks outlined. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E23",
+      "rationale": "Reading the common time coordinate separates the two periods of strong motion.",
+      "talk": [
+        "The authors used the north–south component at MYG004.",
+        "Point to the peaks in acceleration and follow their times down to the spectrogram.",
+        "The second was larger at this station."
+      ],
+      "plan_refs": [
+        "11.3.1"
+      ],
+      "evidence": [
+        "E23"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "ticket-time",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "time-axis",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Each stamp keeps its place on the moving strip.",
+      "text": [
+        "The strip advances at a steady speed.",
+        "The second stamp lands farther along."
+      ],
+      "labels": [
+        "Schematic",
+        "Stamp head",
+        "Moving strip"
+      ],
+      "visual": "A grey strip feeds right to left below one fixed stamp head. A blue dot marks the starting edge. Moves: the feed advances one grid space per screen second, leftward.",
+      "animation": [
+        "On arrival the blue starting dot is under the retracted amber stamp head.",
+        "Feed two spaces over 2 s. Pause the feed while the head presses down and returns, leaving the first amber mark. [Text 1]",
+        "Feed one more space, then stop to stamp again. Hold the strip so both marks and the start dot can be compared. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The blue dot is time zero, equal strip distances are equal elapsed times, and each stamp is a feature.",
+      "talk": [
+        "Follow one point on the paper as the motor pulls it.",
+        "The drawing in the next slide keeps the paper order on a horizontal axis.",
+        "The stamped position is exact here. Analysis windows represent spans of time."
+      ],
+      "plan_refs": [
+        "11.3.1"
+      ],
+      "evidence": [],
+      "remember": "Equal spaces along a time axis represent equal time intervals."
+    },
+    {
+      "id": "time-axis-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "time-axis",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A spectrogram column is placed at its window centre.",
+      "text": [
+        "The time axis locates each analysis window.",
+        "Centre = start + half the window length.",
+        "2 s + 1 s = 3 s."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Window centre"
+      ],
+      "visual": "One blue window of width 2 s sits above a grey 0–6 s ruler. The map below has the same time scale. Moves: the window glides right at 1 s of data per screen second.",
+      "animation": [
+        "At arrival the window spans 0–2 s. A small amber dot sits halfway across it.",
+        "Slide the window to 2–4 s in 2 s. The centre dot moves with the window and stays above 3 s. [Text 1]",
+        "Move copies of the 2 s left-edge value and 1 s half-width into the sum over 1 s. [Text 2]",
+        "Bring the 3 s result down to the centre of a blue column on the matching ruler. Hold it there. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Putting the calculated centre back on its column distinguishes the time stamp from either window edge.",
+      "talk": [
+        "We use centre timestamps throughout this topic.",
+        "Read the window edges on the upper ruler.",
+        "Check axis conventions when you open a different display."
+      ],
+      "plan_refs": [
+        "11.3.1"
+      ],
+      "evidence": [],
+      "remember": "Read each column at the time printed on the horizontal axis."
+    },
+    {
+      "id": "time-axis-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "time-axis",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Two identical bursts can occur at different times.",
+      "text": [
+        "The earlier burst is centred at 1.5 s.",
+        "The later burst is centred at 4.5 s."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "Stack a blue waveform and STFT map, both 0–6 s. Waveform ±1 unit, map 0–8 Hz. Moves: an amber waveform tip advances right at 1 s of data per screen second.",
+      "animation": [
+        "At arrival the tip waits at 0 s above the empty map.",
+        "Draw to 2 s, advancing the blue analysis box each second. Place the first bright 2 Hz cell at its box centre, 1.5 s. [Text 1]",
+        "Continue to 6 s. When the box reaches 4–5 s, place the matching cell at 4.5 s and align both cells with amber guides. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: sample at 16 Hz, add unit 2 Hz cosines on [1,2) and [4,5) s, zero elsewhere. Rectangular 1 s frames, 1 s advance.",
+      "rationale": "The two patches share a frequency row, so only the time coordinate separates them.",
+      "talk": [
+        "Track the amber tip until the first box fills.",
+        "The column is placed back at the centre of the completed box.",
+        "Next we will read the shared vertical position."
+      ],
+      "plan_refs": [
+        "11.3.1"
+      ],
+      "evidence": [],
+      "remember": "Project a patch down to the time axis to read when it occurred."
+    },
+    {
+      "id": "why-frequency-axis",
+      "topic": 2,
+      "kind": "why",
+      "concept": "frequency-axis",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn the frequency axis? A mine-blast line sat at 7 Hz.",
+      "text": [
+        "Raspberry Shake’s 2025 guide shows a mine-blast recording.",
+        "Its 7 Hz line corresponded to about 0.143 s between detonations.",
+        "Read the line’s height to find the rate."
+      ],
+      "labels": [
+        "Frequency (Hz)"
+      ],
+      "visual": "Use the original spectrogram panel from E24 Figure 14, retaining its axes. Moves: a narrow blue reading slit travels right across the chart in 3 screen seconds.",
+      "animation": [
+        "On arrival the full chart is dimmed, with the blue slit at the left edge and the source caption in view. [Text 1]",
+        "Advance the slit until it intersects the reported horizontal feature. Unmask the original pixels as it passes. [Text 2]",
+        "Send a short amber pointer left along the feature’s height until it meets the vertical scale at about 7 Hz. Hold. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E24",
+      "rationale": "The example attaches a rate to the vertical coordinate of a source feature.",
+      "talk": [
+        "The guide’s publication year is known. It does not give the recording date or location.",
+        "Read height in hertz. Seven cycles per second corresponds to one cycle in about 0.143 s.",
+        "The source interprets this feature in this record."
+      ],
+      "plan_refs": [
+        "11.3.2"
+      ],
+      "evidence": [
+        "E24"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wheel-rate",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "frequency-axis",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Faster turns lift the rate indicator.",
+      "text": [
+        "Both wheels run for the same time.",
+        "The faster wheel places its marker higher."
+      ],
+      "labels": [
+        "Schematic",
+        "Slow wheel",
+        "Fast wheel"
+      ],
+      "visual": "Two blue wheels with rim dots sit side by side. An amber marker for each runs in a common vertical slot. Moves: the wheels rotate clockwise at 1 and 2 turns per screen second.",
+      "animation": [
+        "On arrival both rim dots are at the top and both vertical markers rest at the base.",
+        "Start both wheels together. On every completed turn, the matching marker rises one notch. [Text 1]",
+        "At 1 s brake both wheels at their top marks. The slow marker holds one notch up and the fast marker two. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Turns per equal interval map to wave cycles per second, and height maps to the vertical frequency coordinate.",
+      "talk": [
+        "Watch the same spot on each wheel go round.",
+        "A wheel has one turning rate. A signal can contain several rates at once.",
+        "That is why a single time column can have several bright rows."
+      ],
+      "plan_refs": [
+        "11.3.2"
+      ],
+      "evidence": [],
+      "remember": "Higher rows represent faster cycles."
+    },
+    {
+      "id": "frequency-axis-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "frequency-axis",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "The vertical axis tells how fast a component repeats.",
+      "text": [
+        "Frequency is cycles per second.",
+        "Frequency = cycle count ÷ time.",
+        "4 cycles ÷ 2 s = 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Frequency (Hz)",
+        "Cycle count"
+      ],
+      "visual": "Place a blue wheel left of a 0–4 Hz ruler. Four amber count pips sit in an empty counter lane. Moves: the wheel makes two clockwise turns per screen second.",
+      "animation": [
+        "On arrival the dot rests at the top of the wheel. The ruler marker is parked at 0.",
+        "Turn four revolutions in 2 s. Each completed revolution sends an amber pip into the counter lane. [Text 1]",
+        "Move the final count and elapsed time into the calculation positions, 4 above 2. [Text 2]",
+        "Move the result marker to 2 Hz on the vertical ruler and hold it there. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Counting turns within a fixed interval gives the hertz value that sets the marker’s vertical position.",
+      "talk": [
+        "A single turn is a complete cycle.",
+        "A hertz means one cycle each second.",
+        "A spectrogram labels frequency rows in the same unit."
+      ],
+      "plan_refs": [
+        "11.3.2"
+      ],
+      "evidence": [],
+      "remember": "Trace horizontally from a feature to the frequency scale to read its rate."
+    },
+    {
+      "id": "frequency-axis-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "frequency-axis",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Two rates occupy two different rows at the same time.",
+      "text": [
+        "The blue component repeats at 2 Hz.",
+        "The amber component repeats at 5 Hz."
+      ],
+      "labels": [
+        "Simulated",
+        "Frequency (Hz)",
+        "Time (s)"
+      ],
+      "visual": "Stack component traces over one 0–8 Hz map. Traces cover 0–3 s and ±1 unit each. Moves: a cursor travels 1 s of data per screen second; rim dots move in phase with each trace.",
+      "animation": [
+        "On arrival both traces wait at their left ends, the map is empty, and the blue and amber cursors share time zero.",
+        "Run one second. Count two blue cycles at the leading point and connect the first map column’s lower peak to 2 Hz. [Text 1]",
+        "Continue running. At the next full frame, point from five amber cycles in the preceding second to the 5 Hz row. Hold the two row guides. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: x(t)=cos(2π·2t)+cos(2π·5t), sampled at 16 Hz; rectangular 1 s frames, 1 s advance.",
+      "rationale": "Aligned complete cycles give two clean rows and distinguish vertical position from left-to-right timing.",
+      "talk": [
+        "The map comes from the sum of the two traces.",
+        "Count cycles in the same second for both.",
+        "The two bands stay level because both rates stay fixed."
+      ],
+      "plan_refs": [
+        "11.3.2"
+      ],
+      "evidence": [],
+      "remember": "Several frequency rows can be active in the same time column."
+    },
+    {
+      "id": "why-spectral-intensity",
+      "topic": 2,
+      "kind": "why",
+      "concept": "spectral-intensity",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn spectral intensity? Darker song units helped count whales.",
+      "text": [
+        "In Bermuda recordings from 2018–2019, researchers estimated a minimum singer count.",
+        "Sound intensity helped alongside overlapping song units and phrases.",
+        "Read the shading to compare recorded strength."
+      ],
+      "labels": [
+        "Recorded song"
+      ],
+      "visual": "Use the source’s Figure 2 upper greyscale panel for one multi-singer example. Keep its original time and frequency scales. Moves: a blue reading edge advances left to right in 3 screen seconds.",
+      "animation": [
+        "On arrival the chart is covered to the right of the reading edge. Keep the site and study period above the chart. [Text 1]",
+        "Run the edge across the panel. At an overlap shown in this source, outline one darker unit and one lighter one in amber. [Text 2]",
+        "Carry samples of the two observed shades down to a paired swatch below the chart. Keep the outlines linked to their source pixels. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E25",
+      "rationale": "The case calls for a strength comparison even when both features are already visible.",
+      "talk": [
+        "A hydrophone is an underwater microphone.",
+        "The researchers combined three cues. The result was a minimum count of simultaneous singers.",
+        "Figure 2 uses darker marks for stronger sound. Check each plot’s scale."
+      ],
+      "plan_refs": [
+        "11.3.3"
+      ],
+      "evidence": [
+        "E25"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "lamp-exposure",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "spectral-intensity",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A stronger lamp makes a darker mark.",
+      "text": [
+        "Both lamps expose the paper for the same time.",
+        "The darker mark came from the stronger lamp."
+      ],
+      "labels": [
+        "Schematic",
+        "Same paper"
+      ],
+      "visual": "Two blue lamps face the same grey photosensitive strip from equal heights. The right lamp is stronger. Moves: a common shutter sweeps sideways in 1 s.",
+      "animation": [
+        "On arrival one shutter blocks both lamps and both strips are blank.",
+        "Open the shutter. The two spots darken together, the right spot darkening farther on the same scale. [Text 1]",
+        "Close both openings together and pull the paper forward 2 cm. It holds the two dried-in shades for comparison. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The two marks are cells, lamp strength is local signal strength, and darkness represents the chosen intensity scale.",
+      "talk": [
+        "Watch the shades change together.",
+        "Compare the spots only because the paper and exposure are shared.",
+        "A displayed spectrogram uses a numerical colour scale. Film chemistry is only the everyday comparison."
+      ],
+      "plan_refs": [
+        "11.3.3"
+      ],
+      "evidence": [],
+      "remember": "Compare shades using the same intensity scale."
+    },
+    {
+      "id": "spectral-intensity-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "spectral-intensity",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A cell’s shade represents its local signal strength.",
+      "text": [
+        "Here, spectral intensity is the squared magnitude in a cell.",
+        "Magnitude 2 gives 2² = 4.",
+        "Read 4 on the colour scale."
+      ],
+      "labels": [
+        "Schematic",
+        "Magnitude",
+        "Intensity scale"
+      ],
+      "visual": "At left a blue magnitude bar has range 0–2. At right a grey-to-dark-blue scale runs from 0 to 4 beside one empty cell. Moves: the bar rises from 0 to 2 in 1 s.",
+      "animation": [
+        "At arrival the bar is down and the cell is light.",
+        "Raise the bar to 2. At each moment, update the cell by squaring the current height and following the fixed scale. [Text 1]",
+        "Move a copy of the final height into the square and place 4 next to the darkest swatch. [Text 2]",
+        "Move that swatch horizontally into the cell and hold it linked to the scale by a small amber line. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The bar and swatch map a coefficient magnitude to the shade used for one cell.",
+      "talk": [
+        "The magnitude comes from the STFT and is the size of its coefficient.",
+        "The scale here shows a linear squared magnitude, with no normalisation.",
+        "Some displays change the scale or use decibels. Read the legend first."
+      ],
+      "plan_refs": [
+        "11.3.3"
+      ],
+      "evidence": [],
+      "remember": "Use the colour scale to turn a shade into a strength value."
+    },
+    {
+      "id": "spectral-intensity-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "spectral-intensity",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A stronger tone darkens the same frequency row.",
+      "text": [
+        "The 3 Hz cells have values 1 and 4.",
+        "The tone becomes stronger while its rate stays fixed."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Intensity 0–4",
+        "Frequency (Hz)"
+      ],
+      "visual": "Above a map with 0–2 s and 0–8 Hz axes, draw a blue 3 Hz trace on ±0.25 units. Moves: its amber tip advances 1 s of data per screen second.",
+      "animation": [
+        "On arrival the amber tip waits at 0 s with two empty columns below.",
+        "Draw the first 3 cycles in 1 s and fill the cell at 0.5 s, 3 Hz with shade 1.",
+        "Draw the next 3 cycles in 1 s at twice the amplitude. Fill the 3 Hz cell at 1.5 s with shade 4. [Text 1]",
+        "Sweep an amber guide across the two cells at 3 Hz and extend short links from their shades to the scale. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: x(t)=A cos(2π·3t) at 16 samples/s, A=0.125 on [0,1), 0.25 on [1,2). Rectangular 1 s frames, 1 s advance.",
+      "rationale": "Students see strength change at fixed height and can connect the colours to numbers.",
+      "talk": [
+        "Both seconds contain exactly three cycles.",
+        "The raw positive-frequency magnitude is eight times the amplitude for each full frame here.",
+        "The signal amplitude doubles. Squaring the magnitude makes the value four times as large."
+      ],
+      "plan_refs": [
+        "11.3.3"
+      ],
+      "evidence": [],
+      "remember": "Changes in shade can occur at a fixed frequency."
+    },
+    {
+      "id": "why-frequency-variation",
+      "topic": 2,
+      "kind": "why",
+      "concept": "frequency-track",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn frequency variation? A structure’s vibration changed over time.",
+      "text": [
+        "A 2025 lab study tested a structure with three degrees of freedom.",
+        "A wavelet display showed its vibration energy changing across times and frequencies.",
+        "Follow each frequency across time to see when it is strong."
+      ],
+      "labels": [
+        "Vibration record"
+      ],
+      "visual": "Use the healthy ambient-vibration sensor S2 panel from E58 Figure 19, retaining its original axes and colour scale. Moves: a blue reading edge moves left to right across the destination panel in 4 screen seconds.",
+      "animation": [
+        "On arrival the case name and a small outline of the source panel are visible, with the reveal mask closed. [Text 1]",
+        "Move the edge across the original panel. At one location in the dominant band, the cursor samples the printed shade while the original pixels remain behind it. [Text 2]",
+        "Continue the edge rightward along the same band, sampling the original shades. Hold the full original panel so students can see the variation. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E58",
+      "rationale": "A frequency track can change in strength with time even when its height is stable.",
+      "talk": [
+        "The experiment was reported in 2025. Its recording dates are unstated.",
+        "The source display is from a continuous wavelet transform. The next examples use the STFT.",
+        "On this panel follow the energy over time. A moving ridge is a different kind of change."
+      ],
+      "plan_refs": [
+        "11.3.4"
+      ],
+      "evidence": [
+        "E58"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "rising-pedal-rate",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "frequency-track",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A cyclist’s wheel turns faster as the rider speeds up.",
+      "text": [
+        "The wheel makes more turns in each equal interval.",
+        "The recorded rate moves upward."
+      ],
+      "labels": [
+        "Schematic",
+        "Wheel",
+        "Recorded rate"
+      ],
+      "visual": "A blue bicycle rolls right on level ground. An amber rim dot tracks turns. The observer’s sheet has equal time columns and three turn-count rows. Moves: the wheel rolls without slipping, speeding smoothly.",
+      "animation": [
+        "On arrival the blue wheel is on the left and the observer’s sheet is blank.",
+        "Pedal through the first two seconds. Count the turns between successive bell ticks and mark a point on each column at its own count. [Text 1]",
+        "As the rider speeds up, continue counting for two equal intervals and put each point at the higher count. Hold the staircase of points. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The equal intervals map to frames, successive turn counts to estimated frequency, and point height to the strongest row.",
+      "talk": [
+        "Count turns in each interval while the wheels roll.",
+        "A vertical rise on the rate sheet means more turns in the same time.",
+        "A signal may show several strong rows. The bicycle gives only one turning rate."
+      ],
+      "plan_refs": [
+        "11.3.4"
+      ],
+      "evidence": [],
+      "remember": "An upward track means higher frequencies later."
+    },
+    {
+      "id": "frequency-track-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "frequency-track",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A frequency track follows a strong row across time.",
+      "text": [
+        "A frequency track links strong rows from window to window.",
+        "Frequency change = later frequency − earlier frequency.",
+        "4 Hz − 2 Hz = 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "A 0–3 s grid, 0–6 Hz, with three narrow blue spectra at 0.5, 1.5 and 2.5 s. Moves: an amber scanner crosses the columns at one column per second.",
+      "animation": [
+        "At arrival the first spectrum rests at 0.5 s, with its peak at 2 Hz.",
+        "Scan to 1.5 s and then 2.5 s, drawing each new spectrum with peaks at 3 and 4 Hz. Leave points and connect neighbouring peaks. [Text 1]",
+        "Carry 4 Hz and 2 Hz from the endpoints into the subtraction just above the grid. [Text 2]",
+        "Move the 2 Hz result onto a vertical bracket that spans the two peak heights. Keep the full track visible. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Joining peaks and then subtracting their heights gives a way to describe the change in a single component.",
+      "talk": [
+        "Use a track only where you can follow the same component.",
+        "The frequency change has a sign. This one rises by 2 Hz.",
+        "A weak patch or a crossing can make the link uncertain."
+      ],
+      "plan_refs": [
+        "11.3.4"
+      ],
+      "evidence": [],
+      "remember": "Track height reports frequency, and shading reports strength."
+    },
+    {
+      "id": "frequency-track-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "frequency-track",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "More cycles per window move the strong row upward.",
+      "text": [
+        "The first window contains two cycles.",
+        "The strong row rises from 2 Hz to 4 Hz."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "Stack waveform ±1 unit over map 0–6 Hz, sharing 0–3 s. Use blue cells and an amber trace tip. Moves: the tip advances right at 1 s of data per screen second.",
+      "animation": [
+        "On arrival the tip is at 0 s, with the initial 0–1 s frame outlined.",
+        "Advance to 1 s. On the second completed cycle, fill the 2 Hz cell at 0.5 s. [Text 1]",
+        "Advance to 3 s, with the blue frame moving once per second. Fill 3 Hz at 1.5 s and 4 Hz at 2.5 s. An amber guide joins the centres. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: concatenate three 1 s unit cosines at 2, 3, 4 Hz, each starting at phase zero and sampled at 16 Hz. Rectangular frames, 1 s advance.",
+      "rationale": "Students can count the cycles that cause each row to light up.",
+      "talk": [
+        "More peaks in the same span indicate faster motion.",
+        "The connecting guide is a reading aid across three separate columns.",
+        "A real frequency drift can spread across neighbouring rows."
+      ],
+      "plan_refs": [
+        "11.3.4"
+      ],
+      "evidence": [],
+      "remember": "Compare strong-row heights in successive columns to read a change in frequency."
+    },
+    {
+      "id": "why-transient-frequencies",
+      "topic": 2,
+      "kind": "why",
+      "concept": "broadband-transient",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn transient frequency components? A brief arrival lit many rows.",
+      "text": [
+        "A 2010 Los Alamos study found a brief arrival in an hour of acoustic data.",
+        "The surface explosion was recorded 3.1 km away at LTT03.",
+        "Look for many active rows at one time."
+      ],
+      "labels": [
+        "Station LTT03"
+      ],
+      "visual": "Use E27 Figure 7 with the scope restricted to the first event, preserving original axes and pixels near 0 s. Moves: a blue playhead runs right over the original excerpt in 3 screen seconds.",
+      "animation": [
+        "On arrival hold the aligned chart and time trace under a common mask. The cursor is at the left edge of the excerpt. [Text 1]",
+        "Sweep the cursor right, exposing the trace and map at the same time. Pause at the first arrival around the original 0 s marker. [Text 2]",
+        "Move an amber brace from the lower active rows to the upper active rows at that same time. Hold while the source excerpt remains visible. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E27",
+      "rationale": "The motivating signature is spread across frequencies at one time rather than sustained at one rate.",
+      "talk": [
+        "This is the first arrival in the original figure, centred on zero for display.",
+        "The spectrogram detector also made fewer false detections than the time-domain comparator in this test.",
+        "The display alone does not identify the source of every short sound."
+      ],
+      "plan_refs": [
+        "11.3.5"
+      ],
+      "evidence": [
+        "E27"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wooden-blocks",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "broadband-transient",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "One passing bar can strike many blocks together.",
+      "text": [
+        "One brief impact sets several blocks vibrating.",
+        "The blocks vibrate at different rates."
+      ],
+      "labels": [
+        "Schematic",
+        "High note",
+        "Low note"
+      ],
+      "visual": "Three tuned wooden blocks sit high, middle and low on blue supports. Their contact faces line up vertically. Moves: a single felt-faced amber bar advances right at a steady approach speed, then retracts after contact.",
+      "animation": [
+        "On arrival the amber bar stands left of the three blocks, which are still.",
+        "Advance the bar to contact all three blocks together in 1 s, then let it rebound. The blocks begin vibrating together. [Text 1]",
+        "Let the vibrations decay, with the top block vibrating fastest and the bottom slowest. Hold the bar away after the motion dies down. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Simultaneous contact maps to one short event, each block’s resonance to a different frequency, and the common start to one time location.",
+      "talk": [
+        "Look for one contact and three responses.",
+        "Real blocks keep ringing. The mathematical impulse we use next is over in one sample.",
+        "A brief event can excite a range of rates."
+      ],
+      "plan_refs": [
+        "11.3.5"
+      ],
+      "evidence": [],
+      "remember": "Several rates may begin together during one short event."
+    },
+    {
+      "id": "broadband-transient-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "broadband-transient",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A broadband transient is brief and spans many frequencies.",
+      "text": [
+        "This transient is strong from 2 Hz to 6 Hz.",
+        "Frequency span = high edge − low edge.",
+        "6 Hz − 2 Hz = 4 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Frequency (Hz)",
+        "Time (s)"
+      ],
+      "visual": "Illustrated 0–3 s grid with 0–8 Hz vertical axis and one amber column patch at 1.5 s between 2 and 6 Hz. Moves: a blue scan line advances right at 1 s of grid time per screen second.",
+      "animation": [
+        "At arrival the scan line waits at 0 s over a blank grid.",
+        "Sweep to 1.5 s, encountering the amber patch at just that time. Slide the ends of a bracket to the upper and lower edges. [Text 1]",
+        "Move the edge readings into the subtraction above the grid, 6 Hz first and 2 Hz second. [Text 2]",
+        "Return the 4 Hz result to the bracket while the blue line sweeps past the patch into the quiet right side. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The bracket measures frequency spread while the sweep keeps it tied to one short time.",
+      "talk": [
+        "Transient means short-lived. Broadband describes the span of frequencies.",
+        "Here we read the edges of an illustrated patch. On data, choose and state a strength rule for those edges.",
+        "The time and frequency scales tell different parts of the story."
+      ],
+      "plan_refs": [
+        "11.3.5"
+      ],
+      "evidence": [],
+      "remember": "A short, wideband event can leave a near-vertical mark."
+    },
+    {
+      "id": "broadband-transient-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "broadband-transient",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A one-sample pulse lights every frequency row here.",
+      "text": [
+        "One nonzero sample lands in the middle window.",
+        "Its squared magnitude is 16 in every row."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Intensity 0–16"
+      ],
+      "visual": "Stack trace 0–4 units and spectrogram 0–8 Hz, sharing 0–3 s. Use amber for the single pulse, blue for the time cursor. Moves: the trace tip advances 1 s of data per screen second.",
+      "animation": [
+        "On arrival the cursor and trace tip are at zero, with an empty map.",
+        "Draw the first window at zero and then the amber pulse at 1.5 s. Return the tip to the baseline on the next sample. [Text 1]",
+        "At 2 s fill the middle STFT column from 0 to 8 Hz with the same shade. Advance to 3 s and leave the final column empty of strong cells. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 48 samples at 16 Hz, item 24 in zero-based indexing equals 4 and all others are 0. Unnormalised rectangular 16-sample STFT, advance 16.",
+      "rationale": "The simplest pulse makes the vertical signature without adding arbitrary frequency bands.",
+      "talk": [
+        "Each coefficient is the sample value times a complex number of magnitude one.",
+        "The mark is one plotted column wide even though the pulse is one sample.",
+        "A real pulse can have unequal energy across its different frequency rows."
+      ],
+      "plan_refs": [
+        "11.3.5"
+      ],
+      "evidence": [],
+      "remember": "A wide mark in frequency can be very short in time."
+    },
+    {
+      "id": "why-spectrogram-patterns",
+      "topic": 2,
+      "kind": "why",
+      "concept": "spectrogram-patterns",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn spectrogram patterns? A seismic peak helped tell events apart.",
+      "text": [
+        "A 2017 study compared 2014 Arizona–New Mexico aftershocks with nearby mine blasts.",
+        "At station TUC, a 6–8 Hz peak marked the aftershocks’ shear waves in this sample.",
+        "Compare frequency patterns during the same part of each arrival."
+      ],
+      "labels": [
+        "Time–frequency spectra"
+      ],
+      "visual": "Use two corresponding example panels from source Figures 3 and 4 with their original axes, the paper’s earthquake 2 and explosion 2. Moves: blue reading planes progress along the original time scales together in 3 screen seconds.",
+      "animation": [
+        "On arrival show both labelled panels with only their time origins exposed. [Text 1]",
+        "Move the blue planes forward through the original spectra to the shear-wave interval. Trace the reported earthquake peak near 6–8 Hz in amber. Keep the original blast spectrum visible. [Text 2]",
+        "Slide a linked outline along the 6–8 Hz band between the two original views, then hold on both aligned intervals. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E28",
+      "rationale": "The decision uses where in the arrival a frequency pattern occurs, and how the comparable part of the other record behaves.",
+      "talk": [
+        "A shear wave moves material sideways relative to its travel direction.",
+        "The earthquakes and mine blasts were selected from the same area. The 2014 date identifies the aftershock sequence.",
+        "The paper compares time-dependent spectra. The examples that follow teach related patterns in a spectrogram."
+      ],
+      "plan_refs": [
+        "11.3.6"
+      ],
+      "evidence": [
+        "E28"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "paint-tracks",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "spectrogram-patterns",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Three moving tools leave three different tracks.",
+      "text": [
+        "A fixed narrow tip draws a level line.",
+        "A rising tip leaves a slope. A wide stamp leaves a stripe."
+      ],
+      "labels": [
+        "Schematic",
+        "Paper travel",
+        "Ink tools"
+      ],
+      "visual": "A grey sheet feeds right to left past a fixed station. Mount a narrow blue pen that can slide up and an amber vertical ink stamp. Moves: the sheet feeds at one square per screen second between impressions.",
+      "animation": [
+        "On arrival the sheet waits in the feed rollers. Both tools are clear of the paper.",
+        "Lower the blue pen at the low row and feed two squares. Its fixed height leaves a level trace. [Text 1]",
+        "Feed two more squares while driving the pen higher. Lift it, stop the sheet, and press then lift the wide stamp across the rows at one column. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Paper travel maps to elapsed time, tool height to frequency, and the stamp width across rows to simultaneous frequencies.",
+      "talk": [
+        "Follow the contact point, first at fixed height, then while rising.",
+        "Now look at the short impression left across the rows.",
+        "Many physical sources can draw the same shape in a map."
+      ],
+      "plan_refs": [
+        "11.3.6"
+      ],
+      "evidence": [],
+      "remember": "Read a pattern’s direction along both axes before interpreting it."
+    },
+    {
+      "id": "spectrogram-patterns-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "spectrogram-patterns",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Spectrogram patterns show how frequency content changes.",
+      "text": [
+        "A level line stays at one frequency. Its frequency change is 0 Hz.",
+        "A slope moves between frequencies.",
+        "A vertical stripe covers many frequencies at once."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "Three compact strips share a 0–3 s grid and 0–6 Hz scale. A blue level trace lies at 2 Hz, a rising trace runs from 2 to 4 Hz, and an amber stripe stands at 1.5 s. Moves: a blue scan line moves right at 1 s of data per screen second.",
+      "animation": [
+        "On arrival all three start at time zero behind a common reveal edge.",
+        "Advance the top edge from 0 to 3 s. Move copies of the two 2 Hz readings into 2 − 2 = 0 Hz. [Text 1]",
+        "Replay the edge on the second strip. An amber marker moves from the 2 Hz start to the 4 Hz end as the slope draws. [Text 2]",
+        "Advance the bottom edge to 1.5 s and expose all the amber rows together. Resume the sweep to 3 s, then hold. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The shared grid makes three kinds of shape readable by comparing their directions.",
+      "talk": [
+        "Inspect left-to-right persistence first.",
+        "Then ask whether the active height changes.",
+        "Colours and pixel width depend on the analysis settings, so compare like displays."
+      ],
+      "plan_refs": [
+        "11.3.6"
+      ],
+      "evidence": [],
+      "remember": "Shape describes signal behaviour. Use other evidence to identify its source."
+    },
+    {
+      "id": "spectrogram-patterns-signal",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "spectrogram-patterns",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A tone, an impulse and a rate change leave different shapes.",
+      "text": [
+        "A steady tone draws a level line.",
+        "A pulse makes a short stripe.",
+        "Successively faster tones step upward."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "Stack a blue waveform, ±4 units, above a 0–8 Hz map with time 0–6 s. An amber trace tip leads the waveform. Moves: it advances 1 s of data per screen second, filling a map column only when its frame has been drawn.",
+      "animation": [
+        "On arrival the tip waits at 0 s over a blank map. All cells use one fixed scale.",
+        "Draw the first two seconds at 2 Hz. Fill the two aligned 2 Hz cells at 0.5 and 1.5 s. [Text 1]",
+        "Draw the third second, including one pulse at 2.5 s. When the frame fills, light the frequency rows together at 2.5 s. [Text 2]",
+        "Draw the final three seconds at 2, 3 and 4 Hz. Fill successively higher cells at 3.5, 4.5 and 5.5 s. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 16 samples/s, unit cosines in 1 s frames, third frame is zero except a pulse of 4 at 2.5 s. Raw squared magnitude; rectangular 1 s frames, 1 s advance.",
+      "rationale": "One source display gives three interpretable patterns on the same scale.",
+      "talk": [
+        "Read the shape from left to right.",
+        "The change here is stepped by design.",
+        "A fault, a normal switch, and a disturbance can all produce brief events. Here we describe the trace shape."
+      ],
+      "plan_refs": [
+        "11.3.6"
+      ],
+      "evidence": [],
+      "remember": "Separate steady tones, short broadband events and changing rates by their shapes."
+    },
+    {
+      "id": "rain-strip",
+      "topic": 2,
+      "kind": "analogy",
+      "concept": "stft-features",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A moving strip records when the rain starts and how it changes.",
+      "text": [
+        "The first wet patch marks the start of the shower.",
+        "Compare the wetness of equal lengths of the same lane."
+      ],
+      "labels": [
+        "Schematic",
+        "Rain strip",
+        "Selected lane"
+      ],
+      "visual": "A wide grey moisture-sensitive strip feeds left to right beneath a two-lane rain gauge. A transparent amber guide brackets the near lane. Moves: the rollers advance the strip one interval per screen second.",
+      "animation": [
+        "On arrival dry paper sits below the gauge. The amber near-lane guide straddles one lane.",
+        "Advance the strip. Water starts falling as the third interval enters the gauge, darkening the near lane as it exits. [Text 1]",
+        "Continue the feed. The near lane receives less water over the next two intervals, then the drops stop as the sixth interval arrives. Hold the six intervals aligned. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Equal paper intervals map to equal analysis windows, the selected lane to a chosen band, and its wetness to band power.",
+      "talk": [
+        "Look for the first wet interval and the first dry one after it.",
+        "Compare equal intervals and stay in the same lane.",
+        "Water accumulates physically. The spectrogram calculates strength from samples inside each window."
+      ],
+      "plan_refs": [
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": "Choose one band, then read its start, length and changes across time."
+    },
+    {
+      "id": "event-timing-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "stft-features",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Onset and duration describe when an event occurs.",
+      "text": [
+        "Onset is the estimated start. Duration is how long the event lasts.",
+        "Duration = end time − onset time.",
+        "5 s − 2 s = 3 s."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Onset",
+        "End"
+      ],
+      "visual": "Blue row of six 1 s cells with edges 0 through 6 s. Cells spanning 2–5 s are amber when read. Moves: a blue edge sweeps right at one cell per screen second.",
+      "animation": [
+        "On arrival first show the 0–6 s ruler and empty window areas. The scan edge is at 0 s.",
+        "Advance the scan. At 2 s, the third cell lights amber and a bracket starts. At 5 s its right edge stops at the last amber boundary. [Text 1]",
+        "Move 5 s and 2 s into the subtraction over 1 s. [Text 2]",
+        "Carry the 3 s result onto the bracket and hold the two edges and three covered cells. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The bracket gives students a consistent convention for reading elapsed event time from a windowed grid.",
+      "talk": [
+        "We estimate by the outer edges of successive active cells with no overlap in this example.",
+        "Pick an activity rule before reading the start and end.",
+        "The computed duration is only as precise as the way we located the edges."
+      ],
+      "plan_refs": [
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": "Estimate duration by subtracting the chosen start time from the end time."
+    },
+    {
+      "id": "band-power-definition",
+      "topic": 2,
+      "kind": "definition",
+      "concept": "stft-features",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Band power adds the strengths inside a chosen band.",
+      "text": [
+        "Add linear power values within the selected band.",
+        "0 + 4 + 0 = 4 units²."
+      ],
+      "labels": [
+        "Schematic",
+        "Frequency rows",
+        "Band 3–5 Hz",
+        "One column"
+      ],
+      "visual": "Show one 0–8 Hz map column with an amber bracket from 3 to 5 Hz inclusive. Blue cells in these rows hold 0, 4 and 0 units². Moves: an amber collector slides up one row per half second.",
+      "animation": [
+        "On arrival the collector is below the band and the bracket marks both inclusive edges.",
+        "Slide from the 3 Hz row to the 5 Hz row. Move a copy of each linear bin power into the accumulator as the collector touches it. [Text 1]",
+        "Let the accumulated values slide together into the sum, then move the result to the foot of the selected column. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Students see which values enter the sum and how it becomes one number per analysis window.",
+      "talk": [
+        "Use linear powers per frequency bin on one common normalisation.",
+        "For power density per hertz, multiply by the frequency-bin widths before adding. Convert from decibels first if needed.",
+        "Repeat the same selection and scale in every window."
+      ],
+      "plan_refs": [
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": "Compare band power across windows using the same bins and scale."
+    },
+    {
+      "id": "stft-burst-features",
+      "topic": 2,
+      "kind": "signal",
+      "concept": "stft-features",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "One short burst yields a time span and a power trace.",
+      "text": [
+        "The active cells span 2 to 5 s. Duration is about 3 s.",
+        "Band power goes 4 → 1 → 1 units² in the active windows."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Band power (units²)",
+        "Active at ≥ 0.5 units²"
+      ],
+      "visual": "Stack blue trace ±3 units, an amber-highlighted 3–5 Hz band on a 0–8 Hz map, and band power 0–4 units². All share 0–6 s. Moves: the trace tip advances 1 s of data per screen second and each completed column fills below.",
+      "animation": [
+        "On arrival the tip waits at 0 s. The band is outlined and no columns or power bars are visible.",
+        "Advance to 3 s, showing two quiet windows and then the first 4 Hz window. Put the first activity marker at its left edge, 2 s.",
+        "Continue to 6 s, closing the amber event bracket at 5 s after the first quiet frame confirms the end. The three active cells stay connected. [Text 1]",
+        "Sweep an amber pointer across the three active columns, carrying each band sum down to its aligned bar in sequence. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 16 samples/s, rectangular 1 s STFT frames with 1 s advance. 4 Hz cosine amplitudes 0, 0, 2√2, √2, √2, 0 units. One-sided bin powers 2|X|²/16² away from DC and Nyquist.",
+      "rationale": "Students get three reportable features from one display by following the same band across windows.",
+      "talk": [
+        "A completed column earns an activity mark if band power is at least 0.5 units².",
+        "The bracket spans the edges of active, non-overlapping windows. The power bars use their centre times.",
+        "The strongest window comes first. The other two are equally strong and weaker."
+      ],
+      "plan_refs": [
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": "Report the activity rule with onset, duration and band power."
+    },
+    {
+      "id": "stft-onset-resolution",
+      "topic": 2,
+      "kind": "limits",
+      "concept": "stft-features",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Two pulses inside one window can share one displayed time.",
+      "text": [
+        "The pulses reach the sensor at 1.25 s and 1.75 s.",
+        "Both map to the column at 1.5 s.",
+        "The column gives a window-level estimate."
+      ],
+      "labels": [
+        "Simulated",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Window 1–2 s"
+      ],
+      "visual": "Two stacked records share a 0–3 s ruler. Signals range 0–4 units, with blue and amber pulse markers. Maps range 0–8 Hz with a common intensity scale. Moves: a blue playback edge moves right at 1 s of data per screen second across both records.",
+      "animation": [
+        "On arrival the edge is at zero and the shared 1–2 s window is outlined over both maps.",
+        "Advance the two traces together. Blue pulse appears at 1.25 s as the tip passes it, then amber at 1.75 s on the other trace. [Text 1]",
+        "At the right window edge, fill both maps from 0 to 8 Hz at 1.5 s. Drop guides from the common frame centre through both maps. [Text 2]",
+        "Advance both traces together to 3 s and hold the guides, pulse markers and equal map columns for comparison. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: separate traces with one sample of height 4 at index 20 or 28, otherwise zero. Each is sampled at 16 Hz with non-overlapping rectangular 16-sample STFT frames.",
+      "rationale": "The equal magnitudes follow exactly from changing only the position of an impulse within a rectangular frame. It makes the timing uncertainty visible.",
+      "talk": [
+        "The earlier and later pulses have the same height and occur within the same one-second frame.",
+        "Their coefficient phases differ. The spectrogram keeps the squared magnitudes.",
+        "A shorter window may help locate the event, at the expense of frequency detail."
+      ],
+      "plan_refs": [
+        "11.3.7"
+      ],
+      "evidence": [],
+      "remember": "Event times read from the grid depend on the window and its advance."
+    }
+  ],
+  "terms": [
+    {
+      "term": "time axis",
+      "meaning": "The horizontal coordinate of a spectrogram, usually in elapsed seconds.",
+      "maths": "For centre timestamps, t = start + window length ÷ 2.",
+      "example": "A window spanning 2 to 4 s is plotted at 3 s.",
+      "slide": "time-axis-definition"
+    },
+    {
+      "term": "frequency axis",
+      "meaning": "The vertical coordinate of a spectrogram, commonly in hertz.",
+      "maths": "For complete cycles at a constant rate, f = count ÷ time in seconds.",
+      "example": "Four cycles in two seconds give 2 Hz.",
+      "slide": "frequency-axis-definition"
+    },
+    {
+      "term": "spectral intensity",
+      "meaning": "The strength shown by the shade of a time–frequency cell on the chosen scale.",
+      "maths": "For this unnormalised spectrogram, intensity = squared STFT magnitude.",
+      "example": "Magnitude 2 gives intensity 4.",
+      "slide": "spectral-intensity-definition"
+    },
+    {
+      "term": "frequency track",
+      "meaning": "A path through successive time windows linking the strong rows of the same component.",
+      "maths": "Frequency change = later frequency − earlier frequency.",
+      "example": "A track moving from 2 to 4 Hz rises by 2 Hz.",
+      "slide": "frequency-track-definition"
+    },
+    {
+      "term": "broadband transient",
+      "meaning": "A short-lived event with appreciable strength across many frequencies.",
+      "maths": "Shown frequency span = upper edge − lower edge under a chosen rule.",
+      "example": "Edges at 2 Hz and 6 Hz span 4 Hz.",
+      "slide": "broadband-transient-definition"
+    },
+    {
+      "term": "spectrogram pattern",
+      "meaning": "A shape made by nearby strong cells across time and frequency.",
+      "maths": "A level track has zero change in frequency between its endpoints.",
+      "example": "A track from 2 Hz to 2 Hz gives 0 Hz change, while a vertical stripe spans many frequencies at one time.",
+      "slide": "spectrogram-patterns-definition"
+    },
+    {
+      "term": "onset and duration",
+      "meaning": "Onset is estimated event start. Duration is the interval between its start and end.",
+      "maths": "Duration = end time − onset time.",
+      "example": "For an event estimated to run from 2 to 5 s, duration is 3 s.",
+      "slide": "event-timing-definition"
+    },
+    {
+      "term": "band power",
+      "meaning": "The power contributed by the frequencies within a selected band.",
+      "maths": "Add linear bin powers over that band, or sum density times bin width for a density display.",
+      "example": "Bins at 3, 4 and 5 Hz with powers 0, 4 and 0 units² give 4 units².",
+      "slide": "band-power-definition"
+    }
+  ]
+}

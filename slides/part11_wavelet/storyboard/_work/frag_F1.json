@@ -1,0 +1,2307 @@
+{
+  "slides": [
+    {
+      "id": "cover",
+      "topic": 0,
+      "kind": "cover",
+      "concept": "",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Wavelet Transform, Multiresolution Analysis & Industry Applications",
+      "text": [
+        "Part 11"
+      ],
+      "labels": [],
+      "visual": "Use the house cover with the lecture title and part number. Behind them place one pale pulse nested in a broad blue wave.",
+      "animation": [],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Name the topic before showing what each method can see.",
+      "talk": [
+        "Introduce Part 11 by pointing to the pulse and the slower wave.",
+        "Each feature has a different duration.",
+        "The road map starts with the question that makes this distinction matter."
+      ],
+      "plan_refs": [],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "roadmap",
+      "topic": 0,
+      "kind": "roadmap",
+      "concept": "",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Road map",
+      "text": [
+        "Non-stationary signals and the STFT",
+        "Reading a spectrogram",
+        "Wavelets and multiresolution",
+        "The DWT and wavelet processing",
+        "Comparing FFT, STFT and wavelets",
+        "Applications in industry and AI"
+      ],
+      "labels": [],
+      "visual": "House blue panel with six numbered cards. Draw a moving frame, a frequency ridge, two widths, a branching split, a comparison and a bearing.",
+      "animation": [],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Preview the route from a changing signal to a choice of method and an application.",
+      "talk": [
+        "Start with fixed windows and learn to read the display.",
+        "Then compare wavelet scales and processing choices.",
+        "Finish with engineering applications and the conditions attached to their results."
+      ],
+      "plan_refs": [],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "why-wavelet-transforms",
+      "topic": 0,
+      "kind": "why",
+      "concept": "",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Why should I learn wavelet transforms?",
+      "text": [
+        "Find when a brief change happens while keeping sight of slower changes."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "A trace runs across 0–4 s at 1 s per screen second. A blue 4 s cycle contains an orange 0.2 s pulse near 2 s.",
+      "animation": [
+        "Start with a pale empty axis and one blue recording point at zero.",
+        "Let the point trace towards 4 s. At 2 s it draws the orange pulse and then completes the blue cycle. [Text 1]"
+      ],
+      "controls": "",
+      "data": "synthetic: sine period 4 s plus a 0.2 s pulse centred at 2 s",
+      "rationale": "Give the lecture one purpose that the cases can test.",
+      "talk": [
+        "Point to the short change and the longer motion in one record.",
+        "Different measuring widths answer different questions about it.",
+        "Start with an arc classifier that uses wavelet-based features."
+      ],
+      "plan_refs": [
+        "LO1",
+        "LO3"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "pv-arc-test",
+      "topic": 0,
+      "kind": "why",
+      "concept": "",
+      "stage": "Innovate",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A solar arc classifier still missed two arcs.",
+      "text": [
+        "A 2026 solar test-bench classifier using wavelets reached 99.89% test accuracy.",
+        "Two 200 V, 7 A arc samples were labelled normal.",
+        "Report finding. Missed arcs call for checking local fault features (11.9.8)."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Dark blue solar test bench silhouette at left, two classification lanes at right. Use two orange tokens for the two reported errors only.",
+      "animation": [
+        "At arrival stop two orange sample tokens at the inlet of the analysis lane. Leave both destination lanes empty.",
+        "Move the tokens through the classifier inlet in one second. Hold beside the aggregate accuracy, without drawing an implied sample tally. [Text 1]",
+        "Move both tokens together into the normal lane and leave their original arc identity marked on them. [Text 2]",
+        "Extend a leader from the normal lane back to the two arc tokens so the source of the review remains visible. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E1 (schematic of reported result)",
+      "rationale": "A practical use can have high aggregate accuracy while leaving errors that matter.",
+      "talk": [
+        "The paper reports a hybrid classifier on test-bench data.",
+        "The slide shows the two errors, with no claim about prevention or the contribution of wavelets alone.",
+        "Ask what the method can lose when the wavelet is poorly chosen."
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "newborn-noise-objection",
+      "topic": 0,
+      "kind": "why",
+      "concept": "",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "A wavelet choice can leave a poorer ECG.",
+      "text": [
+        "A 2024 study added white noise to 19 newborn ECG records.",
+        "At 30 dB input signal-to-noise ratio, db1, db2 and db3 each made at least one result worse by that measure.",
+        "Report finding. Check wavelet choice with a reference (11.4.7)."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use a horizontal before-to-after track for each named setting. Show direction only, with identical arrow lengths and no quantitative axis.",
+      "animation": [
+        "At arrival dock three dark markers on their input tick marks with the records grouped above them.",
+        "Carry a bundle representing the 19 recordings into the input region and stop beside the white-noise condition. [Text 1]",
+        "Lower one direction marker for each setting over one second. Use arrowheads and no output values or record identifiers. [Text 2]",
+        "Slide a vertical guide through the three input ticks and leave it there as the comparison reference. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E2 (schematic of reported result)",
+      "rationale": "The strongest objection is that the method can worsen a measured result. A reference is needed to tell.",
+      "talk": [
+        "Here the signal-to-noise ratio is a comparison of signal and added noise, based on assumed-clean records.",
+        "The affected record may differ across settings. This was a noise-addition experiment.",
+        "Ask whether a useful frequency band can likewise be missed."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [
+        "E2"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "bearing-band-miss",
+      "topic": 0,
+      "kind": "why",
+      "concept": "",
+      "stage": "Evaluate",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "An inner-race fault band stayed hidden.",
+      "text": [
+        "A 2024 comparison used Paderborn bearing data with combined faults.",
+        "The empirical wavelet transform did not visibly separate the inner-race fault band.",
+        "Report finding. Compare the extracted bands against expected fault bands (11.6.6)."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use Figure 19(a) from the paper. Above it place the expected inner-race band bracket. If no figure is available, use a plain band guide with no spectrum.",
+      "animation": [
+        "Hold the vertical cursor left of Figure 19(a) and the expected inner-race bracket just above the spectrum.",
+        "Sweep the cursor across the frequency rail where Figure 19(a) presents the Paderborn comparison output. [Text 1]",
+        "Stop inside the expected inner-race band. Project its bracket down to the figure to show the location to inspect. [Text 2]",
+        "Run the cursor out to the right and leave the expected location marked against the original result. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E4 (schematic of reported result)",
+      "rationale": "A data-adapted method can miss a target feature in the particular comparison.",
+      "talk": [
+        "Inner race means the bearing ring nearest the shaft.",
+        "The paper compares methods on combined-fault data.",
+        "Ask when a known target shape gives us a direct way to search."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "black-hole-template-search",
+      "topic": 0,
+      "kind": "why",
+      "concept": "",
+      "stage": "Evaluate",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A known waveform gives another way to search.",
+      "text": [
+        "LIGO’s 2016 GW150914 report describes two separate searches that matched the data to predicted waveforms.",
+        "Report finding. A known pattern gives a direct search option (11.8.6)."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "One dark input ribbon at left and two parallel routes at right with outline template symbols. Avoid numerical scores or an event trace.",
+      "animation": [
+        "At arrival the two receiving routes are empty. A single labelled data ribbon is held at the fork.",
+        "Advance two identical copies of the ribbon down the separate search routes over one second. Stop beside the template symbols. [Text 1]",
+        "Glide each outline template a short distance along its ribbon to illustrate matching. Stop before any detection output. [Text 2]"
+      ],
+      "controls": "",
+      "data": "E10 (schematic of reported result)",
+      "rationale": "Close the opening by making method choice depend on prior knowledge of the target.",
+      "talk": [
+        "This is the black-hole observation described in the 2016 summary.",
+        "The lanes represent two analyses of the same data.",
+        "The comparison with wavelets is the lecture link. Begin with the question every method faces: which properties change with time?"
+      ],
+      "plan_refs": [
+        "11.8.6"
+      ],
+      "evidence": [
+        "E10"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "non-stationary-signals-and-stft",
+      "topic": 1,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Non-stationary signals and the STFT",
+      "text": [
+        "A fixed window cannot show a short event and a slow trend equally well.",
+        "The STFT gives local frequency content; window length and overlap set the trade-off."
+      ],
+      "labels": [],
+      "visual": "House blue panel with all six road-map cards. Keep the first card at full opacity. Set future cards to 40%.",
+      "animation": [],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Connect the failure of a whole-record summary to the fixed-window method that follows.",
+      "talk": [
+        "Begin with signals whose behaviour changes over time.",
+        "A fixed frame gives each measurement a place on the time line.",
+        "Carry the fixed-width limitation into the later wavelet topics."
+      ],
+      "plan_refs": [
+        "11.1.1",
+        "11.1.2",
+        "11.1.3",
+        "11.1.4",
+        "11.1.5",
+        "11.1.6",
+        "11.2.1",
+        "11.2.2",
+        "11.2.3",
+        "11.2.4",
+        "11.2.5",
+        "11.2.6"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "why-stationarity",
+      "topic": 1,
+      "kind": "why",
+      "concept": "stationarity",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Why learn stationarity? Seizures had statistically steady intervals.",
+      "text": [
+        "A 1999 study used 21-electrode recordings from ten patients receiving electroconvulsive therapy.",
+        "Most induced seizures had intervals of at least a few seconds that met several tests for steadiness.",
+        "Check which part of the record can be treated as statistically steady."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Show a patient-free electrode map with 21 dark dots and a blank grey analysis rail. No voltage trace or invented time coordinates.",
+      "animation": [
+        "Hold an empty cursor at the left edge and show the dots on the electrode map.",
+        "Move a reader past the electrode dots and collect them as one multichannel record strip on the rail. [Text 1]",
+        "Advance a small blue viewing frame along the rail and stop on one bracket labelled at least a few seconds in the text. No individual interval boundaries are asserted. [Text 2]",
+        "Draw the frame edges down to the rail to bind the steadiness judgment to one interval. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E11 (schematic of reported result)",
+      "rationale": "The steadiness judgment can be local even within a seizure.",
+      "talk": [
+        "The patients received treatment and the seizures were induced.",
+        "The reported criteria establish the finding for intervals.",
+        "Now watch how stable behaviour can coexist with motion."
+      ],
+      "plan_refs": [
+        "11.1.1"
+      ],
+      "evidence": [
+        "E11"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "stationarity-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "stationarity",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A tap can keep the same flow while water moves.",
+      "text": [
+        "Equal cups collect similar amounts while the setting holds.",
+        "Turning the handle changes the amounts."
+      ],
+      "labels": [
+        "Schematic",
+        "Same fill time"
+      ],
+      "visual": "Dark tap above four clear cups on a grey conveyor. Each cup dwells for 1 s. Blue water rises to similar marks in the first two cups and higher in the last two.",
+      "animation": [
+        "At arrival cup one rests directly below the spout with its blue level at zero.",
+        "Run two 1 s pours. Between pours move the next cup into place while a gutter diverts the flow. [Text 1]",
+        "Rotate the handle farther open before cup three is filled. Keep the larger stream for cups three and four. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Cups represent equal spans, their levels a summary and the handle a change in operating conditions.",
+      "talk": [
+        "The water moves throughout.",
+        "One cup alone cannot show whether the usual flow changed.",
+        "The tap sets a flow rate. A signal can change spread or correlation as well as average."
+      ],
+      "plan_refs": [
+        "11.1.1"
+      ],
+      "evidence": [],
+      "remember": "Compare equal spans to see whether the usual behaviour changes."
+    },
+    {
+      "id": "stationarity-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "stationarity",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A non-stationary signal changes its usual behaviour.",
+      "text": [
+        "One clue is a changing mean level.",
+        "Mean = sum ÷ count.",
+        "Here the means are 2 ÷ 2 = 1 and 6 ÷ 2 = 3."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample value"
+      ],
+      "visual": "Four blue samples 0, 2, 2, 4 on a horizontal sample axis from 0 to 3. Two equal orange brackets cover samples 0–1 and 2–3.",
+      "animation": [
+        "Hold a blue recording point at sample 0 with both bracket interiors empty.",
+        "Draw the samples from left to right. Lift the two brackets just above their respective pairs to compare them. [Text 1]",
+        "Slide the two blue values per bracket into two addition boxes and count the two entries into each denominator. [Text 2]",
+        "Carry 1 and 3 back from those boxes to horizontal marks through the corresponding pairs. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: four sample values [0, 2, 2, 4]",
+      "rationale": "Connect stationarity to a measurement students can calculate from the picture.",
+      "talk": [
+        "In wide-sense stationarity the expected level is constant and covariance depends only on lag.",
+        "These are sample estimates. A random fluctuation between them is insufficient as proof.",
+        "Look next at regular oscillation with a change in operating level."
+      ],
+      "plan_refs": [
+        "11.1.1"
+      ],
+      "evidence": [],
+      "remember": "A stable mean alone cannot establish stationarity. Spread and dependence can also change."
+    },
+    {
+      "id": "stationarity-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "stationarity",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A level shift changes the mean while oscillations continue.",
+      "text": [
+        "The mean moves from 0 to 2 units at 2 s.",
+        "Both spans have the same oscillation size."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Chart from 0 to 4 s and −1 to 3 units. Blue sine of amplitude 1 at 1 Hz, offset by 2 from 2 s onward. Orange brackets split at 2 s.",
+      "animation": [
+        "On arrival place the recording dot at (0 s, 0 units) and the orange brackets outside the plot.",
+        "Advance the dot over 4 s at one signal second per real second. At 2 s it jumps to 2 units, then continues oscillating. [Text 1]",
+        "Bring the orange brackets over the full 2 s spans and draw their mean lines to the right. Overlay equal height braces around the oscillations. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: sin(2πt) + 2 for t ≥ 2 s, otherwise sin(2πt)",
+      "rationale": "A shared oscillation size isolates a single changing property, the mean level.",
+      "talk": [
+        "Each span contains exactly two cycles.",
+        "Measure height from each mean, which is why both amplitudes are 1.",
+        "A signal can also change in how fast it repeats."
+      ],
+      "plan_refs": [
+        "11.1.1"
+      ],
+      "evidence": [],
+      "remember": "Here a change in mean makes the full record non-stationary."
+    },
+    {
+      "id": "why-changing-frequency",
+      "topic": 1,
+      "kind": "why",
+      "concept": "changing-frequency",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "Why learn changing frequencies? A neutron-star signal rose in pitch.",
+      "text": [
+        "In 2017, as the GW170817 neutron stars spiralled together, LIGO saw the signal rise in frequency.",
+        "The rise was visible in displays from both LIGO detectors.",
+        "Follow frequency through time to see the upward sweep."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use a dark-blue inward arrow beside a two-lane detector display. Plot qualitative upward guides only, with no Hz axis or point samples.",
+      "animation": [
+        "At arrival put the two bright markers at the outer ends of a short orbital schematic.",
+        "Rotate the two markers around the centre and gradually bring them inward. Concurrently draw one schematic rising guide left to right. [Text 1]",
+        "Carry the guide cursor to the right on two linked strips labelled in the text as the two detectors. Do not imply their measured traces match. [Text 2]",
+        "Extend a horizontal time arrow beneath the guides and let the right endpoints hold their higher positions. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E12 (schematic of reported result)",
+      "rationale": "The order of the frequencies is part of the event.",
+      "talk": [
+        "The report is about gravitational waves from two neutron stars.",
+        "Pitch in the headline means frequency. The drawing is silent and qualitative.",
+        "To see how changing repetition makes a slope, follow a fan as it speeds up."
+      ],
+      "plan_refs": [
+        "11.1.2"
+      ],
+      "evidence": [
+        "E12"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "changing-frequency-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "changing-frequency",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A fan passes the same mark faster as it speeds up.",
+      "text": [
+        "Watch the stripe pass the mark.",
+        "The gaps between passes shrink."
+      ],
+      "labels": [
+        "Schematic",
+        "Fixed mark"
+      ],
+      "visual": "A blue fan has one orange blade stripe. The fixed black mark at twelve o’clock meets the stripe at 0, 2, 3 and 3.5 s.",
+      "animation": [
+        "At arrival align the stripe and mark with the fan beginning its first turn.",
+        "Turn clockwise through one smooth revolution in 2 s and briefly light the fixed mark on contact. [Text 1]",
+        "Turn twice more in 1 s and 0.5 s with rising speed. Add a small contact tick along a plain clock strip at each pass. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The stripe represents a repeating phase, its passes mark cycles and the gap is one cycle duration.",
+      "talk": [
+        "Track the stripe only.",
+        "We count one pass per turn even though several blades cross the mark.",
+        "An actual sound can contain several repeating components at once."
+      ],
+      "plan_refs": [
+        "11.1.2"
+      ],
+      "evidence": [],
+      "remember": "A shorter gap between repeated events means faster repetition."
+    },
+    {
+      "id": "changing-frequency-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "changing-frequency",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Shorter cycles give a higher local frequency.",
+      "text": [
+        "Frequency f is cycles per second.",
+        "For a cycle of duration T, f ≈ 1 ÷ T.",
+        "From T = 2 s to 0.5 s, the rates rise from 0.5 Hz to 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Cycle duration T"
+      ],
+      "visual": "Use two separate blue cycle arcs on one clock strip, with orange brackets lasting 2 s and 0.5 s. Leave the middle pass from the analogy outside these brackets.",
+      "animation": [
+        "At arrival pin the first pass marker at the left end of the clock strip.",
+        "Draw the first arc from the first pass to the next one 2 s later. Trace the last arc over its 0.5 s span. [Text 1]",
+        "Grow orange brackets between each arc’s endpoints and guide the clock readings into the duration slot. [Text 2]",
+        "Send each computed rate back above its own arc. Hold both to compare fourfold change. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: cycle durations of 2 and 0.5 s",
+      "rationale": "Connect changing frequency to a measurement students can calculate from the picture.",
+      "talk": [
+        "A whole cycle measures an average rate across that cycle.",
+        "With smoothly changing frequency, the value is an estimate near the interval.",
+        "Now follow a trace whose cycles tighten continuously."
+      ],
+      "plan_refs": [
+        "11.1.2"
+      ],
+      "evidence": [],
+      "remember": "A cycle-based estimate is most useful when one component can be followed."
+    },
+    {
+      "id": "changing-frequency-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "changing-frequency",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A rising frequency squeezes peaks closer together.",
+      "text": [
+        "The rate rises from 1 Hz to 3 Hz in 4 s.",
+        "The peak height stays at 1 unit."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Blue plot y = cos(2π(t + t²/4)), 0–4 s, amplitude ±1. A small orange dot travels along the plotted trace as it grows.",
+      "animation": [
+        "At arrival park the dot at the first peak and leave the rest of the axis empty.",
+        "Move the dot through all 4 s in 4 s of playback. Pulse a small tick at each completed cycle. [Text 1]",
+        "Stretch a horizontal guide across the peaks at 1 unit and hold to distinguish rate from amplitude. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: y = cos(2π(t + t²/4)), t in seconds",
+      "rationale": "Use the same visual role for the orange marker as the tracked stripe.",
+      "talk": [
+        "The start and end rates follow from differentiating the cycle count t + t²/4.",
+        "There are eight cycles over four seconds, even though the rate ranges from 1 to 3 Hz.",
+        "Now compare a changing rhythm with a bounded event that comes and goes."
+      ],
+      "plan_refs": [
+        "11.1.2"
+      ],
+      "evidence": [],
+      "remember": "Peak spacing tracks cycle rate even when peak height is unchanged."
+    },
+    {
+      "id": "why-transient-events",
+      "topic": 1,
+      "kind": "why",
+      "concept": "transient-events",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "Why learn transients? A landslide left a short seismic record.",
+      "text": [
+        "Stations recorded the 2014 Oso landslide in Washington.",
+        "The report identifies one seismic subevent lasting about 2.5 minutes.",
+        "Mark when an event starts and ends to separate it from ongoing ground motion."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use the supplied report map if available. Beside it put an unscaled rail with one outlined interval for the reported subevent.",
+      "animation": [
+        "At arrival hold a locator over Oso and leave the recording rail empty.",
+        "Expand a hollow wavefront from the location to the nearby station region in one second, without mapping a real propagation time. [Text 1]",
+        "Move the rail cursor over a single subevent bracket. Freeze on the reported duration, with no larger event duration shown. [Text 2]",
+        "Extend the subevent bracket tips to the rail so that the interval edges stay easy to see. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E13 (schematic of reported result)",
+      "rationale": "A bounded seismic event invites a timing measurement.",
+      "talk": [
+        "The duration belongs to the longest-duration seismic signal discussed as a subevent.",
+        "The map and motion illustrate the link between ground motion and nearby stations.",
+        "Listen in your imagination to a bell that rings after one strike."
+      ],
+      "plan_refs": [
+        "11.1.3"
+      ],
+      "evidence": [
+        "E13"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "transient-events-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "transient-events",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A struck bell rings and then fades.",
+      "text": [
+        "The clapper strikes once.",
+        "The bell’s movement fades after the strike."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "A grey bell and an orange clapper sit above a pale floor. Small blue rings are centred on the bell rim after contact.",
+      "animation": [
+        "At arrival hold the clapper left of the rim with the suspended bell still.",
+        "Swing the clapper through the arc until it contacts the rim, then let it rebound. [Text 1]",
+        "Vibrate the rim with decreasing amplitude over two seconds. Expand each circular ring outward from the rim and let it fade. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The strike represents onset, the shrinking motion the decay and the quiet bell the background.",
+      "talk": [
+        "Watch the clapper touch before the bell moves.",
+        "The sound of a real bell may last beyond what we can hear.",
+        "A signal measurement needs a stated rule to say when an event ends."
+      ],
+      "plan_refs": [
+        "11.1.3"
+      ],
+      "evidence": [],
+      "remember": "An event can occupy a short interval before the background returns."
+    },
+    {
+      "id": "transient-events-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "transient-events",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "A transient is a brief change from the background.",
+      "text": [
+        "Mark onset at 1 s and end at 2 s.",
+        "Duration = end time − onset time = 1 s."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)"
+      ],
+      "visual": "A blue pulse skirt spans above a grey reference at 0.2 units between 1 and 2 s. The chart covers 0–3 s and 0–1 unit.",
+      "animation": [
+        "At arrival set a blue trace point at the left end with the grey reference spanning the chart.",
+        "Move the point across the chart so it crosses the reference upward at 1 s and downward at 2 s. Pin an orange marker at each crossing. [Text 1]",
+        "Drop the orange markers to their times, carry 2 and 1 into the subtraction and return the duration as a bracket. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: triangular pulse with base 0.875–2.125 s and peak 1 at 1.5 s",
+      "rationale": "Connect transient events to a measurement students can calculate from the picture.",
+      "talk": [
+        "This example defines the event as the portion above 0.2 units.",
+        "A new reference can move the two markers.",
+        "Now follow the bell onto a signal axis."
+      ],
+      "plan_refs": [
+        "11.1.3"
+      ],
+      "evidence": [],
+      "remember": "Duration depends on how you define the start and the end."
+    },
+    {
+      "id": "transient-events-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "transient-events",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A brief ringing event stands out from ongoing motion.",
+      "text": [
+        "The strike starts ringing at 1 s.",
+        "Its envelope drops below one quarter after 1 s."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Grey chart 0–4 s, ±1 unit. At 1 s the moving blue dot starts a 6 Hz damped oscillation. Orange envelope halves every 0.5 s.",
+      "animation": [
+        "Hold the blue recording dot at (0, 0) with the bell suspended above the chart.",
+        "Advance to 1 s. As the clapper contacts the bell, begin drawing the blue oscillation from zero. [Text 1]",
+        "Draw the orange upper envelope with the trace until 4 s. At 2 s pin its crossing of the quarter-height guide and continue decay. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: zero before 1 s, then 2^(−2(t−1)) sin(12π(t−1))",
+      "rationale": "The signal uses the same contact and decay roles as the bell scene.",
+      "talk": [
+        "The envelope gives the maximum scale of motion at each time.",
+        "In this example an amplitude-based rule can be applied to that envelope.",
+        "Now compare decay with a level change that remains."
+      ],
+      "plan_refs": [
+        "11.1.3"
+      ],
+      "evidence": [],
+      "remember": "Use the envelope to describe how long oscillatory ringing stays prominent."
+    },
+    {
+      "id": "why-abrupt-jumps",
+      "topic": 1,
+      "kind": "why",
+      "concept": "abrupt-jumps",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "Why learn sudden discontinuities? A grid fault broke the voltage pattern.",
+      "text": [
+        "A 2007 study analysed a South African phase-to-ground fault recording sampled at 2.5 kHz.",
+        "The analysis split the recording at abrupt voltage changes using Haar wavelets.",
+        "Mark the jumps to separate periods of different grid behaviour."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use Figure 1(i) and its segmentation as the source visual, with a blue left-to-right read head. If schematic, use a neutral strip with no drawn voltages or timing.",
+      "animation": [
+        "At arrival park the head at the left of the source record and leave the boundary guides hidden.",
+        "Advance the head from the start of the record to its first reported boundary over one second. [Text 1]",
+        "Continue to the right edge. As the head reaches each published change, extend its boundary guide into the strip below. [Text 2]",
+        "Join the projected intervals with a baseline so adjacent spans remain visibly separated. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E14 (schematic of reported result)",
+      "rationale": "An abrupt boundary is a useful feature in its own right.",
+      "talk": [
+        "The 2007 paper gives the sampling rate. The recording date is unspecified.",
+        "The segmentation is the reported analysis. End on its published change marks.",
+        "Compare an abrupt change with a smooth change in the next picture."
+      ],
+      "plan_refs": [
+        "11.1.4"
+      ],
+      "evidence": [
+        "E14"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "abrupt-jumps-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "abrupt-jumps",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A straightedge catches suddenly on a raised tile.",
+      "text": [
+        "The straightedge glides along the first tile.",
+        "Its end rises at the raised edge."
+      ],
+      "labels": [
+        "Schematic",
+        "Raised edge"
+      ],
+      "visual": "Two flat grey tiles meet at a seam. The right tile is raised 2 cm. A blue probe with a rounded tip follows the tiles at constant horizontal speed.",
+      "animation": [
+        "At arrival place the probe 10 cm left of the seam with the tip touching the first tile.",
+        "Move it right at 5 cm per second until contact with the raised lip. [Text 1]",
+        "Let contact drive the tip up around the edge. Continue across the second tile at the new height. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Position along the tiles maps to time and probe height maps to the signal level.",
+      "talk": [
+        "The probe remains in contact with the tiles.",
+        "Its rounded tip takes a finite time to cross the seam.",
+        "An ideal signal jump assigns the transition to one instant."
+      ],
+      "plan_refs": [
+        "11.1.4"
+      ],
+      "evidence": [],
+      "remember": "An abrupt edge separates two regions at a clear location."
+    },
+    {
+      "id": "abrupt-jumps-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "abrupt-jumps",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "A jump discontinuity changes level at one instant.",
+      "text": [
+        "The levels just before and after differ.",
+        "Jump = after − before = 3 − 1 = 2 units."
+      ],
+      "labels": [
+        "Schematic",
+        "Before",
+        "After"
+      ],
+      "visual": "Two blue horizontal segments at 1 and 3 units meet in time at 2 s. Open lower endpoint and filled upper endpoint. Axis range 0–4 s, 0–4 units.",
+      "animation": [
+        "At arrival put the moving dot on the lower segment at 0 s.",
+        "Advance to the open endpoint, then resume from the filled point above at the same time coordinate. [Text 1]",
+        "Lift the 3 and 1 level tags into the subtraction. Land the 2-unit result on an orange vertical brace at 2 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 1 unit for t < 2 s, 3 units for t ≥ 2 s",
+      "rationale": "Connect abrupt jumps to a measurement students can calculate from the picture.",
+      "talk": [
+        "Point out the open and filled endpoint conventions.",
+        "A sampled trace only brackets a transition between measurements.",
+        "The next record tests whether a sample difference always means a jump."
+      ],
+      "plan_refs": [
+        "11.1.4"
+      ],
+      "evidence": [],
+      "remember": "Read the jump from the two levels next to the boundary."
+    },
+    {
+      "id": "abrupt-jumps-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "abrupt-jumps",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "A sampled jump concentrates change between neighbours.",
+      "text": [
+        "Both signals rise by 2 units.",
+        "The largest adjacent rise is 2 for the jump and 0.5 for the ramp."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Two vertically stacked axes, 0–6 s and 0–3 units. Blue step samples [1,1,1,3,3,3,3] and grey ramp [1,1,1.5,2,2.5,3,3].",
+      "animation": [
+        "At arrival put both recording heads at the first dots and the orange difference brackets outside the axes.",
+        "Advance both clocks at 1 s per playback second. Grow both records and finish at 3 units. [Text 1]",
+        "Move a two-sample bracket along each record. Hold at the blue 2-unit difference and highlight each grey 0.5-unit rise. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two seven-sample sequences on the plotted axes",
+      "rationale": "A comparison with a ramp shows why the total rise alone cannot identify the boundary.",
+      "talk": [
+        "Use the same sampling interval on both plots.",
+        "A large difference can also come from a steep smooth change or noise.",
+        "What happens to a boundary’s time if the whole record goes into one frequency summary?"
+      ],
+      "plan_refs": [
+        "11.1.4"
+      ],
+      "evidence": [],
+      "remember": "A large adjacent difference flags rapid change. Sampling and noise affect the reading."
+    },
+    {
+      "id": "why-global-fourier",
+      "topic": 1,
+      "kind": "why",
+      "concept": "global-fourier",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "Why learn global Fourier limits? A quake study kept the event times.",
+      "text": [
+        "A 2010 study examined seismic records including the 26 December 2004 Sumatra earthquake.",
+        "The study used wavelets to keep features tied to a time axis.",
+        "When the question is when, keep a time coordinate with each feature."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use the source time-scale panel for Sumatra with one dark time cursor, or a schematic empty grid with no fabricated analysis.",
+      "animation": [
+        "At arrival hold the read head at the left edge of the published seismic strip or its empty schematic rail.",
+        "Advance the head along the strip so the record is revealed left to right over two seconds. [Text 1]",
+        "Extend the same head vertically into the time-scale panel and continue moving the two highlights together. [Text 2]",
+        "Stop at the panel edge while the horizontal time axis stays visible beneath both plots. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E15 (schematic of reported result)",
+      "rationale": "Lead from a study that kept timing to the distinct question of what a global magnitude discards.",
+      "talk": [
+        "This slide uses the Sumatra example from the 2010 paper.",
+        "The claim about the whole-record magnitude is our teaching link.",
+        "A global summary can give identical answers for two differently timed events."
+      ],
+      "plan_refs": [
+        "11.1.5"
+      ],
+      "evidence": [
+        "E15"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "global-fourier-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "global-fourier",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "An hourly tally hides when one visitor arrived.",
+      "text": [
+        "The first visitor arrives early and the second arrives late.",
+        "Both hours end with the same tally."
+      ],
+      "labels": [
+        "Schematic",
+        "Early",
+        "Late"
+      ],
+      "visual": "Draw one small door above each of two hour-long clock strips. A blue visitor crosses at minute 10 in one scene and minute 50 in the other.",
+      "animation": [
+        "At arrival shut both doors and place the two clock hands at minute zero.",
+        "Advance both clock hands at 20 minutes per playback second. Let one foot cross the door at minute 10 and the other at minute 50. [Text 1]",
+        "On each crossing move one orange bead into its tally cup. Hold the two one-bead cups after minute 60. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The hour is the record, a visit is an event and the count illustrates a timing-blind summary.",
+      "talk": [
+        "Keep both clocks moving together.",
+        "The bead records how many arrivals completed.",
+        "Fourier magnitude holds more detail than a tally, but a time shift can leave it unchanged."
+      ],
+      "plan_refs": [
+        "11.1.5"
+      ],
+      "evidence": [],
+      "remember": "A total can stay the same when the order or timing changes."
+    },
+    {
+      "id": "global-fourier-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "global-fourier",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "The FFT quickly computes the Fourier values.",
+      "text": [
+        "Fourier values give the strengths and phases of frequency components.",
+        "A sample of height 1 at time zero gives magnitude 1 in all four bins."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample index",
+        "Frequency bin"
+      ],
+      "visual": "Upper rail has four sample slots n = 0,1,2,3 containing [1,0,0,0]. Below, four frequency-bin sockets k = 0,1,2,3 have grey wheels.",
+      "animation": [
+        "At arrival hold the blue read head before sample zero and leave the four frequency sockets empty.",
+        "March the read head across the four slots. The sole blue 1 contributes with a wheel angle of zero to each bin. Zeros send no contribution. [Text 1]",
+        "Add the contributions in each socket and raise an orange stem from zero to one in all four bins. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: four samples [1,0,0,0]",
+      "rationale": "Connect global fourier to a measurement students can calculate from the picture.",
+      "talk": [
+        "FFT means fast Fourier transform. Each bin is an index for a frequency on the sampled grid.",
+        "Talk through the hand example as a DFT calculation. An FFT algorithm computes the same values efficiently.",
+        "Keep phase as the angle of a Fourier value. This next example compares just the magnitudes."
+      ],
+      "plan_refs": [
+        "11.1.5"
+      ],
+      "evidence": [],
+      "remember": "The FFT computes the full Fourier values. A magnitude display drops their phase."
+    },
+    {
+      "id": "global-fourier-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "global-fourier",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "A shifted pulse can keep the same Fourier magnitudes.",
+      "text": [
+        "Move the pulse one sample later.",
+        "The four magnitudes remain 1."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample index",
+        "Frequency bin"
+      ],
+      "visual": "Two aligned displays. Blue rails A and B show [1,0,0,0] and [0,1,0,0]. Orange stems show unnormalised bin magnitudes at k = 0–3.",
+      "animation": [
+        "Hold the A rail at its original pulse position and show its reference spectrum. Leave the B rail at the same starting position.",
+        "Move the blue unit pulse in B from slot zero to one. Leave the A pulse stationary for comparison. [Text 1]",
+        "Rotate the four phase needles in B by 0, −90, −180 and −270 degrees respectively. Bring the magnitude overlay up beside A, with every stem still at 1. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two four-sample unit pulses and their unnormalised DFTs",
+      "rationale": "The adjacent rails prove a precise limitation without suggesting that the full transform destroys timing.",
+      "talk": [
+        "The exact result here follows because each Fourier value is a unit-length rotating vector.",
+        "The time shift is one circular sample shift for this four-sample record.",
+        "Retaining the full complex values allows reconstruction."
+      ],
+      "plan_refs": [
+        "11.1.5"
+      ],
+      "evidence": [],
+      "remember": "Filtering by magnitude alone cannot tell which of these two pulse positions occurred."
+    },
+    {
+      "id": "whole-record-magnitude-limit",
+      "topic": 1,
+      "kind": "limits",
+      "concept": "global-fourier",
+      "stage": "Evaluate",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Use a whole-record spectrum for overall frequency content.",
+      "text": [
+        "A whole-record magnitude can show which frequencies are strong.",
+        "To locate a brief feature, calculate a result with its own time label."
+      ],
+      "labels": [
+        "Schematic",
+        "Whole record",
+        "Located feature"
+      ],
+      "visual": "Plot a blue trace for 0–4 s with one 4 Hz cosine burst between 1 and 2 s. Below provide a global-frequency rail and a separate time-addressed output rail.",
+      "animation": [
+        "At arrival hold the blue recorder at 0 s and both output rails empty.",
+        "Run the recorder to 4 s in two playback seconds. Draw the burst only while its clock is between 1 and 2 s.",
+        "Extend a bracket over the whole record and move its calculated magnitude along the global output rail, leaving the time range attached to the input only. [Text 1]",
+        "Bring an orange frame across the burst and carry the frame centre with its result into the time-addressed rail. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 4 Hz cosine gated to [1,2) s",
+      "rationale": "Show the extra coordinate students must retain to answer a timing question.",
+      "talk": [
+        "The finite burst gives a band around 4 Hz. Avoid drawing a pure line.",
+        "A local frame is a simple way to retain the location of that feature.",
+        "Consider now the harder case where a short and a slow feature share a record."
+      ],
+      "plan_refs": [
+        "11.1.5"
+      ],
+      "evidence": [],
+      "remember": "Use a global magnitude for overall content and a local analysis for event timing."
+    },
+    {
+      "id": "why-two-time-scales",
+      "topic": 1,
+      "kind": "why",
+      "concept": "different-time-scales",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Why learn two time scales? EEG labels paired spikes with slow waves.",
+      "text": [
+        "In a Taiwan hospital dataset reported in 2013, neurologists marked 42 single spikes and 100 spikes with slow waves.",
+        "A useful description needs room for both the brief spike and its slower companion."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Use two schematic EEG cut-outs, orange pointed peak alone above and orange peak followed by a broad blue deflection below. No measured axes.",
+      "animation": [
+        "At arrival hold both trace heads to the left with the count tags docked outside the plots.",
+        "Run the upper and lower heads on the same clock. Draw each orange spike as its head arrives, and let the lower head continue along the slower deflection. Bring the reported counts to the group ends. [Text 1]",
+        "Slide a narrow bracket over the lower spike and grow a separate broad bracket under the companion wave. [Text 2]"
+      ],
+      "controls": "",
+      "data": "E16 (schematic of reported result)",
+      "rationale": "The reported EEG labels make the need for two durations concrete.",
+      "talk": [
+        "The numbers are counts in one dataset, not prevalence estimates.",
+        "The published detector is model-based. Our link is the need to preserve both shapes.",
+        "Use a familiar pair of motions to see why one interval may be too short or too long."
+      ],
+      "plan_refs": [
+        "11.1.6"
+      ],
+      "evidence": [
+        "E16"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "different-time-scales-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "different-time-scales",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A bicycle hits a bump while climbing a long slope.",
+      "text": [
+        "The wheel rises quickly over the bump.",
+        "The road keeps climbing long after the bump."
+      ],
+      "labels": [
+        "Schematic",
+        "Bump",
+        "Slope"
+      ],
+      "visual": "A blue bicycle rolls right along an 8 m shallow incline with an orange 0.4 m speed bump located around x = 3 m. A rider remains attached to the frame.",
+      "animation": [
+        "At arrival put the rear wheel at x = 0 with both wheels in contact.",
+        "Roll the bike uphill at roughly 1 m per playback second. As each wheel meets the bump, move its axle up along the outline and return it to the incline. [Text 1]",
+        "Continue climbing to the top. Draw a small bracket under the bump and a wide bracket along the uphill run. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Travel distance is elapsed time, the bump is the brief feature and the road grade is the slower one.",
+      "talk": [
+        "Watch the axles rise only after contact.",
+        "A vehicle has two axles and suspension, so the path is a picture of duration rather than a signal model.",
+        "Measure duration directly on the next slide."
+      ],
+      "plan_refs": [
+        "11.1.6"
+      ],
+      "evidence": [],
+      "remember": "A brief event and a gradual trend can both describe the same journey."
+    },
+    {
+      "id": "different-time-scales-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "different-time-scales",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Time scale describes how long a feature lasts.",
+      "text": [
+        "Measure a representative duration for each feature.",
+        "A 2 s wave lasts 2 ÷ 0.1 = 20 times as long as a 0.1 s spike."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Spike",
+        "Slow wave"
+      ],
+      "visual": "Stacks on a shared 0–2 s axis show an orange triangle supported on 0.9–1.0 s and one blue cycle on 0–2 s.",
+      "animation": [
+        "At arrival align both recording heads at left. No duration brackets are visible.",
+        "Run the heads at 1 s per playback second. Grow each bracket between the start and end of its own feature. [Text 1]",
+        "Bring 2 and 0.1 from the brackets into the division and return 20 to a brace linking the durations. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: one 0.1 s triangular pulse and one 2 s sine cycle",
+      "rationale": "Connect different time scales to a measurement students can calculate from the picture.",
+      "talk": [
+        "A time scale may refer to duration or period depending on the feature.",
+        "A spike can be short without having a sustained periodic frequency.",
+        "The next trace combines the two features at one moment."
+      ],
+      "plan_refs": [
+        "11.1.6"
+      ],
+      "evidence": [],
+      "remember": "Choose a measuring span that matches the feature you want to describe."
+    },
+    {
+      "id": "different-time-scales-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "different-time-scales",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A spike and slow wave can share the same trace.",
+      "text": [
+        "The slow wave lasts 2 s per cycle.",
+        "The spike fits inside a 0.1 s bracket."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "On a 0–4 s chart, ±3 units, plot x = sin(πt) plus a 2-unit triangular pulse on [1.95,2.05] s. Use blue recorder and orange pulse bracket.",
+      "animation": [
+        "At arrival put the blue read head at (0,0) on empty axes, with orange brackets docked above.",
+        "Trace to 2 s over two playback seconds. Show the wide blue bracket across 0–2 s once it is fully recorded. [Text 1]",
+        "Use a separately labelled time magnification of 1.85–2.15 s as the trace passes the spike. Continue to the end of the 4 s record and retain both duration brackets. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: sin(πt) + max(0, 2(1 − |t−2|/0.05))",
+      "rationale": "The plot keeps one signal trace and two explicitly different duration measurements.",
+      "talk": [
+        "Each bracket is tied to the same source clock.",
+        "The zoom changes display scale only.",
+        "Start the fixed-window method by seeing how an analysis region can move along the record."
+      ],
+      "plan_refs": [
+        "11.1.6"
+      ],
+      "evidence": [],
+      "remember": "A short measuring span tracks the spike while a long span captures the slow cycle."
+    },
+    {
+      "id": "why-sliding-frames",
+      "topic": 1,
+      "kind": "why",
+      "concept": "sliding-frames",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Why learn sliding windows? An EEG study analysed successive spans.",
+      "text": [
+        "A 2014 EEG classification study used 2.9 s Gaussian windows with 40% overlap.",
+        "Its 40-patient dataset included seizure recordings.",
+        "Move the window to get a sequence of local measurements."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Grey EEG time rail, 0–7 s for the schematic. No voltage axis. Blue Gaussian weighting frame has the study’s 2.9 s nominal span.",
+      "animation": [
+        "At arrival put the frame’s left edge at 0 s with an empty output row below.",
+        "Mark its 2.9 s span and advance it by 1.74 s twice in two seconds, using the reported overlap. Retain small ticks at the three frame centres. [Text 1]",
+        "Draw labelled scope beside the three centre ticks to connect the window scheme with the EEG dataset. [Text 2]",
+        "Move a single blue reader over the centre ticks and drop one neutral output token per frame, with no predicted label. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E17 (schematic of reported result)",
+      "rationale": "Sequential windows assign a location to each local calculation.",
+      "talk": [
+        "The frame envelope represents Gaussian weighting. The picture does not show a recorded EEG.",
+        "The nominal advance is 2.9 × (1 − 0.40) = 1.74 s. The schematic avoids assuming the hop rounded to an exact sample count.",
+        "Watch how a moving frame keeps track of its location."
+      ],
+      "plan_refs": [
+        "11.2.1"
+      ],
+      "evidence": [
+        "E17"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "sliding-frames-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "sliding-frames",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A scanner reads a different strip as paper advances.",
+      "text": [
+        "The slot keeps the same width.",
+        "The moving page brings a new strip under the slot."
+      ],
+      "labels": [
+        "Schematic",
+        "Reading slot"
+      ],
+      "visual": "Dark scanner body and a blue paper sheet bearing three grey drawings. An orange bar highlights only the portion crossing the fixed reading slot.",
+      "animation": [
+        "At arrival grip the leading edge of the paper between two grey rollers.",
+        "Turn both rollers in opposite directions to draw the sheet in at 2 cm per playback second. The 2 cm slot stays fixed. [Text 1]",
+        "Continue past the first drawing until the next drawing passes the same slot. Keep the orange bar tied to the slot. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The sheet stands for the record, the slot for a window and the rollers for their relative advance.",
+      "talk": [
+        "Watch the page pass the slot.",
+        "The sheet moves while the slot stays fixed. In a plot we usually move the slot along the signal.",
+        "A digital calculation can also give different weights to samples inside the slot."
+      ],
+      "plan_refs": [
+        "11.2.1"
+      ],
+      "evidence": [],
+      "remember": "A fixed frame can read successive pieces of a longer record."
+    },
+    {
+      "id": "sliding-frames-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "sliding-frames",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 2,
+      "headline": "A sliding time window selects successive sample groups.",
+      "text": [
+        "Keep four samples in each window.",
+        "Move by two samples from indices 0–3 to 2–5."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample index"
+      ],
+      "visual": "Blue sample rail with n = 0–7. Orange frame fits four slots. Use unit weight inside the frame and zero weight outside for this example.",
+      "animation": [
+        "At arrival hold the orange frame at the left with its centre above 1.5.",
+        "Lower the frame onto the rail, marking four visible blue dots and dimming those outside. [Text 1]",
+        "Advance the frame two slots to the right over one second and transfer the selected indices to its new output tray. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight index positions, four-sample rectangle",
+      "rationale": "Connect sliding frames to a measurement students can calculate from the picture.",
+      "talk": [
+        "Use zero-based indices for this slide.",
+        "At the end we can stop once no complete window fits.",
+        "The next plot ties these indices to seconds."
+      ],
+      "plan_refs": [
+        "11.2.1"
+      ],
+      "evidence": [],
+      "remember": "Each position gives a new group with its own time label."
+    },
+    {
+      "id": "sliding-frames-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "sliding-frames",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "The moving frame samples different parts of the record.",
+      "text": [
+        "Each frame spans 1 s.",
+        "Advancing by 0.5 s changes which part of the burst enters."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Blue signal on 0–3 s and ±1 unit, a 4 Hz sine gated to [1,2) s. Orange rectangular frame starts at [0,1) and advances to [0.5,1.5) then [1,2).",
+      "animation": [
+        "At arrival leave the frame at [0,1) on a blank axis with the blue read head at 0.",
+        "Draw the trace to 3 s in three playback seconds. Keep the orange frame fixed until the recording is complete. [Text 1]",
+        "Move the frame right by 0.5 s twice. Transfer only the part inside the frame into a small aligned reading strip below. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: sin(8πt) gated to [1,2) s",
+      "rationale": "The frame shows data selection and gives the next slide something concrete to analyse.",
+      "talk": [
+        "The right edge of each interval is excluded.",
+        "The frame span and the amount of advance are separate choices.",
+        "Next turn each frame into a frequency measurement."
+      ],
+      "plan_refs": [
+        "11.2.1"
+      ],
+      "evidence": [],
+      "remember": "The same burst can appear in several successive frames."
+    },
+    {
+      "id": "why-local-frequency",
+      "topic": 1,
+      "kind": "why",
+      "concept": "local-fourier",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Why learn local frequency analysis? GPS oscillations sped up.",
+      "text": [
+        "A 2007 study of the 2004 Sumatra earthquake found oscillations in the north component of GPS motion at KRAW and WODZ from 1:33 UT for about 20 minutes.",
+        "Their frequency rose from 0.015 Hz to 0.035 Hz.",
+        "Measure frequency near each time to follow this rise."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Blue time cursor crosses a 20 min schematic rail. Two endpoints on the frequency guide carry reported values. Omit intermediate values and any recorded GPS axis.",
+      "animation": [
+        "At arrival dock the cursor at 1:33 UT and leave the interior of the rail blank.",
+        "Run the cursor to the right along the 20 min rail over two seconds, leaving the station names at the start. [Text 1]",
+        "Move an orange guide from the lower frequency endpoint to the higher one. Use a dashed connection to avoid implying a measured trend shape. [Text 2]",
+        "Project time ticks directly downward at the two endpoints so their order is still visible. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E18 (schematic of reported result)",
+      "rationale": "The case motivates local measurements independently of the algorithm used to calculate them.",
+      "talk": [
+        "The oscillations are in the north component of position.",
+        "The paper uses a wavelet. The lesson now demonstrates another local method.",
+        "Count regular motion within a nearby span before turning it into a spectrum."
+      ],
+      "plan_refs": [
+        "11.2.2"
+      ],
+      "evidence": [
+        "E18"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "local-fourier-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "local-fourier",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A bike’s wheel count changes along its route.",
+      "text": [
+        "A rider passes the first gate slowly.",
+        "At the next gate the wheel makes more turns in the same time."
+      ],
+      "labels": [
+        "Schematic",
+        "Equal viewing times"
+      ],
+      "visual": "A blue bike rolls right past a pair of orange viewing gates. One orange spoke marker flashes on alignment with a fixed spoke-angle tick.",
+      "animation": [
+        "At arrival place the bike left of the first gate with both wheels on the road.",
+        "Roll it past the first gate at one wheel turn per second. Show the stripe making two turns in a two-second gate clock. [Text 1]",
+        "Accelerate between gates by pedalling. At the second gate show four turns in an equal two seconds at twice the previous speed. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The two gate clocks stand for windows and the stripe count stands for a local frequency estimate.",
+      "talk": [
+        "The wheels turn because the bike moves without slipping.",
+        "The two gates use equal times, even though the bike covers more distance at higher speed.",
+        "A Fourier calculation can separate several rates in a single span."
+      ],
+      "plan_refs": [
+        "11.2.2"
+      ],
+      "evidence": [],
+      "remember": "Local counts compare how fast a repeated motion occurs at different times."
+    },
+    {
+      "id": "local-fourier-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "local-fourier",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "The STFT calculates a Fourier spectrum for each window.",
+      "text": [
+        "STFT means Short-Time Fourier Transform.",
+        "Local frequency = cycles ÷ time for a steady tone.",
+        "Here 2 ÷ 2 s = 1 Hz, then 4 ÷ 2 s = 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "The blue tone runs for 4 s, 1 Hz then 2 Hz. A 2 s orange frame starts at [0,2) s and moves to [2,4) s. Two lower frequency plots have axes 0–4 Hz.",
+      "animation": [
+        "At arrival put the recorder and the orange frame at 0 s, with two empty stem plots below.",
+        "Run the recorder over the first two cycles. Move the frame’s samples into the first plot’s Fourier calculation and retain its centre time. [Text 1]",
+        "Carry the two cycle ticks and the 2 s bracket to the division. Raise the 1 Hz stem. [Text 2]",
+        "Advance the frame to the next two seconds. Count four cycles, repeat the division and grow the second stem at 2 Hz. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: Fs 8 Hz, cosine at 1 Hz on [0,2) s and at 2 Hz on [2,4) s",
+      "rationale": "Connect local fourier to a measurement students can calculate from the picture.",
+      "talk": [
+        "Cycle counting checks the frequency for these isolated tones. The Fourier calculation gives the separate frequency values.",
+        "This example uses weights of one inside each frame. A taper can reduce contributions near its edges.",
+        "Plot both local spectra while keeping their time labels."
+      ],
+      "plan_refs": [
+        "11.2.2"
+      ],
+      "evidence": [],
+      "remember": "Keep the time label with each local Fourier result."
+    },
+    {
+      "id": "local-fourier-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "local-fourier",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Two local spectra show which tone came first.",
+      "text": [
+        "The spectrum centred at 1 s peaks at 1 Hz.",
+        "The spectrum centred at 3 s peaks at 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Centre time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "One upper blue trace, two lower spectra stacked on phones. Orange frame 2 s. Use one-sided amplitude scaled by 2/16 at interior bins, with blue dot at each maximum.",
+      "animation": [
+        "At arrival put the read head at 0 s and leave the two output plots unfilled.",
+        "Record to 2 s, move the first frame down its orange connection and grow the 1 Hz amplitude stem to 1. [Text 1]",
+        "Continue to 4 s and move the second frame down its own connection. Grow the 2 Hz amplitude stem to 1. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: same two cosine frames and their one-sided amplitudes",
+      "rationale": "A directly comparable pair of spectra turns the window definition into a reading skill.",
+      "talk": [
+        "Each span contains 16 samples at 8 Hz.",
+        "Frequency bins are spaced 0.5 Hz.",
+        "A frame that straddles the change can show evidence of both tones."
+      ],
+      "plan_refs": [
+        "11.2.2"
+      ],
+      "evidence": [],
+      "remember": "Local frequency results can distinguish the order of two tones."
+    },
+    {
+      "id": "why-window-size",
+      "topic": 1,
+      "kind": "why",
+      "concept": "frame-length",
+      "stage": "Innovate",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Why learn window size? A vibration study needed square inputs.",
+      "text": [
+        "A 2025 rotating-machinery study set the STFT window length empirically for vibration fault detection.",
+        "It produced 128 × 128 spectrograms.",
+        "Choose the span with the intended measurement and output in mind."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Blue vibration record strip with an orange capture frame above an empty square data grid. Show shape only, with no fabricated colours, score, or comparison.",
+      "animation": [
+        "At arrival park the frame at the start of the raw-record strip and show an empty grid outline.",
+        "Move the selected frame along the strip. Keep its width constant and omit the unspecified length in the picture. [Text 1]",
+        "Transfer spectral columns into the outline, filling it left to right in two seconds. Pin one 128 tag above and one beside the grid. [Text 2]",
+        "Run a blue reader along a row and down a column to make the two dimensions clear. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E19 (schematic of reported result)",
+      "rationale": "Frame length can matter to the format of a model input as well as to the signal question.",
+      "talk": [
+        "The source says the choice was empirical.",
+        "Other settings also affect the size, including the advance and the transform size.",
+        "Next relate the span to both time and number of samples."
+      ],
+      "plan_refs": [
+        "11.2.3"
+      ],
+      "evidence": [
+        "E19"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "frame-length-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "frame-length",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A wider inspection slot exposes more of a moving sheet.",
+      "text": [
+        "A narrow slot shows one scratch clearly.",
+        "A wider slot keeps a long seam in view."
+      ],
+      "labels": [
+        "Schematic",
+        "Inspection slot"
+      ],
+      "visual": "Use the same blue sheet and grey rollers as before. A seam runs along 8 cm of sheet and a small orange scratch sits beside it. Orange shutters set the opening to 1 or 8 cm.",
+      "animation": [
+        "At arrival start the blue sheet at the first roller with shutters 1 cm apart.",
+        "Turn the rollers rightward at 2 cm per second. Pause when the narrow slot exposes the orange scratch. [Text 1]",
+        "Separate the shutters from 1 to 8 cm while the sheet continues to move. Stop as the entire seam enters view. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Width maps to window duration, and the scratch and seam represent features at two time scales.",
+      "talk": [
+        "Check that the shutters change the view while the paper continues independently.",
+        "A slot helps us picture duration. Frequency separation comes from analysing the values within that duration.",
+        "Now count how many samples fit in two different spans."
+      ],
+      "plan_refs": [
+        "11.2.3"
+      ],
+      "evidence": [],
+      "remember": "The feature’s extent helps determine how wide a view is useful."
+    },
+    {
+      "id": "frame-length-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "frame-length",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Window length gives the duration or number of samples.",
+      "text": [
+        "N is sample count and fₛ is samples per second.",
+        "Time span = N ÷ fₛ.",
+        "At 8 samples/s, 8 samples span 1 s and 16 span 2 s."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Samples"
+      ],
+      "visual": "Blue sample rail 0–2 s with 16 dots at n/8 for n = 0–15. Orange frames with half-open endpoints span [0,1) and [0,2).",
+      "animation": [
+        "At arrival show an empty 0–2 s rail with an orange left edge anchored at zero.",
+        "Move a blue head right, depositing one dot every 0.125 s. Land the rate tag to the side of the rail. [Text 1]",
+        "Sweep the orange right edge to 1 s, then to 2 s. Send the counts and the fixed rate into the two divisions. [Text 2]",
+        "Return the resulting duration tags to their brackets and label the two right boundaries. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: regular sample times n/8 s",
+      "rationale": "Connect frame length to a measurement students can calculate from the picture.",
+      "talk": [
+        "The interval from first to last sample is one sample period shorter than the frame span.",
+        "We keep the sample at the right endpoint for the next region.",
+        "Change the capture width on a signal with a gap between two bursts."
+      ],
+      "plan_refs": [
+        "11.2.3"
+      ],
+      "evidence": [],
+      "remember": "At a fixed sampling rate, twice as many samples give twice the window duration."
+    },
+    {
+      "id": "frame-length-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "frame-length",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A longer window can include both short bursts.",
+      "text": [
+        "The 1 s frame around 1 s captures one burst.",
+        "The 2 s frame around 1 s captures both."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Level (units)"
+      ],
+      "visual": "Blue trace 0–3 s and ±1 unit. Two 4 Hz cosine bursts occupy [0.25,0.5) and [1.0,1.25) s. Orange frame changes from [0.5,1.5) to [0,2).",
+      "animation": [
+        "At arrival put the recorder at zero and dock both orange frame edges at 1 s.",
+        "Draw both bursts left to right, then move the edges apart to 0.5 s and 1.5 s. Copy just the second burst into the reading strip. [Text 1]",
+        "Expand the frame symmetrically to 0 and 2 s. Now copy both bursts into the same reading strip and retain one centre marker. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 4 Hz cosine on the two specified gates",
+      "rationale": "Show how the width affects which events contribute even when the centre stays fixed.",
+      "talk": [
+        "There is one centre time for each frame.",
+        "This illustrates capture. Later we compare the frequency detail produced by different durations.",
+        "The next choice determines how far the frame moves between analyses."
+      ],
+      "plan_refs": [
+        "11.2.3"
+      ],
+      "evidence": [],
+      "remember": "A result at one centre time can combine features from across the window."
+    },
+    {
+      "id": "why-window-overlap",
+      "topic": 1,
+      "kind": "why",
+      "concept": "shared-samples",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Why learn window overlap? A bearing study reused samples.",
+      "text": [
+        "A 2017 slew-bearing study displayed a 10 s vibration record using 2,048-sample windows and 256-sample advances.",
+        "That makes adjacent windows share 87.5% of their samples.",
+        "Overlap sets how closely successive results are placed in time."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Blue sample strip from 0 to 2,304 sample boundaries, with two stacked orange frames and an orange hatched intersection. No invented vibration trace.",
+      "animation": [
+        "At arrival dock frame A with edges at 0 and 2,048. Hold frame B directly above until it moves.",
+        "Slide frame B right by 256 sample spacings while A stays put. Use a magnified view of one pair of frame edges if needed. [Text 1]",
+        "Drop the two inside-edge projections onto the common part of the rail. Fill the 1,792-sample intersection with diagonal hatching. [Text 2]",
+        "Send both frame centres down to headline-sized time-position ticks while the outlines stay fixed. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E20 (schematic of reported result)",
+      "rationale": "The settings yield directly calculable reuse between frames.",
+      "talk": [
+        "The 2017 paper reported these settings for a 10 s vibration example.",
+        "87.5% is calculated from the reported window and advance.",
+        "The study displayed a result at these settings. Use the next example to compare the spacing of results."
+      ],
+      "plan_refs": [
+        "11.2.4"
+      ],
+      "evidence": [
+        "E20"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "shared-samples-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "shared-samples",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A photographer can keep the same doorway in two shots.",
+      "text": [
+        "The camera takes a photo with the doorway near one edge.",
+        "A small turn keeps the doorway in the next view."
+      ],
+      "labels": [
+        "Schematic",
+        "Shared doorway"
+      ],
+      "visual": "A blue tripod camera faces a wall segment. Two pale frames have orange borders. The orange doorway stands where the two camera views intersect.",
+      "animation": [
+        "At arrival point the camera left of centre and leave both photo outlines unexposed.",
+        "Open and close the shutter once. Project the first visible stretch of wall to the blue-edged photo. [Text 1]",
+        "Pivot the camera right slowly on its tripod, then expose the second photo. Keep the doorway at the same world position and project both rays into their photos. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The photos are windows, the fixed field width is window length and the amount of pivot is the advance.",
+      "talk": [
+        "The doorway stays put while its position in each photo changes.",
+        "Camera perspective can change with the view. Adjacent digital windows reuse the very same samples.",
+        "Count that reuse with two frames on one sample rail."
+      ],
+      "plan_refs": [
+        "11.2.4"
+      ],
+      "evidence": [],
+      "remember": "Small advances make consecutive views share more of the same material."
+    },
+    {
+      "id": "shared-samples-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "shared-samples",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Window overlap counts samples shared by adjacent windows.",
+      "text": [
+        "Shared samples = window length − advance.",
+        "With length 8 and advance 2, overlap is 6 ÷ 8 = 75%."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample index"
+      ],
+      "visual": "Blue rail n = 0–9, upper frame A covers 0–7, lower frame B of equal width slides from 0–7 to 2–9. Shared dots gain orange outlines.",
+      "animation": [
+        "At arrival park two blue frame outlines directly over indices 0–7 on separate rows.",
+        "Move only the lower frame two slots right. Highlight the six projected indices 2–7 held by both frames. [Text 1]",
+        "Send the 6 shared dots into the numerator and all 8 positions of one frame into the denominator. Place 75% above the shared bracket. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: ten sample indices and two eight-sample frames",
+      "rationale": "Connect shared samples to a measurement students can calculate from the picture.",
+      "talk": [
+        "Advance is also called hop size.",
+        "Use the width of one frame in the denominator.",
+        "Compare output times at the same length with two different advances."
+      ],
+      "plan_refs": [
+        "11.2.4"
+      ],
+      "evidence": [],
+      "remember": "With fixed length, a smaller advance produces more overlap."
+    },
+    {
+      "id": "shared-samples-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "shared-samples",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Overlap gives more frequent updates at the same window length.",
+      "text": [
+        "With a 1 s window, moving by 1 s gives one result per second.",
+        "Moving by 0.25 s gives four results per second between record edges."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Result centre"
+      ],
+      "visual": "Blue trace on 0–4 s, ±1 unit, with one orange 4 Hz cosine cycle on [1.25,1.5). Two frame lanes use 1 s rectangles. Their centre markers start at 0.5 s.",
+      "animation": [
+        "At arrival place both frames on [0,1) and mark the first centre in each result lane.",
+        "Draw the trace. Advance the upper frame through centres 1.5, 2.5 and 3.5 s, stamping a tick each time. [Text 1]",
+        "Send the lower frame through centres 0.75, 1.0 and every 0.25 s through 3.5 s. Keep the earlier marks and burst in view. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: unit 4 Hz cosine gated to [1.25, 1.5) s on a zero baseline",
+      "rationale": "With length fixed, the smaller hop places the result centres closer together.",
+      "talk": [
+        "The result count in this finite record is four versus thirteen with complete windows.",
+        "Extra frames can share many samples and therefore need not supply independent observations.",
+        "Put each result’s frequency strengths above its centre time to make a single picture."
+      ],
+      "plan_refs": [
+        "11.2.4"
+      ],
+      "evidence": [],
+      "remember": "More overlap samples the display more often. The data span of each result stays the same."
+    },
+    {
+      "id": "why-time-frequency-map",
+      "topic": 1,
+      "kind": "why",
+      "concept": "time-frequency-map",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Why learn time-frequency displays? A quake study compared bands.",
+      "text": [
+        "A 2012 study analysed spectral energy from Station Nord, Greenland, to identify earthquakes.",
+        "Its rule required detections at about the same time in at least five of eight frequency bands.",
+        "Keep both coordinates to compare timing across the bands."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Put a travelling time cursor over eight empty frequency strips. Use a separate orange gate marked by Text 2 for the rule, with no invented event detections.",
+      "animation": [
+        "At arrival keep all eight strips unmarked and park the cursor to the left.",
+        "Sweep the cursor right across all band strips together. Keep the station marker fixed above the signal input. [Text 1]",
+        "Extend a vertical common-time guide across the bands. Move the rule gate to the guide without marking any band as triggered. [Text 2]",
+        "Fan eight fine lines from the gate to the eight lanes to show where the rule reads its inputs. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E21 (schematic of reported result)",
+      "rationale": "The decision needs cross-band agreement around a common time.",
+      "talk": [
+        "The report analysed data recorded between July 2010 and March 2011.",
+        "Five of eight is the rule. The schematic deliberately shows no example alarm.",
+        "A time-frequency display gives each column one common time."
+      ],
+      "plan_refs": [
+        "11.2.5"
+      ],
+      "evidence": [
+        "E21"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "time-frequency-map-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "time-frequency-map",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A station board places each arrival in a time column.",
+      "text": [
+        "The clock advances as trains arrive.",
+        "Each token goes in its train’s row and its arrival’s column."
+      ],
+      "labels": [
+        "Schematic",
+        "Clock",
+        "Train rows"
+      ],
+      "visual": "Two trains on stacked tracks, orange and blue. A station board to the right has two labelled rows with clock columns for noon through 12:03.",
+      "animation": [
+        "At arrival set the station clock to noon and leave the grid empty.",
+        "Roll the blue train into the platform as the clock reaches 12:01. Brake to rest before its token moves to the blue row. [Text 1]",
+        "Roll the orange train in at 12:03. Transfer its token to the orange row below the 12:03 clock column. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Clock columns map to frame time and train rows to frequency bins. A train token maps to one observation in a cell.",
+      "talk": [
+        "The train must reach the platform before the board changes.",
+        "The board indicates a single arrival. A frequency bin can have a measured strength at each time.",
+        "Fill the next grid using that strength."
+      ],
+      "plan_refs": [
+        "11.2.5"
+      ],
+      "evidence": [],
+      "remember": "One grid can preserve two coordinates for each observation."
+    },
+    {
+      "id": "time-frequency-map-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "time-frequency-map",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "A spectrogram shows local frequency strength over time.",
+      "text": [
+        "Each column belongs to one time window. Each row is a frequency.",
+        "Here brightness uses power: magnitude 2 gives 2² = 4."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Power"
+      ],
+      "visual": "Grid at two centre times 1 and 3 s and two frequencies 1 and 2 Hz. Two side spectra have unnormalised magnitudes (2,1) and (1,2).",
+      "animation": [
+        "At arrival place the first spectrum left of the empty grid, aligned to the two frequency rows.",
+        "Move its two marks to the first time column, one at a time. Bring the second spectrum’s marks down the second column’s guide. [Text 1]",
+        "Send the 2 magnitude tag into a square operator and return 4 to the associated cell as a brightness sample and numeral. Leave the cells of power 1 lighter. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: four illustrative magnitude cells [2,1] then [1,2]",
+      "rationale": "Connect time frequency map to a measurement students can calculate from the picture.",
+      "talk": [
+        "Our values illustrate the display calculation. A calibrated implementation can normalise the power.",
+        "The printed numbers keep the values readable without colour.",
+        "Now build the display from the two local tone frames."
+      ],
+      "plan_refs": [
+        "11.2.5"
+      ],
+      "evidence": [],
+      "remember": "Read time across, frequency up and strength from the scale."
+    },
+    {
+      "id": "time-frequency-map-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "time-frequency-map",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A frequency change moves the bright row between columns.",
+      "text": [
+        "At 1 s, the 1 Hz cell is strongest.",
+        "At 3 s, the 2 Hz cell is strongest."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)",
+        "Squared amplitude"
+      ],
+      "visual": "Blue trace above a grid. Grid columns centred at 1 and 3 s. Frequency rows 0.5–3 Hz at 0.5 Hz. Draw dashed vertical time guides.",
+      "animation": [
+        "At arrival put the blue read head at zero and leave the grid unfilled.",
+        "Record the first two seconds. Transfer the orange frame along the 1 s time guide and fill the grid’s 1 Hz cell with value 1. [Text 1]",
+        "Record the next two seconds. Transfer its result down the 3 s guide and fill the 2 Hz cell with value 1, retaining the earlier column. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: Fs 8 Hz, consecutive 2 s cosine frames at 1 and 2 Hz",
+      "rationale": "Link the earlier local spectra to the geometry and scale of the final plot.",
+      "talk": [
+        "Bright here means a large squared amplitude on our chosen scale.",
+        "Rectangular windows and exact bin alignment make the illustrated peaks clean.",
+        "A wider window changes what a single column can mix together."
+      ],
+      "plan_refs": [
+        "11.2.5"
+      ],
+      "evidence": [],
+      "remember": "A bright cell describes a frequency over its centred window."
+    },
+    {
+      "id": "why-resolution",
+      "topic": 1,
+      "kind": "why",
+      "concept": "resolution",
+      "stage": "Evaluate",
+      "format": "I",
+      "minutes": 1.5,
+      "headline": "Why learn the resolution trade-off? A bird song needed a compromise.",
+      "text": [
+        "Avisoft compared settings for a chaffinch recording and chose 324 Hz bandwidth with a 3 ms time constant.",
+        "The final change in pitch was visible and pitch measurements were still acceptable.",
+        "Choose settings for the timing and frequency details you need."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Show Avisoft’s published chaffinch panels with one synchronous time cursor. If unavailable, use blank schematic lanes and draw no measured ridges.",
+      "animation": [
+        "At arrival hold the cursor at the left of the published comparison and keep the chosen panel’s outline neutral.",
+        "Sweep right through the comparison over two seconds. Trace the edge of the chosen panel when the cursor reaches its final element. [Text 1]",
+        "Follow the source ridge in that final element with a hollow marker. Keep the other published settings in view for comparison. [Text 2]",
+        "Bring two ruler guides to the chosen panel, one parallel to time and one parallel to frequency. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E22 (schematic of reported result)",
+      "rationale": "The manufacturer’s example makes the same measurement choice tangible without claiming universal settings.",
+      "talk": [
+        "Avisoft gives no recording place or year. Its Hamming example has 56 Hz bandwidth and an 18 ms time constant.",
+        "The selected flat-top setting also changed the window shape. The 324 Hz bandwidth and 3 ms time constant describe this setting.",
+        "Use an everyday comparison to understand why one viewing width cannot maximise both kinds of detail."
+      ],
+      "plan_refs": [
+        "11.2.6"
+      ],
+      "evidence": [
+        "E22"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "resolution-analogy",
+      "topic": 1,
+      "kind": "analogy",
+      "concept": "resolution",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1.5,
+      "headline": "A short look catches a turn and a long look compares speeds.",
+      "text": [
+        "A short view shows which runner turns first.",
+        "A longer view makes a small speed difference easier to see."
+      ],
+      "labels": [
+        "Schematic",
+        "Short view",
+        "Long view"
+      ],
+      "visual": "Two runners move left to right at 3 and 3.3 m/s on adjacent lanes. They turn at clock times 1.0 and 1.4 s in the timing replay. Use 0.5 and 2 s shutter durations.",
+      "animation": [
+        "At arrival show the two runners entering the straight and a blue viewing shutter closed at screen centre.",
+        "For the timing replay apply two 0.5 s views centred at 1.0 and 1.5 s. Each runner plants a foot before turning. Hold a small turn mark at the first view that sees the turn. [Text 1]",
+        "Reset to a separately labelled straight-run replay. Keep the shutters open for 2 s and extend two distance braces from the common start. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The viewing interval represents window length, turn times represent event times and speed represents frequency.",
+      "talk": [
+        "The turns and the rate comparison are separate replays.",
+        "Over half a second the straight-run distance difference is 0.15 m. Over two seconds it reaches 0.6 m.",
+        "The analogy ends at distance measurement. The DSP comparison uses frequency estimates from a finite window."
+      ],
+      "plan_refs": [
+        "11.2.6"
+      ],
+      "evidence": [],
+      "remember": "Short views distinguish nearby events. Long views make small rate differences easier to measure."
+    },
+    {
+      "id": "resolution-definition",
+      "topic": 1,
+      "kind": "definition",
+      "concept": "resolution",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "The resolution trade-off links timing and frequency detail.",
+      "text": [
+        "Resolution is the ability to separate nearby features.",
+        "For a rectangular window, frequency-bin spacing without padding is 1 ÷ duration.",
+        "0.5 s gives 2 Hz spacing. 2 s gives 0.5 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Duration (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "A frame expands along a 0–3 s time axis. Below it a blue frequency ruler 0–8 Hz adjusts its ticks. Fix the sample rate at 16 Hz.",
+      "animation": [
+        "At arrival put the orange frame edges side by side at 1 s with the ruler empty.",
+        "Open to [0.75,1.25) and trace its half-second width while two close event markers pass on the time axis. [Text 1]",
+        "Send 0.5 s into the division, and place ticks 2 Hz apart. Expand the frame to [0,2), then move the 2 s value into the duration slot. [Text 2]",
+        "Contract the tick spacing to 0.5 Hz as the longer time span holds both event markers in its interior. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: frame durations of 0.5 and 2 s at 16 Hz",
+      "rationale": "Connect resolution to a measurement students can calculate from the picture.",
+      "talk": [
+        "Bin spacing is a grid property. Actual separation also depends on the window shape and signal.",
+        "Zero padding puts more points on the same spectral shape. It does not narrow that shape.",
+        "Now use one comparison designed for steady tones and one for very brief events."
+      ],
+      "plan_refs": [
+        "11.2.6"
+      ],
+      "evidence": [],
+      "remember": "Longer windows improve frequency separation in this comparison and spread timing over a wider span."
+    },
+    {
+      "id": "resolution-signal",
+      "topic": 1,
+      "kind": "signal",
+      "concept": "resolution",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Longer frames separate nearby steady tones in this example.",
+      "text": [
+        "A 0.5 s frame gives a broad feature around the tones.",
+        "A 2 s frame distinguishes the two frequencies near 4 and 5 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Time (s)",
+        "Frequency (Hz)"
+      ],
+      "visual": "Trace of equal complex tones at 4 and 5 Hz, with real part shown above. Lower plot shows continuous frame spectrum 2–7 Hz, peak scale in units.",
+      "animation": [
+        "At arrival put the blue recorder at the start of the 2 s example and leave both spectra empty.",
+        "Trace 2 s of real part. Place a half-second rectangle centred at 1 s, and grow its spectrum from 2 to 7 Hz with a moving frequency cursor. [Text 1]",
+        "Expand the frame about 1 s to span 2 s. Grow the new spectrum from 2 to 7 Hz on the same axes. Mark the two peaks and keep the short-frame curve pale. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: z(t) = exp(i 8π(t−1)) + exp(i 10π(t−1)), rectangle centred at 1 s, magnitude divided by duration",
+      "rationale": "Use a measured-width comparison of the same two tones with the same window shape.",
+      "talk": [
+        "A complex tone has an in-phase and quadrature component. We show the real part to keep the plot simple.",
+        "For this phase alignment the responses merge at 4.5 Hz in the short frame. The longer-frame peaks are near 3.94 and 5.06 Hz.",
+        "Run a separate pulse example to show the cost in timing."
+      ],
+      "plan_refs": [
+        "11.2.6"
+      ],
+      "evidence": [],
+      "remember": "Longer observation can make close frequencies easier to distinguish."
+    },
+    {
+      "id": "long-window-timing-limit",
+      "topic": 1,
+      "kind": "limits",
+      "concept": "resolution",
+      "stage": "Evaluate",
+      "format": "H",
+      "minutes": 2,
+      "headline": "Long windows can mix two events into one broad region.",
+      "text": [
+        "Two pulses occur 1 s apart.",
+        "A 0.5 s frame gives two separated regions. A 2 s frame mixes them."
+      ],
+      "labels": [
+        "Schematic",
+        "Centre time (s)",
+        "Frame energy"
+      ],
+      "visual": "Two unit impulses at sample times 2 and 3 s on a 0–5 s axis. At 16 samples/s slide 8- and 32-sample rectangular frames at one sample per hop.",
+      "animation": [
+        "At arrival place both frames at the leftmost wholly contained position above a grey time rail.",
+        "Move both frame centres right together at 1 s per playback second. Trace energy 0, 1 or 2 as each frame passes over the pulses. [Text 1]",
+        "Hold at the completed traces. Use orange guides from the pulse times to the short-frame regions and hatch the joined long-frame region. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 16 samples/s, unit impulses at samples 32 and 48, rectangular supports with 8 and 32 samples",
+      "rationale": "The timing cost is visible with the same window widths as the tone comparison.",
+      "talk": [
+        "Energy here sums squared sample values within the window.",
+        "A unit pulse contributes one whenever it is in that frame.",
+        "This is a reason to compare widths when the same record contains features with very different durations."
+      ],
+      "plan_refs": [
+        "11.2.6"
+      ],
+      "evidence": [],
+      "remember": "Choose a duration for the detail you need. Reducing the hop alone keeps the same window width."
+    }
+  ],
+  "terms": [
+    {
+      "term": "non-stationary signal",
+      "meaning": "A signal whose statistical behaviour changes with time.",
+      "maths": "Mean = sum of values ÷ count. For wide-sense stationarity, mean is constant and covariance depends only on lag.",
+      "example": "Local sample means of [0, 2] and [2, 4] are 1 and 3. This illustrates a mean change.",
+      "slide": "stationarity-definition"
+    },
+    {
+      "term": "local cycle rate",
+      "meaning": "Cycle rate estimated around a chosen time for one identifiable component.",
+      "maths": "One-cycle average f = 1/T, with T in seconds.",
+      "example": "A 2 s cycle gives 0.5 Hz. A 0.5 s cycle gives 2 Hz.",
+      "slide": "changing-frequency-definition"
+    },
+    {
+      "term": "transient",
+      "meaning": "A short-lived change from the surrounding behaviour.",
+      "maths": "Duration = end time − onset time, under the stated event rule.",
+      "example": "Crossings at 1 s and 2 s yield 1 s.",
+      "slide": "transient-events-definition"
+    },
+    {
+      "term": "signal discontinuity",
+      "meaning": "An idealised boundary where the two limiting signal levels are different.",
+      "maths": "Jump = x(t₀⁺) − x(t₀⁻), the difference between right and left limits.",
+      "example": "A change from 1 to 3 units gives +2 units.",
+      "slide": "abrupt-jumps-definition"
+    },
+    {
+      "term": "FFT",
+      "meaning": "A fast algorithm for the discrete Fourier transform (DFT).",
+      "maths": "X[k] = Σ x[n] exp(−i 2πkn/N). At n = 0 the exponential equals 1 for all k.",
+      "example": "For N = 4 and x = [1,0,0,0], X[k] = 1 for every bin.",
+      "slide": "global-fourier-definition"
+    },
+    {
+      "term": "time scale",
+      "meaning": "A representative duration, such as the width of a pulse or the period of a wave.",
+      "maths": "Duration ratio = longer duration ÷ shorter duration.",
+      "example": "2 s ÷ 0.1 s = 20.",
+      "slide": "different-time-scales-definition"
+    },
+    {
+      "term": "sliding time window",
+      "meaning": "A moving selection of samples, possibly with weights across the selected span.",
+      "maths": "For a four-sample window and a two-sample advance, frame m uses indices 2m through 2m + 3.",
+      "example": "m = 0 gives 0–3, and m = 1 gives 2–5.",
+      "slide": "sliding-frames-definition"
+    },
+    {
+      "term": "STFT",
+      "meaning": "A Fourier transform applied to each time-shifted, weighted span of a signal.",
+      "maths": "For frame m, Xₘ[k] is the DFT of x[mH+n] w[n], where H is advance in samples and w[n] is the window weight.",
+      "example": "Two 2 s rectangular frames, one with two cycles and one with four, give dominant positive bins at 1 Hz and 2 Hz.",
+      "slide": "local-fourier-definition"
+    },
+    {
+      "term": "window length",
+      "meaning": "The width of the analysis window as sample count or time span.",
+      "maths": "T = N/fₛ for a frame of N consecutive samples at fₛ samples per second.",
+      "example": "At 8 samples/s, 8 samples correspond to 1 s and 16 correspond to 2 s.",
+      "slide": "frame-length-definition"
+    },
+    {
+      "term": "window overlap",
+      "meaning": "The number or fraction of samples shared by two adjacent frames.",
+      "maths": "For advance H ≤ N, shared count = N − H and overlap fraction = (N − H)/N. For H ≥ N there is no overlap.",
+      "example": "N = 8 and H = 2 give six shared samples, or 75%.",
+      "slide": "shared-samples-definition"
+    },
+    {
+      "term": "spectrogram",
+      "meaning": "A time-frequency grid of squared STFT magnitudes, often shown after scaling or conversion to decibels.",
+      "maths": "P(m,k) = |Xₘ[k]|² in this example, with frame m and frequency bin k.",
+      "example": "Magnitude 2 at a particular time and frequency gives power value 4 on the chosen unnormalised scale.",
+      "slide": "time-frequency-map-definition"
+    },
+    {
+      "term": "time-frequency resolution",
+      "meaning": "The ability to distinguish features close in time or in frequency.",
+      "maths": "For a DFT with one transform point per sample, Δf = fₛ/N = 1/T. For a rectangular window the first spectral zeros about a tone are at ±1/T.",
+      "example": "At fₛ = 16 Hz, 8 samples give 2 Hz spacing and 32 samples give 0.5 Hz spacing.",
+      "slide": "resolution-definition"
+    }
+  ]
+}

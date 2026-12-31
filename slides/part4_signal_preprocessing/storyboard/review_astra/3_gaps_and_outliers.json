@@ -1,0 +1,165 @@
+[
+  {
+    "slides": [
+      "fill-choices"
+    ],
+    "action": "rewrite",
+    "area": "animation",
+    "problem": "The future is visible before the live choice.",
+    "why_it_matters": "Students can borrow a reading that has yet to arrive.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "fill-choices",
+        "topic": 2,
+        "kind": "check",
+        "concept": "fills",
+        "stage": "Explore",
+        "format": "P",
+        "minutes": 2,
+        "headline": "Which fill can we make right now?",
+        "text": [
+          "Example",
+          "2  2  □  6  10"
+        ],
+        "labels": [
+          "Forward 2",
+          "Backward 6",
+          "Linear 4",
+          "Mean 5",
+          "Median 4"
+        ],
+        "visual": "Five equal time slots, 2, 2, blank, 6, 10. Opaque curtain covers slots four and five. Stack five result rows below.",
+        "animation": [
+          "Stop the clock over the blank. Cover both future values and all results.",
+          "Copy the second 2 as a hollow 2 into the blank. Show the forward row.",
+          "Advance one tick. Reveal 6 and lift a copy back to the gap, then span 2 to 6 with a midpoint at 4.",
+          "Reveal 10. Collect all four observations for the mean and bracket the middle pair for the median."
+        ],
+        "controls": "",
+        "data": "synthetic: equally spaced teaching values, index 2 missing",
+        "rationale": "A moving clock distinguishes available information from a retrospective estimate before the noon alarm.",
+        "talk": [
+          "Which of these five recipes can use its required inputs now?",
+          "Only forward fill here. A later 6 unlocks backward fill and the midpoint.",
+          "The whole-record mean uses 20 divided by four. The median averages 2 and 6.",
+          "Two methods give four for different reasons. What if the gap spans the hottest hours?"
+        ],
+        "plan_refs": [
+          "4.3.2",
+          "4.3.3",
+          "4.3.4"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  },
+  {
+    "slides": [
+      "self-masking"
+    ],
+    "action": "rewrite",
+    "area": "truth",
+    "problem": "The moving band looks like a detector that might eventually trip.",
+    "why_it_matters": "The candidate helps set its own test. In this nine-point calculation it cannot escape.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "self-masking",
+        "topic": 3,
+        "kind": "method",
+        "concept": "z-score",
+        "stage": "Explore",
+        "format": "I",
+        "minutes": 3,
+        "headline": "Can the spike outrun its own limit?",
+        "text": [
+          "z = (x − mean) / SD"
+        ],
+        "labels": [
+          "Mean",
+          "Upper limit",
+          "Spike",
+          "Simulation"
+        ],
+        "visual": "Horizontal −8 to 10 m/s² ruler. Blue dots at A indices 8–16 except index 12, amber candidate there. Show population mean and mean ± three population SDs of all nine. A separate score rail runs 0 to 3 with a fixed stop at 3.",
+        "animation": [
+          "Start at 3 m/s². Draw the mean and stretch the band around it. Drop a pointer at 2.51 on the score rail.",
+          "Ask for a vote on 8 before unlocking the slider. Drag to 8. The upper edge moves away while the score stalls near 2.77.",
+          "Return to 3. Hold the eight blue dots still and sweep again to 8, tracing the moving edge."
+        ],
+        "controls": "Spike height | 1–8 m/s² | step 0.1 m/s² | start 3 m/s². Recompute population mean, band and score from all nine.",
+        "data": "synthetic: A indices 8–16 with index 12 set to 3, population SD",
+        "rationale": "A fixed score stop beside the moving physical boundary shows why a taller spike still passes.",
+        "talk": [
+          "Will eight trigger a score above three?",
+          "At three the score is about 2.51. At eight it is about 2.77.",
+          "All nine set the mean and spread. With nine values scored against themselves even the largest possible absolute score is below three.",
+          "A separate reference spread changes the test. Now try ranks."
+        ],
+        "plan_refs": [
+          "4.4.2"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  },
+  {
+    "slides": [
+      "repair"
+    ],
+    "action": "rewrite",
+    "area": "story",
+    "problem": "The fault confirmation is audible only.",
+    "why_it_matters": "Students may treat a flag as permission to overwrite.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "repair",
+        "topic": 3,
+        "kind": "before_after",
+        "concept": "repair",
+        "stage": "Evaluate",
+        "format": "C",
+        "minutes": 1.5,
+        "headline": "What evidence allows us to replace this point?",
+        "text": [],
+        "labels": [
+          "Raw",
+          "Copy",
+          "Injected fault",
+          "Estimate",
+          "Simulation"
+        ],
+        "visual": "Stack identical 16–32 ms, −1.5 to 3.5 m/s² plots of A indices 8–16. Both have an amber triangle at 24 ms and 3 m/s². Place a sealed simulation log beside the lower plot.",
+        "animation": [
+          "Hold both triangles at 3 while the class chooses keep or replace.",
+          "Open the log and link the injected fault entry to 24 ms. Unlock only the lower plot.",
+          "Lower its triangle to a hollow circle at −0.270. Reveal a grey cross at −0.584 and bracket the difference."
+        ],
+        "controls": "",
+        "data": "synthetic: A index 12 set to 3 then replaced by median of indices 8–16",
+        "rationale": "The log supplies the missing premise before the first edit. The upper record never moves.",
+        "talk": [
+          "Would the flag alone be enough? No. Remember the ozone readings that deserved investigation.",
+          "Here the simulation log confirms that we changed this point ourselves.",
+          "The median still misses by about 0.314 m/s². Save the raw data and mark the estimate.",
+          "Set the log aside. How many rules flagged the original spike?"
+        ],
+        "plan_refs": [
+          "4.4.4",
+          "4.4.5"
+        ],
+        "evidence": [
+          "E9"
+        ]
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  }
+]

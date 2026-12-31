@@ -20,3 +20,9 @@ writing/main.syc
 writing/main.pdf
 writing/main.pdf
 dd.md
+
+# Python bytecode, crash dumps and scheduler locks
+__pycache__/
+*.pyc
+*.stackdump
+.claude/scheduled_tasks.lock

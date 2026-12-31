@@ -1,0 +1,3 @@
+11.9.11: Found a wavelet-packet industrial wireless channel simulation with impulsive noise, but no measured factory wireless case.
+11.9.13: Found edge bearing CNN experiments and scalogram studies, but no opened source demonstrating both on the shop floor.
+11.9.14: Found a digital-twin wavelet-interpretable gearbox test bench, but no documented explainable alarm in the opened study.

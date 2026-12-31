@@ -1,0 +1,16 @@
+full screen 1920x1080 (stage): 28/28 slides pass
+full screen 16:10 1280x800 (stage): 28/28 slides pass
+full screen, large 2560x1440 (stage): 28/28 slides pass
+window, large monitor 1920x945 (stage): 28/28 slides pass
+window, laptop 1536x730 (stage): 28/28 slides pass
+window, small laptop 1366x650 (stage): 28/28 slides pass
+half window 960x945 (reading): 28/28 slides pass
+narrow window 683x650 (reading): 28/28 slides pass
+tablet portrait 768x1024 (reading): 28/28 slides pass
+full screen, 4K 3840x2160 (stage): 28/28 slides pass
+tablet landscape 1024x700 (stage): 28/28 slides pass
+phone 390x844 (reading): 28/28 slides pass
+phone landscape 844x390 (reading): 28/28 slides pass
+OVERFLOW content or card area below 80% (words and pictures there fail as DEAD ZONE), on 9 slides (slide:lowest point): 2:83.3% 3:83.3% 4:83.3% 5:83.3% 24:83.3% 25:83.3% 26:83.3% 27:83.3% 28:83.3%
+WARNING words over 36 on 12 slides (slide:words): 6:40 8:37 9:37 11:43 13:45 14:42 15:38 17:50 18:51 19:39 21:49 22:44
+navigation: pass

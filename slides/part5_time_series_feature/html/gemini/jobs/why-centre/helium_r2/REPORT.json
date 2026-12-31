@@ -1,0 +1,13 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/5d3e1af88637d457",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "_unmatched_1.txt",
+    "_unmatched_2.txt",
+    "_unmatched_3.txt"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\why-centre\\helium_r2"
+}

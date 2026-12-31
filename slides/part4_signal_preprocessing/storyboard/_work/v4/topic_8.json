@@ -1,0 +1,75 @@
+[
+  {
+    "id": "recap-route",
+    "topic": 0,
+    "kind": "recap",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 1.25,
+    "headline": "The peak stays until we have a reason to change it.",
+    "text": [
+      "Inspect the record. Flag the peak. Check a reference or log. Record the decision."
+    ],
+    "labels": [
+      "Raw record",
+      "Review",
+      "Working copy"
+    ],
+    "visual": "Return to the cover trace in the upper panel. Use three small working stations underneath with an intact trace, amber review tray and green copy.",
+    "animation": [
+      "Bring the cover's peak back from the upper trace and attach its time and value to a review card.",
+      "Open the tray with a calibration check, a gap test and an event log symbol, then align the event time with the peak.",
+      "Move a decision tag to the copy and leave the raw amber point visible in the upper panel."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The first question now has a repeatable sequence students can use in other sensor systems.",
+    "talk": [
+      "We learned numbers for describing the record and rules for checking it.",
+      "A cutoff is a reason to inspect the point.",
+      "A matching event log can tell us the peak belongs in the record.",
+      "A known injected fault can justify a change in the working copy."
+    ],
+    "plan_refs": [
+      "LO1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "handover",
+    "topic": 0,
+    "kind": "close",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "A confirmed impact belongs in the record.",
+    "text": [
+      "Keep the peak. Keep the reason."
+    ],
+    "labels": [
+      "Confirmed impact",
+      "Review complete"
+    ],
+    "visual": "Bring the exact cover composition back with the eraser stopped above the same amber peak. Behind the trace is a small machine status box.",
+    "animation": [
+      "Slide a timestamped impact report beside the amber point so its time aligns with the point's vertical guide.",
+      "Move the eraser away from the trace and stamp the review card, leaving the amber point at its original height."
+    ],
+    "controls": "",
+    "data": "illustration; same schematic trace as cover",
+    "rationale": "Making a concrete decision resolves the opening question and ties preservation to independent corroboration.",
+    "talk": [
+      "Here the separate record confirms the impact at the same time.",
+      "We keep this peak and record the review outcome.",
+      "If the evidence were inconclusive, the peak would remain flagged for review."
+    ],
+    "plan_refs": [
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

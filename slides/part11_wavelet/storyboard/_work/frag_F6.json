@@ -1,0 +1,2196 @@
+{
+  "slides": [
+    {
+      "id": "applications-outline",
+      "topic": 6,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Applications in industry and AI",
+      "text": [
+        "Wavelet features help find impacts, arcs and cracks in noisy records.",
+        "Every reported result has a test setting; check it before deploying."
+      ],
+      "labels": [],
+      "visual": "House outline with blue panel and six full-opacity cards in roadmap order. Topic 6 shows a bearing beside a time-frequency map.",
+      "animation": [
+        "On arrival show the six topics and both approved lines beside the current bearing drawing."
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Connect the earlier methods to decisions about specific machines and recordings.",
+      "talk": [
+        "Start with a bearing.",
+        "Point to the map beside the machine.",
+        "Keep the study setting in mind as we move between applications."
+      ],
+      "plan_refs": [
+        "11.9.1",
+        "11.9.2",
+        "11.9.3",
+        "11.9.4",
+        "11.9.5",
+        "11.9.6",
+        "11.9.7",
+        "11.9.8",
+        "11.9.9",
+        "11.9.10",
+        "11.9.11",
+        "11.9.12",
+        "11.9.13",
+        "11.9.14"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "bearing-envelope-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "bearing-envelope",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn machinery fault detection? A bearing study tackled combined faults.",
+      "text": [
+        "Zheng’s team proposed Legendre multiwavelets for bearing vibration.",
+        "The 2024 method paired them with envelope analysis.",
+        "Look for separate rhythms when faults occur together."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue bearing section at left, grey shaft, two analysis stations below. Moves: shaft turns clockwise once per 3 s at schematic speed.",
+      "animation": [
+        "On arrival the shaft turns inside the fixed race with the analysis path empty.",
+        "A blue vibration record strip feeds down to the first station in 2 s and stops. [Text 1]",
+        "The strip advances to the envelope station in 2 s as the shaft keeps turning. [Text 2]",
+        "Two orange brackets extend around the shared input in 1 s, leaving the output blank. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E64",
+      "rationale": "Combined faults motivate examining repetition in a single vibration record.",
+      "talk": [
+        "Follow the record through both operations.",
+        "The abstract describes a proposal.",
+        "How can a fast vibration carry a slower rhythm?"
+      ],
+      "plan_refs": [
+        "11.9.1"
+      ],
+      "evidence": [
+        "E64"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "bearing-envelope-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "bearing-envelope",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A drummer can play fast rolls at a slow beat.",
+      "text": [
+        "The sticks strike rapidly inside each roll.",
+        "The gap between rolls sets the beat."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Side view of a blue drum, two grey sticks and a paper strip below. Moves: sticks alternate at four strikes per second during each half-second roll.",
+      "animation": [
+        "On arrival the sticks descend in alternation and the drum skin flexes at each contact.",
+        "Two contacts in 0.5 s press two orange marks onto the advancing strip, then the sticks lift. [Text 1]",
+        "Repeat at 1 s and 2 s, moving the strip left one roll spacing each second. Hold three pairs. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Stick strikes represent vibration cycles. Rolls represent groups of large cycles.",
+      "talk": [
+        "Listen for the roll spacing.",
+        "Point to the gaps.",
+        "A drummer chooses the rhythm. A bearing can carry several rhythms at once."
+      ],
+      "plan_refs": [
+        "11.9.1"
+      ],
+      "evidence": [],
+      "remember": "Measure the spacing between groups to find the slower rhythm."
+    },
+    {
+      "id": "bearing-envelope-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "bearing-envelope",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "An envelope traces the changing size of an oscillation.",
+      "text": [
+        "Let T be the time between envelope peaks.",
+        "Repeat rate = 1/T = 1/0.5 s = 2 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "T",
+        "Time (s)",
+        "Amplitude"
+      ],
+      "visual": "Flat 2D. Blue oscillations with orange upper outline, time 0–1 s, amplitude −2 to 2. Moves: a dot traces 20 cycles per second of signal in 4 s. Use a 20 Hz cosine with envelope 1 − cos(4πt), t in seconds.",
+      "animation": [
+        "On arrival the blue dot runs to the first maximum at 0.25 s, leaving a growing outline.",
+        "Continue to 0.75 s and stretch a bracket between the two orange maxima over 2 s. [Text 1]",
+        "Carry 0.5 s into the reciprocal in 1 s and return 2 Hz to the bracket. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Trace the outer curve.",
+        "Use consecutive peaks of the outline.",
+        "Now compare two rates in one record."
+      ],
+      "plan_refs": [
+        "11.9.1"
+      ],
+      "evidence": [],
+      "remember": "Envelope repetition can reveal impacts inside fast vibration."
+    },
+    {
+      "id": "bearing-envelope-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "bearing-envelope",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Two repeating impact patterns can share one bearing record.",
+      "text": [
+        "One pattern repeats every 0.5 s.",
+        "The other repeats every 0.25 s."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two separated vibration bands with 40 and 80 Hz carriers and 10 ms bursts at multiples of 0.5 s and 0.25 s respectively. Time 0–1 s, height ±1. Moves: blue fronts traverse both bands in 4 s.",
+      "animation": [
+        "On arrival the two fronts draw the first bursts at zero, with orange outlines following the peaks.",
+        "Run to 0.5 s in 2 s and span the upper pair with a blue bracket. [Text 1]",
+        "Finish at 1 s in 2 s and step the lower bracket across four equal intervals. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Different bands can carry different repetition rates.",
+      "talk": [
+        "Count intervals, not peaks.",
+        "A harmonic could also explain the faster rate.",
+        "Next we need the time of a single event."
+      ],
+      "plan_refs": [
+        "11.9.1"
+      ],
+      "evidence": [],
+      "remember": "Compare 2 Hz and 4 Hz with expected fault rates before assigning causes."
+    },
+    {
+      "id": "plate-arrival-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "plate-arrival",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn transient acoustic analysis? Plate waves had two modes.",
+      "text": [
+        "A 2014 plate study compared arrival estimates.",
+        "Researchers timed two modes using wavelet minima and maxima.",
+        "The choice of peak affects the time you assign."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue plate in plan view above an empty time ruler. Moves: two outlined wavefronts expand from a central dot to the plate edges in 3 s at schematic speed.",
+      "animation": [
+        "On arrival a small pulse spreads from the centre with no source mechanism shown.",
+        "Two fronts reach the edge and stop as the empty ruler extends below in 2 s. [Text 1]",
+        "Two pointers labelled minimum and maximum approach the ruler from opposite sides in 1 s without fixing times. [Text 2]",
+        "Slide both pointers back to the two method names in 2 s without placing either at a measured time. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E9",
+      "rationale": "The study asks where to place an arrival marker on a short sound.",
+      "talk": [
+        "Follow the two forms of motion.",
+        "No winning rule is given here.",
+        "Which part of a passing pulse would you time?"
+      ],
+      "plan_refs": [
+        "11.9.2"
+      ],
+      "evidence": [
+        "E9"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "plate-arrival-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "plate-arrival",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A passing flag reaches its tip before its tail.",
+      "text": [
+        "A runner passes a post carrying a long flag.",
+        "The post marks different times for the pole and tail."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Side view of blue runner moving right, grey post and trailing orange flag. Moves: runner crosses the scene in 4 s at constant pace.",
+      "animation": [
+        "On arrival the runner approaches the post from the left, flag trailing horizontally behind.",
+        "The pole reaches the post after 2 s and trips the upper clock, which holds its reading. [Text 1]",
+        "The tail clears the post 1 s later and trips the lower clock. Freeze the two readings. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Flag length represents pulse duration. The post represents a sensor and the clocks mark alternative features.",
+      "talk": [
+        "Watch the post.",
+        "Both clocks see the same passage.",
+        "A flag has a sharp edge. A wave may fade gradually into noise."
+      ],
+      "plan_refs": [
+        "11.9.2"
+      ],
+      "evidence": [],
+      "remember": "An arrival rule must specify which part of the event to time."
+    },
+    {
+      "id": "plate-arrival-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "plate-arrival",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Arrival time marks a chosen point on a passing wave.",
+      "text": [
+        "At sample n, time t = nΔt for sample spacing Δt.",
+        "t = 3 × 2 ms = 6 ms."
+      ],
+      "labels": [
+        "Schematic",
+        "Sample n",
+        "Coefficient"
+      ],
+      "visual": "Flat 2D. Blue coefficient stems at 0, 2, 4, 6, 8 ms with heights 0, 1, 2, 4, −3. Moves: orange cursor scans right in 2 s.",
+      "animation": [
+        "On arrival the cursor begins at sample zero and raises each blue stem in turn.",
+        "At sample three the tallest stem locks a ring at its tip as the cursor continues to sample four. [Text 1]",
+        "Move 3 and 2 ms into the product in 1 s, then pin 6 ms below the tallest stem. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Use the positive maximum here.",
+        "The negative minimum occurs later.",
+        "Compare both rules on the same sound."
+      ],
+      "plan_refs": [
+        "11.9.2"
+      ],
+      "evidence": [],
+      "remember": "State the timing rule and sample spacing when reporting an arrival."
+    },
+    {
+      "id": "plate-arrival-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "plate-arrival",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Two rules can time the same plate pulse differently.",
+      "text": [
+        "At one scale the positive maximum occurs at 6 ms.",
+        "The negative minimum follows at 8 ms."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Time 0–10 ms, coefficient −4 to 4. Blue stems every 2 ms with values 0, 1, 2, 4, −3, 0. Moves: cursor advances 2 ms per second.",
+      "animation": [
+        "On arrival the cursor grows the first three stems from zero and tracks the current maximum.",
+        "At 6 ms the fourth stem lifts the orange maximum marker to 4 and locks its time. [Text 1]",
+        "Continue to 10 ms and drop the minimum marker to −3 at 8 ms. Hold both times. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Students can distinguish rule disagreement from timing error.",
+      "talk": [
+        "Read the two times.",
+        "A known reference would let us measure error.",
+        "Now follow a motor current instead of sound."
+      ],
+      "plan_refs": [
+        "11.9.2"
+      ],
+      "evidence": [],
+      "remember": "A 2 ms difference between rules does not establish which is closer to the true arrival."
+    },
+    {
+      "id": "joint-current-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "joint-current",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn robot motor monitoring? A joint test varied servo settings.",
+      "text": [
+        "Researchers split joint current into bands using empirical wavelets.",
+        "The 2025 test used one standard and 24 abnormal settings.",
+        "Detection accuracy exceeded 90%. Compare current under matched loads."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue robot elbow with grey motor, lower strip of setting marks. Moves: forearm pivots back and forth over a schematic 3 s cycle.",
+      "animation": [
+        "On arrival the arm pivots about its fixed elbow and a blue lead runs to the current input.",
+        "A strip of paper runs from the current input through a band splitter in 2 s. [Text 1]",
+        "A counter advances from one standard mark to 24 separate abnormal marks in 3 s. [Text 2]",
+        "An orange gauge sweeps past 90% in 2 s and stops at an open arrow without an exact endpoint. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E52",
+      "rationale": "Motor current supplies a way to check servo behaviour across settings.",
+      "talk": [
+        "Watch the joint lead.",
+        "Settings differ from individual recordings.",
+        "What else could change the current?"
+      ],
+      "plan_refs": [
+        "11.9.3"
+      ],
+      "evidence": [
+        "E52"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "joint-current-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "joint-current",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A cyclist pushes harder when the hill gets steeper.",
+      "text": [
+        "Pedal force rises on the slope.",
+        "Compare riders on the same slope."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue cyclist on a level path that rises to the right, grey pedal spring and orange load pointer. Moves: wheels roll with the path in 4 s.",
+      "animation": [
+        "On arrival the rider pedals along the flat and the spring compresses slightly with each push.",
+        "As the wheels climb the slope the spring compresses further and drives the pointer upward over 2 s. [Text 1]",
+        "A second rider follows the same uphill path in 2 s and the two peak marks coincide. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Slope represents load. Pedal force stands for current and the riders represent repeated runs.",
+      "talk": [
+        "Look at the spring.",
+        "The hill alone changes effort.",
+        "A motor controller can also change current independently of load."
+      ],
+      "plan_refs": [
+        "11.9.3"
+      ],
+      "evidence": [],
+      "remember": "Match the working load before comparing motor currents."
+    },
+    {
+      "id": "joint-current-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "joint-current",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Joint current change measures a departure from a reference run.",
+      "text": [
+        "Change = running current − reference current.",
+        "3 A − 2 A = 1 A."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue current bars against a 0–4 A scale. Moves: a grey joint turns through the same arc twice in 2 s per run.",
+      "animation": [
+        "On arrival the reference run lifts its bar to 2 A as the elbow bends to the right.",
+        "Repeat the bend and lift the new bar to 3 A beside the reference over 2 s. [Text 1]",
+        "Move both heights into the subtraction in 1 s and fit the orange 1 A bracket above 2 A. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Hold the motion constant.",
+        "Use current magnitude within one band.",
+        "Look for a change that persists."
+      ],
+      "plan_refs": [
+        "11.9.3"
+      ],
+      "evidence": [],
+      "remember": "Compare the same motion, load and frequency band across runs."
+    },
+    {
+      "id": "joint-current-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "joint-current",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "A current band can change during a repeated robot move.",
+      "text": [
+        "Both runs start at 2 A.",
+        "Only the second rises to 3 A during the turn."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two band magnitude traces, time 0–3 s, current 0–4 A. Moves: blue circle and grey square advance together at one second per second.",
+      "animation": [
+        "On arrival both traces grow from zero time to 1 s at 2 A, with the square behind the circle.",
+        "At 1 s the circle rises to 3 A while the square stays at 2 A until 2 s. [Text 1]",
+        "Both fronts return to 2 A at 2 s and finish at 3 s. Hold the orange gap over the turn. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Time localisation identifies the part of the motion worth inspecting.",
+      "talk": [
+        "Follow the circle.",
+        "A different payload could explain the gap.",
+        "Next we check errors on recordings from people."
+      ],
+      "plan_refs": [
+        "11.9.3"
+      ],
+      "evidence": [],
+      "remember": "Check repeated departures against matched reference runs before flagging a joint."
+    },
+    {
+      "id": "heart-errors-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "heart-errors",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Why learn biomedical signal analysis? Heart-sound labels disagreed.",
+      "text": [
+        "A 2026 wavelet classifier tested PhysioNet 2016 heart sounds.",
+        "At its chosen threshold, 48 of 486 test recordings were misclassified.",
+        "Check which sounds the model misses before considering clinical use."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue recording reel above a grey test counter and orange error counter. Moves: tape runs right at a schematic 162 recordings per second.",
+      "animation": [
+        "On arrival the reel turns clockwise and feeds the database strip toward the classifier.",
+        "The strip passes the reader in 3 s as its counter reaches 486, then the reel stops. [Text 1]",
+        "A summary dial sweeps from zero to 48 errors in 1 s beside the fixed total. [Text 2]",
+        "A magnifying lens moves from the total to the error dial in 1 s and holds without assigning error types. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E65",
+      "rationale": "Patient recordings require careful interpretation of classification errors.",
+      "talk": [
+        "Count recordings rather than patients.",
+        "The total combines error types.",
+        "How many errors were missed abnormalities?"
+      ],
+      "plan_refs": [
+        "11.9.4"
+      ],
+      "evidence": [
+        "E65"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "heart-errors-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "heart-errors",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A sorter can send a letter to the wrong town.",
+      "text": [
+        "Each envelope carries an address.",
+        "A wrong chute creates a sorting error."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue envelopes stamped with circles or squares slide down a grey ramp into matching chutes. Moves: gravity drives each envelope down in 1 s.",
+      "animation": [
+        "On arrival a circle envelope slides toward the fork as the gate swings toward the circle chute.",
+        "The first envelope reaches the circle tray and a square envelope enters the ramp from above. [Text 1]",
+        "The gate stays fixed and the square slides into the circle tray. Hold the mismatched shapes. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Addresses represent reference labels. Chutes represent model decisions.",
+      "talk": [
+        "Follow the square.",
+        "The two labels disagree.",
+        "An address is usually clear. Heart sounds can be ambiguous."
+      ],
+      "plan_refs": [
+        "11.9.4"
+      ],
+      "evidence": [],
+      "remember": "Count mismatches between assigned and reference labels."
+    },
+    {
+      "id": "heart-errors-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "heart-errors",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Classification error rate is the fraction of incorrect labels.",
+      "text": [
+        "Error rate = wrong labels / total labels.",
+        "1/4 = 25%."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Four blue recording strips with reference and predicted shapes underneath. Moves: grey reader travels left to right across four pairs in 2 s. The first three pairs match. The last reference square is paired with a circle.",
+      "animation": [
+        "On arrival the reader crosses the first matching circles and advances the total counter to one.",
+        "Scan the remaining three pairs, raising the total to four and the mismatch count to one at the final square. [Text 1]",
+        "Carry the counts into the fraction in 1 s and shade one quarter of the orange error bar. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Count disagreements.",
+        "Use all recordings in the denominator.",
+        "Next inspect the sound that was missed."
+      ],
+      "plan_refs": [
+        "11.9.4"
+      ],
+      "evidence": [],
+      "remember": "An overall error rate hides which type of mistake occurred."
+    },
+    {
+      "id": "heart-errors-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "heart-errors",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A short sound can fall below a chosen cutoff.",
+      "text": [
+        "Two heart sounds reach 0.8 and 0.3 units.",
+        "A cutoff of 0.5 misses the weaker sound."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue wavelet magnitudes in a chosen band, 0–1 unit over 0–1 s. Triangular pulses centred at 0.2 and 0.6 s, width 0.2 s. Moves: dot advances 0.25 s per second.",
+      "animation": [
+        "On arrival the dot rises from zero to 0.8 and falls as it traces the first pulse.",
+        "Continue through the 0.3 peak to 1 s and lock both peak markers. [Text 1]",
+        "Lift the grey cutoff from zero to 0.5 in 1 s, leaving the second marker beneath it. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Show how a time-local feature can disappear from a decision.",
+      "talk": [
+        "Read the two peaks.",
+        "This is a teaching rule, separate from the study classifier.",
+        "Which numbers can a model take from a map?"
+      ],
+      "plan_refs": [
+        "11.9.4"
+      ],
+      "evidence": [],
+      "remember": "A missed sound alone cannot establish a medical diagnosis."
+    },
+    {
+      "id": "map-features-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "map-features",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn time-frequency inputs for AI? Two models used map features.",
+      "text": [
+        "A 2026 CWRU bearing study ranked eight CWT scalogram features.",
+        "Both classifiers reached 98.3% accuracy in tenfold cross-validation.",
+        "Test whether map features transfer to another machine."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue map grid without values above eight feature slots and two grey model inputs. Moves: a reader sweeps across the grid in 2 s.",
+      "animation": [
+        "On arrival the reader crosses the empty grid with model inputs closed below.",
+        "Eight feature tokens detach from the grid edge and settle into ranked slots over 2 s. [Text 1]",
+        "Copies feed both models in 2 s and both accuracy bars extend to 98.3% on a 0–100% scale. [Text 2]",
+        "A grey measuring rule slides from the bars back to the CWRU grid in 1 s and stops at its edge. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E5",
+      "rationale": "The result concerns ranked inputs from a particular dataset.",
+      "talk": [
+        "Follow the eight tokens.",
+        "Both models used the same dataset.",
+        "What does one feature preserve?"
+      ],
+      "plan_refs": [
+        "11.9.5"
+      ],
+      "evidence": [
+        "E5"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "map-features-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "map-features",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A camera crop can keep a bird and lose its nest.",
+      "text": [
+        "A wide view includes both objects.",
+        "A narrow view keeps only the bird."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue bird perched on a branch with a grey nest to its right. Moves: square camera frame narrows around the bird over 2 s.",
+      "animation": [
+        "On arrival the camera pans from the nest to the bird with both inside its wide frame.",
+        "The frame widens to the edges of the branch and the bird hops toward the nest. [Text 1]",
+        "The lens zooms onto the bird for 2 s until the nest passes beyond the right edge. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The crop represents feature selection. The bird and nest represent separate regions of a map.",
+      "talk": [
+        "Think of a wavelet as a camera lens.",
+        "Follow the nest as the view narrows.",
+        "A numerical feature can also lose detail inside the crop."
+      ],
+      "plan_refs": [
+        "11.9.5"
+      ],
+      "evidence": [],
+      "remember": "A selected region preserves only part of the original picture."
+    },
+    {
+      "id": "map-features-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "map-features",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A map feature summarises a selected part of a scalogram.",
+      "text": [
+        "Mean power = sum of cell powers / cell count.",
+        "(2 + 4)/2 = 3 units."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue cells at one scale with powers 2 and 4. Moves: a reader crosses both cells from left to right in 2 s.",
+      "animation": [
+        "On arrival the reader fills the first cell to two units and begins the second cell.",
+        "The second fills to four and copies of both heights stack into a six-unit column. [Text 1]",
+        "Move the values into the fraction and split the column into equal heights of three over 2 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Read the powers rather than colours alone.",
+        "This example uses a mean.",
+        "Now swap the times of the two peaks."
+      ],
+      "plan_refs": [
+        "11.9.5"
+      ],
+      "evidence": [],
+      "remember": "Choose the time and scale region before calculating a model input."
+    },
+    {
+      "id": "map-features-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "map-features",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "A mean can hide the order of two bursts.",
+      "text": [
+        "One band reads 2 then 4 units.",
+        "The reverse order gives the same mean of 3."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue two-cell rows, time 0–2 s, one scale, powers 2 and 4. Moves: a vertical scanner travels right at one cell per second.",
+      "animation": [
+        "On arrival the scanner fills the upper row in order, first pale 2 then dark 4.",
+        "Run the scanner again across the lower row, filling dark 4 then pale 2 over 2 s. [Text 1]",
+        "Move both pairs into separate averaging bars over 2 s. Both stop at 3 on a 0–4 scale. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Identical features can represent distinct events.",
+      "talk": [
+        "Read the rows left to right.",
+        "A classifier receiving only the mean loses order.",
+        "Next look for a weak impact."
+      ],
+      "plan_refs": [
+        "11.9.5"
+      ],
+      "evidence": [],
+      "remember": "Keep separate time regions when event order matters to the classifier."
+    },
+    {
+      "id": "weak-impact-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "weak-impact",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn early bearing impacts? A team sought weak fault signals.",
+      "text": [
+        "Feng’s team studied early rolling-bearing faults in 2024.",
+        "They combined stochastic resonance, harmonic wavelet packets and a probability density model.",
+        "Look for weak impacts before planning maintenance."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue bearing section at left with grey analysis route winding below. Moves: the inner ring turns clockwise once per 3 s at schematic speed.",
+      "animation": [
+        "On arrival the ring rotates inside the stationary outer race while the route remains empty.",
+        "A vibration strip feeds from the housing to the start of the route over 2 s. [Text 1]",
+        "The strip passes three named processing stations over 3 s and stops before any result. [Text 2]",
+        "A lens travels along the strip back to the bearing in 2 s and centres on the rolling elements. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E67",
+      "rationale": "Early maintenance decisions depend on finding weak impact evidence.",
+      "talk": [
+        "Follow the proposed processing chain.",
+        "The case studies give no maintenance deadline here.",
+        "How can we recover a faint rhythm?"
+      ],
+      "plan_refs": [
+        "11.9.6"
+      ],
+      "evidence": [
+        "E67"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "weak-impact-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "weak-impact",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Regular taps can stand out among irregular knocks.",
+      "text": [
+        "A blue hammer taps at equal intervals.",
+        "Grey knocks fill the gaps."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two hammers above a moving paper roll, blue left and grey right. Moves: the roll feeds left at one division per second.",
+      "animation": [
+        "On arrival the blue hammer strikes the roll at zero and lifts, leaving a small round mark.",
+        "The blue hammer repeats at 2 and 4 s, each contact pressing a mark into the moving paper. [Text 1]",
+        "Replay with the grey hammer striking larger square marks at 1 and 3.5 s. Hold the full strip. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Round marks represent impacts. Square marks represent unrelated disturbances.",
+      "talk": [
+        "Track the spacing.",
+        "The largest mark can come from a disturbance.",
+        "Real recordings give us no shapes identifying the source."
+      ],
+      "plan_refs": [
+        "11.9.6"
+      ],
+      "evidence": [],
+      "remember": "Repeated timing can help reveal weak impacts in noise."
+    },
+    {
+      "id": "weak-impact-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "weak-impact",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Impact spacing measures the time between successive impacts.",
+      "text": [
+        "Spacing = later time − earlier time.",
+        "40 ms − 20 ms = 20 ms."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue vibration spikes at 20 and 40 ms on a 0–60 ms axis, height 1 unit. Moves: a dot runs right at 20 ms per second.",
+      "animation": [
+        "On arrival the trace grows to the first sharp pulse and an orange pin locks at 20 ms.",
+        "The dot draws the second spike at 40 ms and extends a bracket from the first pin. [Text 1]",
+        "Carry the times into the subtraction in 1 s and place 20 ms over the bracket. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Use the same point on each pulse.",
+        "One interval alone gives little evidence.",
+        "Compare a noisy record with a selected band."
+      ],
+      "plan_refs": [
+        "11.9.6"
+      ],
+      "evidence": [],
+      "remember": "Repeated spacing supports a rhythmic source even when impact heights vary."
+    },
+    {
+      "id": "weak-impact-before-after",
+      "topic": 6,
+      "kind": "before_after",
+      "concept": "weak-impact",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "A selected band can expose a weak impact train.",
+      "text": [
+        "Large disturbances dominate the full record.",
+        "The impact band repeats every 20 ms."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Time 0–60 ms, amplitude ±4 units. Sum three short 1-unit exponentially damped (2 ms decay time) 1 kHz bursts at 10, 30, 50 ms and a 3-unit 50 Hz sine. Moves: fronts run at 20 ms per second.",
+      "animation": [
+        "On arrival the upper blue trace grows to 30 ms with the slow wave dominating the shorter bursts.",
+        "Finish the full trace at 60 ms in 1.5 s and hold its larger swings. [Text 1]",
+        "Replay the known burst component alone below in 3 s. Span the first two starts with an orange bracket. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "An ideal separation illustrates why a useful band matters.",
+      "talk": [
+        "Follow the short bursts.",
+        "The lower trace uses the known synthetic component.",
+        "A real filter may leave noise or remove part of the impact."
+      ],
+      "plan_refs": [
+        "11.9.6"
+      ],
+      "evidence": [],
+      "remember": "Check whether the same spacing survives across records before scheduling an inspection."
+    },
+    {
+      "id": "gear-tracking-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "gear-tracking",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn gearbox tracking? Shaft speed varied during the test.",
+      "text": [
+        "A 2024 wavelet study compared healthy and cracked gears.",
+        "Shaft frequency ranged from 8 to 25 Hz.",
+        "The method showed fault sidebands. Track them relative to shaft speed."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue gear pair above a grey shaft frequency ruler from 8 to 25 Hz. Moves: gears mesh in opposite directions at schematic speed.",
+      "animation": [
+        "On arrival the gears turn in contact while the ruler remains empty.",
+        "A sectional outline of the cracked gear moves beside the healthy outline in 2 s for comparison. [Text 1]",
+        "Brackets extend from the ruler centre to 8 and 25 Hz over 2 s without showing a speed history. [Text 2]",
+        "Trace the two sides of the mesh marker with orange pointers in 1 s without assigning frequencies. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E55",
+      "rationale": "Moving sidebands need a speed reference to interpret them.",
+      "talk": [
+        "Point to the shaft range.",
+        "The endpoints give no speed history.",
+        "What follows a changing rotation rate?"
+      ],
+      "plan_refs": [
+        "11.9.7"
+      ],
+      "evidence": [
+        "E55"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "gear-tracking-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "gear-tracking",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A moving ladder carries its rungs together.",
+      "text": [
+        "A lift raises a ladder past a fixed mark.",
+        "The middle rung moves away from the mark."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue ladder on a grey lift beside an orange wall tick. Moves: lift travels upward one rung spacing per second.",
+      "animation": [
+        "On arrival the lift starts with the middle rung level with the orange tick and two neighbouring rungs visible.",
+        "The lift rises one spacing in 1 s and the lower rung passes the tick. [Text 1]",
+        "Raise it another spacing and slide a bracket with the middle rung, holding the neighbour distance fixed. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Rungs represent peaks. The wall tick represents a fixed frequency and lift height represents the moving centre.",
+      "talk": [
+        "Watch the middle rung.",
+        "The fixed mark changes its meaning.",
+        "Real gear sideband spacing can change as speed changes."
+      ],
+      "plan_refs": [
+        "11.9.7"
+      ],
+      "evidence": [],
+      "remember": "Follow the moving centre when looking for nearby peaks."
+    },
+    {
+      "id": "gear-tracking-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "gear-tracking",
+      "stage": "Explore",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Gear sidebands are peaks beside the gear mesh frequency.",
+      "text": [
+        "Mesh frequency = teeth × shaft rate.",
+        "10 × 2 Hz = 20 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "4× slower",
+        "Frequency (Hz)"
+      ],
+      "visual": "Flat 2D. Blue ten-tooth wheel with a grey contact point, lower frequency ruler 0–30 Hz. Moves: wheel turns clockwise once in 2 s, fourfold slowdown.",
+      "animation": [
+        "On arrival the wheel advances to the contact point and the first tooth trips a counter.",
+        "Complete the revolution and count ten contacts while the shaft gauge reads 2 Hz. [Text 1]",
+        "Carry both values into the product and raise the 20 Hz line with neighbours at 18 and 22 Hz. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Count teeth at the contact.",
+        "The example uses one shaft cycle per modulation cycle.",
+        "Follow the neighbours as speed rises."
+      ],
+      "plan_refs": [
+        "11.9.7"
+      ],
+      "evidence": [],
+      "remember": "One shaft cycle can produce many tooth contacts."
+    },
+    {
+      "id": "gear-tracking-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "gear-tracking",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Gear peaks move apart as the shaft speeds up.",
+      "text": [
+        "At 2 Hz the peaks sit at 18, 20 and 22 Hz.",
+        "At 3 Hz they reach 27, 30 and 33 Hz."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Time 0–2 s, frequency 0–40 Hz. Blue mesh track and dashed neighbours at 9, 10 and 11 times shaft rate. Moves: cursor advances 0.5 s per second.",
+      "animation": [
+        "On arrival the cursor starts at zero with the three tracks growing from the left edge.",
+        "Draw the first second at constant 2 Hz and hold the three initial heights. [Text 1]",
+        "Raise the rate linearly to 3 Hz over the next second, drawing all three slopes in 2 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Tracking shows why a fixed band can lose a peak.",
+      "talk": [
+        "Follow the dashed tracks.",
+        "Spacing grows from two to three hertz.",
+        "A sideband alone cannot identify a crack."
+      ],
+      "plan_refs": [
+        "11.9.7"
+      ],
+      "evidence": [],
+      "remember": "Compare peak spacing with shaft rate before attributing a sideband to damage."
+    },
+    {
+      "id": "solar-arc-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "solar-arc",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn solar DC arc detection? Two test arcs passed as normal.",
+      "text": [
+        "A 2026 photovoltaic series-arc classifier reached 99.89% test accuracy.",
+        "The model labelled two 200 V, 7 A arc samples normal.",
+        "Inspect missed arcs when evaluating fire prevention."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue solar panel connected to a grey test bench, with two sample strips below. Moves: a test summary pointer sweeps across a 0–100% dial in 2 s.",
+      "animation": [
+        "On arrival the bench dial begins at zero and a blue line follows the cable to the test reader.",
+        "The pointer reaches 99.89% and holds while the reader stops at the test summary. [Text 1]",
+        "Two orange arc sample strips slide into the normal tray over 2 s, both bearing the test conditions. [Text 2]",
+        "A lens moves from the dial to the two strips and enlarges their mismatched labels over 1 s. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E1",
+      "rationale": "The missed arcs show why the cost of an error matters in this setting.",
+      "talk": [
+        "Read the voltage and current.",
+        "These are test samples.",
+        "What does accuracy hide?"
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [
+        "E1"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "solar-arc-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "solar-arc",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A net can catch most leaves and let a twig through.",
+      "text": [
+        "A stream carries leaves toward a net.",
+        "A thin twig passes through a gap."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Overhead view of a blue stream with a grey net across its right end. Moves: leaves and a narrow orange twig travel right in 3 s.",
+      "animation": [
+        "On arrival the stream carries broad leaves and a narrow twig toward the net from the left.",
+        "Leaves reach the mesh and stop while the twig turns parallel to the flow. [Text 1]",
+        "The twig passes between two strands in 1 s and drifts right beyond the trapped leaves. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The net represents a decision rule. The twig represents an arc and leaves represent other samples.",
+      "talk": [
+        "Follow the twig.",
+        "The net catches many objects.",
+        "A classifier uses signal features rather than physical size."
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [],
+      "remember": "Check which dangerous events escape the detection rule."
+    },
+    {
+      "id": "solar-arc-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "solar-arc",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Missed arc rate counts the fraction of true arcs labelled normal.",
+      "text": [
+        "Missed arc rate = missed arcs / all true arcs.",
+        "1/5 = 20%."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Five blue arc records on a belt, one with a normal label. Moves: belt advances one record per half second under a grey reader.",
+      "animation": [
+        "On arrival the first arc passes the reader and the true-arc counter advances to one.",
+        "Scan the rest in 2 s, stopping at five true arcs and one orange mismatch. [Text 1]",
+        "Carry one and five into the fraction and fill one fifth of the error gauge over 1 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Count all true arcs.",
+        "A high accuracy can coexist with misses.",
+        "Now inspect a short current disturbance."
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [],
+      "remember": "Use actual arcs as the denominator when assessing missed hazards."
+    },
+    {
+      "id": "solar-arc-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "solar-arc",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A brief current change can escape a detection rule.",
+      "text": [
+        "A short band burst reaches 0.4 A.",
+        "The rule flags peaks above 0.5 A."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Band magnitude 0–1 A over 0–10 ms, triangular pulse from 4 to 6 ms peaking at 5 ms. Moves: cursor runs right at 2 ms per second.",
+      "animation": [
+        "On arrival the blue trace advances to 4 ms along zero while the reader waits above it.",
+        "Draw the pulse to 6 ms and lock the orange 0.4 A marker at its apex. [Text 1]",
+        "Extend the 0.5 A line across the plot and run to 10 ms with the flag down. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "An explicit rule explains how a disturbance can be missed.",
+      "talk": [
+        "Read the peak against the line.",
+        "This simple rule illustrates a miss, independent of the study model.",
+        "Now look for a slow offset."
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [],
+      "remember": "Test weak arcs separately before relying on an alarm for fire prevention."
+    },
+    {
+      "id": "solar-arc-limits",
+      "topic": 6,
+      "kind": "limits",
+      "concept": "solar-arc",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Lowering the cutoff can also flag normal operation.",
+      "text": [
+        "A normal switching burst reaches 0.4 A.",
+        "At 0.3 A both bursts trigger the rule."
+      ],
+      "labels": [
+        "Schematic",
+        "Arc",
+        "Switch"
+      ],
+      "visual": "Flat 2D. Two labelled band peaks at 0.4 A, one arc and one switch, on a 0–1 A scale. Moves: cutoff drops from 0.5 to 0.3 A in 2 s. The two peaks belong to separate records.",
+      "animation": [
+        "On arrival two blue bars rise to 0.4 A while the grey cutoff holds at 0.5 A.",
+        "The normal switch marker travels from the lower axis to the second peak and locks there. [Text 1]",
+        "Drop the cutoff through both heights. Two orange flags rise together and hold at 0.3 A. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Equal peak heights expose a limitation of the single-feature rule.",
+      "talk": [
+        "Compare the equal heights.",
+        "The switch also triggers the alarm.",
+        "Look for an additional feature."
+      ],
+      "plan_refs": [
+        "11.9.8"
+      ],
+      "evidence": [],
+      "remember": "Evaluate missed arcs and false alarms together on labelled records."
+    },
+    {
+      "id": "transformer-offset-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "transformer-offset",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A floating marker can bob around a rising waterline.",
+      "text": [
+        "Small waves lift and lower the marker.",
+        "Filling the tank raises its average height."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Side view of a pale tank with blue water and an orange float. Moves: float bobs once per second as the waterline rises.",
+      "animation": [
+        "On arrival the float follows a ripple above and below the initial grey mark for 1 s.",
+        "A side inlet opens and water enters from the left as the float keeps bobbing. [Text 1]",
+        "The mean waterline rises one division in 2 s, then the inlet closes and the float continues. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Waterline represents current baseline. Ripples represent alternating current.",
+      "talk": [
+        "Watch the centre of the motion.",
+        "The ripple height stays constant.",
+        "Water has a floor. Current can cross zero."
+      ],
+      "plan_refs": [
+        "11.9.9"
+      ],
+      "evidence": [],
+      "remember": "Track the centre of an oscillation to see a changing offset."
+    },
+    {
+      "id": "transformer-offset-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "transformer-offset",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "DC bias shifts the average current away from zero.",
+      "text": [
+        "Cycle mean = sum of samples / sample count.",
+        "(−1 + 3)/2 = 1 A."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue samples at opposite peaks of a cycle on a −3 to 3 A ruler. Moves: a cursor crosses one cycle in 2 s.",
+      "animation": [
+        "On arrival the cursor reaches the negative peak and drops a point to −1 A below zero.",
+        "Continue to the opposite peak and lift a second point to 3 A above zero. [Text 1]",
+        "Carry both values into the mean and move the orange centre line from zero to 1 A. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "These two samples are opposite phases of a sinusoid.",
+        "The average cancels the alternating part.",
+        "Now repeat the estimate over time."
+      ],
+      "plan_refs": [
+        "11.9.9"
+      ],
+      "evidence": [],
+      "remember": "Use complete cycles and check sensor offset before interpreting DC bias."
+    },
+    {
+      "id": "transformer-offset-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "transformer-offset",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Transformer current can develop a changing DC bias.",
+      "text": [
+        "The first two cycles average 0 A.",
+        "The next two average 1 A."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Four cycles of a 2 A sine over 0–80 ms, offset jumps from zero to 1 A at 40 ms. Axis −3 to 3 A. Moves: dot travels 20 ms per second.",
+      "animation": [
+        "On arrival the blue trace draws one cycle with a grey zero line through the centre.",
+        "Complete the second cycle at 40 ms and draw its mean at zero below the trace. [Text 1]",
+        "Run the final cycles to 80 ms and lift the orange mean to 1 A at the boundary. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "A whole-record mean would hide the time of the shift.",
+      "talk": [
+        "Follow the centre line.",
+        "The full mean is half an ampere.",
+        "A slow wavelet approximation can follow the baseline."
+      ],
+      "plan_refs": [
+        "11.9.9"
+      ],
+      "evidence": [],
+      "remember": "Compare cycle means across time to locate a change in transformer bias."
+    },
+    {
+      "id": "crack-onset-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "crack-onset",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn acoustic crack timing? Cleaning shifted the onset.",
+      "text": [
+        "A 2014 concrete-prism experiment timed acoustic emission.",
+        "Onset moved from 233 ms in noise to 250 ms after wavelet denoising.",
+        "Check each sensor’s onset before locating a crack."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Grey prism above a blue time ruler from 200 to 270 ms with an orange marker. Moves: a cursor scans the ruler at 20 ms per second.",
+      "animation": [
+        "On arrival the cursor starts at 200 ms below the prism and moves toward the first estimate.",
+        "The cursor reaches 233 ms and leaves a blue pin at the noisy estimate. [Text 1]",
+        "On replay the cursor travels from 200 to 250 ms and leaves an orange pin at the cleaned estimate. [Text 2]",
+        "Extend a bracket between the pins in 1 s while keeping the prism still. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E56",
+      "rationale": "A changed pick affects the timing input to localisation.",
+      "talk": [
+        "Compare the two estimates.",
+        "Neither establishes the true onset by itself.",
+        "What if both sensors shift equally?"
+      ],
+      "plan_refs": [
+        "11.9.10"
+      ],
+      "evidence": [
+        "E56"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "crack-onset-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "crack-onset",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Two runners can start late and finish just as far apart.",
+      "text": [
+        "Two runners cross a finish line one second apart.",
+        "A late start shifts both times equally."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue runners on parallel tracks with a common grey finish line and clock. Moves: runners travel right for 2 and 3 s.",
+      "animation": [
+        "On arrival the runners leave the left line together and the clock starts at zero.",
+        "Their noses pass the finish at 2 and 3 s, freezing two clock hands one second apart. [Text 1]",
+        "Replay with a one-second wait. Both hands stop at 3 and 4 s with the same gap. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Runners represent waves reaching two sensors. The clock gap represents the arrival difference.",
+      "talk": [
+        "Track the gap.",
+        "Both readings changed.",
+        "Actual signal cleaning can shift the two picks by different amounts."
+      ],
+      "plan_refs": [
+        "11.9.10"
+      ],
+      "evidence": [],
+      "remember": "Location estimates based on arrival differences depend on unequal timing shifts."
+    },
+    {
+      "id": "crack-onset-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "crack-onset",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Arrival difference compares two sensor times for one event.",
+      "text": [
+        "Delay = time at B − time at A.",
+        "7 ms − 5 ms = 2 ms."
+      ],
+      "labels": [
+        "Schematic",
+        "A",
+        "B"
+      ],
+      "visual": "Flat 2D. Blue bar with sensors A and B at opposite ends and a pulse source nearer A. Moves: fronts spread from the source at equal speed.",
+      "animation": [
+        "On arrival two fronts travel outward from the source as the common clock advances from zero.",
+        "The left front reaches A at 5 ms and the right reaches B at 7 ms over 2 s. [Text 1]",
+        "Move both clock readings into the subtraction and return 2 ms to the gap between markers. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Keep the sensor order fixed.",
+        "Both clocks need a common time base.",
+        "Check the same procedure on another structure."
+      ],
+      "plan_refs": [
+        "11.9.10"
+      ],
+      "evidence": [],
+      "remember": "A positive delay here means sensor A received the sound first."
+    },
+    {
+      "id": "crack-onset-before-after",
+      "topic": 6,
+      "kind": "before_after",
+      "concept": "crack-onset",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A timing shift at one sensor changes the arrival difference.",
+      "text": [
+        "On a beam, A and B mark 5 and 7 ms.",
+        "Moving only A to 6 ms halves the delay."
+      ],
+      "labels": [
+        "Schematic",
+        "A",
+        "B"
+      ],
+      "visual": "Flat 2D. Two acoustic traces over 0–10 ms, amplitude 0–1. A has a 0.2 precursor at 5 ms and unit pulse at 6 ms. B has a unit pulse at 7 ms. Moves: cursor advances 2 ms per second.",
+      "animation": [
+        "On arrival the cursor runs to 5 ms and pins the first small pulse on the upper trace.",
+        "Continue to 10 ms and span the first arrivals at 5 and 7 ms with a blue bracket. [Text 1]",
+        "Remove the precursor on replay and move A to 6 ms. Shrink the bracket from 2 to 1 ms. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Changing one arrival shows how cleaning can change a location input.",
+      "talk": [
+        "Compare the two spans.",
+        "The precursor could be real.",
+        "Different materials can carry sound at different speeds."
+      ],
+      "plan_refs": [
+        "11.9.10"
+      ],
+      "evidence": [],
+      "remember": "Recheck wave speed and onset rules for each structure before estimating crack location."
+    },
+    {
+      "id": "wireless-bands-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "wireless-bands",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A forked stream can split again on both sides.",
+      "text": [
+        "Water divides into two channels.",
+        "Each channel divides again."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue stream runs downhill between grey banks into two forks and then four outlets. Moves: water fronts travel downward one branch per second.",
+      "animation": [
+        "On arrival the water runs from the top inlet to the first fork and splits around a stone.",
+        "The two fronts reach separate stones and split again into four streams over 1 s. [Text 1]",
+        "An orange leaf follows the outer right channel while the remaining outlets keep flowing. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Channels represent frequency bands. The leaf represents unwanted content concentrated in one band.",
+      "talk": [
+        "Follow both forks.",
+        "Each branch splits again.",
+        "An impulse can spread across many bands, unlike the leaf."
+      ],
+      "plan_refs": [
+        "11.9.11"
+      ],
+      "evidence": [],
+      "remember": "Splitting both branches gives finer choices for isolating interference."
+    },
+    {
+      "id": "wireless-bands-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "wireless-bands",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "A wavelet packet splits both low and high frequency branches.",
+      "text": [
+        "Band width = total width / band count.",
+        "800 Hz / 4 = 200 Hz."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue frequency strip from 0 to 800 Hz over a two-level tree. Moves: grey dividers descend through the branches in 2 s.",
+      "animation": [
+        "On arrival the centre divider cuts the strip at 400 Hz and the halves descend to separate branches.",
+        "Split both halves at 200 and 600 Hz and lower all four strips to the leaves. [Text 1]",
+        "Carry 800 Hz and four into the fraction and return 200 Hz to the rightmost strip. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Follow the high branch too.",
+        "Real filter boundaries overlap.",
+        "Now test a short disturbance."
+      ],
+      "plan_refs": [
+        "11.9.11"
+      ],
+      "evidence": [],
+      "remember": "Equal ideal bands illustrate how packet splitting narrows the frequency range."
+    },
+    {
+      "id": "wireless-bands-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "wireless-bands",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A wireless impulse can disturb every packet band.",
+      "text": [
+        "Four bands jump at 5 ms.",
+        "Suppressing one band leaves three jumps."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Four blue packet magnitude rows over 0–10 ms, range 0–2 units. Equal 2-unit spikes at 5 ms. Moves: cursor sweeps at 2 ms per second.",
+      "animation": [
+        "On arrival the cursor moves left to right through the quiet baseline of all four rows.",
+        "At 5 ms four orange spikes rise together as the cursor passes, then the traces return to zero. [Text 1]",
+        "Mute the highest band over 1 s and replay all rows. Three spikes remain at the same time. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "A broadband disturbance defeats a single-band remedy.",
+      "talk": [
+        "Count the surviving spikes.",
+        "A packet filter may spread an impulse in time.",
+        "Next let training adjust a filter."
+      ],
+      "plan_refs": [
+        "11.9.11"
+      ],
+      "evidence": [],
+      "remember": "Check all bands and protect the wanted radio signal before suppressing a burst."
+    },
+    {
+      "id": "adaptive-filter-why",
+      "topic": 6,
+      "kind": "why",
+      "concept": "adaptive-filter",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn trainable wavelet layers? A bearing model adapted its filters.",
+      "text": [
+        "A 2026 bearing study used a discrete wavelet transform.",
+        "Training adjusted the filters that split vibration into bands.",
+        "Check what the learned bands preserve for fault detection."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue vibration strip above a grey pair of filter outlines, with a return path from training. Moves: strip feeds right through the pair in 2 s.",
+      "animation": [
+        "On arrival the strip advances from the left toward the transform input with the return path empty.",
+        "The strip feeds through the two branches in 2 s, leaving both outputs unscaled. [Text 1]",
+        "An orange training marker travels back to the filter pair in 2 s and turns both adjustment knobs. [Text 2]",
+        "A second pass travels through the adjusted pair in 2 s without plotting any claimed response. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E66",
+      "rationale": "Training can alter the decomposition itself.",
+      "talk": [
+        "Follow the return path.",
+        "The abstract specifies trainable filters.",
+        "How does changing a weight affect a response?"
+      ],
+      "plan_refs": [
+        "11.9.12"
+      ],
+      "evidence": [
+        "E66"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "adaptive-filter-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "adaptive-filter",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A balance changes when its weights move.",
+      "text": [
+        "Equal loads balance the beam.",
+        "Moving one load outward tips the beam."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Grey pivot supports a blue beam with equal weights at equal distances. Moves: orange weight slides outward for 1 s then the beam tips.",
+      "animation": [
+        "On arrival both weights lower onto opposite ends and the beam settles horizontally over 2 s.",
+        "The right weight slides from halfway along the arm to its outer end over 1 s. [Text 1]",
+        "The right end descends and the left rises until the beam rests against a stop. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Loads represent samples. Arm lengths represent weights and tilt represents the weighted difference.",
+      "talk": [
+        "Follow the right weight.",
+        "The loads stay equal.",
+        "A wavelet filter must satisfy constraints beyond this balance."
+      ],
+      "plan_refs": [
+        "11.9.12"
+      ],
+      "evidence": [],
+      "remember": "Changing weights can change the response to the same input."
+    },
+    {
+      "id": "adaptive-filter-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "adaptive-filter",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A learnable wavelet uses filter weights adjusted during training.",
+      "text": [
+        "Response = weight × sample difference.",
+        "0.5 × (6 − 2) = 2."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue sample bars of 6 and 2 units, grey weight dial and orange output ruler 0–4. Moves: dial turns from 1 to 0.5 in 2 s.",
+      "animation": [
+        "On arrival two samples rise to six and two while the output reaches four at weight one.",
+        "Turn the dial to 0.5 and shorten the output from four to two as the samples hold. [Text 1]",
+        "Carry the weight and samples into the expression, then attach the result to the output tip. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Use a scaled difference for this example.",
+        "A full filter bank needs additional constraints.",
+        "Compare two responses on one signal."
+      ],
+      "plan_refs": [
+        "11.9.12"
+      ],
+      "evidence": [],
+      "remember": "Training changes filter weights while the input record stays fixed."
+    },
+    {
+      "id": "adaptive-filter-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "adaptive-filter",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "A trained weight can change a vibration feature.",
+      "text": [
+        "Samples 2, 6, 2, 4 give differences 4 and 2.",
+        "A weight of 0.5 gives responses 2 and 1."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Four blue samples on a 0–6 unit axis at 0, 1, 2, 3 ms. Two output stems per pass. Moves: reader travels one sample per second.",
+      "animation": [
+        "On arrival the reader records the first pair and raises the first output stem to four at weight one.",
+        "Read the second pair and raise the next stem to two beside the first. [Text 1]",
+        "Replay with weight 0.5, shortening both orange stems to two and one as each pair passes. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Students see the effect of a parameter change without assuming an accuracy gain.",
+      "talk": [
+        "Follow the output stems.",
+        "This is one possible update.",
+        "A smaller response alone tells us little about fault detection."
+      ],
+      "plan_refs": [
+        "11.9.12"
+      ],
+      "evidence": [],
+      "remember": "Check learned features on new runs and verify the filter bank still behaves as intended."
+    },
+    {
+      "id": "edge-map-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "edge-map",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A local sorter can act before a parcel reaches a depot.",
+      "text": [
+        "A parcel travels toward a distant depot.",
+        "A nearby reader diverts the next parcel sooner."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue belt bends toward a grey depot on the right. Orange gate near the left end. Moves: parcels roll right at one belt division per second.",
+      "animation": [
+        "On arrival a parcel moves past the open local gate toward the distant reader at the far end.",
+        "The first parcel reaches the depot after 4 s and the depot gate turns to divert it. [Text 1]",
+        "A second parcel reaches the local reader after 1 s and the near gate turns into the side path. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Parcels represent sensor records. Readers represent processors and gates represent decisions.",
+      "talk": [
+        "Follow the near gate.",
+        "Distance matters here.",
+        "A small computer can take longer to process data than a remote one."
+      ],
+      "plan_refs": [
+        "11.9.13"
+      ],
+      "evidence": [],
+      "remember": "Local processing can shorten the path to a decision."
+    },
+    {
+      "id": "edge-map-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "edge-map",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "An edge scalogram CNN reads a wavelet map near the machine.",
+      "text": [
+        "Local delay = map time + model time.",
+        "6 ms + 4 ms = 10 ms."
+      ],
+      "labels": [
+        "Schematic",
+        "Timer (ms)"
+      ],
+      "visual": "Flat 2D. Blue sensor beside a grey local processor with a map tile and sliding square reader. Moves: timer advances 5 ms per second.",
+      "animation": [
+        "On arrival a signal strip feeds from the sensor into the processor and the timer starts at zero.",
+        "The map fills from left to right as the timer reaches 6 ms and the reader engages. [Text 1]",
+        "Sweep the square across the map in 4 ms of model time. Move both times into the sum and pin 10 ms to the timer. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "CNN means convolutional neural network.",
+        "A small filter scans neighbouring map cells.",
+        "Now watch one such filter respond to a burst."
+      ],
+      "plan_refs": [
+        "11.9.13"
+      ],
+      "evidence": [],
+      "remember": "Include map construction when budgeting time for local classification."
+    },
+    {
+      "id": "edge-map-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "edge-map",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A local filter can highlight a short shop-floor burst.",
+      "text": [
+        "A map row holds powers 0, 2, 3, 0.",
+        "A two-cell sum peaks at 5."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. One blue scalogram row over four successive 1 ms cells. Grey two-cell filter with weights 1 and 1. Moves: filter advances one cell per second. Fill the cells with 0, 2, 3 and 0 in time order.",
+      "animation": [
+        "On arrival a signal cursor fills the map row from left to right as the short burst passes.",
+        "The filter covers the first two cells and raises a response stem to two below the row. [Text 1]",
+        "Slide right twice, raising stems to five and three. Hold an orange ring around the middle response. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "A moving filter connects the map to a possible CNN feature.",
+      "talk": [
+        "Follow the two-cell window.",
+        "A response is only one input to a decision.",
+        "What would an operator need to see?"
+      ],
+      "plan_refs": [
+        "11.9.13"
+      ],
+      "evidence": [],
+      "remember": "Test local processing speed and classification accuracy on the target device."
+    },
+    {
+      "id": "machine-twin-analogy",
+      "topic": 6,
+      "kind": "analogy",
+      "concept": "machine-twin",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A shadow puppet can show where a hand moved.",
+      "text": [
+        "One hand sets the expected shape.",
+        "The other bends a finger away from it."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Two blue hand silhouettes on a pale screen, one fixed grey outline and one moving blue shadow. Moves: a finger bends down across one division in 2 s.",
+      "animation": [
+        "On arrival the moving hand approaches the fixed outline from below until the fingers line up.",
+        "The reference outline stays fixed while the hand holds the matching pose for 1 s. [Text 1]",
+        "One finger bends down and an orange bracket grows between the two fingertips over 2 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Outline represents a model prediction. Shadow represents a measurement and the gap represents a departure.",
+      "talk": [
+        "Watch one fingertip.",
+        "The reference supplies an expectation.",
+        "A machine model must update when the operating conditions change."
+      ],
+      "plan_refs": [
+        "11.9.14"
+      ],
+      "evidence": [],
+      "remember": "A reference helps locate the part of a pattern that changed."
+    },
+    {
+      "id": "machine-twin-definition",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "machine-twin",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1,
+      "headline": "A digital twin models a machine using its operating data.",
+      "text": [
+        "Gap = measured vibration − predicted vibration.",
+        "5 − 3 = 2 mm/s."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue speed gauge feeds a grey model beside a vibration sensor. Two bars span 0–6 mm/s. Moves: speed needle turns clockwise to 10 Hz in 2 s.",
+      "animation": [
+        "On arrival the needle rises to 10 Hz and passes the speed reading into the model.",
+        "At that speed the model bar rises to three and the measured bar to five over 2 s. [Text 1]",
+        "Carry five and three into the subtraction and place the orange two-unit bracket between bar tips. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Match operating conditions first.",
+        "The twin predicts a reference value.",
+        "Which part of the mismatch should trigger an alert?"
+      ],
+      "plan_refs": [
+        "11.9.14"
+      ],
+      "evidence": [],
+      "remember": "A model mismatch can reflect a machine change or an inaccurate model."
+    },
+    {
+      "id": "machine-twin-alarm",
+      "topic": 6,
+      "kind": "definition",
+      "concept": "machine-twin",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1,
+      "headline": "An explainable alarm shows the evidence behind its warning.",
+      "text": [
+        "The alarm triggers when the gap exceeds the limit.",
+        "2 mm/s > 1 mm/s."
+      ],
+      "labels": [
+        "Schematic"
+      ],
+      "visual": "Flat 2D. Blue gap gauge from 0 to 3 mm/s with grey limit at 1 and linked orange band marker. Moves: pointer rises one unit per second.",
+      "animation": [
+        "On arrival the pointer moves from zero toward the limit with the alarm flag lowered.",
+        "The pointer crosses one and the flag rises beside the contributing vibration band. [Text 1]",
+        "Move two and one into the inequality and return the orange marker to the gap at two. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: worked teaching values",
+      "rationale": "The worked values connect the picture to the rule students will use on the signal.",
+      "talk": [
+        "Point to the limit.",
+        "This explains a rule, not a physical cause.",
+        "Now put the warning on a time axis."
+      ],
+      "plan_refs": [
+        "11.9.14"
+      ],
+      "evidence": [],
+      "remember": "Show the triggering band, time and rule so an operator can inspect the warning."
+    },
+    {
+      "id": "machine-twin-signal",
+      "topic": 6,
+      "kind": "signal",
+      "concept": "machine-twin",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "A warning can point back to a specific vibration burst.",
+      "text": [
+        "The twin predicts 3 mm/s throughout.",
+        "The measured band reaches 5 mm/s at 2 s."
+      ],
+      "labels": [
+        "Schematic",
+        "100–200 Hz"
+      ],
+      "visual": "Flat 2D. Time 0–4 s, vibration 0–6 mm/s in a 100–200 Hz band. Grey line at 3, blue triangular burst from 1 to 3 s peaking at 2 s. Moves: cursor advances one second per second.",
+      "animation": [
+        "On arrival both traces advance together to 1 s and the warning flag stays down.",
+        "The blue trace rises to five at 2 s. The flag lifts as the gap exceeds one at 1.5 s. [Text 1]",
+        "Run to 4 s, lowering the flag at 2.5 s. Retain a bracket over the interval above the limit. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: teaching example",
+      "rationale": "Link the warning to the exact interval an operator can revisit.",
+      "talk": [
+        "Read the band and time.",
+        "Check whether the model used the right load.",
+        "Return to the two motor sensors."
+      ],
+      "plan_refs": [
+        "11.9.14"
+      ],
+      "evidence": [],
+      "remember": "An explainable alarm identifies a departure for inspection without proving its cause."
+    },
+    {
+      "id": "motor-investigation-close",
+      "topic": 0,
+      "kind": "close",
+      "concept": "motor-investigation",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Do both motor sensors support the same conclusion?",
+      "text": [
+        "Part 10 estimates delay by cross-correlation.",
+        "Part 11 locates a short burst in each spectrogram.",
+        "Part 12 aligns the same recordings to compare the evidence."
+      ],
+      "labels": [
+        "Schematic",
+        "Vibration",
+        "Sound"
+      ],
+      "visual": "Flat 2D. Two empty time axes for the same motor vibration and sound recordings, with a shared delay bracket. Moves: blue and grey cursors scan left to right over 3 s per pass.",
+      "animation": [
+        "On arrival the two cursors start at their separate time origins with no recorded values drawn.",
+        "Slide the sound ruler past the vibration ruler in 2 s to illustrate the lag search and leave the delay unspecified. [Text 1]",
+        "Scan both blank spectrogram axes and move separate search windows across them in 3 s without assigning burst times. [Text 2]",
+        "Slide the sound axis by the unspecified delay in 2 s. Hold both search windows without deciding whether the bursts match. [Text 3]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Keep one unresolved comparison across the three parts.",
+      "talk": [
+        "Use the same recordings throughout.",
+        "Locate each burst independently.",
+        "Will the estimated delay bring the two events into agreement?"
+      ],
+      "plan_refs": [
+        "11.3.7",
+        "11.9.3"
+      ],
+      "evidence": [],
+      "remember": ""
+    }
+  ],
+  "terms": [
+    {
+      "term": "envelope",
+      "meaning": "An envelope traces the changing size of an oscillation.",
+      "maths": "Let T be the time between envelope peaks.",
+      "example": "Repeat rate = 1/T = 1/0.5 s = 2 Hz.",
+      "slide": "bearing-envelope-definition"
+    },
+    {
+      "term": "arrival time",
+      "meaning": "Arrival time marks a chosen point on a passing wave.",
+      "maths": "At sample n, time t = nΔt for sample spacing Δt.",
+      "example": "t = 3 × 2 ms = 6 ms.",
+      "slide": "plate-arrival-definition"
+    },
+    {
+      "term": "joint current change",
+      "meaning": "Joint current change measures a departure from a reference run.",
+      "maths": "Change = running current − reference current.",
+      "example": "3 A − 2 A = 1 A.",
+      "slide": "joint-current-definition"
+    },
+    {
+      "term": "classification error rate",
+      "meaning": "Classification error rate is the fraction of incorrect labels.",
+      "maths": "Error rate = wrong labels / total labels.",
+      "example": "1/4 = 25%.",
+      "slide": "heart-errors-definition"
+    },
+    {
+      "term": "map feature",
+      "meaning": "A map feature summarises a selected part of a scalogram.",
+      "maths": "Mean power = sum of cell powers / cell count.",
+      "example": "(2 + 4)/2 = 3 units.",
+      "slide": "map-features-definition"
+    },
+    {
+      "term": "impact spacing",
+      "meaning": "Impact spacing measures the time between successive impacts.",
+      "maths": "Spacing = later time − earlier time.",
+      "example": "40 ms − 20 ms = 20 ms.",
+      "slide": "weak-impact-definition"
+    },
+    {
+      "term": "gear sidebands",
+      "meaning": "Gear sidebands are peaks beside the gear mesh frequency.",
+      "maths": "Mesh frequency = teeth × shaft rate.",
+      "example": "10 × 2 Hz = 20 Hz.",
+      "slide": "gear-tracking-definition"
+    },
+    {
+      "term": "missed arc rate",
+      "meaning": "Missed arc rate counts the fraction of true arcs labelled normal.",
+      "maths": "Missed arc rate = missed arcs / all true arcs.",
+      "example": "1/5 = 20%.",
+      "slide": "solar-arc-definition"
+    },
+    {
+      "term": "DC bias",
+      "meaning": "DC bias shifts the average current away from zero.",
+      "maths": "Cycle mean = sum of samples / sample count.",
+      "example": "(−1 + 3)/2 = 1 A.",
+      "slide": "transformer-offset-definition"
+    },
+    {
+      "term": "arrival difference",
+      "meaning": "Arrival difference compares two sensor times for one event.",
+      "maths": "Delay = time at B − time at A.",
+      "example": "7 ms − 5 ms = 2 ms.",
+      "slide": "crack-onset-definition"
+    },
+    {
+      "term": "wavelet packet",
+      "meaning": "A wavelet packet splits both low and high frequency branches.",
+      "maths": "Band width = total width / band count.",
+      "example": "800 Hz / 4 = 200 Hz.",
+      "slide": "wireless-bands-definition"
+    },
+    {
+      "term": "learnable wavelet",
+      "meaning": "A learnable wavelet uses filter weights adjusted during training.",
+      "maths": "Response = weight × sample difference.",
+      "example": "0.5 × (6 − 2) = 2.",
+      "slide": "adaptive-filter-definition"
+    },
+    {
+      "term": "edge scalogram CNN",
+      "meaning": "An edge scalogram CNN reads a wavelet map near the machine.",
+      "maths": "Local delay = map time + model time.",
+      "example": "6 ms + 4 ms = 10 ms.",
+      "slide": "edge-map-definition"
+    },
+    {
+      "term": "digital twin",
+      "meaning": "A digital twin models a machine using its operating data.",
+      "maths": "Gap = measured vibration − predicted vibration.",
+      "example": "5 − 3 = 2 mm/s.",
+      "slide": "machine-twin-definition"
+    },
+    {
+      "term": "explainable alarm",
+      "meaning": "An explainable alarm shows the evidence behind its warning.",
+      "maths": "Trigger when gap exceeds limit.",
+      "example": "2 mm/s > 1 mm/s.",
+      "slide": "machine-twin-alarm"
+    }
+  ]
+}

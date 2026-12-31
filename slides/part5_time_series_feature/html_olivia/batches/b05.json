@@ -1,0 +1,461 @@
+[
+ {
+  "topic": 1,
+  "id": "same-rms",
+  "kind": "signal",
+  "concept": "rms",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.8,
+  "headline": "The same RMS can hide very different peaks.",
+  "text": [
+   "A smooth and B two impacts both read 2.00 m/s² RMS.",
+   "Their absolute peaks are 2.83 and 4.00 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²",
+   "Smooth A",
+   "Two impacts B"
+  ],
+  "visual": "A and B on common ±4 m/s² axes, matched eight-sample frames and RMS and peak guides. A marked shaft sits beside A. Moves: the shaft turns clockwise once per eight sample beats and draws one cycle of A while both recorders feed left one stem per beat.",
+  "animation": [
+   "[Text 1] A undulates while B enters as isolated tall stems, so students see equal RMS once both windows fill.",
+   "[Text 2] The peak guides extend from zero as standout stems pass the cursor, so students compare their heights.",
+   "[Remember] The two traces replay together as the feature lines settle again, making the difference between level and peak visible."
+  ],
+  "controls": "",
+  "data": "synthetic: shared A and B, illustrative acceleration",
+  "rationale": "The matched scale reveals an information loss that gives the next topic a purpose.",
+  "talk": [
+   "Both sums of squares equal thirty-two.",
+   "The larger peak can still matter mechanically.",
+   "A level badge cannot tell you whether the peaks repeat."
+  ],
+  "plan_refs": [
+   "5.1.6",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "Two records can have equal RMS even when one has substantially larger peaks."
+ },
+ {
+  "topic": 1,
+  "id": "why-muscle-magnitudes",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "I",
+  "minutes": 1.05,
+  "headline": "Why learn magnitude summaries? A prosthesis study used two.",
+  "text": [
+   "Researchers used 200 ms muscle-signal windows.",
+   "They calculated mean absolute value and the log detector among several inputs.",
+   "The two features summarise how much muscle activity is in each window."
+  ],
+  "labels": [
+   "200 ms",
+   "Inputs",
+   "Schematic"
+  ],
+  "visual": "A schematic prosthesis beside an unscaled muscle-signal recorder and a 200 ms method annotation. Moves: the prosthetic fingers open and close at a gentle demonstration pace while the cursor sweeps right.",
+  "animation": [
+   "[Text 1] The fingers flex as the unscaled recorder runs through the labelled interval, illustrating the method input.",
+   "[Text 2] The fingers extend while the cursor sweeps onward, so students connect the same window to two summaries.",
+   "[Text 3] The hand closes again as another trace segment moves past, showing how magnitudes can be summarised in more than one way."
+  ],
+  "controls": "",
+  "data": "E15; method, no gain assigned to either input",
+  "rationale": "This case explains why two magnitude summaries might enter the same design.",
+  "talk": [
+   "The study used both among several candidates.",
+   "We look at what they calculate.",
+   "The source provides no isolated advantage for either here."
+  ],
+  "plan_refs": [
+   "5.1.7"
+  ],
+  "evidence": [
+   "E15"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 1,
+  "id": "small-and-big-parcels",
+  "kind": "analogy",
+  "concept": "magnitude",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.15,
+  "headline": "A nearly empty parcel can change a combined score.",
+  "text": [
+   "A simple total and a linked product react differently to one small parcel."
+  ],
+  "labels": [
+   "Filled parcels",
+   "Nearly empty parcel"
+  ],
+  "visual": "Two matching sets of transparent parcels drain into an addition vessel and a product pictogram. Moves: one parcel in each set drains downward at an even trickle while both outputs track its fill.",
+  "animation": [
+   "[Text 1] One parcel drains as the sum vessel falls slightly and the product volume contracts, so students compare the influence of a nearly empty parcel.",
+   "[Remember] The same parcel refills and the product volume grows back, so students see why one small input weighs more in the product."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Fill levels represent magnitudes. The linked string stands for a product, while the stacked card stands for a sum.",
+  "talk": [
+   "An empty parcel contributes nothing to the total but collapses a product.",
+   "The picture only shows the direction of change.",
+   "The square-root or log steps need their own numerical example."
+  ],
+  "plan_refs": [
+   "5.1.7"
+  ],
+  "evidence": [],
+  "remember": "A geometric summary gives near-zero magnitudes more influence than an ordinary average does."
+ },
+ {
+  "topic": 1,
+  "id": "mav-definition",
+  "kind": "definition",
+  "concept": "magnitude",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.45,
+  "headline": "Mean absolute value averages the magnitudes.",
+  "text": [
+   "MAV = mean of absolute sample values.",
+   "B: (4 + 4) ÷ 8 = 1.00 m/s²."
+  ],
+  "labels": [
+   "Magnitude",
+   "Eight samples"
+  ],
+  "visual": "B on ±4 m/s² above a magnitude lane and eight-sample bracket. Moves: stems feed in from the right one per beat and negatives pivot about zero into the magnitude lane.",
+  "animation": [
+   "[Text 1] The negative pulse pivots up as B fills the window, so students see it contributes the same magnitude as its positive counterpart.",
+   "[Text 2] The two heights travel into the sum when the frame fills, and the divided result returns beside the magnitude lane.",
+   "[Remember] The replay feeds another set beneath the same bracket and the full-frame average updates, showing the contribution from zeros."
+  ],
+  "controls": "",
+  "data": "synthetic: shared record B",
+  "rationale": "Reflecting the negative stem distinguishes rectification from squaring.",
+  "talk": [
+   "The sign is gone before averaging.",
+   "All zero readings remain in the count.",
+   "Compare the result with RMS 2.00 from the same samples."
+  ],
+  "plan_refs": [
+   "5.1.7",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "MAV keeps the sensor unit and cannot cancel positive and negative readings."
+ },
+ {
+  "topic": 1,
+  "id": "log-detector-definition",
+  "kind": "definition",
+  "concept": "magnitude",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.8,
+  "headline": "The log detector averages on a log scale.",
+  "text": [
+   "Take ln of each magnitude, average, then apply exp.",
+   "Magnitudes 1 and 4 give exp(ln(4) ÷ 2) = 2 m/s²."
+  ],
+  "labels": [
+   "Log scale",
+   "Magnitude m/s²"
+  ],
+  "visual": "Two teaching magnitudes on paired original and log rulers with a return arrow from the average. Moves: the two sample heights feed left one per beat and their numerical values travel down the paired scales.",
+  "animation": [
+   "[Text 1] The two readings enter the frame and project onto the log ruler, where their marks slide to their log positions.",
+   "[Text 2] The log positions converge on their midpoint and the exponential carries the result back to the original magnitude scale.",
+   "[Remember] Both sample heights run in again, and students see the transformed midpoint sets the returned value."
+  ],
+  "controls": "",
+  "data": "synthetic: two assigned teaching magnitudes",
+  "rationale": "The midpoint on the log ruler shows where the geometric mean comes from.",
+  "talk": [
+   "Use the numbers expressed in one unit and return the result in that unit.",
+   "ln of zero is undefined. Use a small positive floor before taking logs.",
+   "The result can depend on which floor you choose."
+  ],
+  "plan_refs": [
+   "5.1.7",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "The log detector reports magnitude in the original unit. A zero magnitude needs a positive floor."
+ },
+ {
+  "topic": 1,
+  "id": "magnitudes-on-record",
+  "kind": "signal",
+  "concept": "magnitude",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.5,
+  "headline": "Equal RMS can give different mean magnitudes.",
+  "text": [
+   "A smooth: MAV 1.71. B two impacts: MAV 1.00. C one-sided: MAV 1.50 m/s².",
+   "Each has RMS 2.00 m/s²."
+  ],
+  "labels": [
+   "Absolute acceleration m/s²",
+   "Sample index"
+  ],
+  "visual": "A, B and C magnitude plots from 0 to 4 m/s², indices 1–8, with matched windows and live MAV and RMS. Moves: all three records feed left one stem per beat as negative values fold up at entry.",
+  "animation": [
+   "[Text 1] The three different magnitude profiles fill their windows and drive distinct average heights, so students compare the MAV readouts.",
+   "[Text 2] The same profiles replay as their squared contributions accumulate, returning equal RMS on each completed frame.",
+   "[Remember] The streams keep advancing and both summaries recalculate from complete frames, so students see what each responds to."
+  ],
+  "controls": "",
+  "data": "synthetic: shared A, B and C",
+  "rationale": "Three records expose the information that a choice of magnitude summary retains.",
+  "talk": [
+   "The two impacts leave six zeros in B.",
+   "Those zeros pull down its MAV.",
+   "A squared calculation gives large readings more weight."
+  ],
+  "plan_refs": [
+   "5.1.7",
+   "LO1",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "At the same RMS, a sparse impact record can have a lower MAV than a smoother record."
+ },
+ {
+  "topic": 1,
+  "id": "why-robust",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.2,
+  "headline": "Why learn robust spread? Spikes can contaminate a noise estimate.",
+  "text": [
+   "A neural-recording method used the median absolute filtered voltage divided by 0.6745.",
+   "It used five one-second chunks to estimate noise for detection.",
+   "A robust spread measure reduces the effect of spikes on the noise estimate."
+  ],
+  "labels": [
+   "Five chunks",
+   "Noise estimate",
+   "Schematic"
+  ],
+  "visual": "Unscaled schematic filtered voltage strip divided into five chunks with a fixed method annotation. Moves: a sampling cursor travels left to right at an even display pace across the chunks.",
+  "animation": [
+   "[Text 1] The cursor sweeps through the unscaled strip beside the estimator, so students identify the voltage readings it summarises.",
+   "[Text 2] It crosses each of the five chunk boundaries in turn, so students see where the noise estimate draws its samples.",
+   "[Text 3] The cursor keeps advancing without an outcome marker, so students can focus on why the study used a median-based estimate."
+  ],
+  "controls": "",
+  "data": "E16; estimator as reported; a full centred MAD and IQR are classroom links",
+  "rationale": "The case puts a median-based number in its practical job of estimating typical background variation.",
+  "talk": [
+   "The method uses median absolute voltage after prior processing.",
+   "For our own definition we will subtract the median first.",
+   "Other preprocessing methods are covered in later parts.",
+   "Centred MAD and IQR are our classroom extensions of this median-based example."
+  ],
+  "plan_refs": [
+   "5.1.8"
+  ],
+  "evidence": [
+   "E16"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 1,
+  "id": "parcel-middle",
+  "kind": "analogy",
+  "concept": "robust-spread",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.3,
+  "headline": "An oversized parcel can leave the middle of the belt unchanged.",
+  "text": [
+   "The middle band stays where it was."
+  ],
+  "labels": [
+   "Ordered parcels",
+   "Middle band"
+  ],
+  "visual": "A left-to-right belt feeds eight ordered parcels under a middle-band bracket. Moves: the belt carries one parcel per beat and the tallest parcel extends vertically as it passes.",
+  "animation": [
+   "[Text 1] The tallest parcel stretches upward near the end of the belt while the middle parcels pass beneath the same bracket, so students track what stays in the band.",
+   "[Remember] The belt makes another pass and the middle heights travel unchanged under the band, showing how the extreme can escape the summary."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Parcel order maps to sorted values and the blue bracket to the middle half. The oversized parcel maps to a rare extreme.",
+  "talk": [
+   "The last parcel still ranks last after it grows.",
+   "This picture explains rank-based spread.",
+   "Raw samples can arrive in any order, unlike the sorted belt."
+  ],
+  "plan_refs": [
+   "5.1.8"
+  ],
+  "evidence": [],
+  "remember": "A measure tied to middle ranks can stay stable despite an extreme value."
+ },
+ {
+  "topic": 1,
+  "id": "mad-definition",
+  "kind": "definition",
+  "concept": "robust-spread",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.75,
+  "headline": "MAD is the median distance from the median.",
+  "text": [
+   "For D, the median is 0 m/s².",
+   "The two middle distances are 1 and 2. MAD = 1.5 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Distance from median"
+  ],
+  "visual": "D at ±2 m/s² above a lane of ordered absolute distances. Moves: D feeds left at one stem per beat and its distances slide from the filled window into rank.",
+  "animation": [
+   "[Text 1] D runs into a full frame and the median line settles where the signed stems split evenly.",
+   "[Text 2] Distances drop from the median line, slide into rank and send their middle pair into the average, which lands in the MAD readout.",
+   "[Remember] The D replay advances as each new complete frame recalculates the distance summary, so students see which part of the distribution counts."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D",
+  "rationale": "The first median centres distance, the second chooses a typical distance. Animating both keeps them distinct.",
+  "talk": [
+   "MAD means median absolute deviation in this lecture.",
+   "For Gaussian data, multiply MAD by 1.4826 to estimate SD.",
+   "This scale can stay low even when a rare impact is real."
+  ],
+  "plan_refs": [
+   "5.1.8",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Large MAD means a wider typical distance from the median, in the signal’s unit."
+ },
+ {
+  "topic": 1,
+  "id": "iqr-definition",
+  "kind": "definition",
+  "concept": "robust-spread",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.8,
+  "headline": "IQR spans the middle half of the ordered values.",
+  "text": [
+   "IQR = Q₃ − Q₁. Q₁ and Q₃ are the 25% and 75% points.",
+   "D: 1.25 − (−1.25) = 2.5 m/s²."
+  ],
+  "labels": [
+   "Lower quartile",
+   "Upper quartile"
+  ],
+  "visual": "D sorted on ranks 1–8 and heights −2 to 2 m/s², below its running window. Moves: samples feed left at one per beat and ranked copies travel horizontally into order.",
+  "animation": [
+   "[Text 1] Each stem copies down into the ordered row and the two quartile pointers slide to their rank fractions, so students locate the middle half.",
+   "[Text 2] Interpolated heights travel into the subtraction and the result returns to the bracket between them.",
+   "[Remember] On replay the copies sort again and the bracket follows the updated quartile positions, showing which spread is measured."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D with linear quartiles",
+  "rationale": "The worked interpolation fixes the convention and the interval arrow shows which part of the record it describes.",
+  "talk": [
+   "You know IQR from Part 4. Here we calculate it for the window.",
+   "We use linear quartiles at ranks one plus seven times the fraction.",
+   "Different software conventions may give different small-sample quartiles."
+  ],
+  "plan_refs": [
+   "5.1.8",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "IQR uses two quartiles and says little about values far outside them."
+ },
+ {
+  "topic": 1,
+  "id": "robust-before-after",
+  "kind": "before_after",
+  "concept": "robust-spread",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.85,
+  "headline": "One large sample can leave both robust spreads unchanged.",
+  "text": [
+   "D with sample 7 raised to 20: MAD 1.5, IQR 2.5 m/s², both unchanged.",
+   "RMS rises from 1.58 to 7.21 m/s². SD rises from 1.58 to 6.85 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Original and edited D on matched −2 to 20 m/s² axes, with eight-sample brackets and four live summaries. Moves: the two streams feed left at one stem per beat while the edited seventh grows to 20.",
+  "animation": [
+   "[Text 1] Both windows fill and the rising seventh stem leaves the ranked middle positions intact, so MAD and IQR settle at the same values.",
+   "[Text 2] As the spike feeds through again, its square expands and pulls both RMS and SD upwards on the full frame.",
+   "[Remember] Both streams keep advancing while the robust bracket and squared summaries track the complete frames, showing their different responses."
+  ],
+  "controls": "",
+  "data": "synthetic: shared D and one-sample spike",
+  "rationale": "The matched plots connect the change in just one sample to the coexistence of stable and sensitive measures.",
+  "talk": [
+   "A robust measure helps when a glitch is not representative of background.",
+   "A real impact can also sit outside the middle ranks.",
+   "The changed sample is the place to inspect before interpreting the numbers."
+  ],
+  "plan_refs": [
+   "5.1.8",
+   "LO2",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "Stable MAD and IQR tell us about typical spread. They can hide a rare real impact."
+ },
+ {
+  "topic": 1,
+  "id": "rare-event-limit",
+  "kind": "limits",
+  "concept": "robust-spread",
+  "stage": "Evaluate",
+  "format": "I",
+  "minutes": 1.25,
+  "headline": "Typical spread cannot settle the cause of a large reading.",
+  "text": [
+   "Keep the sample and inspect its neighbours before choosing a treatment."
+  ],
+  "labels": [
+   "Unusual reading",
+   "Nearby samples"
+  ],
+  "visual": "Edited D with a highlighted stem, neighbouring samples and an eight-sample trailing bracket. Moves: the waveform scrolls evenly left while a second cursor replays the local neighbourhood from left to right.",
+  "animation": [
+   "[Text 1] The tall stem enters the bracket at the right with its two neighbours beside it and all three travel left together, so students compare the exceptional reading with the samples just before and after it.",
+   "[Remember] The local cursor retraces the rise and fall while the full stream replays, so students see what typical spread leaves undecided."
+  ],
+  "controls": "",
+  "data": "synthetic: local crop of edited D, context placeholders",
+  "rationale": "The topic closes by separating description from diagnosis before students interpret large peaks.",
+  "talk": [
+   "The large sample might be a genuine strike.",
+   "A cable or logger event might also explain it.",
+   "The next topic compares that peak with the level of its own record."
+  ],
+  "plan_refs": [
+   "5.1.8",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "A robust summary should be paired with the original trace when rare events matter."
+ }
+]

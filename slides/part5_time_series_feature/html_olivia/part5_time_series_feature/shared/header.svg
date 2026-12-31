@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="house-header-art" viewBox="0 0 1002 40" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="top-topBlue" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+<stop offset="0%" stop-color="#26367d"/><stop offset="24%" stop-color="#2c4b9d"/><stop offset="70%" stop-color="#3571d5"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+</defs>
+<path d="M0 0 H600 L608 10 H0 Z" fill="url(#top-topBlue)"/>
+<path d="M0 0 H600 L608 10" fill="none" stroke="#16374a" stroke-width=".8"/>
+<path d="M612 0 H1002 V39 H878 C868 39 860 35 852 28 L840 15 C836 10 833 9 827 9 H622 Z" fill="#838786"/>
+<path class="number-tab" d="M976 9 H1002 V24 H976 L969 17 Z" fill="#bfc0c0"/></svg>

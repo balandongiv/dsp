@@ -1,0 +1,740 @@
+[
+  {
+    "topic": 3,
+    "id": "distribution-outline",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Shape of readings",
+    "text": [
+      "Separate direction from extreme size. Keep the recording length with the result."
+    ],
+    "labels": [],
+    "visual": "Blue outline on the tilted-stack card. Covered cards and current stay fully opaque, later cards at 40% including their drawings.",
+    "animation": [
+      "Tilt the silhouette of the stack and pull its two end bins forward."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The two shape questions are introduced before students see powers of three and four.",
+    "talk": [
+      "Start by counting which readings recur.",
+      "One measure keeps the direction of extreme values.",
+      "The other compares the strength of extremes with the spread."
+    ],
+    "plan_refs": [
+      "5.3"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 3,
+    "id": "why-skew",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.05,
+    "headline": "Why learn skewness? Equal roughness can hide a different surface.",
+    "text": [
+      "A steel-surface study distinguished profiles with equal average and RMS roughness using skewness.",
+      "Lower friction was a tendency in the tests.",
+      "Skewness helps distinguish which side has the longer tail."
+    ],
+    "labels": [
+      "Equal roughness",
+      "Different shape",
+      "Schematic"
+    ],
+    "visual": "Two schematic steel coupons beneath traversing probe tips, with fixed study findings. Moves: the tips travel left to right at constant scanning speed over the coupon surfaces.",
+    "animation": [
+      "[Text 1] The tips move along the two coupons, so students see that a profile is sampled over distance.",
+      "[Text 2] Both probes continue across their surfaces as the friction tendency is read from the report.",
+      "[Text 3] The tips make another pass, so students connect skewness to the direction of the roughness beyond its overall size."
+    ],
+    "controls": "",
+    "data": "E34; steel profiles measured over distance",
+    "rationale": "The case needs a signed shape descriptor because two usual roughness summaries agree.",
+    "talk": [
+      "This is a series over distance, not time.",
+      "The friction link is a tendency, not a universal rule.",
+      "The shape calculation also applies to time-domain readings."
+    ],
+    "plan_refs": [
+      "5.3.1"
+    ],
+    "evidence": [
+      "E34"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 3,
+    "id": "seesaw-tail",
+    "kind": "analogy",
+    "concept": "signed-shape",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "One far-right bag can outweigh several near-left bags.",
+    "text": [
+      "The direction depends on the long reach."
+    ],
+    "labels": [
+      "Near-left bags",
+      "Far-right bag"
+    ],
+    "visual": "Equal bags on a beam with a fixed fulcrum and a track extending farther to the right. Moves: the outer bag slides right at a steady rate and the beam pivots down on that side.",
+    "animation": [
+      "[Text 1] The far bag slides away from the pivot until the beam tips right, so students see why distance can outweigh count.",
+      "[Remember] The bag slides inward and the beam rises back, so students see how changing the directional reach reverses the tendency."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The slots stand for signed departures, bags for counts and the lever direction for shape. The real statistic uses cubed distances.",
+    "talk": [
+      "A bag farther away matters more to the picture.",
+      "A real seesaw uses ordinary torque, not a cube.",
+      "We next make a picture of counts at different amplitudes."
+    ],
+    "plan_refs": [
+      "5.3.1"
+    ],
+    "evidence": [],
+    "remember": "Skewness is sensitive to long departures on one side even when most readings are on the other."
+  },
+  {
+    "topic": 3,
+    "id": "histogram-definition",
+    "kind": "definition",
+    "concept": "signed-shape",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.55,
+    "headline": "A histogram counts samples within value intervals.",
+    "text": [
+      "B: six zeros and one sample at each of −4 and +4 m/s²."
+    ],
+    "labels": [
+      "Acceleration m/s²",
+      "Sample count"
+    ],
+    "visual": "B on indices 1–8 over value bins centred at −4, 0 and +4 m/s² and count scale 0–6. Moves: stems feed left one per beat as sample copies fall into the bins from the trailing frame.",
+    "animation": [
+      "The first sample copy drops into its value interval and raises the bin by one, so students see what the count represents.",
+      "[Text 1] The remaining seven copies fall into their bins as B completes the window, so students see how zeros and extremes separate.",
+      "[Remember] The next replay feeds a new complete frame and bars update when copies enter and leave, so students see what the histogram retains."
+    ],
+    "controls": "",
+    "data": "synthetic: shared B grouped using bins centred at sample values",
+    "rationale": "The travel from time positions to amplitude bins makes the loss of order explicit.",
+    "talk": [
+      "Horizontal position now means amplitude.",
+      "The vertical axis counts samples.",
+      "Choose bin width before comparing distributions."
+    ],
+    "plan_refs": [
+      "5.3.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A histogram keeps counts by amplitude interval and discards the order in which samples were recorded."
+  },
+  {
+    "topic": 3,
+    "id": "skew-definition",
+    "kind": "definition",
+    "concept": "signed-shape",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.9,
+    "headline": "Skewness uses signed cubes to reveal directional asymmetry.",
+    "text": [
+      "Skewness = mean of ((sample − mean) ÷ SD)³.",
+      "C: signed cubes sum to 6 after standardising. 6 ÷ 8 = +0.75."
+    ],
+    "labels": [
+      "Standardised departure",
+      "Signed cube"
+    ],
+    "visual": "C above its signed standardised cube lane and eight-sample bracket. Moves: C feeds left one stem per beat and the signed cube contributions rise or fall away from zero.",
+    "animation": [
+      "[Text 1] The C frame fills and each departure scales by SD before its signed cube grows, so students see the sign survive.",
+      "[Text 2] The signed contributions converge into the sum after the eighth arrival, then the average returns beside its window.",
+      "[Remember] The trace replays with the largest positive contribution stretching above the negative cubes, linking the positive value to the tail."
+    ],
+    "controls": "",
+    "data": "synthetic: shared C; population SD and raw third standardised moment",
+    "rationale": "The differing cube sizes show why a long positive departure matters more than three smaller negative ones.",
+    "talk": [
+      "C has mean zero. A nonzero mean must be subtracted first.",
+      "The negative cubes keep their minus sign.",
+      "A flat record has zero SD, so this ratio is undefined."
+    ],
+    "plan_refs": [
+      "5.3.1",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Positive skewness indicates stronger positive cubic departures. Zero does not prove symmetry."
+  },
+  {
+    "topic": 3,
+    "id": "skewness-signal",
+    "kind": "signal",
+    "concept": "signed-shape",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.8,
+    "headline": "The same level can accompany a longer positive tail.",
+    "text": [
+      "A and B: skewness 0. C: +0.75.",
+      "Clipping only B’s negative swing gives positive skewness here."
+    ],
+    "labels": [
+      "A smooth",
+      "B two impacts",
+      "C one-sided",
+      "Acceleration m/s²"
+    ],
+    "visual": "Aligned A, B and C traces and histograms on −5 to 5 m/s² and counts 0–8. Moves: samples feed left at one per beat and copies travel into value bins on each replay.",
+    "animation": [
+      "[Text 1] The three complete windows feed their bins and the guides respond to the signed wings, so students compare A and B with the positive skew of C.",
+      "[Text 2] In the clamped replay B’s negative tip retracts to −2 as it enters, moving its copy inward and tilting the readout positive.",
+      "[Remember] B cycles through the selected mode while the distribution updates, so students see how an instrument can create asymmetry."
+    ],
+    "controls": "B mode buttons: original or negative rail at −2 m/s²; start original",
+    "data": "synthetic: shared A, B, C and one-sided cap on B",
+    "rationale": "A tail can reflect contact direction or asymmetric range loss, so the sign itself does not diagnose the mechanism.",
+    "talk": [
+      "A, B and C all had RMS 2.00 before any change.",
+      "C shows directional imbalance even without clipping.",
+      "B starts symmetric. Capping its negative swing removes the balance and generates positive skewness.",
+      "Inspect the trace and instrument limits before assigning a mechanical cause."
+    ],
+    "plan_refs": [
+      "5.3.1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Read skewness alongside polarity, clipping and the original waveform."
+  },
+  {
+    "topic": 3,
+    "id": "why-kurtosis",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why learn kurtosis? A satellite uses it to flag interference.",
+    "text": [
+      "SMAP uses kurtosis to flag interference in radio measurements.",
+      "Natural emission has Gaussian reference K = 3. Interference can move K either way.",
+      "Kurtosis can help flag a departure from the expected radio distribution."
+    ],
+    "labels": [
+      "Below 3",
+      "Gaussian 3",
+      "Above 3",
+      "Schematic"
+    ],
+    "visual": "SMAP schematic beside fixed K = 3 reference and reported possible directions. Moves: its antenna rotates at a steady schematic rate while radio-wave fronts travel toward it.",
+    "animation": [
+      "[Text 1] Wave fronts approach the spinning antenna, so students identify the radio measurements used in the method.",
+      "[Text 2] The antenna keeps scanning past incoming fronts while students compare both possible departures from the fixed Gaussian reference.",
+      "[Text 3] More fronts travel through the scene as the antenna turns, helping students connect the use of kurtosis to distribution shape."
+    ],
+    "controls": "",
+    "data": "E55; method and limitation from SMAP study",
+    "rationale": "The two directions prevent students from treating high values as the only possible interference clue.",
+    "talk": [
+      "The application is soil-moisture sensing through radio measurements.",
+      "Some narrow-band interference can still have a value near three.",
+      "Now we see why large departures can carry more weight."
+    ],
+    "plan_refs": [
+      "5.3.2"
+    ],
+    "evidence": [
+      "E55"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 3,
+    "id": "swell-and-hammer",
+    "kind": "analogy",
+    "concept": "fourth-moment",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "An occasional hammer hit can dominate a strong-response display.",
+    "text": [
+      "Many small pushes leave small marks. A few hits leave large marks."
+    ],
+    "labels": [
+      "Small pushes",
+      "Large hits"
+    ],
+    "visual": "Shore rollers press a compliant marker at left, hammer falls onto a separate pad at right. Moves: swells travel shoreward evenly while the hammer falls quickly and rises slowly between hits.",
+    "animation": [
+      "[Text 1] The swells advance in repeated shallow pushes as a hammer drops and drives the other marker much deeper, so students compare frequent small and rare large inputs.",
+      "[Remember] The hammer lifts while swells keep arriving, so students notice how one large displacement still dominates the mark pattern."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Gentle pushes and hammer hits map to departures of different size, and depth stands for strong weighting. The lanes do not calculate the actual statistic.",
+    "talk": [
+      "The large hits dominate this marks picture.",
+      "A real statistic also divides by a spread scale.",
+      "Its value cannot tell us what struck the machine."
+    ],
+    "plan_refs": [
+      "5.3.2"
+    ],
+    "evidence": [],
+    "remember": "Kurtosis gives rare large departures much more weight than small departures."
+  },
+  {
+    "topic": 3,
+    "id": "kurtosis-definition",
+    "kind": "definition",
+    "concept": "fourth-moment",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.05,
+    "headline": "Kurtosis averages fourth powers of standardised departures.",
+    "text": [
+      "K = mean of ((sample − mean) ÷ SD)⁴.",
+      "B: two fourth powers of 16 and six zeros. K = 32 ÷ 8 = 4.00.",
+      "Gaussian reference: K = 3."
+    ],
+    "labels": [
+      "Fourth power",
+      "Eight samples"
+    ],
+    "visual": "B on ±4 m/s² over a power ruler 0–16 and live eight-sample frame. Moves: stems feed left at one per beat while standardised magnitudes lift upward in fourth-power bars.",
+    "animation": [
+      "[Text 1] B fills and each stem scales by SD and raises its fourth-power contribution, so opposite signs lift equally.",
+      "[Text 2] The bars feed the sum after the eighth stem and the mean lands beside the completed frame.",
+      "[Text 3] B replays past a fixed Gaussian reference, so students see where its completed result sits relative to three.",
+      "[Remember] The next two peaks lift equal tall bars again, so students see what dominates the average."
+    ],
+    "controls": "",
+    "data": "synthetic: shared B, population raw kurtosis; Gaussian reference is theoretical",
+    "rationale": "An even power erases the sign while steeply increasing the influence of large departures.",
+    "talk": [
+      "We use raw K. Excess = K − 3.",
+      "Papers mix the two forms, so check which they report.",
+      "Zero SD leaves K undefined.",
+      "Raw K is used here. Excess kurtosis equals K minus 3."
+    ],
+    "plan_refs": [
+      "5.3.2",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Raw kurtosis equals 3 for a Gaussian distribution and depends strongly on large standardised departures."
+  },
+  {
+    "topic": 3,
+    "id": "kurtosis-signal",
+    "kind": "signal",
+    "concept": "fourth-moment",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Equal RMS still leaves three different kurtosis values.",
+    "text": [
+      "A / B / C: K = 1.50 / 4.00 / 2.50.",
+      "Same exposure level, different hearing outcomes in the opening study."
+    ],
+    "labels": [
+      "A smooth",
+      "B two impacts",
+      "C one-sided",
+      "Schematic study link"
+    ],
+    "visual": "A, B and C on identical ±4 m/s² scales, each with an eight-sample bracket. The study comparison sits below the toy traces. Moves: the shaft beside A turns clockwise once per eight display beats while A, B and C sample fronts advance at the same cadence.",
+    "animation": [
+      "[Text 1] Three distinct amplitude patterns advance into full frames and produce different kurtosis, so students see equal RMS leaves a shape difference.",
+      "[Text 2] A and B replay with their level guides aligned as the separate study finding is read, so students see the classroom link to equal-level noise.",
+      "[Remember] The three traces continue feeding through their frames, keeping the synthetic comparison and the study association distinct."
+    ],
+    "controls": "",
+    "data": "synthetic: shared A, B, C; E51 separately summarised",
+    "rationale": "This returns to the opening decision without passing teaching traces off as factory measurements.",
+    "talk": [
+      "Equal level alone missed the higher prevalence in complex noise.",
+      "Adding kurtosis improved R² from 0.350 to 0.386 in that study.",
+      "The reasonable choice is to retain evidence of impacts when assessing the exposure.",
+      "The association is not proof of cause."
+    ],
+    "plan_refs": [
+      "5.3.2",
+      "LO2"
+    ],
+    "evidence": [
+      "E51"
+    ],
+    "remember": "Kurtosis can distinguish records with the same RMS, but a high value cannot identify the source."
+  },
+  {
+    "topic": 3,
+    "id": "why-one-spike",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.2,
+    "headline": "Why learn about one spike? One added artifact changed beat summaries.",
+    "text": [
+      "In 4-minute records, one added artifact raised RMSSD 413% lying and 269% standing.",
+      "SDNN rose 54% and 47%, respectively.",
+      "One suspect sample can distort a window summary."
+    ],
+    "labels": [
+      "Lying",
+      "Standing",
+      "Researcher-added artifact",
+      "Schematic"
+    ],
+    "visual": "Schematic heart beside fixed reported percentage comparisons for two postures. Moves: the heart contracts and relaxes at a steady illustrative pace while an unscaled cursor sweeps right.",
+    "animation": [
+      "[Text 1] The heart keeps beating under the unscaled cursor, so students recognise the record type as they read the results for RMSSD.",
+      "[Text 2] The cursor continues at the same pace while students compare the separately reported SDNN changes.",
+      "[Text 3] Contractions continue beneath the advancing cursor, so students see why the supplied artifact must be considered when reading summaries."
+    ],
+    "controls": "",
+    "data": "E56; experimental addition, not a naturally occurring beat",
+    "rationale": "One manipulation can inflate more than one statistic, which matters for interpreting a pattern.",
+    "talk": [
+      "RMSSD is the RMS of differences between neighbouring beat intervals.",
+      "SDNN describes the spread of the intervals themselves.",
+      "The authors inserted the artifact, so the comparison is deliberate."
+    ],
+    "plan_refs": [
+      "5.3.3"
+    ],
+    "evidence": [
+      "E56"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 3,
+    "id": "one-heavy-item",
+    "kind": "analogy",
+    "concept": "isolated-glitch",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "One heavy suitcase can pull the balance down.",
+    "text": [
+      "The other luggage stays the same."
+    ],
+    "labels": [
+      "One heavy bag",
+      "Unchanged bags"
+    ],
+    "visual": "Eight suitcases arrive on a conveyor above a mechanical scale. Moves: bags roll onto the scale one per beat and its spring compresses farther under the heavier bag.",
+    "animation": [
+      "[Text 1] The first bags compress the spring gradually, then a heavier seventh bag drives it lower, so students see which item changed.",
+      "[Remember] The heavy bag rolls off in the comparison replay while its neighbours continue, showing how one item drives the difference."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Bags are samples, the swap is one unusual reading and the pointer represents sensitivity. Machine data use more than a linear weight total.",
+    "talk": [
+      "A large movement in one gauge need not mean all inputs moved.",
+      "This balance uses weight directly.",
+      "The signal comparison uses peak and fourth-power measures."
+    ],
+    "plan_refs": [
+      "5.3.3"
+    ],
+    "evidence": [],
+    "remember": "One unusual reading can push several summaries above their previous levels."
+  },
+  {
+    "topic": 3,
+    "id": "outlier-definition",
+    "kind": "definition",
+    "concept": "isolated-glitch",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.55,
+    "headline": "An outlier is unusual relative to the other readings or context.",
+    "text": [
+      "D: 20 m/s² replaces one +2 m/s² sample.",
+      "A practical flag could be a value outside the expected ±2 m/s² range here."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Expected range"
+    ],
+    "visual": "D and its edited replay on −2 to 20 m/s², with an expected ±2 band and open flag. Moves: samples feed left one per beat and the seventh stem rises above its original height in the edited replay.",
+    "animation": [
+      "Calm stems feed through the expected band as students locate the neighbourhood that supplies context.",
+      "[Text 1] The seventh stem rises from two to twenty as it passes the recorder front, so students identify the exceptional reading.",
+      "[Text 2] The tall stem sweeps across the band boundary and the open marker follows it, so students see how the example range supplies a flag.",
+      "[Remember] Its neighbours keep advancing alongside it, so students see why the flag still needs context."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and teaching flag based on its original range",
+    "rationale": "The open ring teaches an outlier as a candidate for interpretation, with a stated comparison rule.",
+    "talk": [
+      "You know outliers from Part 4. The context here is a feature window.",
+      "Our range is the known teaching baseline, not a universal detector.",
+      "A real machine strike may be the very event you want."
+    ],
+    "plan_refs": [
+      "5.3.3",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "An outlier flag names an unusual value. Inspect its context before treating it as a glitch."
+  },
+  {
+    "topic": 3,
+    "id": "single-glitch-signal",
+    "kind": "before_after",
+    "concept": "isolated-glitch",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2,
+    "headline": "One glitch can resemble an early fault in summary numbers.",
+    "text": [
+      "Healthy: RMS 1.81, K 2.97, crest factor 3.5.",
+      "One glitch: RMS 1.83, K 6.3, crest factor 13.7.",
+      "Early fault: 2.28, 8.3, 7.2."
+    ],
+    "labels": [
+      "Healthy",
+      "One glitch",
+      "Early fault",
+      "RMS in m/s²"
+    ],
+    "visual": "Three aligned 1 s windows at 10 kHz on ±26 m/s², with healthy, one-glitch and early-fault eight-ball bearings above. Moves: slowed 30 times, shafts turn clockwise about once per two seconds and cages turn at 0.42 shaft speed as the three trace fronts advance in sample lockstep.",
+    "animation": [
+      "[Text 1] The healthy shaft rolls through the unnotched race as its normal record fills the first frame, so students read the baseline result.",
+      "[Text 2] The unnotched glitch replay advances through index 5000 and sends one exceptional reading past the cursor, so students see the summary rise once the window fills.",
+      "[Text 3] The third cage rolls balls over the fixed six-o’clock notch every 0.6 display seconds, with each pass starting the ring-down shown at that instant.",
+      "[Remember] The traces replay together as the two unnotched bearings keep turning, so students compare one isolated spike with repeating mechanical pulses."
+    ],
+    "controls": "",
+    "data": "synthetic: shared motor records, with one deliberately injected glitch",
+    "rationale": "Numbers and aligned traces together show how the same direction of change can arise from distinct events.",
+    "talk": [
+      "Both K and crest factor rise sharply for the one glitch.",
+      "The repeated ring-downs in the simulated fault contrast with the one changed sample.",
+      "Real waveforms can be ambiguous. Use continuity, repeated records and sensor context."
+    ],
+    "plan_refs": [
+      "5.3.3",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "When K and crest factor rise together, the waveform can help separate recurring impacts from one suspect point."
+  },
+  {
+    "topic": 3,
+    "id": "why-length",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.15,
+    "headline": "Why learn window length? A short heartbeat record agreed less well.",
+    "text": [
+      "Against 4–5 min, SDNN agreement was r ≈ 0.76 at 10 s and r = 0.956 at 120 s.",
+      "A longer window can give a steadier estimate of beat-interval spread."
+    ],
+    "labels": [
+      "10 s",
+      "120 s",
+      "4–5 min reference",
+      "Schematic"
+    ],
+    "visual": "Schematic heart beneath the study’s fixed duration and agreement references. Moves: the heart contracts in an even illustrative rhythm while a cursor sweeps left to right along an unscaled observation strip.",
+    "animation": [
+      "[Text 1] Heartbeats continue as the unscaled cursor travels, so students place the reported comparisons in their recording context.",
+      "[Text 2] The cursor continues through the strip as successive beats accumulate, so students connect window length to the reliability of the summary."
+    ],
+    "controls": "",
+    "data": "E2; 3,387 adults, values for SDNN",
+    "rationale": "Students see that changing a window can change a feature’s suitability even before the calculation changes.",
+    "talk": [
+      "This study involved 3,387 adults.",
+      "SDNN is the spread of normal beat intervals.",
+      "Agreement is for this particular statistic against the longer reference."
+    ],
+    "plan_refs": [
+      "5.3.4"
+    ],
+    "evidence": [
+      "E2"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 3,
+    "id": "window-size-picture",
+    "kind": "analogy",
+    "concept": "span-choice",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "A fixed mark occupies more of a smaller frame.",
+    "text": [
+      "The mark itself stays the same size."
+    ],
+    "labels": [
+      "Wide view",
+      "Narrow view"
+    ],
+    "visual": "An amber stamp on a page beneath an adjustable four-sided frame. Moves: all four frame edges slide inward at equal speed towards the stationary stamp.",
+    "animation": [
+      "[Text 1] The edges contract as the same stamp fills more of the view, so students compare its size with the area selected.",
+      "[Remember] The frame grows out again and the visible surroundings increase, so students see how much context the wide frame includes."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The stamp maps to the same event and each frame to a candidate sample selection. Area represents share, without modelling signal statistics.",
+    "talk": [
+      "The stamp cannot grow because the frame shrinks.",
+      "The surrounding paper represents the extra background readings.",
+      "The real feature also recomputes its spread from the new selection."
+    ],
+    "plan_refs": [
+      "5.3.4"
+    ],
+    "evidence": [],
+    "remember": "When the same event stays inside a shorter window, it can contribute more to a summary."
+  },
+  {
+    "topic": 3,
+    "id": "length-definition",
+    "kind": "definition",
+    "concept": "span-choice",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.45,
+    "headline": "Window duration is sample count divided by sample rate.",
+    "text": [
+      "At 10 kHz, 10,000 samples cover 1 s. A 1,000-sample window covers 0.1 s.",
+      "One glitch contributes 1/10,000 or 1/1,000 of the samples."
+    ],
+    "labels": [
+      "Same centre sample",
+      "Duration s"
+    ],
+    "visual": "Shared glitch trace on 0–1 s with nested brackets, inner span 0.45–0.55 s. Moves: the record scrolls left at a steady slowed replay rate while the bracket edges converge on the central glitch.",
+    "animation": [
+      "The waveform feeds into the outer frame so students see where the shorter span sits within the longer one.",
+      "[Text 1] The two spans complete and send their sample counts into divisions by the shared sample rate, then duration labels return to the ruler.",
+      "[Text 2] The glitch travels past both aligned windows while their edges change the sample count, so students compare its share of each frame.",
+      "[Remember] The recorder sweeps through the selected spans again, tying duration to count and rate."
+    ],
+    "controls": "",
+    "data": "synthetic: selected windows from shared glitch simulation",
+    "rationale": "A shared clock isolates the change to sample count and connects the two durations to the same event.",
+    "talk": [
+      "Only one sample was changed in both spans.",
+      "The shorter span contains fewer baseline samples.",
+      "Write the window length next to each reported value."
+    ],
+    "plan_refs": [
+      "5.3.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "To compare trends fairly, use the same window duration and sampling rate or document their changes."
+  },
+  {
+    "topic": 3,
+    "id": "length-with-glitch",
+    "kind": "signal",
+    "concept": "span-choice",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Window length can change kurtosis much more than RMS.",
+    "text": [
+      "10,000 samples: RMS 1.83, K 6.3, crest factor 13.7.",
+      "1,000 samples: RMS 1.98, K 27.2, crest factor 12.6."
+    ],
+    "labels": [
+      "RMS in m/s²",
+      "Time in s",
+      "Same glitch"
+    ],
+    "visual": "Matched 0–1 s and −8 to 25 m/s² plots with a central mask in the lower panel and complete-window readout. Moves: both traces scroll steadily left while the lower bracket closes around the same glitch.",
+    "animation": [
+      "[Text 1] The long trace feeds through and its full window sends the calculated features to the long-span readout.",
+      "[Text 2] The lower bracket edges slide inward as the trace replays, so students compare the shorter result with the same spike height.",
+      "[Remember] Both traces keep advancing through their selected windows, making the greater change in kurtosis visible at the full-frame comparison."
+    ],
+    "controls": "Window buttons: 10,000 or 1,000 samples; start at 10,000",
+    "data": "synthetic: shared seeded glitch and its central subwindow",
+    "rationale": "The matched scale shows why a change in feature values need not signal a change in machine behaviour.",
+    "talk": [
+      "Both selections include the same 25 m/s² point.",
+      "Because RMS changes here, crest factor moves down as kurtosis moves up.",
+      "Choose one setting for a trend where feasible."
+    ],
+    "plan_refs": [
+      "5.3.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A short window can exaggerate the influence of a rare event. Compare settings before comparing values."
+  },
+  {
+    "topic": 3,
+    "id": "shape-limits",
+    "kind": "limits",
+    "concept": "span-choice",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.05,
+    "headline": "Distribution shape leaves the timing question open.",
+    "text": [
+      "To compare repeated events, retain the record and the window settings."
+    ],
+    "labels": [
+      "Shape summary",
+      "Original trace",
+      "Settings"
+    ],
+    "visual": "Running trace above its retained replay, with a window bracket and shape summary beside it. Moves: the original scrolls steadily left while a replay cursor sweeps right through the saved interval.",
+    "animation": [
+      "[Text 1] Peaks pass through the moving bracket and the replay cursor retraces their spacing, so students can recover timing from the saved samples.",
+      "[Remember] The bracket advances while another replay crosses the saved interval, showing which information travels with the summary."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Timing sets up the next topic and keeps the meaning of a feature tied to how it was measured.",
+    "talk": [
+      "The preceding distribution measures use values without their order.",
+      "For D, replacing +2 by +20 gives kurtosis 5.68 and crest factor 2.77. The values describe the spike’s influence, not its cause.",
+      "Next we count crossings and changes directly."
+    ],
+    "plan_refs": [
+      "5.3.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Distribution summaries cannot locate an event in time. Keep the original signal for that question."
+  }
+]

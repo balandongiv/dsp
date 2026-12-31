@@ -1,0 +1,82 @@
+[
+ {
+  "n": 1,
+  "name": "Windows and level",
+  "take_home": [
+   "Choose a span before calculating. Compare centre, spread, extremes and vibration level."
+  ],
+  "covers": [
+   "5.1"
+  ]
+ },
+ {
+  "n": 2,
+  "name": "Peaks and level",
+  "take_home": [
+   "Compare the largest excursion with a stated level. Look for a measurement ceiling."
+  ],
+  "covers": [
+   "5.2"
+  ]
+ },
+ {
+  "n": 3,
+  "name": "Shape of readings",
+  "take_home": [
+   "Separate direction from extreme size. Keep the recording length with the result."
+  ],
+  "covers": [
+   "5.3"
+  ]
+ },
+ {
+  "n": 4,
+  "name": "Fast changes",
+  "take_home": [
+   "Count threshold crossings, inspect neighbours and compare the speed of changes."
+  ],
+  "covers": [
+   "5.4"
+  ]
+ },
+ {
+  "n": 5,
+  "name": "Muscle activity",
+  "take_home": [
+   "Compare total movement, turns and large steps. State the threshold for counts."
+  ],
+  "covers": [
+   "5.5"
+  ]
+ },
+ {
+  "n": 6,
+  "name": "Order and repetition",
+  "take_home": [
+   "Count values or short patterns. Shift a copy when the question is repetition."
+  ],
+  "covers": [
+   "5.6"
+  ]
+ },
+ {
+  "n": 7,
+  "name": "Decisions",
+  "take_home": [
+   "Keep measurement settings with each number. Compare several summaries and inspect the waveform."
+  ],
+  "covers": [
+   "5.7"
+  ]
+ },
+ {
+  "n": 8,
+  "name": "Limits",
+  "take_home": [
+   "A number can hide timing, lose an event to averaging or change when operating conditions change."
+  ],
+  "covers": [
+   "5.8"
+  ]
+ }
+]

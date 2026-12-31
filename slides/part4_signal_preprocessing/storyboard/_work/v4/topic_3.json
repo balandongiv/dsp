@@ -1,0 +1,520 @@
+[
+  {
+    "id": "gaps",
+    "topic": 3,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Fill missing data",
+    "text": [
+      "Find gaps using the time stamps.",
+      "Use nearby readings when their shape supports an estimate.",
+      "Keep doubtful intervals visible."
+    ],
+    "labels": [],
+    "visual": "Show the third road-map card with an open tile and two neighbouring values.",
+    "animation": [
+      "Move its empty tile into the foreground without filling it during the outline."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The outline keeps identification, estimation and uncertainty in the same sequence.",
+    "talk": [
+      "A missing row and a blank value can both leave a gap.",
+      "Mark where it is before choosing a method.",
+      "A longer gap gives us less information about its interior."
+    ],
+    "plan_refs": [
+      "4.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "bridge",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "The tiles beside a covered tile give clues.",
+    "text": [],
+    "labels": [
+      "Left tile",
+      "Covered tile",
+      "Right tile"
+    ],
+    "visual": "Five square mosaic slots in a strip, with fixed left and right tiles in shades numbered 2 and 10. Put an opaque lid over one middle tile and have a tint strip nearby.",
+    "animation": [
+      "On arrival the reference mosaic rests on the bench with two coloured neighbour tiles and an opaque lid balanced on the lip of the middle slot.",
+      "Place the opaque lid over the centre slot while leaving the two coloured neighbour tiles in view at either side.",
+      "Slide a copy of the left shade into a clear pocket over the lid, then exchange it for the right shade.",
+      "Take a shade from between the two colours and place it over the lid, then lift the lid to reveal a different shade."
+    ],
+    "controls": "",
+    "data": "illustration; tile shades represent candidate readings",
+    "rationale": "The slots stand for places in the record, visible shades for known values, and the lid for information the observations cannot provide.",
+    "talk": [
+      "A slot can exist even when its value is unknown.",
+      "Copying and choosing an intermediate shade use different assumptions.",
+      "Tile colour does not have to change smoothly. Our estimate can miss the hidden colour."
+    ],
+    "plan_refs": [
+      "4.3.1",
+      "4.3.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "unobserved-slot",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Missing data leave an expected reading unobserved.",
+    "text": [
+      "Expected 0, 2, 4 ms. Recorded 0, 4 ms.",
+      "4 − 0 = 4 ms; one 2 ms slot is empty."
+    ],
+    "labels": [
+      "Example",
+      "Expected time",
+      "Recorded time"
+    ],
+    "visual": "Two timestamp rails on 0–4 ms. Expected circles at 0, 2, 4, with blue filled recorded circles at 0 and 4 on the lower rail.",
+    "animation": [
+      "Build the expected rail with three evenly spaced slots before any observations arrive in the lower lane.",
+      "Drop the two recorded time stamps beneath their corresponding slots and leave the centre lower ring hollow.",
+      "Stretch a 4 ms bracket from the first recorded dot to the second and point to the skipped interior tick."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative uniform time grid",
+    "rationale": "The time rails let a student tell a true blank apart from a zero-valued observation.",
+    "talk": [
+      "The regular 2 ms schedule is known in this example.",
+      "A zero reading would occupy the slot and have a valid time stamp.",
+      "Some records contain an explicit missing marker instead of omitting the row."
+    ],
+    "plan_refs": [
+      "4.2.1",
+      "4.3.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "forward-value",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Forward fill copies the last known reading.",
+    "text": [
+      "2, blank, 10 mm/s becomes 2, 2, 10 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Earlier reading",
+      "Estimated value"
+    ],
+    "visual": "Three tile slots on a left-to-right rail, with blue at 2, hollow in the middle and blue at 10. Estimates use dashed outlines.",
+    "animation": [
+      "Start with the left tile fixed at 2 and make a dashed copy directly above the original.",
+      "Slide the dashed copy one slot to the right and drop it into the blank without moving either observation.",
+      "Extend a flat connector between the matching tiles so the constant-value assumption becomes visible."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative three-slot readings",
+    "rationale": "One moving copy defines the method through its direction and its constant-value assumption.",
+    "talk": [
+      "The word forward describes the direction of the copy as time advances.",
+      "It can use a past value while new data arrive.",
+      "It can hide a rise during the gap."
+    ],
+    "plan_refs": [
+      "4.3.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "backward-value",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Backward fill copies the next known reading.",
+    "text": [
+      "2, blank, 10 mm/s becomes 2, 10, 10 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Later reading",
+      "Estimated value"
+    ],
+    "visual": "Show the same three tile slots across a left-to-right time rail at t = 0, 1 and 2 s, with a cursor that tracks arrival. Keep the copy arrow hidden.",
+    "animation": [
+      "Advance the cursor across all three slots. The centre ring stays empty as the 10 tile arrives at t = 2 s.",
+      "Move a dashed copy left from the later tile into the centre slot and hold both 10 marks visible.",
+      "Add a flat connector only on the right and put a small clock by the right tile to show its later arrival."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative three-slot readings",
+    "rationale": "Reversing the copy direction isolates the dependence on a future observation.",
+    "talk": [
+      "The method must wait for the next observation.",
+      "It can suit offline reconstruction when the later state is more relevant.",
+      "It can give a false early start to a change."
+    ],
+    "plan_refs": [
+      "4.3.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "straight-fill",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 3,
+    "headline": "Interpolation estimates a value between known neighbours.",
+    "text": [
+      "Linear: x=x₁+(x₂−x₁)(t−t₁)/(t₂−t₁).",
+      "At 1 s: 2+(10−2)×¼ = 4 mm/s."
+    ],
+    "labels": [
+      "Neighbour times t₁, t₂ (s)",
+      "Target time t (s)",
+      "Values x₁, x₂, x (mm/s)"
+    ],
+    "visual": "Draw the straight rising span on axes 0–4 s, 0–10 mm/s, with known endpoints (0, 2) and (4, 10). Set t = 1 s.",
+    "animation": [
+      "Anchor x₁ = 2 and x₂ = 10 at their dots, then stretch the straight line between their tips.",
+      "Move the time cursor from t₁ = 0 to t = 1 and shade one quarter of the horizontal span towards t₂ = 4.",
+      "Lift the rise of eight and the fraction one quarter into the formula, then drop the calculated 4 onto the straight line."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative endpoints and query time",
+    "rationale": "The shaded fraction gives the time expression a physical meaning and the result returns to its own point.",
+    "talk": [
+      "t is the requested time. Its fraction of the way is one quarter here.",
+      "x is the estimated value and x₁ and x₂ are the known values.",
+      "A straight segment assumes a constant rate between the neighbours.",
+      "The next plot puts that assumption against a curved peak."
+    ],
+    "plan_refs": [
+      "4.3.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "missing-peak",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "fill-gap",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A blank near the motor peak has two neighbours.",
+    "text": [
+      "There is no recorded value at 10 ms. Use 8 and 12 ms as the boundaries."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (ms)",
+      "Acceleration (m/s²)"
+    ],
+    "visual": "A first-half-cycle scatter on 0–20 ms and −0.1 to 1.1 m/s² axes. Keep the A value at index 5 hidden. Blue observed dots, one hollow time tick.",
+    "animation": [
+      "Play A sample positions from 0 to 20 ms in 2 ms steps and skip the measurement at index 5.",
+      "Draw a hollow ring on the time axis at 10 ms, deliberately leaving its vertical coordinate blank.",
+      "Enlarge the neighbouring dots at 8 and 12 ms and leave the rest of the scatter fixed."
+    ],
+    "controls": "",
+    "data": "synthetic: A with index 5 masked",
+    "rationale": "Seeing the blank at a real time transfers the tile slot to a sampled record.",
+    "talk": [
+      "Here the expected spacing comes from the 500/s sample schedule.",
+      "The ring at 10 ms marks a time only.",
+      "We know two boundaries and can now make a short-gap estimate."
+    ],
+    "plan_refs": [
+      "4.3.1",
+      "4.3.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "peak-loss",
+    "topic": 3,
+    "kind": "before_after",
+    "concept": "fill-gap",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "The straight estimate sits below the hidden motor reading.",
+    "text": [
+      "10 ms estimate 0.905 m/s². Held-back reading 0.935 m/s²."
+    ],
+    "labels": [
+      "Simulation",
+      "Observed",
+      "Estimate",
+      "Held-back reading"
+    ],
+    "visual": "Stack matched 6–14 ms, 0.65–1.05 m/s² zooms of A; use a blue disk for known values, dashed green diamond for estimate and an amber open circle for validation.",
+    "animation": [
+      "Show the two matched panels with the gap open and a vertical guide for the missing time at 10 ms.",
+      "Draw the green segment from 0.854 at 8 ms to 0.957 at 12 ms on the lower panel.",
+      "Slide the halfway diamond down the 10 ms guide to the green line and label its computed value.",
+      "Reveal the withheld point at 0.935 and the narrow vertical difference without replacing the dashed estimate."
+    ],
+    "controls": "",
+    "data": "synthetic: A index 5 masked, then revealed for validation; compute using unrounded endpoints",
+    "rationale": "Held-back validation makes a small interpolation error visible on a plausible short gap.",
+    "talk": [
+      "The method used only the two neighbouring samples.",
+      "The held-back value is available because we masked this example deliberately.",
+      "Keep the estimate marked so a later peak calculation can distinguish it."
+    ],
+    "plan_refs": [
+      "4.3.3",
+      "4.3.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "centre-copy",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fill-gap",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "Mean fill and median fill replace blanks with a centre.",
+    "text": [
+      "Use observed readings only. Mean fill: 5 mm/s. Median fill: 4.5 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Eight observations",
+      "New blank"
+    ],
+    "visual": "Keep the eight original teaching columns on a 0–10 mm/s scale, with a ninth ring at the right. Use blue outlines for observations and dashed green for the estimate.",
+    "animation": [
+      "Show all eight columns in order and a separate new slot with no blue column over it.",
+      "Collect a contribution from each blue column for 40 ÷ 8, then move the level at five to the empty slot.",
+      "Return the slot to blank, bracket the fourth and fifth ordered columns, and put the halfway mark at 4.5 in the slot."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight teaching readings plus an extra unobserved slot",
+    "rationale": "The repeat display shows which readings supply the constant and preserves the eight-reading comparison.",
+    "talk": [
+      "The extra slot is outside the calculation so we still divide by eight.",
+      "This choice uses a summary and ignores timing.",
+      "Which centre is more sensitive when the rightmost observation grows?"
+    ],
+    "plan_refs": [
+      "4.3.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "fill-centre-shift",
+    "topic": 3,
+    "kind": "limits",
+    "concept": "fill-gap",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2,
+    "headline": "A tall reading can pull one fill value upward.",
+    "text": [
+      "9 → 25 mm/s.",
+      "Mean fill 5 → 7 mm/s. Median fill stays 4.5 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Same blank slot"
+    ],
+    "visual": "Stack copies of the familiar eight columns and the ninth blank on equal 0–26 mm/s axes. Use a blue level line and a purple middle diamond.",
+    "animation": [
+      "Place both candidate heights beside the ninth slot using short guides from the eight observations.",
+      "Raise the last column to 25 on only the lower copy and slide the lower mean estimate from five to seven.",
+      "Leave both middle diamonds at 4.5 and show the same narrow bracket on ordered columns four and five."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings with 25 variant and one additional unobserved slot",
+    "rationale": "The visible movement revisits the topic-one result as a reason to choose a centre carefully.",
+    "talk": [
+      "The median resists a single large value here.",
+      "It still ignores any local rise or fall.",
+      "Both choices can erase a genuine pattern if used across a long gap."
+    ],
+    "plan_refs": [
+      "4.3.4",
+      "4.3.5",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "noon-gap",
+    "topic": 3,
+    "kind": "limits",
+    "concept": "fill-gap",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "An eight-hour gap can hide the warmest part of the day.",
+    "text": [
+      "Noon estimate 25.40 °C. Held-back noon value 26.95 °C.",
+      "The gap hides about 1.55 °C at noon."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (h)",
+      "Temperature (°C)",
+      "Estimate",
+      "Held-back values"
+    ],
+    "visual": "A 0–24 h, 20–28 °C chart of B with indices 49–95 hidden. Keep the 08:00 and 16:00 endpoints visible.",
+    "animation": [
+      "Draw the morning and evening observations in blue and shade the eight-hour span between the two endpoints.",
+      "Stretch a dashed green line across the shaded interval and slide a noon ruler up to 25.40 °C.",
+      "Reveal the withheld orange arc and show the noon difference without replacing the visible estimate."
+    ],
+    "controls": "",
+    "data": "synthetic: B, mask 47 interior samples between 08:00 and 16:00",
+    "rationale": "The test shows how an innocuous near-horizontal fill can erase important warm-period behaviour.",
+    "talk": [
+      "We removed these observations deliberately so we can see the error.",
+      "In use we would not know the orange arc.",
+      "Keep a long gap open or seek another record when the decision depends on a peak."
+    ],
+    "plan_refs": [
+      "4.3.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "time-grid-analogy",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "time-grid",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "An organiser puts uneven arrivals into evenly spaced slots.",
+    "text": [],
+    "labels": [
+      "Arrival pegs",
+      "New slots"
+    ],
+    "visual": "A pegboard above a packing rail with five evenly spaced slots. Four pegs line up and the middle peg arrives late. Use a stripe pattern on any new card.",
+    "animation": [
+      "On arrival five blue pegs wait over an empty packing rail. The five evenly spaced receiving slots are visible at the bottom.",
+      "Bring five blue pegs down one by one, with the middle peg landing a little to the right of its slot.",
+      "Lock the pegs in place above the rail and place a separate striped card at the empty slot below.",
+      "Leave the late peg in its actual location while the striped card moves forward with the equally spaced row."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Pegs stand for observed times, rail slots for target times, and the striped card for a value estimated at a target.",
+    "talk": [
+      "The original pegs keep their locations.",
+      "A new target slot gets its own value.",
+      "This organiser shows timing. The data method also estimates a reading."
+    ],
+    "plan_refs": [
+      "4.3.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "regular-time",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "time-grid",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Resampling puts values at a new set of times.",
+    "text": [
+      "A regular grid uses equal steps.",
+      "10:10 + 10 min = 10:20. Estimate its value from neighbours."
+    ],
+    "labels": [
+      "Example",
+      "New time",
+      "Equal step"
+    ],
+    "visual": "Use parallel rails from 10:10 to 10:30. On top place observed times 10:10, 10:25 and 10:30; on the bottom put ticks at 10:10, 10:20 and 10:30.",
+    "animation": [
+      "Anchor both rails at 10:10 and walk a ten-minute bracket along the lower rail twice.",
+      "Drop the observed pegs straight to the two exact matches and hold the 10:25 peg on its original upper rail.",
+      "Raise a striped 10:20 card from the lower slot and run two thin guides to the observations that bracket it."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative timestamp rails",
+    "rationale": "Separating the time grid from the values gives a definition students can use before calculating any interpolation.",
+    "talk": [
+      "Resampling can use different methods. Here we use linear interpolation when needed.",
+      "New times are chosen before estimating values.",
+      "An exact match keeps its observed value in this example."
+    ],
+    "plan_refs": [
+      "4.3.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "room-time-grid",
+    "topic": 3,
+    "kind": "before_after",
+    "concept": "time-grid",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2,
+    "headline": "The room logger gets a value at each ten-minute tick.",
+    "text": [
+      "12:00 estimate 26.902 °C from 11:50 and 12:05.",
+      "The 12:05 observation stays in the raw record."
+    ],
+    "labels": [
+      "Simulation",
+      "Raw times",
+      "Target times",
+      "Temperature (°C)"
+    ],
+    "visual": "Stack traces on 11:40–12:20 and 26.7–27.2 °C axes. Use B indices 70–74 and label the middle observation late by 5 min in the upper plot.",
+    "animation": [
+      "Reveal raw intervals of 10, 15, 5 and 10 min above the upper dots and keep the 12:05 dot fixed.",
+      "Tick the lower rail at every ten minutes and transfer only the four observations whose actual times match.",
+      "Sweep a 12:00 cursor through two thirds of the 11:50→12:05 interval and land a dashed diamond at 26.902 °C."
+    ],
+    "controls": "",
+    "data": "synthetic: B indices 70–74; move index 72 time to 12:05, use linear interpolation for the target",
+    "rationale": "The before and after make clear how a stable time base can contain an estimated value.",
+    "talk": [
+      "The elapsed fraction is ten minutes out of fifteen.",
+      "Keep the original time stamp and value for audit.",
+      "A regular time base is convenient, but cannot add missing evidence."
+    ],
+    "plan_refs": [
+      "4.2.7",
+      "4.3.6",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

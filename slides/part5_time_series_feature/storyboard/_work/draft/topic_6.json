@@ -1,0 +1,566 @@
+[
+  {
+    "topic": 6,
+    "id": "order-outline",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Order and repetition",
+    "text": [
+      "Count values or short patterns. Shift a copy when the question is repetition."
+    ],
+    "labels": [],
+    "visual": "Blue frame highlights stencil card, prior cards full and future cards at 40% including drawings.",
+    "animation": [
+      "Move the stencil one spacing against a row of printed marks."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The outline separates variety of values, variety of order and the spacing of repetitions.",
+    "talk": [
+      "Start with counts in bins.",
+      "Then count patterns of adjacent samples.",
+      "Finish by comparing samples with a shifted copy."
+    ],
+    "plan_refs": [
+      "5.6"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 6,
+    "id": "why-shannon",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn Shannon entropy? A battery study used it in a warning system.",
+    "text": [
+      "A vehicle study reported about 10 minutes of advance warning in its verification.",
+      "The method used reconstructed voltages and sliding-window entropy."
+    ],
+    "labels": [
+      "Reconstructed voltage",
+      "About 10 min",
+      "Schematic"
+    ],
+    "visual": "A battery icon leads to two processing cards, then a reported lead-time bracket. No sample vehicles or alarm outcome shown.",
+    "animation": [
+      "Open the abstract’s lead-time bracket beside the battery icon and keep the display labelled as the reported verification. [Text 1]",
+      "Unfold the reconstructed-voltage and entropy stages before the report tag, leaving the input and finding together. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E17; abstract only, count and warning reference unspecified",
+    "rationale": "The pipeline motivates measuring how unpredictable a group of readings is without assigning all warning performance to the feature.",
+    "talk": [
+      "The abstract does not state how many vehicles were in the verification.",
+      "The result belongs to the whole pipeline.",
+      "Keep this distinct from the retrospective accident in the opening."
+    ],
+    "plan_refs": [
+      "5.6.1"
+    ],
+    "evidence": [
+      "E17"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 6,
+    "id": "cups-and-balls",
+    "kind": "analogy",
+    "concept": "amplitude-entropy",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "Four equally filled cups make the next label harder to guess.",
+    "text": [
+      "Concentrating all the balls in one cup makes the label certain."
+    ],
+    "labels": [
+      "Four cups",
+      "Eight balls"
+    ],
+    "visual": "Four labelled cups with removable fronts and eight same-size balls, starting two in each cup. No sound.",
+    "animation": [
+      "Open the cup fronts and point to the identical pairs. Put a question mark above the hidden draw slot.",
+      "Move all eight balls to the first cup and replace the question mark with the label for that cup. [Text 1]",
+      "Fan out the other empty cups and keep their labels visible so the set of available outcomes remains the same. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The cups are amplitude bins and the ball proportions are probabilities. A hidden draw stands for an independent value picked from the record.",
+    "talk": [
+      "Equal groups give no preferred label.",
+      "One full cup makes the label certain.",
+      "The game ignores the original order of drawing, just as this histogram-based calculation does."
+    ],
+    "plan_refs": [
+      "5.6.1"
+    ],
+    "evidence": [],
+    "remember": "Shannon entropy is higher when bin probabilities are spread more evenly."
+  },
+  {
+    "topic": 6,
+    "id": "shannon-definition",
+    "kind": "definition",
+    "concept": "amplitude-entropy",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.95,
+    "headline": "Shannon entropy measures how uncertain the next value bin is.",
+    "text": [
+      "H = −Σ p log₂(p), where p is a bin’s sample proportion.",
+      "Four equally filled bins: H = 2 bit. One filled bin: H = 0 bit."
+    ],
+    "labels": [
+      "Bin",
+      "Sample count",
+      "Bits"
+    ],
+    "visual": "Four cup-shaped bin columns with counts 0–8 and a floor for probability tiles. Keep the formula above the tiles.",
+    "animation": [
+      "Turn each group of two out of eight into a probability tile marked one quarter and send it to a term in the sum. [Text 1]",
+      "Combine four equal half-bit tiles into two bits, then gather the samples into one bin and bring its result to zero. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: two assigned teaching distributions",
+    "rationale": "Matching cups to terms links the equation to the uncertainty comparison students just saw.",
+    "talk": [
+      "Each term is the probability times the surprise of its bin.",
+      "A bin with zero probability contributes zero by convention.",
+      "Here signal entropy is about unpredictability of values, separate from entropy in thermodynamics."
+    ],
+    "plan_refs": [
+      "5.6.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "State the binning scheme when interpreting Shannon entropy from a sampled signal."
+  },
+  {
+    "topic": 6,
+    "id": "shannon-signal",
+    "kind": "before_after",
+    "concept": "amplitude-entropy",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.6,
+    "headline": "Uneven bin counts give less uncertainty than equal counts.",
+    "text": [
+      "Four equally filled bins give 2 bit.",
+      "Moving four tokens into one bin gives counts 6, 1, 1, 0 and H = 1.06 bit."
+    ],
+    "labels": [
+      "Amplitude bin",
+      "Sample count",
+      "Entropy bit"
+    ],
+    "visual": "Stack toy records with identical amplitude axes −5 to 5 m/s² and indices 1–8. Start with [−4, 0, 4, 5, −4, 0, 4, 5] in the upper panel, with bins centred at −4, 0, 4 and 5, separated by edges at −2, 2 and 4.5. Lower panel shows [−4, 0, 4, 0, 0, 0, 0, 0] after individual amplitude changes. Both bin strips use counts 0–8.",
+    "animation": [
+      "Copy the upper record into four bin columns of height two and carry its equal proportions to the two-bit result. [Text 1]",
+      "Move samples 4, 5, 7 and 8 to zero in the lower panel. Transfer their four bin tokens and update the result to 1.06 bit. [Text 2]",
+      "Lock the two count axes and trace back from the tall zero bin to the changed sample positions. [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: assigned before and after distributions. The final counts equal those of shared B with one empty bin.",
+    "rationale": "Comparing matched bins before and after four amplitude changes isolates how concentration lowers measured uncertainty.",
+    "talk": [
+      "The bins and the sample count stay fixed.",
+      "The final proportions are 0.75, 0.125, 0.125 and zero.",
+      "Changing the bin edges could change the value. Reordering the samples would leave these counts alone."
+    ],
+    "plan_refs": [
+      "5.6.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Histogram-based entropy can change when bin edges change, even with the same samples."
+  },
+  {
+    "topic": 6,
+    "id": "why-pattern-entropy",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why learn permutation entropy? An arc detector used pattern information.",
+    "text": [
+      "A laboratory solar-arc study reported 98.10% measured-data accuracy for its full detection pipeline."
+    ],
+    "labels": [
+      "Pattern measure",
+      "Other processing",
+      "98.10% overall",
+      "Schematic"
+    ],
+    "visual": "PV panel icon leads into a processing chain with the entropy block nested among unnamed blocks and one score tag.",
+    "animation": [
+      "Build the pipeline from the solar panel onward, with the pattern-entropy block visibly inside one larger bracket.",
+      "Attach 98.10% to the complete bracket and leave the entropy block without a separate score. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E11; laboratory and whole-chain accuracy",
+    "rationale": "The source motivates using an order measure while assigning performance to the full tested chain.",
+    "talk": [
+      "Arc detection concerns a dangerous electrical fault in a system.",
+      "The report used a multiscale version of the measure.",
+      "Our definition stays with a simple three-sample pattern."
+    ],
+    "plan_refs": [
+      "5.6.2"
+    ],
+    "evidence": [
+      "E11"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 6,
+    "id": "drum-orders",
+    "kind": "analogy",
+    "concept": "ordinal-entropy",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "The same drum strengths can play in different orders.",
+    "text": [
+      "One machine always plays soft, medium, loud. Another varies the order."
+    ],
+    "labels": [
+      "Soft",
+      "Medium",
+      "Loud"
+    ],
+    "visual": "Two silent illustrated drum machines, three strength marks shown by vertical bars. Each has a three-beat tray.",
+    "animation": [
+      "Fill both trays with the same bars, then cycle the left tray through the same soft-to-loud sequence twice.",
+      "Reorder the right-hand bars across two cycles, keeping the same three strengths visible in every tray. [Text 1]",
+      "Stack matching sequences in the same slot and leave unmatched ones in separate slots. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Bar heights stand for sample ranks within a short group. Play order maps to an ordinal pattern; no audio is required.",
+    "talk": [
+      "Words soft and loud name relative heights here.",
+      "A machine uses separate beats. Our groups can overlap.",
+      "The measure counts kinds of order rather than exact magnitudes."
+    ],
+    "plan_refs": [
+      "5.6.2"
+    ],
+    "evidence": [],
+    "remember": "Permutation entropy tracks variety in short rank orders of neighbouring samples."
+  },
+  {
+    "topic": 6,
+    "id": "permutation-definition",
+    "kind": "definition",
+    "concept": "ordinal-entropy",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.9,
+    "headline": "Permutation entropy measures uncertainty in short rank patterns.",
+    "text": [
+      "Order 3: rank each group of three samples, then use H = −Σ p log₂(p).",
+      "1, 2, 3, 4, 5, 6 gives one pattern and 0 bit."
+    ],
+    "labels": [
+      "Three-sample group",
+      "Rank 1 < 2 < 3"
+    ],
+    "visual": "Number tiles 1 to 6 along sample indices, coloured brackets and a six-slot pattern tray.",
+    "animation": [
+      "Slide the three-place bracket one index at a time and move copies of the group’s ranks into the pattern tray. [Text 1]",
+      "Stack four ascending cards in the same slot, then put its proportion one into the entropy formula. [Text 2]",
+      "Leave the other five possible slots empty next to the zero answer. [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: shared increasing series",
+    "rationale": "Repeated ranks despite changing values make clear what the measure discards.",
+    "talk": [
+      "Order three refers to the size of each group.",
+      "Six different orders are possible without ties.",
+      "Choose how to handle ties. Here all examples have distinct values within each group."
+    ],
+    "plan_refs": [
+      "5.6.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "With only one observed ordering, permutation entropy is zero even if amplitudes keep changing."
+  },
+  {
+    "topic": 6,
+    "id": "permutation-signal",
+    "kind": "signal",
+    "concept": "ordinal-entropy",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Three observed rank patterns make the order less predictable.",
+    "text": [
+      "4, 7, 9, 10, 6, 11, 3 gives counts 2, 2, 1 of 5.",
+      "H = 1.52 bit. Order-3 maximum = log₂(6) = 2.58 bit."
+    ],
+    "labels": [
+      "Sample index",
+      "Value",
+      "Pattern counts"
+    ],
+    "visual": "Seven stems on indices 1–7 and vertical 0–12. A three-place moving bracket drops cards into six slots labelled by rank sequence.",
+    "animation": [
+      "Sweep the five triples left to right and stack the cards: 123 twice, 231 twice, 213 once. [Text 1]",
+      "Move 2/5, 2/5 and 1/5 from the slots into the three nonzero terms and pin the computed 1.52 to the strip. [Text 2]",
+      "Trace all six slot outlines to show why the theoretical maximum uses six equally likely orders. [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: shared seven-value series, rank strings refer to rank in sample order",
+    "rationale": "Counting the actual triples explains the difference from the single observed pattern.",
+    "talk": [
+      "The third and fifth triples both have ranks 231.",
+      "The fourth triple has ranks 213.",
+      "The maximum is for equal probabilities of all six orders, not necessarily achievable in a five-pattern window."
+    ],
+    "plan_refs": [
+      "5.6.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Permutation entropy depends on pattern length, spacing and how ties are handled."
+  },
+  {
+    "topic": 6,
+    "id": "why-repetition",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn autocorrelation? A waist sensor described walking regularity.",
+    "text": [
+      "A 2011 study compared five people with Parkinson’s disease and five healthy young adults.",
+      "It used waist acceleration to describe step and stride regularity."
+    ],
+    "labels": [
+      "Waist sensor",
+      "Step and stride",
+      "Schematic"
+    ],
+    "visual": "A waist sensor icon points to separate step and stride labels, with two rows of five subject icons below.",
+    "animation": [
+      "Unfold two rows of five neutral participant icons next to the sensor, each with the study group label. [Text 1]",
+      "Slide the step and stride cards out from the sensor’s acceleration tag and leave them beside both groups. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E40; method and sample, groups differ in age",
+    "rationale": "The rate and regularity task needs information about spacing that an amplitude summary cannot retain.",
+    "talk": [
+      "The study reported group differences in its data.",
+      "The groups also differ in age.",
+      "This is an illustration of the feature’s job, not a diagnostic rule."
+    ],
+    "plan_refs": [
+      "5.6.3"
+    ],
+    "evidence": [
+      "E40"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 6,
+    "id": "stencil-repeat",
+    "kind": "analogy",
+    "concept": "repetition",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "A shifted stencil lines up once per repeat.",
+    "text": [
+      "At one spacing the matching marks line up again."
+    ],
+    "labels": [
+      "Fixed strip",
+      "Moving stencil"
+    ],
+    "visual": "A base strip alternates dark star and pale circle. A transparent second strip carries the same marks.",
+    "animation": [
+      "Start the stencil directly over the fixed strip and show corresponding outlines coinciding.",
+      "Move it one slot right so circles meet stars, then move another slot until the pairs match again. [Text 1]",
+      "Hold at the recovered match and bracket the two-slot travel below both strips. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The shift is a sample delay and matching marks represent similar values at that delay. Shorter strips have fewer overlapping pairs.",
+    "talk": [
+      "One slot breaks the match and two restore it.",
+      "The ends no longer overlap after shifting.",
+      "Real signals have weights and may not repeat perfectly."
+    ],
+    "plan_refs": [
+      "5.6.3"
+    ],
+    "evidence": [],
+    "remember": "A repeat interval can appear as alignment when a shifted copy meets the original."
+  },
+  {
+    "topic": 6,
+    "id": "lag-definition",
+    "kind": "definition",
+    "concept": "repetition",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.35,
+    "headline": "Lag is the amount by which a copy is shifted.",
+    "text": [
+      "A lag of 2 samples at 1 kHz equals 2 ms."
+    ],
+    "labels": [
+      "Fixed copy",
+      "Lag 2 samples"
+    ],
+    "visual": "Two tiled rulers, indices 1–6 and 1 ms per slot. A blue original stays fixed while an amber copy shifts right.",
+    "animation": [
+      "Start with both index-one tiles aligned at the left edge and draw a shared sample clock along the rulers.",
+      "Move the amber strip two sample positions to the right, then turn the two one-millisecond intervals into a bracket. [Text 1]",
+      "Leave the overlapped region in full colour and outline the end tiles where a pair is unavailable. [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: six positions and assigned teaching sample period",
+    "rationale": "A specific unit conversion separates shift measured in samples from elapsed time.",
+    "talk": [
+      "The number of slots is an index difference.",
+      "Multiply by sample period for time.",
+      "Part 10 goes deeper into shift conventions and correlation."
+    ],
+    "plan_refs": [
+      "5.6.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Lag in samples becomes seconds after multiplication by the sampling period."
+  },
+  {
+    "topic": 6,
+    "id": "autocorrelation-definition",
+    "kind": "definition",
+    "concept": "repetition",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.9,
+    "headline": "Autocorrelation compares a signal with a shifted copy of itself.",
+    "text": [
+      "Here average pair products of overlapping, zero-mean samples.",
+      "For +1, −1, +1, −1: lag 1 gives −1. Lag 2 gives +1."
+    ],
+    "labels": [
+      "Fixed trace",
+      "Shifted copy",
+      "Pair average"
+    ],
+    "visual": "Two four-position strips with values +1,−1,+1,−1 on a ±1 ruler; a product tray under each paired position.",
+    "animation": [
+      "Put one amber copy below the blue original and mark the product slots in their shared span. [Text 1]",
+      "Slide it one position, sending three negative products into the tray, then move two positions for two positive products. [Text 2]",
+      "Place the minus-one and plus-one result marks at lags one and two on a small linked ruler. [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: alternating unit teaching samples, overlap average convention",
+    "rationale": "Alternating matching and opposing signs make the arithmetic and the recurrence visible together.",
+    "talk": [
+      "We chose a simple overlap average here. Other conventions normalise differently.",
+      "The score at a nonzero shift can flag repetition.",
+      "Part 10 treats correlation in more depth."
+    ],
+    "plan_refs": [
+      "5.6.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Autocorrelation measures similarity to a delayed copy, using a stated centring and scaling convention."
+  },
+  {
+    "topic": 6,
+    "id": "autocorrelation-signal",
+    "kind": "signal",
+    "concept": "repetition",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.65,
+    "headline": "A repeating trace lines up at its repeat spacing.",
+    "text": [
+      "For six alternating ±1 samples, lag 1 opposes and lag 2 matches.",
+      "At larger lags, fewer pairs overlap."
+    ],
+    "labels": [
+      "Sample index",
+      "Overlap",
+      "Pair products"
+    ],
+    "visual": "Alternating +1,−1,+1,−1,+1,−1 samples at 1–6. Fixed axis ±1 in each of two panels. Mark the overlapping products below.",
+    "animation": [
+      "Put the amber overlay one position right and mark five opposing pairs with minus tags. Keep the fixed trace on its ruler.",
+      "Slide to two positions and replace the marks with four matching plus tags. [Text 1]",
+      "Slide to four positions and leave only two paired positions outlined, both still matching. [Text 2] [Remember]"
+    ],
+    "controls": "Lag slider 0–4 samples; start at 1",
+    "data": "synthetic: six assigned alternating samples",
+    "rationale": "The sample pairing shows both the repeat and why very large lags use less support.",
+    "talk": [
+      "The repeat spacing is two samples in this signal.",
+      "Four samples gives one more repeat interval but fewer pairs.",
+      "A periodic-looking peak from a very short overlap deserves caution."
+    ],
+    "plan_refs": [
+      "5.6.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A positive peak at a nonzero lag can suggest repetition. Check how many samples support it."
+  },
+  {
+    "topic": 6,
+    "id": "order-limits",
+    "kind": "limits",
+    "concept": "repetition",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "The same record can answer three different questions about order.",
+    "text": [
+      "Choose value uncertainty, pattern uncertainty or repeat spacing to match the decision."
+    ],
+    "labels": [
+      "Amplitude bins",
+      "Rank patterns",
+      "Repeat spacing"
+    ],
+    "visual": "One schematic sample strip and three summary drawers, each with a distinct icon. No numerical result.",
+    "animation": [
+      "Pull each drawer out just far enough to show a bin stack, a three-rank card or two aligned trace copies.",
+      "Trace the three drawers back to the same sample strip, and keep each icon distinct as the statement appears. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Students carry forward three specific questions instead of treating these measures as interchangeable.",
+    "talk": [
+      "Shannon entropy of amplitude bins ignores order.",
+      "Permutation entropy keeps local rank information.",
+      "Autocorrelation asks about alignment across shifts.",
+      "Next we combine measures to make a decision."
+    ],
+    "plan_refs": [
+      "5.6.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Choose the summary by whether the decision needs values, local order or repeat timing."
+  }
+]

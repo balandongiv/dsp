@@ -1,0 +1,766 @@
+[
+  {
+    "id": "analysis-outline",
+    "topic": 5,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Reading image values",
+    "text": [
+      "Count shades to see what an image contains. Change values or keep a region to suit the next task."
+    ],
+    "labels": [],
+    "visual": "Six-card blue panel with the fifth card expanded into four shade stacks and a rectangle over a leaf. Last card at 40%.",
+    "animation": [
+      "Keep the first five cards at full opacity and lift the little groups of squares out of the fifth card.",
+      "Place the crop rectangle over the leaf icon next to the groups as the takeaway comes in. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of image-analysis choices.",
+    "rationale": "The outline shows the distinction between describing a picture and changing the input to a later decision.",
+    "talk": [
+      "Counting shades can reveal things that are hard to see by eye.",
+      "A crop changes what is included.",
+      "We will keep following the same leaf."
+    ],
+    "plan_refs": [
+      "3.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "why-typical-levels",
+    "topic": 5,
+    "kind": "why",
+    "concept": "tile-counts",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn intensity distributions? Typical CT levels helped a model.",
+    "text": [
+      "In a 2023 study, giving a model typical lesion intensities raised average precision for detecting kidney tumours from 64.6% to 75.5%."
+    ],
+    "labels": [
+      "Schematic",
+      "Average precision",
+      "Baseline",
+      "With intensity guidance"
+    ],
+    "visual": "Two horizontal bars with 0–100% common scale and a small guidance card above the second bar.",
+    "animation": [
+      "Show both empty bar tracks with the average-precision scale shared underneath and the CT indicator fixed above.",
+      "Move the guidance card toward the second track and extend both bars to their reported values. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E42, study abstract, reported average-precision result for kidney tumours.",
+    "rationale": "An intensity pattern can contain information relevant to a model even when it is too simple to say where a lesion is.",
+    "talk": [
+      "Average precision is the study metric.",
+      "The two numbers are not the percentages of tumours found.",
+      "We can count which levels are common in our teaching leaf without a model."
+    ],
+    "plan_refs": [
+      "3.5.1"
+    ],
+    "evidence": [
+      "E42"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "sort-grey-tiles",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "tile-counts",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Sorting tiles by shade shows which shade is common.",
+    "text": [],
+    "labels": [
+      "Same shade",
+      "Number of tiles"
+    ],
+    "visual": "A small loose set of tiles from a preview of the leaf crop at left and four empty shade slots on the right.",
+    "animation": [
+      "Show the crop preview flat, with one removable copy of each tile and thin outlines around four shade slots.",
+      "Carry copied tiles of the same shade to their matching slot, stacking them from the floor upward.",
+      "Keep the original fixed while the sorted columns stand on one baseline and compare their heights. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration using removable copies of the running leaf crop.",
+    "rationale": "Each tile is one pixel, its shade selects a slot and the height is the number of pixels with that shade.",
+    "talk": [
+      "The original layout stays unchanged while we sort copies.",
+      "The columns keep the counts while losing the addresses.",
+      "A real count can be done without moving the stored values."
+    ],
+    "plan_refs": [
+      "3.5.1",
+      "3.5.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Counting tiles by shade tells how common each value is while dropping its location."
+  },
+  {
+    "id": "leaf-shade-distribution",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "tile-counts",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "An intensity distribution tells how common each image level is.",
+    "text": [
+      "In rows 3–6 and columns 3–6, 8 of the 16 squares have value 176.",
+      "Its share is 8 ÷ 16 = 1/2."
+    ],
+    "labels": [
+      "Simulation",
+      "Selected square",
+      "Level 176"
+    ],
+    "visual": "The original leaf with a 4 by 4 selection frame. Beside it are four labelled shade trays for 16, 144, 176 and 208.",
+    "animation": [
+      "Trace the selected rows and columns, then move copies of all 16 squares into trays while the original stays on the left.",
+      "Highlight the eight 176 tiles and lift the selected count and total into the fraction. [Text 1] [Text 2]",
+      "Put the half-share tag beside the 176 tray and keep the other three trays visible. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf crop, rows 3–6 and columns 3–6; shade counts 1, 3, 8, 4.",
+    "rationale": "The selected square is small enough to count, preparing the graphical view of the entire image.",
+    "talk": [
+      "A distribution can use counts or shares.",
+      "One shade accounts for half this selected region.",
+      "Including the whole bench would change the distribution."
+    ],
+    "plan_refs": [
+      "3.5.1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Specify the image region when describing how common a level is."
+  },
+  {
+    "id": "why-count-bars",
+    "topic": 5,
+    "kind": "why",
+    "concept": "tile-counts",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn histograms? A camera can show the preview’s shades.",
+    "text": [
+      "Sony’s FX30 guide describes counts by preview luminance.",
+      "The display changes with exposure compensation and can differ from the final image."
+    ],
+    "labels": [
+      "Schematic",
+      "Preview image",
+      "Count display"
+    ],
+    "visual": "An FX30 camera silhouette, a preview pane and an unscaled example count-display outline with a preview label.",
+    "animation": [
+      "Show the camera preview pane feeding the count display and label both as preview, without drawing a measured exposure. [Text 1]",
+      "Move a schematic exposure-control index and highlight the link to the preview display, keeping the final-image icon separate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E29, Sony ILME-FX30 help guide; schematic interface.",
+    "rationale": "The count display is a familiar tool students can interpret once they know what its axes mean.",
+    "talk": [
+      "Luminance is a light-to-dark quantity used in the preview.",
+      "The manual pairs end peaks with over- or underexposed areas.",
+      "The display gives evidence about the preview, which may differ from the saved image."
+    ],
+    "plan_refs": [
+      "3.5.2"
+    ],
+    "evidence": [
+      "E29"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "shade-count-chart",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "tile-counts",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "A histogram plots counts against value ranges.",
+    "text": [
+      "For the 4 × 4 leaf region, shades 16, 144, 176 and 208 have counts 1, 3, 8 and 4."
+    ],
+    "labels": [
+      "Simulation",
+      "Shade code",
+      "Pixel count"
+    ],
+    "visual": "A horizontal 0–255 code ruler below an empty chart and a vertical count axis 0–8. Use unit-wide bins, with callouts for four nonzero bins.",
+    "animation": [
+      "Expose the full code scale and count axis, and show the four nonempty shade trays next to the chart.",
+      "Lift their stacks to the four corresponding code positions and mark the heights on the shared vertical axis. [Text 1]",
+      "Leave the remaining bins on the zero baseline and match the tallest column to its eight source squares. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic crop counts 1, 3, 8 and 4; chart bins centred on integer codes.",
+    "rationale": "The movement from sorted tiles to labelled axes teaches how to read the bars rather than treating them as a thumbnail of the picture.",
+    "talk": [
+      "The horizontal location is a shade level.",
+      "The vertical height is the number of positions in the bin.",
+      "A wider bin could group several levels together."
+    ],
+    "plan_refs": [
+      "3.5.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A histogram gives counts by value, with no address information."
+  },
+  {
+    "id": "why-reading-histograms",
+    "topic": 5,
+    "kind": "why",
+    "concept": "tile-counts",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why interpret a histogram? A white plate should look light.",
+    "text": [
+      "A National Park Service guide shows that a light subject can have many counts near 255.",
+      "Once highlight detail is clipped, it cannot be recovered from that image."
+    ],
+    "labels": [
+      "Schematic",
+      "White plate",
+      "Highlight end"
+    ],
+    "visual": "A white plate outline beside a schematic count graph with an unnumbered height axis and a 255 endpoint on the value axis.",
+    "animation": [
+      "Place the white plate next to the schematic count display and shade the near-right range without drawing measured counts. [Text 1]",
+      "Draw a separate clipping symbol exactly at the right endpoint and leave the plate example fixed. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E30, National Park Service museum photography guide; qualitative schematic.",
+    "rationale": "The guide separates expected subject brightness from a real loss at the ends of the code scale.",
+    "talk": [
+      "The subject tells us what a plausible count pattern looks like.",
+      "Lots of bright values by themselves do not prove overexposure.",
+      "Clipping makes distinct inputs share the same stored endpoint."
+    ],
+    "plan_refs": [
+      "3.5.3"
+    ],
+    "evidence": [
+      "E30"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "whole-leaf-or-region",
+    "topic": 5,
+    "kind": "signal",
+    "concept": "tile-counts",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "A dark peak can come from the background.",
+    "text": [
+      "Full leaf image: 41 of 64 values are 16.",
+      "The selected 4 × 4 region has only one value of 16."
+    ],
+    "labels": [
+      "Simulation",
+      "Shade code",
+      "Pixel count"
+    ],
+    "visual": "Aligned 0–255 histograms with a common 0–44 count scale; upper uses the full leaf, lower uses the selected region.",
+    "animation": [
+      "Show the full image and build its four columns, highlighting the tall one at 16 while the bench tiles glow. [Text 1]",
+      "Close the selection frame on rows and columns 3–6, then move the four crop counts into the lower histogram. [Text 2]",
+      "Link the remaining lower bar at 16 to the hole, leaving both charts on the same vertical scale. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf counts 41, 9, 10, 4 and crop counts 1, 3, 8, 4.",
+    "rationale": "Comparing a region with its surroundings shows why interpretation needs the image and a region definition.",
+    "talk": [
+      "The bench accounts for forty of the forty-one dark squares.",
+      "The hole is the one dark square inside the crop.",
+      "The tall full-image bar is expected and does not establish poor exposure."
+    ],
+    "plan_refs": [
+      "3.5.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Read the histogram together with the subject and the region that supplied the counts."
+  },
+  {
+    "id": "why-expand-levels",
+    "topic": 5,
+    "kind": "why",
+    "concept": "rubber-scale",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn contrast adjustment? An enhancement did not improve a test.",
+    "text": [
+      "A 2022 eyelid-gland study compared two devices. Its contrast enhancement gave no statistically significant segmentation improvement in the reported comparisons."
+    ],
+    "labels": [
+      "Schematic",
+      "Image processing",
+      "Segmentation comparison"
+    ],
+    "visual": "Two device icons, each feeding an evaluation card. Use no performance bars or example gland boundaries.",
+    "animation": [
+      "Show the two device symbols and place the enhancement card next to the study’s evaluation panel.",
+      "Connect the method to the comparison result card and leave its statement beside the two devices. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E25, abstract and result table text, small meibomian-gland study.",
+    "rationale": "The source gives a reason to test enhancement against task performance instead of judging appearance alone.",
+    "talk": [
+      "Segmentation means marking a region in an image.",
+      "The tested method was CLAHE, a local enhancement.",
+      "Our simple stretch is a separate operation illustrated on the leaf."
+    ],
+    "plan_refs": [
+      "3.5.4"
+    ],
+    "evidence": [
+      "E25"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "stretch-leaf-range",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "rubber-scale",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Contrast stretching spreads selected input levels across a wider range.",
+    "text": [
+      "Map L = 16 to 0 and H = 208 to 255.",
+      "For input x = 144, output y = round(255 × (x − L) ÷ (H − L)) = 170."
+    ],
+    "labels": [
+      "Simulation",
+      "Input x",
+      "Output y"
+    ],
+    "visual": "Paired 0–255 rulers with 16 and 208 pinned above and 0 and 255 below. Use the two jaws from the rubber band scene.",
+    "animation": [
+      "Move the 16 and 208 endpoint tags to their lower destinations and extend guide lines so their mapping remains visible. [Text 1]",
+      "Lift the 144 input and both endpoint tags into the formula, then move the answer tag 170 to the lower ruler. [Text 2]",
+      "Trace the original and new shade positions with separate lines and hold each end of the mapping steady. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf, uniform linear scaling using observed endpoints and rounding.",
+    "rationale": "Unlike a gain chosen directly, this method calculates its gain from two selected levels.",
+    "talk": [
+      "L is the low input endpoint and H the high one. We map that chosen range to 0–255.",
+      "Round to the nearest stored integer. When exactly halfway, choose the higher integer.",
+      "Values outside the selected input range would clip at the destination ends."
+    ],
+    "plan_refs": [
+      "3.5.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "The chosen endpoints determine the scale of the stretch."
+  },
+  {
+    "id": "leaf-before-after-stretch",
+    "topic": 5,
+    "kind": "before_after",
+    "concept": "rubber-scale",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Stretching the leaf changes shades and keeps their positions.",
+    "text": [
+      "16, 144, 176 and 208 become 0, 170, 213 and 255.",
+      "The same squares carry the new codes."
+    ],
+    "labels": [
+      "Simulation",
+      "Original leaf",
+      "Stretched leaf"
+    ],
+    "visual": "Two identical-size leaf grids with common row and column guides, and paired four-chip shade legends.",
+    "animation": [
+      "Show the original above a matching copy and bring four labelled colour chips onto the edge of each grid.",
+      "Move each original chip to its mapped position on a second 0–255 ruler and update the corresponding lower cells together. [Text 1]",
+      "Trace the hole and one light leaf cell across the two views without moving their row or column. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf with linear stretch outputs 0, 170, 213, 255.",
+    "rationale": "The paired grids show exactly what an intensity remapping changes while keeping the comparison at one spatial scale.",
+    "talk": [
+      "Stretching makes the endpoint difference larger. The exact intermediate result 212.5 rounds up to 213.",
+      "It can also spread unwanted variation.",
+      "Judge whether the changed image serves the decision you care about."
+    ],
+    "plan_refs": [
+      "3.5.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Intensity stretching changes values at existing addresses and cannot add missing detail."
+  },
+  {
+    "id": "why-threshold-score",
+    "topic": 5,
+    "kind": "why",
+    "concept": "threshold-bar",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Why learn thresholding? NASA made two-value cloud masks.",
+    "text": [
+      "A cloud-network score of 0–25 becomes non-cloud.",
+      "Scores from 26 to 255 become cloud in the archive’s mask."
+    ],
+    "labels": [
+      "Schematic",
+      "Network score",
+      "Non-cloud",
+      "Cloud"
+    ],
+    "visual": "A 0–255 score strip and two mask-key squares. Distinct tick marks label 25 and 26.",
+    "animation": [
+      "Draw a boundary after 25 on the score strip and route the inclusive interval 0–25 to the non-cloud key square. [Text 1]",
+      "Route the rest of the score strip to the cloud key and keep the word score attached to the input axis. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E26, NASA Johnson Space Center FAQ; documented threshold on network output.",
+    "rationale": "A real mask shows that the same decision rule can be applied to different inputs.",
+    "talk": [
+      "The input is the network’s score image.",
+      "It is not a direct threshold on the photograph.",
+      "The threshold depends on the score scale and the archive’s goal."
+    ],
+    "plan_refs": [
+      "3.5.5"
+    ],
+    "evidence": [
+      "E26"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "playground-height-bar",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "threshold-bar",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "A height bar puts visitors into two groups.",
+    "text": [],
+    "labels": [
+      "Below bar",
+      "At or above"
+    ],
+    "visual": "A ride entrance with three marker silhouettes, an adjustable horizontal height bar and two holding lanes.",
+    "animation": [
+      "Show three visitors in one queue and lower the bar until the middle visitor is exactly level with it.",
+      "Move the shortest visitor to the below lane and move the visitor at the bar to the at-or-above lane.",
+      "Move the tallest into the same lane as the middle visitor, retaining all three height marks at the entry. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of a threshold rule with a specified equality case.",
+    "rationale": "Height is input value, bar height is the threshold and each lane is a mask class.",
+    "talk": [
+      "The bar is a decision, independent of how much taller a person is once admitted.",
+      "An image has one value at each address.",
+      "State where equality goes before making the decision."
+    ],
+    "plan_refs": [
+      "3.5.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A threshold turns a measured value into one of two classes."
+  },
+  {
+    "id": "threshold-leaf",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "threshold-bar",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Thresholding assigns a class by comparing a value with a cutoff.",
+    "text": [
+      "For input x and cutoff T = 160, output 1 if x ≥ T and 0 otherwise.",
+      "Here 144 gives 0 and 176 gives 1."
+    ],
+    "labels": [
+      "Simulation",
+      "Cutoff T",
+      "Input code"
+    ],
+    "visual": "A vertical 0–255 code ruler and a line at 160 beside the running leaf, with two angled paths to mask classes.",
+    "animation": [
+      "Lay the cutoff line at 160 and move the rule and its two return values onto the paths off the ruler. [Text 1]",
+      "Lift chips 144 and 176 from the leaf, send each along its path and return the two output tags to their source positions. [Text 2]",
+      "Point to the line itself and trace equality along the 1 path before leaving both outcomes visible. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf threshold at 160, with inclusive high class.",
+    "rationale": "Students see the comparison at a single addressed position before judging the whole mask.",
+    "talk": [
+      "The threshold is chosen for the task.",
+      "Our leaf shades lie on both sides.",
+      "Once a code is mapped to 0 or 1, its original shade cannot be read from the mask."
+    ],
+    "plan_refs": [
+      "3.5.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "The cutoff and equality rule decide the class stored at every address."
+  },
+  {
+    "id": "leaf-mask-compromise",
+    "topic": 5,
+    "kind": "before_after",
+    "concept": "threshold-bar",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A cutoff can miss darker parts of the leaf.",
+    "text": [
+      "At T = 160, 14 of 64 positions are marked 1.",
+      "The nine 144-valued leaf squares are excluded."
+    ],
+    "labels": [
+      "Simulation",
+      "Original leaf",
+      "Threshold mask"
+    ],
+    "visual": "Keep matching 8 by 8 original and mask grids aligned, with a gold outline on the nine original leaf cells at 144.",
+    "animation": [
+      "Show both grids with matching coordinates and step the cutoff line into its 160 position at the side.",
+      "Fill the mask’s 14 high-class squares and place the total beside the grid after the cells appear. [Text 1]",
+      "Outline the nine 144 squares on both views and hold their zero mask outputs alongside their original shade. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf at cutoff 160; counts 50 zeros and 14 ones.",
+    "rationale": "The loss is visible in the image even though the original leaf boundary was clear at some dark leaf sites.",
+    "talk": [
+      "The hole stays excluded, which can be desirable.",
+      "Nine darker leaf cells also become zero, which matters if we want the whole leaf.",
+      "Check the mask against the intended class rather than counting its ones alone."
+    ],
+    "plan_refs": [
+      "3.5.5",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "When wanted and unwanted values are near a cutoff, verify the shape of the resulting mask."
+  },
+  {
+    "id": "why-change-image-size",
+    "topic": 5,
+    "kind": "why",
+    "concept": "picture-region",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn resizing and cropping? Resizing affected recognition.",
+    "text": [
+      "A 2021 ImageNet study found that learned resizing improved tested classification metrics over baseline resizing.",
+      "The downscaled images did not necessarily look better to people."
+    ],
+    "labels": [
+      "Schematic",
+      "Input",
+      "Baseline resizing",
+      "Learned resizing"
+    ],
+    "visual": "One input thumbnail outline branching into two smaller thumbnail outlines and a study-finding card.",
+    "animation": [
+      "Send matching input thumbnails down the two method paths, keeping their output boxes the same size.",
+      "Show the study result near the learned branch without plotting performance numbers or inventing particular outputs. [Text 1]",
+      "Hold both smaller frames under the text about human appearance, with no invented visual ranking. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E27, introduction and tables, Talebi and Milanfar; schematic method branches.",
+    "rationale": "Task performance is a reason to think carefully about how we make a small input image.",
+    "talk": [
+      "The study compared resizing strategies.",
+      "Cropping is our adjacent teaching topic and was not tested in that result.",
+      "Compare the two operations using the same source picture."
+    ],
+    "plan_refs": [
+      "3.5.6"
+    ],
+    "evidence": [
+      "E27"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "paper-frame-and-copy",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "picture-region",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "A picture frame and a smaller copy keep different things.",
+    "text": [],
+    "labels": [
+      "Window",
+      "Smaller copy"
+    ],
+    "visual": "A printed leaf on a backing board, a four-sided viewing window, and a separate smaller tray marked for a copy of the whole scene.",
+    "animation": [
+      "Show the full print and have the empty window sit above the tray without obscuring any part of the print.",
+      "Lower the window over the central region so the surrounding print is covered and the part inside stays its original size.",
+      "Slide the window away and place a smaller copy of the full scene in the tray, with its boundaries still identifiable. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of selecting an area versus changing grid size.",
+    "rationale": "Window edges select source coordinates. The smaller tray represents a new sample grid across the whole scene.",
+    "talk": [
+      "A paper copy can blur detail and a digital resizing rule can mix or repeat values.",
+      "The window itself introduces no new samples.",
+      "Look for which edges of the scene survive each operation."
+    ],
+    "plan_refs": [
+      "3.5.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Selecting a region changes the area kept; making a smaller copy changes the number of positions used."
+  },
+  {
+    "id": "crop-central-square",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "picture-region",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Cropping keeps a selected rectangle of the original image.",
+    "text": [
+      "Rows 3–6 and columns 3–6 keep 4 × 4 = 16 values.",
+      "The hole moves from address (4,4) to (2,2) in the crop."
+    ],
+    "labels": [
+      "Simulation",
+      "Selected rows and columns"
+    ],
+    "visual": "The leaf grid and an empty 4 by 4 grid beside it; mark row and column guides on both, starting at one.",
+    "animation": [
+      "Drop a rectangle on the four chosen rows and columns and move both counts into the multiplication line. [Text 1]",
+      "Slide the chosen squares to the new grid as a block and follow the hole across into its newly numbered location. [Text 2]",
+      "Dim the excluded outer region and trace the unchanged 16 value inside the relocated hole cell. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf crop, original rows 3–6 and columns 3–6.",
+    "rationale": "Moving the selected block as one object distinguishes new local coordinates from changed values.",
+    "talk": [
+      "All sixteen copied numbers stay as they were.",
+      "The address origin is now the upper-left of the crop.",
+      "Keep the original coordinates if a later decision needs a location in the full scene."
+    ],
+    "plan_refs": [
+      "3.5.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A crop keeps selected values unchanged and leaves the outside region out of the new image."
+  },
+  {
+    "id": "resize-the-grid",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "picture-region",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Resizing creates a grid with a different width or height.",
+    "text": [
+      "Nearest-neighbour enlargement from 4 × 4 to 8 × 8 repeats each source cell into 2 × 2 output cells."
+    ],
+    "labels": [
+      "Simulation",
+      "4 × 4 crop",
+      "8 × 8 enlargement"
+    ],
+    "visual": "Place the leaf crop and a matching physical-size destination square with twice as many grid divisions in each direction.",
+    "animation": [
+      "Set the four-by-four crop against the new grid and highlight the matching field boundaries before copying any of the numbers.",
+      "Copy one source square to its nearest output positions, then repeat across the grid to form two-by-two blocks. [Text 1]",
+      "Follow the original hole value into its four destinations and keep them bracketed as one original reading. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf crop enlarged by integer replication.",
+    "rationale": "This gives a precise resize method and shows why extra output cells are not extra observations.",
+    "talk": [
+      "Other methods blend values instead of copying one nearest value.",
+      "The crop position here stays fixed while the number of cells changes.",
+      "Enlargement adds no new detail."
+    ],
+    "plan_refs": [
+      "3.5.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Resizing changes the sample grid. Enlargement does not acquire extra observations."
+  },
+  {
+    "id": "same-counts-different-picture",
+    "topic": 5,
+    "kind": "limits",
+    "concept": "tile-counts",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 1.25,
+    "headline": "The same histogram can describe different pictures.",
+    "text": [
+      "Moving values to new positions leaves their counts unchanged.",
+      "A count plot alone cannot locate the hole."
+    ],
+    "labels": [
+      "Simulation",
+      "Original crop",
+      "Rearranged crop"
+    ],
+    "visual": "Two 4 by 4 grids with one shared count chart below; prepare a swap between crop r2c2 and r2c3.",
+    "animation": [
+      "Show the original crop and its shade counts, then copy all sixteen tiles directly to the right-hand grid.",
+      "Swap its two marked neighbours while the shared chart stays fixed, so the dark cell moves to another address. [Text 1]",
+      "Connect the two hole addresses to the same count at level 16 and hold both connections. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic crop with a swap of 16 and 208 at crop r2c2 and r2c3.",
+    "rationale": "A single swap is a proof by example that addresses cannot be recovered from counts.",
+    "talk": [
+      "Both images have one square at 16.",
+      "The position of that square changed.",
+      "Use the image or a location-preserving representation when shape matters."
+    ],
+    "plan_refs": [
+      "3.5.2",
+      "3.5.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A histogram can compare shades, but the picture is needed to locate or trace shapes."
+  }
+]

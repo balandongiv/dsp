@@ -1,0 +1,1 @@
+11.3.7: Search found no opened case supporting onset, duration and band-power comparisons across successive STFT windows together.

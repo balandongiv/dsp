@@ -1,0 +1,465 @@
+[
+ {
+  "topic": 5,
+  "id": "why-waveform-length",
+  "kind": "why",
+  "concept": "",
+  "stage": "Apply",
+  "format": "I",
+  "minutes": 1.1,
+  "headline": "Why learn waveform length? It followed breathing effort in a study.",
+  "text": [
+   "In ten sleepers, this muscle-signal summary tracked breathing effort with R above 0.6.",
+   "It was among the measures least affected by noise.",
+   "Waveform length tracks how much the muscle signal changes in a window."
+  ],
+  "labels": [
+   "10 sleepers",
+   "R above 0.6",
+   "Schematic"
+  ],
+  "visual": "Schematic sleeping figure and electrode with an unscaled recorder and fixed study association. Moves: the chest rises and falls in a gentle even rhythm while the cursor advances right.",
+  "animation": [
+   "[Text 1] The chest rises and falls during a sweep of the unscaled recorder, so students see what effort the study compared.",
+   "[Text 2] Another breath expands the chest while the cursor continues, leaving the noise finding as a fixed report result.",
+   "[Text 3] The recorder keeps advancing as breathing continues, so students connect the summary to accumulated movement in the trace."
+  ],
+  "controls": "",
+  "data": "E41; ten sleepers, abstract and limitations",
+  "rationale": "The breathing signal gives a use for changes between neighbours.",
+  "talk": [
+   "The comparison concerns recordings in ten sleepers.",
+   "The reported link is a study association.",
+   "Our common numbers are teaching examples in acceleration units."
+  ],
+  "plan_refs": [
+   "5.5.1"
+  ],
+  "evidence": [
+   "E41"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 5,
+  "id": "pencil-route",
+  "kind": "analogy",
+  "concept": "adjacent-steps",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.25,
+  "headline": "A pencil can record distance, turns and large moves.",
+  "text": [
+   "Mark what each move adds and where the direction reverses."
+  ],
+  "labels": [
+   "Route",
+   "Turns",
+   "Long move"
+  ],
+  "visual": "Pencil follows five stair platforms with markers beside vertical segments and direction changes. Moves: the pencil travels left to right at a steady pace, climbing or dropping at each step.",
+  "animation": [
+   "[Text 1] The pencil climbs, drops and climbs again, so students compare distances with reversals of direction.",
+   "[Remember] It traces the route again as the longest vertical move takes more travel, so students see why the measures answer different questions."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Vertical moves map to sample differences, rings to reversals and the long outline to a large step.",
+  "talk": [
+   "Only vertical changes count here.",
+   "A diagonal path has a Euclidean length, which we are not using.",
+   "Keep the same route for the other counts."
+  ],
+  "plan_refs": [
+   "5.5.1"
+  ],
+  "evidence": [],
+  "remember": "Neighbouring differences contain size and direction, which support different summaries."
+ },
+ {
+  "topic": 5,
+  "id": "waveform-length-definition",
+  "kind": "definition",
+  "concept": "adjacent-steps",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.7,
+  "headline": "Waveform length adds the magnitudes of adjacent differences.",
+  "text": [
+   "WL = sum of absolute successive differences.",
+   "For S: 2 + 1 + 3 + 1 = 7 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "S at indices 1–5, 0–5 m/s² with a moving frame and vertical difference arrows. Moves: five stems feed left one per beat and absolute differences unfold into a single horizontal total.",
+  "animation": [
+   "[Text 1] The stems enter and successive arrows connect each pair, with negative arrows turning upward to show their magnitude.",
+   "[Text 2] The completed frame sends the four lengths into the total and the result returns beside S.",
+   "[Remember] As S replays, the arrows join end to end again so students see why up and down both increase length."
+  ],
+  "controls": "",
+  "data": "synthetic: shared teaching S; not measured EMG",
+  "rationale": "The moving arrows show why upward and downward changes both add.",
+  "talk": [
+   "This teaching trace uses acceleration units.",
+   "Electrode data use voltage units.",
+   "Longer windows can add more terms."
+  ],
+  "plan_refs": [
+   "5.5.1",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Waveform length measures total absolute vertical change."
+ },
+ {
+  "topic": 5,
+  "id": "waveform-length-signal",
+  "kind": "before_after",
+  "concept": "adjacent-steps",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.3,
+  "headline": "A constant shift leaves the path length unchanged.",
+  "text": [
+   "S and S + 4 both have waveform length 7 m/s².",
+   "The four vertical differences stay the same."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Aligned S and S + 4 on 0–9 m/s², with a five-sample frame on each replay. Moves: both streams feed left one stem per beat while the amber copy rises by four units.",
+  "animation": [
+   "[Text 1] Both traces fill and feed their absolute differences into the separate live totals, so students see their completed lengths match.",
+   "[Text 2] The amber trace lifts with its arrows still attached, so students see each arrow retain its length.",
+   "[Remember] The five stems travel through both frames again and the totals settle together, showing what the offset leaves unchanged."
+  ],
+  "controls": "",
+  "data": "synthetic: shared S plus a constant teaching offset",
+  "rationale": "The shift leaves adjacent changes intact and explains the offset independence.",
+  "talk": [
+   "Both endpoints travel upward together.",
+   "Subtraction cancels a constant offset.",
+   "Noise can still add path length."
+  ],
+  "plan_refs": [
+   "5.5.1",
+   "LO2",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "A constant offset cancels from all adjacent differences."
+ },
+ {
+  "topic": 5,
+  "id": "why-turns",
+  "kind": "why",
+  "concept": "",
+  "stage": "Apply",
+  "format": "I",
+  "minutes": 1.15,
+  "headline": "Why learn slope sign changes? A study used them for typing.",
+  "text": [
+   "Three people typed Korean text using leg muscles.",
+   "Three measures including slope sign changes recognised five commands with 90% mean accuracy.",
+   "Slope sign changes describe local reversals in a muscle signal."
+  ],
+  "labels": [
+   "3 participants",
+   "5 commands",
+   "Mean 90%",
+   "Schematic"
+  ],
+  "visual": "Schematic leg with electrode overlay and a fixed statement of the combined study result. Moves: the lower leg flexes and extends at an even illustrative pace while an unscaled cursor sweeps right.",
+  "animation": [
+   "[Text 1] The leg flexes as the cursor traces an unscaled channel, so students locate the muscle measurement.",
+   "[Text 2] The leg extends and the cursor keeps running while students read the combined recognition finding.",
+   "[Text 3] The leg flexes again as the cursor advances, so students connect the shape of the signal to a feature that counts reversals."
+  ],
+  "controls": "",
+  "data": "E42; combined result from three healthy participants",
+  "rationale": "A count of direction changes supplies one input to a control task.",
+  "talk": [
+   "The participants were healthy.",
+   "The result combines three measures.",
+   "The report gives no isolated accuracy for the count here."
+  ],
+  "plan_refs": [
+   "5.5.2"
+  ],
+  "evidence": [
+   "E42"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 5,
+  "id": "slope-change-definition",
+  "kind": "definition",
+  "concept": "adjacent-steps",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.65,
+  "headline": "Slope sign changes count reversals in successive differences.",
+  "text": [
+   "SSC counts adjacent steps with opposite nonzero signs.",
+   "S: +2, −1, +3, −1 gives 3 reversals before any threshold."
+  ],
+  "labels": [
+   "Step direction",
+   "Turn count"
+  ],
+  "visual": "S at 0–5 m/s² with a sliding stencil over adjacent differences. Moves: S feeds left one stem per beat and paired difference arrows flip direction at each reversal.",
+  "animation": [
+   "[Text 1] The stencil advances across two adjacent steps and sends opposed arrows down to the count, so students see what qualifies.",
+   "[Text 2] The full S window sends all four step directions past the stencil and the three reversals accumulate beside it.",
+   "[Remember] A fresh replay repeats the changes in direction, so students distinguish turns from crossings of zero."
+  ],
+  "controls": "",
+  "data": "synthetic: shared S without threshold",
+  "rationale": "The separate step strip focuses on direction instead of on crossing the zero line.",
+  "talk": [
+   "All S readings are positive.",
+   "This count still finds three turns.",
+   "Zero differences do not count as a sign in this rule."
+  ],
+  "plan_refs": [
+   "5.5.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Slope sign changes count turns even when the whole signal lies above zero."
+ },
+ {
+  "topic": 5,
+  "id": "deadband-definition",
+  "kind": "definition",
+  "concept": "adjacent-steps",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.45,
+  "headline": "A deadband ignores steps below a chosen magnitude.",
+  "text": [
+   "With threshold 2 m/s², both steps at a turn must reach 2.",
+   "S has 0 qualifying turns at that setting."
+  ],
+  "labels": [
+   "Step magnitude",
+   "Threshold 2"
+  ],
+  "visual": "S and its magnitude bars 2, 1, 3, 1 below a horizontal threshold at two. Moves: the trace feeds left at one stem per beat while adjacent bar pairs slide under the threshold ruler.",
+  "animation": [
+   "[Text 1] Adjacent magnitude bars travel under the ruler and each pair tests both tips, so students locate an undersized neighbour.",
+   "[Text 2] The last candidate pair passes the ruler and no turn makes it into the completed tally, so students can check why.",
+   "[Remember] The four bars feed across the ruler again, showing how one short step suppresses a turn."
+  ],
+  "controls": "",
+  "data": "synthetic: shared S and a teaching threshold",
+  "rationale": "Checking both neighbours distinguishes this rule from counting large individual steps.",
+  "talk": [
+   "The threshold has the unit of the difference.",
+   "Equality qualifies in this convention.",
+   "A threshold can quiet small flips due to noise."
+  ],
+  "plan_refs": [
+   "5.5.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "For this SSC rule, count a reversal only when both steps meet the threshold."
+ },
+ {
+  "topic": 5,
+  "id": "turns-signal",
+  "kind": "signal",
+  "concept": "adjacent-steps",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.4,
+  "headline": "Small reversals can disappear as the threshold rises.",
+  "text": [
+   "S gives 3, 0 and 0 reversals at thresholds 1, 2 and 3 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²",
+   "Accepted turn"
+  ],
+  "visual": "S with live threshold and marked candidates at samples 2–4. Moves: the trace feeds left one stem per beat while the threshold ruler rises in discrete steps.",
+  "animation": [
+   "[Text 1] S fills at the starting rail and its three turns feed the tally; lifting the rail and replaying suppresses them as undersized neighbours pass.",
+   "[Remember] The same arrows keep reversing under the selected rail, so students see that the threshold changes which turns count."
+  ],
+  "controls": "Threshold 1–3 m/s² in steps of 1; start at 1",
+  "data": "synthetic: shared S and assigned thresholds",
+  "rationale": "The waveform keeps its turns while the chosen convention changes which ones count.",
+  "talk": [
+   "Threshold one accepts equality.",
+   "Two removes all three in this record.",
+   "A large threshold can discard valid activity."
+  ],
+  "plan_refs": [
+   "5.5.2",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "Higher thresholds can suppress noise counts and reject meaningful reversals."
+ },
+ {
+  "topic": 5,
+  "id": "why-large-steps",
+  "kind": "why",
+  "concept": "",
+  "stage": "Apply",
+  "format": "I",
+  "minutes": 1.1,
+  "headline": "Why learn Willison amplitude? It helped with fewer muscle channels.",
+  "text": [
+   "A comparison reported better hand-movement recognition with few channels and a moving arm.",
+   "Counting larger changes gives the recogniser a feature from each available channel."
+  ],
+  "labels": [
+   "Moving arm",
+   "Few channels",
+   "Schematic"
+  ],
+  "visual": "Moving schematic forearm beside a fixed study note about fewer channels. Moves: the arm sweeps side to side at a gentle pace while its fingers flex and the unscaled muscle cursor advances.",
+  "animation": [
+   "[Text 1] The arm keeps sweeping as the fingers flex and the trace cursor runs, so students see the movement condition in the comparison.",
+   "[Text 2] The forearm continues through its arc as students read why large changes are a usable summary with fewer channels."
+  ],
+  "controls": "",
+  "data": "E12; abstract, applicable to fewer channels and dynamic movement",
+  "rationale": "The thresholded count has a stated use case with the conditions visible.",
+  "talk": [
+   "This compared multiple datasets.",
+   "The abstract reports a benefit under the displayed conditions.",
+   "The benefit cannot be assumed for other settings."
+  ],
+  "plan_refs": [
+   "5.5.3"
+  ],
+  "evidence": [
+   "E12"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 5,
+  "id": "willison-definition",
+  "kind": "definition",
+  "concept": "adjacent-steps",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.65,
+  "headline": "Willison amplitude counts steps at or above a threshold.",
+  "text": [
+   "WAMP = count of absolute differences ≥ threshold.",
+   "S at 3 m/s²: only the step from 2 to 5 qualifies. WAMP = 1."
+  ],
+  "labels": [
+   "Threshold 3",
+   "Qualifying step"
+  ],
+  "visual": "S above four difference bars and a threshold at 3 m/s². Moves: the five readings feed left one stem per beat and each difference extends upward toward the rail.",
+  "animation": [
+   "[Text 1] Each successive difference rises beneath the threshold, so students see which bars touch or exceed it.",
+   "[Text 2] The 2-to-5 difference reaches the rail and sends one count back to the full window as the last step arrives.",
+   "[Remember] Another sweep brings the same large step to the rail, so students see why equality qualifies."
+  ],
+  "controls": "",
+  "data": "synthetic: shared S and threshold three",
+  "rationale": "An exact tie makes the equality convention visible on an individual step.",
+  "talk": [
+   "A downward change of three also qualifies.",
+   "The threshold has a unit, but WAMP is a count.",
+   "A step needs no reversal to qualify."
+  ],
+  "plan_refs": [
+   "5.5.3",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "WAMP counts sufficiently large individual changes regardless of direction."
+ },
+ {
+  "topic": 5,
+  "id": "willison-signal",
+  "kind": "signal",
+  "concept": "adjacent-steps",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.5,
+  "headline": "One step count can change while the path stays fixed.",
+  "text": [
+   "On S, threshold 2 counts 2 steps. Threshold 3 counts 1.",
+   "Waveform length stays 7 m/s²."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²",
+   "Counted step"
+  ],
+  "visual": "S and four linked bars beside a stepped rail and a live path-length ruler. Moves: the recorder feeds left one stem per beat while the rail rises or falls between its two settings.",
+  "animation": [
+   "[Text 1] Two bar tips cross the lower rail on replay and one meets the higher rail, so students compare the completed counts.",
+   "[Text 2] The same four differences keep feeding into the path sum, so students see why its value holds.",
+   "[Remember] The input runs another loop under the selected rail, displaying the count and length together after the frame fills."
+  ],
+  "controls": "Threshold buttons: 2 or 3 m/s²; start at 2",
+  "data": "synthetic: shared S",
+  "rationale": "The independent tile separates tuning a count from changing the signal.",
+  "talk": [
+   "All difference magnitudes stay the same.",
+   "Only the accepted set changes.",
+   "Keep a common threshold when comparing counts."
+  ],
+  "plan_refs": [
+   "5.5.3",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "A threshold change can alter WAMP even with an identical signal."
+ },
+ {
+  "topic": 5,
+  "id": "muscle-limits",
+  "kind": "limits",
+  "concept": "adjacent-steps",
+  "stage": "Evaluate",
+  "format": "G",
+  "minutes": 1.15,
+  "headline": "A large count can come from movement or measurement noise.",
+  "text": [
+   "Retain channel, duration and threshold with the count."
+  ],
+  "labels": [
+   "Trace",
+   "Channel",
+   "Duration",
+   "Threshold"
+  ],
+  "visual": "A schematic forearm and trace window beside the recorded settings. Moves: the forearm flexes steadily while the trace cursor sweeps right and successive steps feed a tally.",
+  "animation": [
+   "[Text 1] The arm flexes as the cursor follows the selected trace and its frame setting, so students locate the source of the count.",
+   "[Remember] The trace replays at the saved threshold as the arm continues moving, so students see the context required to compare counts."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "The metadata make counting results interpretable across recordings.",
+  "talk": [
+   "Two electrodes can see different amplitudes.",
+   "State the threshold in the signal unit.",
+   "Next we describe variety in the recorded patterns."
+  ],
+  "plan_refs": [
+   "5.5.3",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "Report sensor channel, window duration and threshold with movement counts."
+ }
+]

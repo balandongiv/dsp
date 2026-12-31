@@ -1,0 +1,881 @@
+[
+  {
+    "id": "camera-outline",
+    "topic": 2,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Camera to grid",
+    "text": [
+      "A sensor collects light at many positions. Readout sends the readings onward. The converter chooses the stored levels."
+    ],
+    "labels": [],
+    "visual": "Six roadmap cards on blue with a highlighted camera card containing a lens, sensor and four-step shade strip. Future cards sit at 40%.",
+    "animation": [
+      "Show the camera card beside the completed dimensions card.",
+      "Open its lens view and move the bright spot from sensor to shade strip as the takeaway comes in. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of acquisition.",
+    "rationale": "The outline ties the physical collection step to the table students have just met.",
+    "talk": [
+      "A camera needs a way to collect light.",
+      "It also needs to read it out and assign numbers.",
+      "We can change those choices separately."
+    ],
+    "plan_refs": [
+      "3.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "why-camera-sensor",
+    "topic": 2,
+    "kind": "why",
+    "concept": "light-buckets",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1,
+    "headline": "Why learn camera sensors? Light could be recorded electronically.",
+    "text": [
+      "The 2009 physics Nobel Prize recognised the CCD sensor, invented in 1969.",
+      "It made electronic capture of light possible in place of film."
+    ],
+    "labels": [
+      "Schematic",
+      "Incoming light",
+      "Electronic sensor"
+    ],
+    "visual": "A camera cross-section with the lens at left and an electronic sensing plane at the back, beside a dated prize card.",
+    "animation": [
+      "Place a 1969 card against the sensor drawing and open the 2009 prize card above it. [Text 1]",
+      "Follow incoming light through the lens to the detector plane and highlight the electronic output connection. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E45, Nobel physics prize press release; schematic camera.",
+    "rationale": "Changing the recording material is the reason to look at the physical sensor before its output.",
+    "talk": [
+      "The award was shared and the sensor received half the prize.",
+      "Its inventors were Willard Boyle and George Smith.",
+      "We now look at the little collectors that make an electronic image possible."
+    ],
+    "plan_refs": [
+      "3.2.1"
+    ],
+    "evidence": [
+      "E45"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "rain-buckets",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "light-buckets",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Buckets collect different amounts during the same shower.",
+    "text": [],
+    "labels": [
+      "Same time",
+      "More rain",
+      "Less rain"
+    ],
+    "visual": "Four identical buckets with graduated sides under a shower cloud. Draw more drops over the two middle buckets than over the outer ones.",
+    "animation": [
+      "Begin with all four identical buckets empty and a single timer waiting next to the cloud.",
+      "Start the timer and let more drops reach the middle buckets for the same duration.",
+      "Stop rain everywhere at once and mark each fill line at the side of its bucket. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of light collection.",
+    "rationale": "The bucket is a photosite, drops are incoming light, collection time is exposure and water level maps to the pixel intensity after readout.",
+    "talk": [
+      "Compare buckets only after the same exposure time.",
+      "A sensor converts incoming light to charge, and electronics convert that to a code.",
+      "Actual sensors have limits and need not respond like an ideal bucket."
+    ],
+    "plan_refs": [
+      "3.2.1",
+      "3.2.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "During a fixed exposure, more light can give a higher reading at that position."
+  },
+  {
+    "id": "photosite-collector",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "light-buckets",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A photosite is a light-sensitive location on a sensor.",
+    "text": [
+      "Light produces charge during an exposure. The camera reads the charge as a signal."
+    ],
+    "labels": [
+      "Lens",
+      "Sensor",
+      "Collected charge"
+    ],
+    "visual": "Lens cross-section on the left, a four-cell sensor inset at right and charge bars below the cells.",
+    "animation": [
+      "Show four empty wells beneath the sensor inset while a shutter line blocks the light at the lens.",
+      "Open the shutter and let light spots reach the four locations as the charge bars grow below them. [Text 1]",
+      "Close the shutter and connect the highlighted well to the readout arrow, keeping its charge level visible. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of a general sensor; bars show relative levels.",
+    "rationale": "Connecting the charge bars to one screen location makes the sensor element distinct from the stored image element.",
+    "talk": [
+      "A photosite physically collects charge.",
+      "A pixel is a position in the output picture.",
+      "The camera still needs a route for reading the charge."
+    ],
+    "plan_refs": [
+      "3.2.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A photosite converts light at one sensor location into a charge that electronics can read."
+  },
+  {
+    "id": "why-charge-readout",
+    "topic": 2,
+    "kind": "why",
+    "concept": "readout-path",
+    "stage": "Explore",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Why learn about readout? Phone cameras needed lower power.",
+    "text": [
+      "NASA describes moving charge to a shared amplifier in CCD sensors.",
+      "CMOS designs read signals at individual sites, helping make small, low-power phone cameras possible."
+    ],
+    "labels": [
+      "Schematic",
+      "Shared output",
+      "Local readout"
+    ],
+    "visual": "Two rows of four sensor cells, one feeding a shared amplifier at the edge and the other showing local amplifier symbols.",
+    "animation": [
+      "Trace charge along the upper row to the shared amplifier, keeping the path visible beside the cells. [Text 1]",
+      "Trace a short signal path out of each lower cell and connect that row to a phone silhouette. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E48, NASA Spinoff description of the two readout architectures.",
+    "rationale": "The two paths show why the choice matters in a device with limited power and space.",
+    "talk": [
+      "The source describes work at JPL in the 1990s.",
+      "Both kinds start by collecting charge from light.",
+      "Look for where amplification occurs before we put names on the two diagrams."
+    ],
+    "plan_refs": [
+      "3.2.2"
+    ],
+    "evidence": [
+      "E48"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "buckets-to-taps",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "readout-path",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Water can move to one tap or leave by each bucket’s tap.",
+    "text": [],
+    "labels": [
+      "Shared tap",
+      "One tap per bucket"
+    ],
+    "visual": "Two identical three-bucket benches. The upper bench has transfer chutes and one tap at the right. The lower bench has a tap under each bucket.",
+    "animation": [
+      "Show the same three amounts in both benches and keep all measuring cups empty at the start.",
+      "Follow the first bench's amounts one by one through its chutes to the cup beside the shared tap.",
+      "Open the three lower taps into separate cups and trace the much shorter paths from each bucket. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of two charge-readout layouts.",
+    "rationale": "Buckets are sensor locations, water is charge, chutes are charge transfers and tap position is where amplification occurs.",
+    "talk": [
+      "Keep each upper amount separate during transfer so students do not see it being added.",
+      "The taps represent architecture rather than the electrical action of an amplifier.",
+      "Individual paths can still share circuits further downstream."
+    ],
+    "plan_refs": [
+      "3.2.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "The amplifier can serve a shared charge path or sit at each sensing location."
+  },
+  {
+    "id": "ccd-readout",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "readout-path",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A CCD shifts charge to a shared output amplifier.",
+    "text": [
+      "CCD means charge-coupled device. One or a few outputs read the charge packets."
+    ],
+    "labels": [
+      "Charge packet",
+      "Shared amplifier"
+    ],
+    "visual": "A four-cell strip with distinct named packet shapes and a single triangular amplifier on its right.",
+    "animation": [
+      "Show the separate charge packets held in the four wells, with the output triangle waiting beyond the last one.",
+      "Move the packets one well to the right at each clock beat until each crosses the amplifier in order. [Text 1]",
+      "Highlight the common output path with a bracket covering the four packet readings. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic of a one-output CCD example.",
+    "rationale": "Following packets one at a time shows what shared readout actually means.",
+    "talk": [
+      "The packets move physically as charge.",
+      "Some CCD designs use a few outputs.",
+      "The next design changes where the signal is first amplified."
+    ],
+    "plan_refs": [
+      "3.2.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Charge moves between CCD sites before reaching their shared readout."
+  },
+  {
+    "id": "cmos-readout",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "readout-path",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A CMOS sensor can amplify the signal at each photosite.",
+    "text": [
+      "In a typical active CMOS sensor, each site has its own amplifier. A selected row sends readings onward."
+    ],
+    "labels": [
+      "Site amplifier",
+      "Row selection"
+    ],
+    "visual": "A two-row grid with one small amplifier drawn inside each cell and shared lines below the columns.",
+    "animation": [
+      "Show the same charge packet shapes from the preceding slide, now framed beside an amplifier inside each cell.",
+      "Select the top row and trace the signal from each local amplifier to the line below its column. [Text 1]",
+      "Move row selection down and repeat the short paths while leaving the sensors in place. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic active CMOS pixel readout.",
+    "rationale": "Matched diagrams let students locate the structural difference before comparing devices.",
+    "talk": [
+      "CMOS stands for complementary metal-oxide-semiconductor.",
+      "Most modern cameras use CMOS.",
+      "Local amplification can still be followed by shared readout electronics."
+    ],
+    "plan_refs": [
+      "3.2.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "In a typical CMOS camera the signal is amplified locally before it travels along the readout lines."
+  },
+  {
+    "id": "why-space-sampling",
+    "topic": 2,
+    "kind": "why",
+    "concept": "sampling-grid",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn image sampling? An X-ray grid can leave false stripes.",
+    "text": [
+      "In computed radiography, fine anti-scatter grid lines can be sampled as wider false stripes.",
+      "The wider pattern comes from the recording process."
+    ],
+    "labels": [
+      "Schematic",
+      "Fine grid",
+      "False stripes"
+    ],
+    "visual": "Two strips above a neutral radiograph outline, with closely spaced grid lines in one and a broader wavy pattern in the other.",
+    "animation": [
+      "Show the fine anti-scatter grid across the schematic detector, with the output strip still empty below it.",
+      "Lower a separated row of sampling marks across the grid, then reveal broad bands in the output strip. [Text 1]",
+      "Trace the stripe pattern backward to the grid and leave the patient outline plain. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E51, introduction and theory; schematic pattern, no patient record.",
+    "rationale": "The false pattern shows that sampling can introduce a visible feature even when the detector follows its grid.",
+    "talk": [
+      "An anti-scatter grid is part of the imaging system.",
+      "The false stripe is called moiré.",
+      "No wrong diagnosis is reported. Think back to aliasing in Part 2."
+    ],
+    "plan_refs": [
+      "3.2.3"
+    ],
+    "evidence": [
+      "E51"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "two-fences",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "sampling-grid",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Two fences can make a wider pattern appear.",
+    "text": [],
+    "labels": [
+      "Front gaps",
+      "Rear pickets",
+      "Wide bands"
+    ],
+    "visual": "A front fence with widely spaced narrow gaps, over a second fence with nearly matching but finer vertical pickets.",
+    "animation": [
+      "Show the rear fence evenly lit, with its regular fine spacing visible all the way across the frame.",
+      "Slide the front fence into place and block most of the rear pickets from view.",
+      "Move the rear fence sideways slightly and follow the slow shift of the wider bright and dark bands. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of moiré from two repeating patterns.",
+    "rationale": "The front gaps represent sampling locations, rear pickets are fine scene detail and the broad bands represent a false slow pattern.",
+    "talk": [
+      "You can see a broad band though each fence is fine and regular.",
+      "Slits select along one direction. An image sensor samples both directions.",
+      "A real photosite collects over its area instead of seeing through a perfect slit."
+    ],
+    "plan_refs": [
+      "3.2.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Widely spaced readings of a fine pattern can show a new pattern that was absent from the scene."
+  },
+  {
+    "id": "sampling-leaf-grid",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "sampling-grid",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.75,
+    "headline": "Image sampling records a scene on a grid of positions.",
+    "text": [
+      "8 rows × 8 columns = 64 samples.",
+      "Keeping every other row and column gives 4 × 4 = 16 samples."
+    ],
+    "labels": [
+      "Simulation",
+      "Full grid",
+      "Odd rows and columns"
+    ],
+    "visual": "Running leaf on a numbered grid at left, with an empty 4 by 4 output at right.",
+    "animation": [
+      "Trace row and column guides on the full grid and move their counts into the multiplication, then label the grid 64. [Text 1]",
+      "Dim even rows and columns, then copy only the surviving intersections into the smaller grid from top left to bottom right. [Text 2]",
+      "Point to the missing row 4, column 4 address and put the 16 tag over the smaller grid. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf; retain source rows and columns 1, 3, 5, 7.",
+    "rationale": "Picking sites on the actual leaf connects spatial selection to the loss of its particular hole sample.",
+    "talk": [
+      "This is point selection with no averaging.",
+      "The dark hole lay at an even row and an even column.",
+      "Changing which sites we read can change which picture details survive."
+    ],
+    "plan_refs": [
+      "3.2.3",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Coarser sampling keeps fewer positions and can miss a feature between them."
+  },
+  {
+    "id": "why-camera-detail",
+    "topic": 2,
+    "kind": "why",
+    "concept": "tile-detail",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn spatial resolution? Fire maps record different ground detail.",
+    "text": [
+      "On 10 September 2022 NASA compared Pacific Northwest fire data at 30 m, 375 m and 1 km.",
+      "Landsat’s 30 m data came from a 185 km swath. The coarser sensors cover wider areas daily."
+    ],
+    "labels": [
+      "Schematic",
+      "Landsat OLI",
+      "VIIRS",
+      "MODIS"
+    ],
+    "visual": "Three ground-scale bars and a separate strip labelled 185 km swath. Use no flame counts or invented map detections.",
+    "animation": [
+      "Place the comparison date over a schematic map frame and keep the three sensor labels aligned beside a scale ruler.",
+      "Grow the three bars to 30 m, 375 m and 1 km with the exact amounts written alongside. [Text 1]",
+      "Move the 185 km swath strip under Landsat and bracket wider daily coverage beside the other two labels. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E31, NASA FIRMS 2022 comparison; schematic coverage strip.",
+    "rationale": "The example separates ground detail per sample from coverage, so smaller ground cells have a concrete meaning.",
+    "talk": [
+      "The bars describe sampling scale.",
+      "A swath is the width observed on a pass.",
+      "Smaller cells and more frequent wide-area coverage can be competing goals."
+    ],
+    "plan_refs": [
+      "3.2.4"
+    ],
+    "evidence": [
+      "E31"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "mosaic-tile-detail",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "tile-detail",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Large tiles can hide a small gap in a mosaic.",
+    "text": [],
+    "labels": [
+      "Fine tiles",
+      "Large tiles"
+    ],
+    "visual": "Two equal-size panels showing the same drawn leaf-shaped mosaic and a small gap. One panel has small tiles, one has bigger tiles.",
+    "animation": [
+      "Show a leaf pattern with a small dark gap marked on an outline behind both equal-area mosaic panels.",
+      "Lay small tiles across the first panel and place a separate dark tile over the gap.",
+      "Lay bigger tiles across the second panel and show the gap sharing one tile with its surroundings. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of fixed area, different tile size.",
+    "rationale": "Tile size corresponds to the object area per pixel, panel size to field of view and the gap to a feature.",
+    "talk": [
+      "The tile maker can place tiles deliberately; a sensor grid might miss a feature by alignment.",
+      "Large blocks can be quite visible when enlarged.",
+      "Keep the physical area fixed when comparing the scale."
+    ],
+    "plan_refs": [
+      "3.2.4",
+      "3.4.1",
+      "3.4.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Smaller ground areas per pixel provide room to represent finer detail."
+  },
+  {
+    "id": "detail-at-capture",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "tile-detail",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "Spatial resolution describes the detail a camera can separate.",
+    "text": [
+      "Sampling scale d = W ÷ N. W is object width in view and N is pixel count across it.",
+      "16 mm ÷ 8 = 2 mm/pixel."
+    ],
+    "labels": [
+      "Simulation",
+      "Object width W",
+      "Grid count N"
+    ],
+    "visual": "Running leaf in an object-plane diagram with an eight-column grid and a ruler from 0 to 16 mm.",
+    "animation": [
+      "Place the leaf over the object ruler and sweep a width bracket from zero to 16 mm without changing the picture size.",
+      "Count the eight columns across the same bracket and insert W and N into the fraction with their names. [Text 1]",
+      "Drop the 2 mm/pixel result onto one cell-width bracket and keep the larger 16 mm span visible. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic 16 mm field width across the eight-column leaf.",
+    "rationale": "The physical ruler translates the camera grid to the object and supports later task-based selection.",
+    "talk": [
+      "This is object-plane sampling scale, a useful measure for capture.",
+      "Lens blur can make true separable detail worse.",
+      "Topic 4 will choose the scale based on the size of a feature."
+    ],
+    "plan_refs": [
+      "3.2.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "At the same field width, more samples reduce the object distance represented by each pixel."
+  },
+  {
+    "id": "why-stored-intensity",
+    "topic": 2,
+    "kind": "why",
+    "concept": "light-buckets",
+    "stage": "Explore",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Why learn pixel intensity? Landsat codes can be calibrated.",
+    "text": [
+      "USGS supplies coefficients for converting Landsat Level-1 numbers to top-of-atmosphere radiance.",
+      "The coefficients are specific to the spectral band."
+    ],
+    "labels": [
+      "Schematic",
+      "Stored number",
+      "Band coefficients",
+      "Radiance"
+    ],
+    "visual": "A single Landsat data tile, metadata sheet and radiance output box arranged along a horizontal line.",
+    "animation": [
+      "Lift one unnumbered tile from the Level-1 strip and move it toward the conversion box beside the metadata page. [Text 1]",
+      "Link the selected band to its own metadata row, then connect both inputs to the radiance output. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E4, USGS Level-1 use guide; schematic conversion.",
+    "rationale": "The metadata sheet shows why a code is worth preserving and why its scale must travel with it.",
+    "talk": [
+      "Radiance describes light reaching the instrument from a direction.",
+      "The USGS conversion multiplies a code by a band factor and adds a band offset.",
+      "Our leaf uses teaching codes so those coefficients do not apply."
+    ],
+    "plan_refs": [
+      "3.2.5"
+    ],
+    "evidence": [
+      "E4"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "intensity-code",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "light-buckets",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.25,
+    "headline": "Pixel intensity is the stored code for a light level.",
+    "text": [
+      "The leaf uses grey codes from 0 to 255.",
+      "The hole stores 16. A nearby lighter patch stores 208."
+    ],
+    "labels": [
+      "Simulation",
+      "Darker code",
+      "Lighter code"
+    ],
+    "visual": "Leaf region around r4c4 and r4c5 against a grey ruler from 0 to 255 with ticks at 16 and 208.",
+    "animation": [
+      "Draw the ruler below the two adjacent cells and reveal its endpoints while keeping the two codes hidden above. [Text 1]",
+      "Copy the hole's 16 to its ruler position, then move the neighbouring 208 to the right as its cell lightens. [Text 2]",
+      "Return small copies of both codes above their cells, leaving both ruler marks visible. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf r4c4 and r4c5, 16 and 208 respectively.",
+    "rationale": "A code scale names the quantity students see in the leaf without equating it with physical radiance.",
+    "talk": [
+      "The values are stored shade codes for this teaching image.",
+      "A calibrated image can add a physical conversion.",
+      "Our next job is to choose how many distinct codes the converter can assign."
+    ],
+    "plan_refs": [
+      "3.2.5",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Under this grey scale, larger codes display as lighter shades."
+  },
+  {
+    "id": "why-grey-groups",
+    "topic": 2,
+    "kind": "why",
+    "concept": "grey-pots",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.25,
+    "headline": "Why learn quantisation? CT measurements changed with grey grouping.",
+    "text": [
+      "A liver tumour CT study found that 70 of 107 calculated image features were correlated with the number of grey levels."
+    ],
+    "labels": [
+      "Schematic",
+      "Grey-level setting",
+      "70 of 107 features"
+    ],
+    "visual": "Place a neutral CT icon at left, a set of unlabeled level chips in the middle and a 107-count strip at right.",
+    "animation": [
+      "Show the CT icon held fixed while bundles of level chips move to the calculation panel with no invented parameter values.",
+      "Highlight the reported 70 portion on a strip of total length 107, leaving the type of association labelled. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E15, methods and results, 2021; schematic graphic of the reported count.",
+    "rationale": "The example makes code grouping relevant beyond how a picture looks on a screen.",
+    "talk": [
+      "An image feature is a calculated number used to describe an image.",
+      "This result is a correlation in one study.",
+      "The study didn't show that all features change in the same way."
+    ],
+    "plan_refs": [
+      "3.2.6"
+    ],
+    "evidence": [
+      "E15"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "paint-pot-greys",
+    "topic": 2,
+    "kind": "analogy",
+    "concept": "grey-pots",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A short paint set makes some shades share a pot.",
+    "text": [],
+    "labels": [
+      "Original swatches",
+      "Four pots"
+    ],
+    "visual": "A smooth grey swatch strip, with four equally wide selection zones leading down into four numbered paint pots.",
+    "animation": [
+      "Lay the strip above the bench with its many shades visible and bring two nearly matching swatches to the front.",
+      "Open the four pots and slide the two swatches down from the same selection zone toward one pot.",
+      "Stamp the same paint shade onto both swatch positions and leave their originals visible above. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of grouping shades into available choices.",
+    "rationale": "Original swatches are input values, zones are code intervals, the pots are available codes and matching paint marks show lost distinctions.",
+    "talk": [
+      "Real converters assign codes electronically.",
+      "The available paint choices are deliberately few.",
+      "The numbers next will make the interval boundaries explicit."
+    ],
+    "plan_refs": [
+      "3.2.6",
+      "3.2.7",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "With fewer available codes, different input shades can receive the same stored value."
+  },
+  {
+    "id": "quantise-leaf",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "grey-pots",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Quantisation assigns each reading to a discrete code.",
+    "text": [
+      "Use input interval [0, 256) and four equal bins. Each bin is 64 units wide.",
+      "144 and 176 both land in bin 2."
+    ],
+    "labels": [
+      "Simulation",
+      "Input code",
+      "Bin 0–3"
+    ],
+    "visual": "A 0–256 ruler with boundaries 0, 64, 128, 192, 256 and a marker for each of the four leaf shades.",
+    "animation": [
+      "Build four equal intervals on the ruler, then move the total width 256 and bin count 4 into 256 ÷ 4 = 64. [Text 1]",
+      "Drop 144 and 176 into the third interval and show both leaving with the code 2. [Text 2]",
+      "Drop 16 into bin 0 and 208 into bin 3, leaving the empty bin 1 outlined. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf requantised to four bins, using lower inclusive and upper exclusive edges.",
+    "rationale": "Moving actual shades into bins separates value grouping from selecting which positions to record.",
+    "talk": [
+      "This demonstration groups already stored shades; a camera can quantise an analogue voltage.",
+      "Bins are numbered from zero.",
+      "With this convention 255 is the largest input code and 256 is the excluded upper boundary."
+    ],
+    "plan_refs": [
+      "3.2.6",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Quantisation can make two different levels share one code even when both image positions are kept."
+  },
+  {
+    "id": "why-level-count",
+    "topic": 2,
+    "kind": "why",
+    "concept": "grey-pots",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn bit depth? Landsat records subtler surface differences.",
+    "text": [
+      "NASA says Landsat 8 OLI collects 12-bit data to detect subtler surface detail.",
+      "Landsat 7 ETM+ collected 8-bit data."
+    ],
+    "labels": [
+      "Schematic",
+      "Landsat 8 OLI",
+      "Landsat 7 ETM+"
+    ],
+    "visual": "Two instrument nameplates and two equal-length range strips, with a denser graduation pattern for the first.",
+    "animation": [
+      "Slide the 12-bit tag onto the first instrument's strip and reveal its dense graduation pattern. [Text 1]",
+      "Add the 8-bit tag to the second strip and align the two endpoints to keep their schematic comparison clear. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E16, NASA Landsat 8 mission page; graduation density is schematic.",
+    "rationale": "Students see the reason to count distinct code choices in a sensor specification.",
+    "talk": [
+      "The numbers describe data collected by the sensors.",
+      "Delivered files can use a different container width.",
+      "We next count what a fixed number of binary places can represent."
+    ],
+    "plan_refs": [
+      "3.2.7"
+    ],
+    "evidence": [
+      "E16"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "bit-combinations",
+    "topic": 2,
+    "kind": "definition",
+    "concept": "grey-pots",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.75,
+    "headline": "Bit depth is the number of bits available for a value.",
+    "text": [
+      "L = 2ᵇ. L is the number of levels and b is the bit depth.",
+      "2 bits give 2² = 4 levels."
+    ],
+    "labels": [
+      "Two binary places",
+      "Four codes"
+    ],
+    "visual": "A two-slot code rack above four cards labelled 00, 01, 10 and 11, with an empty counting strip beneath.",
+    "animation": [
+      "Show each slot flipping between zero and one, then move the count of choices and slots into the power expression. [Text 1]",
+      "Fan out the four code cards below the two slots and move the 4 result under their shared bracket. [Text 2]",
+      "Attach code cards 00, 10 and 11 to the occupied leaf bins, leaving 01 visibly available. [Remember]"
+    ],
+    "controls": "",
+    "data": "Four codes derived for the running leaf demonstration.",
+    "rationale": "The rack makes the exponent a count of places with two choices apiece.",
+    "talk": [
+      "Eight bits give 256 levels and twelve give 4096.",
+      "Available codes can exceed the number used in a particular image.",
+      "Topic 4 will use the input range too, to find the step."
+    ],
+    "plan_refs": [
+      "3.2.7",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Bit depth tells how many levels are available, even when some levels are unused."
+  },
+  {
+    "id": "levels-change-grid-stays",
+    "topic": 2,
+    "kind": "before_after",
+    "concept": "grey-pots",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Fewer levels can merge shades while keeping every address.",
+    "text": [
+      "All 64 positions remain.",
+      "The 144 and 176 groups become one code shared by 19 positions."
+    ],
+    "labels": [
+      "Simulation",
+      "Eight-bit input",
+      "Two-bit output"
+    ],
+    "visual": "Equal-size stacked 8 by 8 leaf views with both row guides aligned. Include one code key per view.",
+    "animation": [
+      "Show the original leaf above a placeholder grid with matching outline and every row and column aligned.",
+      "Copy each cell to the lower view at the same address and count positions along the matching edges. [Text 1]",
+      "Move the 144 and 176 shade chips into one bin and recolour their 19 lower cells together. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf, uniform four-bin grouping from quantise-leaf; 9 cells at 144 and 10 at 176.",
+    "rationale": "A paired view makes lost intensity detail distinguishable from losing points in space.",
+    "talk": [
+      "The two pictures have the same number of sites.",
+      "The change is in the set of values they can display.",
+      "The hole keeps its address here, whereas coarse sampling can miss that address."
+    ],
+    "plan_refs": [
+      "3.2.6",
+      "3.2.7",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Changing the number of levels can remove shade differences without changing the image dimensions."
+  },
+  {
+    "id": "capture-limits",
+    "topic": 2,
+    "kind": "limits",
+    "concept": "tile-detail",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "A finer grid cannot undo blur before capture.",
+    "text": [
+      "Separate features must still form separate patterns at the sensor."
+    ],
+    "labels": [
+      "Illustration",
+      "Lens image",
+      "Fine grid"
+    ],
+    "visual": "Two tiny marks through a schematic lens, ending as overlapping patches under a clear detector grid.",
+    "animation": [
+      "Show the two marks with a visible gap on the object side and follow their rays toward the lens.",
+      "Reveal overlapping patches on the sensor side, then draw a fine grid over the same merged light pattern. [Text 1]",
+      "Hold both object marks and their merged sensor pattern in view as the final line appears. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of optical blur and sensor sampling.",
+    "rationale": "The diagram prevents using sample spacing as a complete promise of optical performance.",
+    "talk": [
+      "We have calculated an object distance per sample.",
+      "Lens blur and motion can also destroy detail.",
+      "More stored samples help when the arriving light still contains differences to record."
+    ],
+    "plan_refs": [
+      "3.2.3",
+      "3.2.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Check both optical detail and sampling scale when judging what a camera can separate."
+  }
+]

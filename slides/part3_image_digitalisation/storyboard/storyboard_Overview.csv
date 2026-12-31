@@ -1,0 +1,17 @@
+﻿Lecture,Digitalisation of Images and Multidimensional Signals,,
+Is it still relevant?,Relevant,,
+Why,"Images now guide machines and doctors: in a Swedish trial AI-supported reading found 6.4 instead of 5.0 cancers per 1,000 women (E22), and camera-controlled sprayers saved 25% herbicide on average (E18). Each result depends on what the stored numbers still show.",,
+What speaks against it,"Phones and AI can choose resolution, exposure and format automatically, and some models learn from imperfect images. The Thai clinic system in E49 still rejected more than a fifth of its images for insufficient quality.",,
+How to edit,"Change any cell on the sheet Storyboard. Status: Approved = keep as it is, Change = write what you want in 'Your comment', Drop = remove. Save and close the file when you are done. Insert or move whole rows to change the order; leave the ID of a new row empty. 'Words' turns red above 60. On 'Plan changes' choose Accept or Reject.",,
+Text and animation,"Each sentence appears with the animation step it explains, so no answer is shown before the picture. [Text 2] in a step means: the second line of the text appears here.",,
+Remember,"One line for revision, shown with the last step. The sheet Revision collects them for the students.",,
+,,,
+Topic,"Take-home message (draft, please approve)",Lesson plan,Minutes
+1. Signal dimensions,"One address describes time. Two describe a place in a picture. Depth, time or wavelength can add another address.",3.1,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,1)"
+2. Camera to grid,A sensor collects light at many positions. Readout sends the readings onward. The converter chooses the stored levels.,3.2,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,2)"
+3. Ways to store colour,"One picture can be stored as a decision, a shade or several colour readings at each position.",3.3,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,3)"
+4. Image quality,Match detail to the task. Keep meaningful shade differences. Count the storage cost of the choice.,3.4,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,4)"
+5. Reading image values,Count shades to see what an image contains. Change values or keep a region to suit the next task.,3.5,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,5)"
+6. Choosing an image,"Start with the decision, then keep the spatial detail, levels, colour and timing it needs.",3.6,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,6)"
+Opening and closing,,,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"",Storyboard!$P$2:$P$400,0)"
+Whole lecture,,,"=SUMIFS(Storyboard!$O$2:$O$400,Storyboard!$B$2:$B$400,""<>Drop"")"

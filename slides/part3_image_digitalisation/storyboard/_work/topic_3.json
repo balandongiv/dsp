@@ -1,0 +1,731 @@
+[
+  {
+    "id": "representation-outline",
+    "topic": 3,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Ways to store colour",
+    "text": [
+      "One picture can be stored as a decision, a shade or several colour readings at each position."
+    ],
+    "labels": [],
+    "visual": "Roadmap on blue panel, with diagrams of a two-state tile, a grey tile, and three stacked panes on the current card; later cards at 40%.",
+    "animation": [
+      "Show the existing route with the third card highlighted.",
+      "Lift the three picture tiles from the current card and place each beneath the takeaway line. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of image storage choices.",
+    "rationale": "The outline says why several formats are worth learning for the same scene.",
+    "talk": [
+      "Start by asking what information the file must carry.",
+      "A decision can need less information than a photograph.",
+      "We will keep position fixed while changing what is stored there."
+    ],
+    "plan_refs": [
+      "3.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "why-two-values",
+    "topic": 3,
+    "kind": "why",
+    "concept": "shade-cards",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn binary images? Clean text can use two scan values.",
+    "text": [
+      "A US National Archives guide allows 1-bit scans for clean, high-contrast print.",
+      "Faded or stained pages need 8-bit grey under that guide."
+    ],
+    "labels": [
+      "Schematic",
+      "Clean print",
+      "Faded print"
+    ],
+    "visual": "Two schematic page swatches with a two-chip key beneath the clean page and a grey ramp beneath the faded one.",
+    "animation": [
+      "Show the clean page patch and slide its two chip values into the simple legend beside it. [Text 1]",
+      "Reveal the faded page patch and position the longer shade key beneath it without producing a simulated archival scan. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E46, National Archives transfer guidance §3.2; schematic page patches.",
+    "rationale": "The archival guidance gives a clear condition under which storing two states can be enough.",
+    "talk": [
+      "The wording is from a National Archives guide.",
+      "It conditions the choice on the source material.",
+      "Preserving faint marks is different from storing a good clean typeface."
+    ],
+    "plan_refs": [
+      "3.3.1"
+    ],
+    "evidence": [
+      "E46"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "two-card-rules",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "shade-cards",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "Two card choices can miss a useful shade.",
+    "text": [],
+    "labels": [
+      "Two choices",
+      "Many choices"
+    ],
+    "visual": "Three stadium seats each with a card holder. Three flags show black, mid-grey and white at the same time.",
+    "animation": [
+      "Show the three flags and hand each seated fan a card pack with only black and white on arrival.",
+      "Have the middle fan hold up one of the two available cards, and outline both it and the still-grey flag.",
+      "Hand the fan a second pack with a matching grey and allow all three flags to be matched. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration using the stadium grid from the first topic.",
+    "rationale": "Each flag is the desired value, the card pack is the range of codes and the chosen card is the stored value.",
+    "talk": [
+      "The fans are deliberately choosing shades.",
+      "A digital representation has a finite set of allowed values.",
+      "Sometimes two cards are exactly what a job needs."
+    ],
+    "plan_refs": [
+      "3.3.1",
+      "3.3.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A two-value representation can keep a decision; several shades can keep visible differences."
+  },
+  {
+    "id": "binary-mask",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "shade-cards",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A binary image stores one of two values at each position.",
+    "text": [
+      "Use 1 for leaf and 0 for hole or bench in this drawn mask."
+    ],
+    "labels": [
+      "Illustration",
+      "1 Leaf",
+      "0 Other"
+    ],
+    "visual": "Running leaf thumbnail beside a hand-drawn two-state mask, with leaf positions identified by the three brighter levels in its original.",
+    "animation": [
+      "Show the leaf outline with the hole and bench visible, and place a blank mask grid at the same scale.",
+      "Fill the hand-labelled leaf locations with ones while zero tags drop onto the bench and the hole. [Text 1]",
+      "Trace across three differently shaded original leaf locations to their shared mask value of one. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf with a hand-labelled mask, constructed from the intended leaf region.",
+    "rationale": "A mask shows why two values mean two classes in this example, even when the leaf has several shades.",
+    "talk": [
+      "A binary value can also mean yes or no in another task.",
+      "The choice of which value means foreground should be stated.",
+      "In analysis we will set an automatic rule and see which sites it misses."
+    ],
+    "plan_refs": [
+      "3.3.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Two allowed values store a class at each address and discard shades within that class."
+  },
+  {
+    "id": "why-grey-display",
+    "topic": 3,
+    "kind": "why",
+    "concept": "shade-cards",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn grayscale images? Medical monitors need similar shades.",
+    "text": [
+      "DICOM defines how a grayscale image should be presented on conforming displays.",
+      "The aim is perceptually similar shades within the display function’s limits."
+    ],
+    "labels": [
+      "Schematic",
+      "Same image",
+      "Display A",
+      "Display B"
+    ],
+    "visual": "One greyscale strip at centre feeds two monitor outlines, with a shared presentation instructions card above.",
+    "animation": [
+      "Attach the same image strip to the two monitor connections and open the DICOM presentation instructions card. [Text 1]",
+      "Send copies of its instructions to both displays and reveal paired shade steps within a common bracket. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E19, passage in DICOM Supplement 33; schematic standard, no device test.",
+    "rationale": "Having numbers in a file and displaying them consistently are two tasks students may otherwise conflate.",
+    "talk": [
+      "This is a specification, with no measured test result shown.",
+      "Matching stored numbers alone does not specify how a screen presents them.",
+      "Focus now on what the stored shade numbers mean."
+    ],
+    "plan_refs": [
+      "3.3.2"
+    ],
+    "evidence": [
+      "E19"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "one-grey-number",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "shade-cards",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A grayscale image stores one shade value per pixel.",
+    "text": [
+      "At 8 bits the codes here run from 0 to 255.",
+      "The codes 144 and 208 give two lighter leaf shades."
+    ],
+    "labels": [
+      "Simulation",
+      "Grey scale",
+      "One value"
+    ],
+    "visual": "Leaf grid and 0–255 shade bar with 144 and 208 marked, with two enlarged leaf cells above their ruler positions.",
+    "animation": [
+      "Set both grey endpoints and slide a single number chip from one empty cell toward the scale. [Text 1]",
+      "Lift the 144 and 208 cell chips from the leaf and connect them to their two positions on the bar. [Text 2]",
+      "Return a single chip to each addressed cell and remove the magnifier without changing the shades. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf, r3c3 = 144 and r3c5 = 208.",
+    "rationale": "Two sample codes make a one-value representation concrete and prepare the three-value version.",
+    "talk": [
+      "One value can have more than two available levels.",
+      "We are using a teaching display where larger codes look lighter.",
+      "Colour adds a different kind of distinction at the same position."
+    ],
+    "plan_refs": [
+      "3.3.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Grayscale stores a light-to-dark value at each position with no colour components."
+  },
+  {
+    "id": "why-rgb-assignment",
+    "topic": 3,
+    "kind": "why",
+    "concept": "stage-lights",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn RGB? NASA used three filtered views of Mars.",
+    "text": [
+      "NASA mapped images at 751, 527 and 445 nm to red, green and blue.",
+      "The false-colour view made subtle material differences more apparent."
+    ],
+    "labels": [
+      "Schematic",
+      "751 nm",
+      "527 nm",
+      "445 nm"
+    ],
+    "visual": "Three monochrome input strips lead to red, green and blue output components and one schematic composite.",
+    "animation": [
+      "Line up the three filtered input strips and transfer their wavelength tags to the corresponding red, green and blue connectors. [Text 1]",
+      "Slide the three assigned layers together and outline the composite as a false-colour view. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E39, NASA Curiosity Mastcam false-colour example; scheme of band assignment.",
+    "rationale": "Students see RGB as a combination rule that can display information other than natural colour.",
+    "talk": [
+      "The bands are assigned in the order written.",
+      "This composite highlights material differences without directly measuring composition.",
+      "We can learn the display rule using three stage lamps."
+    ],
+    "plan_refs": [
+      "3.3.3"
+    ],
+    "evidence": [
+      "E39"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "three-stage-lamps",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "stage-lights",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Three lamps can shine on the same spot.",
+    "text": [],
+    "labels": [
+      "Red lamp",
+      "Green lamp",
+      "Blue lamp"
+    ],
+    "visual": "A small stage with three separately labelled lamps and one common spot on a neutral backdrop.",
+    "animation": [
+      "Begin with the spot dark and three lamp beams outlined with distinct line styles before they are switched on.",
+      "Raise the red lamp, then the green lamp to an equal level, following both beams to the same yellow-lit spot.",
+      "Raise the blue lamp to the same level and leave the three input dials visible beside the pale spot. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of additive colour mixing.",
+    "rationale": "The lamps are output components, their settings are numbers and the common spot is one addressed image element.",
+    "talk": [
+      "Lights add at the spot.",
+      "Paint mixtures follow a different process.",
+      "Here we use equal display settings for the example and avoid claiming all lamps have equal physical output."
+    ],
+    "plan_refs": [
+      "3.3.3",
+      "3.3.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Three component values can act together to display one colour at one position."
+  },
+  {
+    "id": "rgb-triplet",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "stage-lights",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "RGB represents colour with red, green and blue values.",
+    "text": [
+      "Here (R, G, B) = (255, 0, 0) displays red.",
+      "(255, 255, 0) displays yellow."
+    ],
+    "labels": [
+      "R Red",
+      "G Green",
+      "B Blue"
+    ],
+    "visual": "Three 0–255 value columns, their named lamp icons, a tuple strip and a single preview square.",
+    "animation": [
+      "Slide 255 into the red slot and zeros into green and blue, then route those levels to the preview square. [Text 1]",
+      "Lift green to 255 and move that new value into the middle slot before turning the preview yellow. [Text 2]",
+      "Keep blue at zero and trace the first two source values to the one preview square. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic example in a standard RGB display scale.",
+    "rationale": "The order makes the tuple interpretable and clarifies that values share an address.",
+    "talk": [
+      "A triplet's order needs a convention.",
+      "Each component uses the same code range in this example.",
+      "Next separate one component across many positions."
+    ],
+    "plan_refs": [
+      "3.3.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "RGB stores three ordered numbers per position, one for each display primary."
+  },
+  {
+    "id": "why-separated-colour",
+    "topic": 3,
+    "kind": "why",
+    "concept": "stage-lights",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.25,
+    "headline": "Why learn colour channels? Green carried the strongest pulse trace.",
+    "text": [
+      "In a 2008 study, researchers measured heart rate from skin video taken more than 1 m away.",
+      "Green carried the strongest pulse signal. Red and blue also carried it."
+    ],
+    "labels": [
+      "Schematic",
+      "Skin video",
+      "Red",
+      "Green",
+      "Blue"
+    ],
+    "visual": "A camera and skin patch above three equal-length output strips, with a qualitative strongest marker for green.",
+    "animation": [
+      "Draw a distance bracket with the reported greater-than-1-m label between camera and skin patch. [Text 1]",
+      "Split the video icon into three labelled strips and move the strongest marker onto green, leaving the others visible. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E20, Verkruysse and colleagues, abstract; no invented pulse waveform.",
+    "rationale": "This gives a reason to keep components separate when the signal of interest is uneven across them.",
+    "talk": [
+      "They used a consumer camera in ambient light.",
+      "Strongest describes the pulse signal in this experiment.",
+      "The result does not assign amplitudes to individual patients here."
+    ],
+    "plan_refs": [
+      "3.3.4"
+    ],
+    "evidence": [
+      "E20"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "colour-planes",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "stage-lights",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.75,
+    "headline": "A colour channel holds one component across the image.",
+    "text": [
+      "The red channel collects the R value from every RGB triplet.",
+      "Green and blue form matching grids."
+    ],
+    "labels": [
+      "R Red",
+      "G Green",
+      "B Blue",
+      "Same address"
+    ],
+    "visual": "Three aligned 2 by 2 planes and two coloured cells from a small sample picture, with small removable value tabs.",
+    "animation": [
+      "Lift the red tabs from the sample triplets and insert each into the red plane at the original cell address. [Text 1]",
+      "Slide the green and blue tabs into their corresponding planes, fixing all grids to the same row and column origin. [Text 2]",
+      "Run one address guide through all three planes and bring the aligned triplet back into view. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic small RGB example, with red and yellow next to each other.",
+    "rationale": "Separating and rejoining one address shows how component arrays carry the colour image together.",
+    "talk": [
+      "A plane is still a two-dimensional array.",
+      "A Bayer mosaic measures one colour per photosite.",
+      "The other two values at each location are estimated from nearby readings by interpolation."
+    ],
+    "plan_refs": [
+      "3.3.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Channel grids share the same addresses so their values can be recombined into colours."
+  },
+  {
+    "id": "why-matrix-order",
+    "topic": 3,
+    "kind": "why",
+    "concept": "picture-grid",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn image matrices? Wrong orientation data can flip an MRI.",
+    "text": [
+      "Researchers reported left-right flips in public MRI databases in 2020.",
+      "Wrong or missing orientation information left paired volumes inconsistent."
+    ],
+    "labels": [
+      "Schematic",
+      "Volume A",
+      "Volume B"
+    ],
+    "visual": "Two asymmetric schematic slices with one mark each, and header tabs showing how array columns map to left and right.",
+    "animation": [
+      "Place the paired slices side by side with their opposite orientation arrows and highlight the differing marked sides. [Text 1]",
+      "Lift the header tags above each slice and link the inconsistency to their direction mapping without selecting a correct volume. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E47, abstract and results; schematic pair, no patient image.",
+    "rationale": "The case makes the address convention consequential when data move between systems.",
+    "talk": [
+      "The report identified systematic errors and the databases were corrected.",
+      "The method exposes a discrepancy between volumes of a person.",
+      "For the depicted pair, which one is wrong stays unknown."
+    ],
+    "plan_refs": [
+      "3.3.5"
+    ],
+    "evidence": [
+      "E47"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "leaf-matrix",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "picture-grid",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "An image matrix stores values in row and column order.",
+    "text": [
+      "A(r,c) means the value at row r and column c.",
+      "A(4,4) = 16 and A(4,5) = 208."
+    ],
+    "labels": [
+      "Simulation",
+      "Row r",
+      "Column c"
+    ],
+    "visual": "Running leaf beside an 8 by 8 set of empty aligned cells, with row and column indices starting at one.",
+    "animation": [
+      "Slide numeric tags over the corresponding squares of the leaf and copy the grid into the empty table. [Text 1]",
+      "Trace the fourth row across, touch its fourth and fifth positions and lift their values into the two expressions. [Text 2]",
+      "Return both results to their positions and keep the direction arrows next to the table. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running 8 by 8 leaf, with original values unchanged.",
+    "rationale": "Pointing to adjacent addresses makes indexing reproducible before the crop uses those same coordinates.",
+    "talk": [
+      "Our convention starts indexing at one.",
+      "Software can start at zero.",
+      "Direction metadata can matter even when shape and values stay the same."
+    ],
+    "plan_refs": [
+      "3.3.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Read the row and column convention before interpreting where a matrix value belongs in space."
+  },
+  {
+    "id": "why-colour-coordinates",
+    "topic": 3,
+    "kind": "why",
+    "concept": "colour-wheel",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn HSV? A tomato sorter still needed enough light.",
+    "text": [
+      "In a 2024 four-tomato experiment, the algorithm marked about half the real area around 1,600 lux.",
+      "It used HSV colour segmentation."
+    ],
+    "labels": [
+      "Schematic",
+      "About 1,600 lux",
+      "Marked area"
+    ],
+    "visual": "A tomato outline beside an area strip from none to full and a separate illumination label.",
+    "animation": [
+      "Show the outline with the illumination label, then fill about half the separate area strip without painting a measured location onto the tomato. [Text 1]",
+      "Attach the HSV method label to the strip and hold the outline at its original size. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E28, four ripe tomatoes in one controlled machine vision setup; schematic area summary.",
+    "rationale": "The example motivates a colour coordinate choice while preventing promises of immunity to lighting.",
+    "talk": [
+      "Lux measures illumination.",
+      "The area result applies to this setup and these tomatoes.",
+      "We next give colour a direction on a wheel so students can interpret the coordinate."
+    ],
+    "plan_refs": [
+      "3.3.6"
+    ],
+    "evidence": [
+      "E28"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "compass-of-colours",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "colour-wheel",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "A colour dial gives each colour family a direction.",
+    "text": [],
+    "labels": [
+      "Direction",
+      "Strength",
+      "Light level"
+    ],
+    "visual": "A paint display with a round rainbow dial, a centre-to-rim track and a separate vertical light dimmer.",
+    "animation": [
+      "Show a pin on the red direction and put the dimmer halfway up while the radial track remains clear.",
+      "Turn the pin toward green, then stop its direction and slide it closer to the middle to wash the green out.",
+      "Move the dimmer down and darken the selected swatch while keeping the two dial positions steady. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of three independent display controls.",
+    "rationale": "Direction maps to hue, radial travel to saturation and the dimmer to value.",
+    "talk": [
+      "The dial describes colour coordinates rather than the pigments in a paint recipe.",
+      "A hue direction starts again after a full turn.",
+      "The middle of the disk is grey, so its direction ceases to tell us much."
+    ],
+    "plan_refs": [
+      "3.3.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A colour can be described by its family, strength and light level."
+  },
+  {
+    "id": "hue-angle",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "colour-wheel",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Hue is the angle of the colour family on a wheel.",
+    "text": [
+      "Red is 0°, green 120° and blue 240°.",
+      "360° returns to 0°."
+    ],
+    "labels": [
+      "Hue angle (degrees)"
+    ],
+    "visual": "Colour wheel with marked angular ticks, distinct letters for the primaries and an arrow from the centre.",
+    "animation": [
+      "Start the arrow at red and sweep one third of a turn to green, then another third to blue. [Text 1]",
+      "Complete the circle to the same red direction and put the 360° tag above the 0° tick. [Text 2]",
+      "Hold both endpoint labels at the same direction and highlight the joined ends of the scale. [Remember]"
+    ],
+    "controls": "",
+    "data": "Conventional HSV primary angles.",
+    "rationale": "The wrap becomes visible early enough to explain why red may span both ends of a numeric range.",
+    "talk": [
+      "Hue is an angle from 0 to 360 degrees with the endpoints identified.",
+      "A grey pixel has no meaningful colour direction.",
+      "Angle is one coordinate of the next representation."
+    ],
+    "plan_refs": [
+      "3.3.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Hue wraps around, so colours just below 360° can resemble colours just above 0°."
+  },
+  {
+    "id": "hsv-coordinates",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "colour-wheel",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "HSV describes colour by hue, saturation and value.",
+    "text": [
+      "H is colour angle, S is colour strength, and V is the highest RGB component on a 0–100% scale.",
+      "RGB (255, 0, 0) gives HSV (0°, 100%, 100%)."
+    ],
+    "labels": [
+      "Hue wheel",
+      "Saturation radius",
+      "Value scale"
+    ],
+    "visual": "The wheel, radius and value bar face the three lamp controls. Both representations point toward the same red swatch.",
+    "animation": [
+      "Show the lamp triplet beside an empty angle tag, radial slider and vertical value bar, then put each definition on its control. [Text 1]",
+      "Copy red's angle to zero, move the radial marker to full strength and lift the value bar to full scale. [Text 2]",
+      "Connect both coordinate sets to the same swatch while the RGB and HSV labels stay attached to their own controls. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic pure red, using standard HSV coordinates on a 0–100% scale for S and V.",
+    "rationale": "Matched output teaches that RGB and HSV are different coordinate systems for the same colour.",
+    "talk": [
+      "Saturation describes separation from grey.",
+      "For this pure red the red component is at full scale and the others are zero.",
+      "HSV value is a defined coordinate rather than a direct physical light measurement."
+    ],
+    "plan_refs": [
+      "3.3.6",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Changing from RGB to HSV can make colour selection easier while using the same underlying image."
+  },
+  {
+    "id": "choose-picture-representation",
+    "topic": 3,
+    "kind": "goal",
+    "concept": "representations",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "The job determines how much each picture position must store.",
+    "text": [
+      "Use a two-value map for a kept region, grey for shade detail and RGB when colour matters."
+    ],
+    "labels": [
+      "Mask",
+      "Grey",
+      "Colour"
+    ],
+    "visual": "Three frames of the same leaf silhouette. First is the hand mask, second the running leaf, third an explicitly illustrated colour rendering.",
+    "animation": [
+      "Show the equal frames on one vertical alignment so all versions keep the same address geometry.",
+      "Move a decision tick, grey ramp and colour wheel below their matching frames and attach the job descriptions. [Text 1]",
+      "Circle the same site across all three and put its one or three stored components beneath it. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf mask and grayscale leaf; illustrated possible colour display.",
+    "rationale": "The side-by-side addresses make storage choices depend on the information the application needs.",
+    "talk": [
+      "A saved mask can be enough for counting area after segmentation.",
+      "Shade distinctions remain in the middle frame.",
+      "A colour version would need colour data at capture, which the teaching leaf does not have."
+    ],
+    "plan_refs": [
+      "3.3.1",
+      "3.3.2",
+      "3.3.3",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Choose a representation that preserves the differences the decision depends on."
+  },
+  {
+    "id": "grey-colour-limit",
+    "topic": 3,
+    "kind": "limits",
+    "concept": "colour-wheel",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 1.25,
+    "headline": "Colour becomes hard to judge near grey.",
+    "text": [
+      "When saturation approaches zero, hue gives less useful evidence about the scene."
+    ],
+    "labels": [
+      "Hue direction",
+      "Saturation"
+    ],
+    "visual": "A pair of saturation tracks on a shared wheel, carrying one red and one green swatch from rim to centre at matching value.",
+    "animation": [
+      "Set the two markers near the outer rim and connect them to visibly different swatches beside the wheel.",
+      "Slide both inward along their original angles and fade their swatches toward the same grey. [Text 1]",
+      "Keep the separate angles visible at the grey centre and bracket the matching output swatches. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of HSV at matched value; no study results.",
+    "rationale": "The limit prevents students from trusting a hue number when little colour is available to support it.",
+    "talk": [
+      "The angles stay labelled while the displayed colours converge.",
+      "At exactly zero saturation a hue convention may still assign a number.",
+      "Check useful colour strength and lighting when making a colour decision."
+    ],
+    "plan_refs": [
+      "3.3.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A hue value is weak evidence when a pixel is nearly grey."
+  }
+]

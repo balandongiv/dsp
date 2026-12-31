@@ -1,0 +1,82 @@
+[
+  {
+    "slide": "applications",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The three decisions fit the cases that follow.",
+    "animation_critique": "The open tray sustains the review theme.",
+    "new_row": null
+  },
+  {
+    "slide": "room-logger-case",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Clarify whether the 16 h endpoint is observed.",
+    "animation_critique": "The gap remains empty through correction.",
+    "new_row": {
+      "text": [
+        "The logger recorded 27.97 °C at 16:00. Correcting the sensor error gives 25.37 °C. This fixes the endpoint. It cannot supply the missing readings between 08:00 and 16:00."
+      ]
+    }
+  },
+  {
+    "slide": "robot-encoder-case",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Spell out the encoder’s job and the agreement of the checks.",
+    "animation_critique": "Equal brackets support the correction at both stops.",
+    "new_row": {
+      "text": [
+        "The encoder measures arm angle. At stops of 0° and 10° it reads 2° and 12°. Both readings are 2° high, so subtract 2° from each."
+      ]
+    }
+  },
+  {
+    "slide": "wearable-mask-case",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 3,
+    "wording_critique": "Explain the simulation and separate prediction of values from classification.",
+    "animation_critique": "The upper strip gives away both answers. Conceal them before the line is drawn.",
+    "new_row": {
+      "text": [
+        "Use motor data to practise a wearable gap test. At 10 ms the estimate is 0.833 versus 0.935 measured. At 12 ms it is 0.813 versus 0.957 m/s². Both are low. Test separately whether the model still chooses the right class."
+      ],
+      "animation": [
+        "Start with shutters over 10 and 12 ms above and hollow time slots below. Keep the blue 8 and 14 ms neighbours visible.",
+        "Join only those neighbours on the lower plot. Place dashed green diamonds at the two target times.",
+        "Open the upper shutters. Project amber copies of the revealed dots onto the lower plot and bracket each shortfall.",
+        "Carry only the green estimates and a gap flag to the model. Leave the amber answers on the test plot."
+      ]
+    }
+  },
+  {
+    "slide": "solar-loss",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Name the missing part of the day so the cost is concrete.",
+    "animation_critique": "Preserving time positions exposes the coverage problem.",
+    "new_row": {
+      "text": [
+        "Solar monitoring guidance warns against removing too much from poor records. Here the retained readings tell us little about the middle of the day. Report which hours are missing."
+      ]
+    }
+  },
+  {
+    "slide": "monitor-design",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Specify the context a reviewer needs.",
+    "animation_critique": "Branching verified and doubtful cases demonstrates a usable workflow.",
+    "new_row": {
+      "text": [
+        "Save the raw readings. Send the flagged time, nearby readings and independent log to the reviewer. For each approved edit, record the old value, the new value and the reason."
+      ]
+    }
+  }
+]

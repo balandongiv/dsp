@@ -1,0 +1,357 @@
+[
+  {
+    "topic": 0,
+    "id": "cover",
+    "kind": "cover",
+    "concept": "",
+    "stage": "",
+    "format": "",
+    "minutes": 1,
+    "headline": "Time-Series Features and Signal Interpretation",
+    "text": [],
+    "labels": [
+      "Signal",
+      "Decision"
+    ],
+    "visual": "A strip of schematic dots and an empty tag on a pale background.",
+    "animation": [
+      "Bring the tag beside the strip and keep every dot visible."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The cover puts the record and the decision in the same frame.",
+    "talk": [
+      "A sensor leaves a long record.",
+      "A person needs a way to read it.",
+      "We will keep returning from the number to the samples."
+    ],
+    "plan_refs": [],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "road-map",
+    "kind": "roadmap",
+    "concept": "",
+    "stage": "",
+    "format": "",
+    "minutes": 1.25,
+    "headline": "How we read a signal",
+    "text": [],
+    "labels": [
+      "Windows and level",
+      "Peaks and level",
+      "Shape of readings",
+      "Fast changes",
+      "Muscle activity",
+      "Order and repetition",
+      "Decisions",
+      "Limits"
+    ],
+    "visual": "House blue panel with eight cards and no visible separate title. Draw a frame, tall bar, tilted stack, bell, pencil, stencil, bearing and warning triangle in order.",
+    "animation": [
+      "Raise the frame, bar and stack cards together.",
+      "Bring up the bell, pencil and stencil, then the bearing and warning cards."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The route moves from readings to choices and keeps the limits in view.",
+    "talk": [
+      "First choose which readings belong together.",
+      "Then describe level, extremes, shape and timing.",
+      "The bearing ties the choices together."
+    ],
+    "plan_refs": [],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "why-features",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why should I learn time-series features?",
+    "text": [
+      "A feature turns thousands of samples into one number that a person, a standard or a small chip can act on.",
+      "Each number hides something."
+    ],
+    "labels": [
+      "Record",
+      "One number",
+      "Schematic"
+    ],
+    "visual": "Vibration and factory noise report tabs flank a strip of blue dots and an empty tag. The diagram shows no invented measurements.",
+    "animation": [
+      "Show the closed report tabs and the unnumbered strip across the centre of the slide.",
+      "Bring the empty tag forward from the strip but keep the record behind it. [Text 1]",
+      "Open both tabs just enough to expose their subject labels without adding any new findings. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E50 and E51; schematic concept drawing",
+    "rationale": "The same act of compression sets up the operating limit and the equal-level comparison.",
+    "talk": [
+      "Ask what a number makes easier to see.",
+      "The turbine case shows an available number.",
+      "The noise case shows information that a level leaves behind."
+    ],
+    "plan_refs": [
+      "5.1",
+      "5.3"
+    ],
+    "evidence": [
+      "E50",
+      "E51"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "turbine-warning",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "The turbine’s vibration number was far above its limit.",
+    "text": [
+      "August 2009, Unit 2: bearing vibration reached 840 µm peak-to-peak at failure. The stated maximum was 160 µm.",
+      "Report: vibration above the limit. Weak step: nobody acted on the number (5.1)."
+    ],
+    "labels": [
+      "160 µm maximum",
+      "840 µm at failure",
+      "Schematic"
+    ],
+    "visual": "Unit 2 turbine silhouette beside a vertical 0–900 µm ruler. Only two marks, limit and reported value, are drawn.",
+    "animation": [
+      "Show the turbine silhouette beside the empty ruler; no damage or motion is depicted.",
+      "Pin the two reported marks to the ruler and bracket the gap without drawing a time trend. [Text 1]",
+      "Bring forward the log tag and hold it beside the limit with the reported value in place. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E50; reported log value and stated limit",
+    "rationale": "Students see a decision that could use the number and a recorded failure to act on it.",
+    "talk": [
+      "The plant was Sayano-Shushenskaya.",
+      "The new monitoring system was running but had not been accepted for continuous operation.",
+      "Fatigue of the cover bolts was the physical cause.",
+      "Would one number always tell us enough?"
+    ],
+    "plan_refs": [
+      "5.1.5"
+    ],
+    "evidence": [
+      "E50"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "equal-noise",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 2,
+    "headline": "Workers exposed to the same noise level had different hearing outcomes.",
+    "text": [
+      "Among 341 factory workers, hearing loss was more frequent in complex noise at the same exposure level.",
+      "Report: impacts at equal level. Missing from level alone: distribution shape (5.1, 5.3)."
+    ],
+    "labels": [
+      "Steady noise",
+      "Noise with impacts",
+      "Schematic"
+    ],
+    "visual": "Two workplace panels share a level tag. Above the complex-noise panel use an impact icon without a reconstructed waveform or invented levels.",
+    "animation": [
+      "Show the workplace panels without assigning either group a measured level or a prevalence.",
+      "Span both with the same exposure-level bracket and reveal the reported direction of the comparison. [Text 1]",
+      "Pin the impact icon by the complex-noise group and keep the shared bracket visible. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E51; group association in a Chinese factory-worker study",
+    "rationale": "The shared bracket makes clear how the same level can support the wrong comparison.",
+    "talk": [
+      "There were 178 workers in complex noise and 163 in steady noise.",
+      "The association does not establish causality.",
+      "We will return to this comparison when we interpret kurtosis.",
+      "How early might a different summary mark a change?"
+    ],
+    "plan_refs": [
+      "5.1.6",
+      "5.3.2"
+    ],
+    "evidence": [
+      "E51"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "cell-lead",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "A later calculation marked a faulty cell 240 seconds earlier.",
+    "text": [
+      "On data from one electric-vehicle accident, a feature marked cell 25 before a clear voltage drop.",
+      "Report: 240 s calculated afterwards on recorded data (5.6)."
+    ],
+    "labels": [
+      "Cell 25",
+      "Clear voltage drop",
+      "Schematic"
+    ],
+    "visual": "Two unscaled event pins on a timeline with only their 240 s separation marked. No vehicle, rescue or alert screen.",
+    "animation": [
+      "Show the timeline with the recorded voltage-drop pin anchored on the right side.",
+      "Place the calculation marker to its left and identify the cell without simulating a warning. [Text 1]",
+      "Extend the bracket from marker to drop and park the retrospective analysis tag beneath it. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E52; retrospective comparison of two points on recorded data",
+    "rationale": "This example assigns the lead time to an analysis of a record rather than to a warning system in service.",
+    "talk": [
+      "The feature used cell voltage and temperature.",
+      "One accident supplies this example.",
+      "The calculation was retrospective.",
+      "Could a pretrained model take over the job?"
+    ],
+    "plan_refs": [
+      "5.6.1"
+    ],
+    "evidence": [
+      "E52"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "ai-question",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2.25,
+    "headline": "Does AI make this unnecessary?",
+    "text": [
+      "Pretrained models often forecast well with little tuning.",
+      "In simulated engines, a small neural network ranked degradation risk better than MOMENT.",
+      "Reports: results depend on the task (5.7)."
+    ],
+    "labels": [
+      "Forecasting",
+      "Risk ranking",
+      "Schematic"
+    ],
+    "visual": "Two vertically stacked report panels. Only the engine test contains a paired AUROC ruler from 0 to 1, marked 0.957 for the small network and 0.731 for MOMENT.",
+    "animation": [
+      "Lay the two reports side by side with their task names above them and keep their result areas blank.",
+      "Open the forecasting report on the qualitative result without adding scores that were not supplied. [Text 1]",
+      "Place both scores on the engine ruler and name the small neural network on its result tag. [Text 2]",
+      "Keep the two task labels screen-visible as the closing sentence links the findings. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E8 and E53; two separate comparisons",
+    "rationale": "Keeping tasks on separate panels prevents the engine result from becoming a claim about handcrafted features.",
+    "talk": [
+      "Forecasting predicts future readings.",
+      "The small network in the engine test is a fitted neural network.",
+      "Neither study covers all tasks.",
+      "What if the next machine is different?"
+    ],
+    "plan_refs": [
+      "5.7.5"
+    ],
+    "evidence": [
+      "E53",
+      "E8"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "new-bearing-limit",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A result on known bearings may fail on the next one.",
+    "text": [
+      "Related bearing recordings can appear in both training and test, making reported results look better.",
+      "Study: separate by bearing to test transfer (5.8)."
+    ],
+    "labels": [
+      "Training",
+      "Test",
+      "Same bearing",
+      "Schematic"
+    ],
+    "visual": "Two tray outlines with colour and engraved bearing IDs. A pair of strips from one bearing shares the same ID. No score is drawn.",
+    "animation": [
+      "Place one strip in each tray and turn both to show that the bearing IDs match. [Text 1]",
+      "Outline all strips from each bearing together and draw the proposed separation between bearing groups. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E54; schematic illustration of reported leakage and proposed split",
+    "rationale": "The two IDs show how a test can look independent while reusing recordings from the same machine.",
+    "talk": [
+      "Cutting one record into two piles can leave related data in both.",
+      "The abstract proposes separating bearings.",
+      "Now we start with the most basic choice: which samples to use."
+    ],
+    "plan_refs": [
+      "5.8.3"
+    ],
+    "evidence": [
+      "E54"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 0,
+    "id": "decision-handover",
+    "kind": "close",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Keep the number and the evidence needed to act.",
+    "text": [
+      "Record the number, its window and the waveform that explains it."
+    ],
+    "labels": [
+      "Number",
+      "Window settings",
+      "Original waveform"
+    ],
+    "visual": "Return to the cover’s strip and tag, now with a window-settings card beside the blue trace. Keep the large-reading mark visible.",
+    "animation": [
+      "Dock the completed number tag beside the selected samples and attach a small card carrying clock and window settings. [Text 1]",
+      "Leave the highlighted waveform segment uncovered and bring it into line with the tag for the next person to inspect."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The final image resolves the opening question in terms of what students would hand over with a measurement.",
+    "talk": [
+      "A feature earns its place by supporting a decision.",
+      "Keep what the calculation discards when it matters for that decision.",
+      "For a bearing, hand over enough evidence for someone to inspect the same event."
+    ],
+    "plan_refs": [
+      "LO1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": ""
+  }
+]

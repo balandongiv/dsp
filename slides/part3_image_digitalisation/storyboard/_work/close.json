@@ -1,0 +1,38 @@
+[
+  {
+    "id": "keep-the-needed-cue",
+    "topic": 0,
+    "kind": "close",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Keep what the decision needs to see.",
+    "text": [
+      "First name the feature. Then check whether capture and storage still show it."
+    ],
+    "labels": [
+      "Simulation"
+    ],
+    "visual": "The running leaf returns next to the coarsely sampled view. A bracket marks the hole in the original while the second view shows its retained sample addresses.",
+    "animation": [
+      "Show the original leaf and outline its hole with the same guide marks used in the first topic.",
+      "Bring in the coarser view and trace its retained addresses until the empty place for the hole becomes clear. [Text 1]",
+      "Return the view to the original leaf and leave the chosen feature circled as the final image."
+    ],
+    "controls": "",
+    "data": "Synthetic leaf and its odd-row, odd-column selection.",
+    "rationale": "Returning to the opening object lets the last decision be checked directly on the picture.",
+    "talk": [
+      "The hole is the same small feature we started with.",
+      "Its loss is explained by a specific recording choice.",
+      "The same question applies when the feature is a weed, defect, obstacle or temperature difference."
+    ],
+    "plan_refs": [
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": ""
+  }
+]

@@ -1,0 +1,687 @@
+[
+  {
+    "topic": 8,
+    "id": "limits-outline",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Limits",
+    "text": [
+      "A number can hide timing, lose an event to averaging or change when operating conditions change."
+    ],
+    "labels": [],
+    "visual": "Blue outline on final warning card. All cards full opacity, with the active card outlined in a dark stroke.",
+    "animation": [
+      "Open the final card to show a trace beside an unchanged number tile."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The final topic identifies distinct mechanisms that can create reassuring but misleading summaries.",
+    "talk": [
+      "Start with late damage and falling ratios.",
+      "Then test what survives shuffling or a new machine.",
+      "End with the effect of averaging and noise."
+    ],
+    "plan_refs": [
+      "5.8"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 8,
+    "id": "why-late-damage",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn about late damage? A falling number need not mean recovery.",
+    "text": [
+      "In tests on three bearings run to failure, kurtosis jumped at the first fault and became unreliable as damage grew.",
+      "RMS grew steadily.",
+      "A falling kurtosis can coexist with rising vibration levels."
+    ],
+    "labels": [
+      "First fault",
+      "Damage progresses",
+      "Schematic"
+    ],
+    "visual": "Schematic bearings on a lab rig beside the reported qualitative findings. Moves: the three shafts revolve clockwise at constant illustrative speed with no change to the pictured condition.",
+    "animation": [
+      "[Text 1] The rig turns steadily as students read how kurtosis behaved in the three reported tests.",
+      "[Text 2] The shafts keep revolving as students compare the separate finding for RMS.",
+      "[Text 3] The rig continues turning while the two findings stay side by side, so students can see why a falling K needs context."
+    ],
+    "controls": "",
+    "data": "E5; three lab bearings, qualitative findings",
+    "rationale": "A laboratory progression motivates checking other measures when the first alarm measure falls or behaves inconsistently.",
+    "talk": [
+      "The source describes worsening damage through run-to-failure tests.",
+      "The downturn shape in our next example is simulated.",
+      "The reported RMS first-defect sensitivity was limited."
+    ],
+    "plan_refs": [
+      "5.8.1"
+    ],
+    "evidence": [
+      "E5"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 8,
+    "id": "occasional-to-steady",
+    "kind": "analogy",
+    "concept": "late-progression",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "One loud knock can stand out more than constant rumbling.",
+    "text": [
+      "The continuing disturbance can be stronger overall."
+    ],
+    "labels": [
+      "Single knock",
+      "Continuous rattle"
+    ],
+    "visual": "Two loose panels on separate stands, one struck intermittently and the other shaken continuously. Moves: the first rebounds abruptly then settles while the second rattles at an even pace.",
+    "animation": [
+      "[Text 1] The first panel jumps once while the second shakes through many smaller motions, so students compare a conspicuous knock with continuing disturbance.",
+      "[Remember] The first settles between strikes as the second keeps rattling, so students see why a more persistent motion can raise overall level."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Sparse knock icons map to rare large departures, and the dense strip to broadly spread vibration. No physical damage is diagnosed from sound.",
+    "talk": [
+      "Rarity and overall strength are two separate comparisons.",
+      "The analogy uses visible marks to represent disturbances.",
+      "A real bearing trend can take other paths."
+    ],
+    "plan_refs": [
+      "5.8.1"
+    ],
+    "evidence": [],
+    "remember": "A less exceptional-looking peak can coexist with a higher overall vibration level."
+  },
+  {
+    "topic": 8,
+    "id": "relative-peak-definition",
+    "kind": "definition",
+    "concept": "late-progression",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.45,
+    "headline": "A peak can grow while its ratio to RMS falls.",
+    "text": [
+      "Example: 4 ÷ 1 = 4. Raise peak to 6 and RMS to 3: 6 ÷ 3 = 2.",
+      "Both inputs use m/s²."
+    ],
+    "labels": [
+      "Peak",
+      "RMS"
+    ],
+    "visual": "Two teaching configurations on a shared 0–6 m/s² ruler, with separate peak and RMS guides above ratio fractions. Moves: the amber peak and blue level markers climb upward at different display rates between the two positions.",
+    "animation": [
+      "[Text 1] The guides extend to their first heights and send the two inputs into the first division, then extend to their next heights and supply the lower ratio.",
+      "[Text 2] The guides continue through another comparison sweep, so students see both inputs share the same acceleration unit.",
+      "[Remember] The ratio pointer turns downward as the level guide grows proportionally more, connecting the arithmetic to the moving heights."
+    ],
+    "controls": "",
+    "data": "synthetic: ratios from assigned teaching values",
+    "rationale": "A hand calculation shows how a higher denominator can more than offset a higher numerator.",
+    "talk": [
+      "These values illustrate a ratio, not a bearing record.",
+      "Late damage can make strong fluctuations more common.",
+      "Interpret the trend using both level and waveform."
+    ],
+    "plan_refs": [
+      "5.8.1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A falling crest factor can reflect a growing RMS denominator rather than a smaller peak."
+  },
+  {
+    "topic": 8,
+    "id": "late-vibration-signal",
+    "kind": "signal",
+    "concept": "late-progression",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.85,
+    "headline": "A late vibration record can have high RMS and K near three.",
+    "text": [
+      "Early: RMS 2.28, K 8.3, crest factor 7.2.",
+      "Late: RMS 6.05, K 2.98, crest factor 4.0."
+    ],
+    "labels": [
+      "RMS in m/s²",
+      "Time s",
+      "Early",
+      "Late"
+    ],
+    "visual": "Early and late synthetic traces on 0–1 s and ±26 m/s² with matched ten-thousand-sample frames. The early eight-ball bearing shows a notch and the late bearing a broad rough track. Moves: slowed 30 times, both shafts turn clockwise about once every two seconds, their cages turn at 0.42 shaft speed and both recorders feed left in sync.",
+    "animation": [
+      "[Text 1] The early cage carries each ball past the six-o’clock notch about every 0.6 display seconds, each pass starting the matching ring-down; students read the full-window results.",
+      "[Text 2] The late cage rolls over a broad rough track while higher broadband vibration feeds the scope, so students see why higher RMS can coexist with K near three.",
+      "[Remember] Both traces advance at matched speed, so students compare isolated arrivals with the broader late variation."
+    ],
+    "controls": "",
+    "data": "synthetic: shared early fault and late broadband damage examples",
+    "rationale": "The comparison overturns the inference that lower K always signals improvement.",
+    "talk": [
+      "In late damage the large swings can be spread throughout the window.",
+      "These are simulated examples, not one bearing’s measured history.",
+      "K near three does not establish a healthy bearing."
+    ],
+    "plan_refs": [
+      "5.8.1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A falling kurtosis does not show recovery when the trace and overall level still indicate worsening vibration."
+  },
+  {
+    "topic": 8,
+    "id": "why-order-blind",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Why learn order blindness? Shuffled heartbeats kept the same histogram.",
+    "text": [
+      "Researchers shuffled recorded beat intervals in a 1993 study.",
+      "Counts stayed identical, while measures that use order changed substantially.",
+      "Use order-sensitive measures when timing or sequence matters."
+    ],
+    "labels": [
+      "Same counts",
+      "Different order",
+      "Schematic"
+    ],
+    "visual": "Unscaled schematic heartbeat interval strip feeding a histogram and a rearrangement lane. Moves: interval marks travel right at a steady cadence and copies arc between positions without changing lengths.",
+    "animation": [
+      "[Text 1] The schematic interval marks feed forward and exchange positions, so students identify the operation applied to the recorded intervals.",
+      "[Text 2] The copies come down in their new order but still contribute to the same bins, so students see what survives the shuffle.",
+      "[Text 3] The reordered strip continues feeding while its spacing differs, helping students choose a measure that uses order."
+    ],
+    "controls": "",
+    "data": "E60; documented shuffle experiment",
+    "rationale": "A real shuffle tests precisely which properties survive a change in order.",
+    "talk": [
+      "The interval list had the same values after shuffling.",
+      "Sequence measures answer a different question from counts.",
+      "Part 6 brings the frequencies, which depend on how changes are arranged over time."
+    ],
+    "plan_refs": [
+      "5.8.2"
+    ],
+    "evidence": [
+      "E60"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 8,
+    "id": "mixed-up-sentence",
+    "kind": "analogy",
+    "concept": "order-blind",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.05,
+    "headline": "The same words can tell a different story in a different order.",
+    "text": [
+      "Every word tile stays in the set."
+    ],
+    "labels": [
+      "Original order",
+      "Reordered words"
+    ],
+    "visual": "Two short animated chases bracket the same caption pieces, DOG, CHASES and CAT. Moves: the first animal runs left to right at a steady pace and the other follows, then the animals exchange roles for a second chase.",
+    "animation": [
+      "[Text 1] A cat runs first and the dog follows, then the dog runs first and the cat follows, so students see the same characters produce different events.",
+      "[Remember] The animals replay both chases at the same pace while the captions track who leads, so students see why the word inventory cannot tell the story."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The same words and characters stand for the same sample values. Switching the order changes the relationship between them without adding anything.",
+    "talk": [
+      "Both sentences use the same three words.",
+      "Who chases whom changes.",
+      "The counts alone cannot preserve the original order."
+    ],
+    "plan_refs": [
+      "5.8.2"
+    ],
+    "evidence": [],
+    "remember": "Sample values and sample order are distinct. A count by value keeps only the first."
+  },
+  {
+    "topic": 8,
+    "id": "order-blind-definition",
+    "kind": "definition",
+    "concept": "order-blind",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.45,
+    "headline": "An order-blind measure survives every rearrangement of the samples.",
+    "text": [
+      "For 0, 2, −2, the mean is 0 and RMS is √(8 ÷ 3) in either order."
+    ],
+    "labels": [
+      "Same values",
+      "Mean",
+      "Squared-sum total"
+    ],
+    "visual": "Three stems at 0, 2 and −2 above separate signed-sum and squared-sum lanes. Moves: samples feed left one per beat and exchanged copies jump horizontally to new positions at fixed heights.",
+    "animation": [
+      "[Text 1] The stems exchange positions and the signed and squared contributions travel into their totals, so students see why both results survive.",
+      "[Remember] The rearranged sequence feeds the frame again as contributions still reach the same totals, showing which information the measures leave out."
+    ],
+    "controls": "",
+    "data": "synthetic: three assigned values for a permutation example",
+    "rationale": "The two sums show exactly which intermediate quantities stay invariant.",
+    "talk": [
+      "RMS uses the squared sum and sample count.",
+      "Skewness and kurtosis also use the same departures after shuffling because the mean and spread remain unchanged.",
+      "Temporal alignment can still shift."
+    ],
+    "plan_refs": [
+      "5.8.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A sum over individual values does not change when their order changes."
+  },
+  {
+    "topic": 8,
+    "id": "shuffle-motor",
+    "kind": "signal",
+    "concept": "order-blind",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.8,
+    "headline": "A shuffled motor trace keeps the same three summary numbers.",
+    "text": [
+      "Early and shuffled: RMS 2.28 m/s², K 8.3, crest factor 7.2.",
+      "Repeated ring-down shapes disperse across time."
+    ],
+    "labels": [
+      "Time s",
+      "Acceleration m/s²",
+      "Early",
+      "Shuffled"
+    ],
+    "visual": "Early and seeded shuffled records on 0–1 s and ±18 m/s², with selected sample IDs and a turning notched bearing for the original. Moves: slowed 30 times, the source shaft turns clockwise about once in two seconds while the two scopes feed left and copied samples fly horizontally to new time positions.",
+    "animation": [
+      "[Text 1] A ball passes the notch, starting a ring-down that enters the source scope; its copied samples travel to different times at unchanged heights so students can track each value.",
+      "[Text 2] The early scope keeps recording in event order while the shuffled copy draws separated heights, so students compare the changed timing with matched full-window features.",
+      "[Remember] Another notch pass starts an ordered ring-down only on the source scope, showing why the reordered record loses the timing cue."
+    ],
+    "controls": "",
+    "data": "synthetic: shared early record and its seeded permutation",
+    "rationale": "The animation preserves values while removing their clustering, a direct counterexample to diagnosis using only these features.",
+    "talk": [
+      "The mean is unchanged as well.",
+      "This explains why a histogram cannot confirm recurrence.",
+      "Part 6 brings the frequencies. We draw no spectral result here."
+    ],
+    "plan_refs": [
+      "5.8.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "RMS, kurtosis and crest factor can all miss rearrangement of the same values."
+  },
+  {
+    "topic": 8,
+    "id": "why-new-load",
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why check the load? A model’s reported lead disappeared after a change.",
+    "text": [
+      "On public bearing data, a classifier’s 1–2 point lead on statistical measures disappeared when the motor load changed.",
+      "Test feature comparisons under the operating conditions where they will be used."
+    ],
+    "labels": [
+      "Original condition",
+      "Changed load",
+      "Lead only",
+      "Schematic"
+    ],
+    "visual": "Schematic motor and load fixture beside a fixed statement about the reported lead. Moves: the shaft and load coupling turn clockwise at a constant illustrated pace.",
+    "animation": [
+      "[Text 1] The shaft continues turning under the schematic load while students read the reported change in comparative lead.",
+      "[Text 2] The coupling completes another turn beside the condition annotation, so students see why the baseline needs to specify the load."
+    ],
+    "controls": "",
+    "data": "E61; advantage over other models, no claim of overall accuracy loss",
+    "rationale": "The condition change targets transfer rather than suggesting the classifier stopped working.",
+    "talk": [
+      "Only the small advantage was reported to disappear.",
+      "This was a bearing dataset experiment.",
+      "Compare operating conditions before treating a number as evidence of damage."
+    ],
+    "plan_refs": [
+      "5.8.3"
+    ],
+    "evidence": [
+      "E61"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 8,
+    "id": "road-surface",
+    "kind": "analogy",
+    "concept": "condition-shift",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.05,
+    "headline": "The same cart can shake more on a rougher floor.",
+    "text": [
+      "The cart stays the same while its surroundings change."
+    ],
+    "labels": [
+      "Same cart",
+      "Smooth floor",
+      "Rough floor"
+    ],
+    "visual": "Marked cart on a smooth floor that leads into a ridged surface. Moves: the wheels rotate clockwise as the cart rolls right at steady forward speed and bounces over the ridges.",
+    "animation": [
+      "[Text 1] The axle mark turns at the same pace across both floors while the chassis starts bouncing on the ridges, so students see what changed around the cart.",
+      "[Remember] The cart rolls back onto a smooth stretch as its bounce settles, so students can relate the vibration to the surface."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The cart is the machine, the floor represents an operating condition and the bobbing stands for a changed measured signal.",
+    "talk": [
+      "A new environment can imitate a changed machine state.",
+      "Load and speed are possible changes in operation.",
+      "The analogy cannot predict the direction or size of shifts for a specific machine."
+    ],
+    "plan_refs": [
+      "5.8.3"
+    ],
+    "evidence": [],
+    "remember": "A change in operating conditions can change measurements even if the machine’s health is unchanged."
+  },
+  {
+    "topic": 8,
+    "id": "condition-definition",
+    "kind": "definition",
+    "concept": "condition-shift",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.35,
+    "headline": "Comparable measurements share a stated operating condition.",
+    "text": [
+      "Tag speed, load, machine and measurement settings.",
+      "Compare a new record with the matching baseline before judging a change."
+    ],
+    "labels": [
+      "Speed",
+      "Load",
+      "Machine",
+      "Baseline"
+    ],
+    "visual": "A marked motor rig and three reference strips keyed by speed, load and measurement settings. Moves: the shaft turns clockwise at an even pace while the new record and matching reference replay together.",
+    "animation": [
+      "[Text 1] The shaft turns under its marked load and a cursor sweeps the new record, so students can tie the settings to a physical run.",
+      "[Text 2] The matching reference cursor sweeps alongside the new trace, so students see which pair can be compared.",
+      "[Remember] The synchronized cursors continue through their windows, keeping the operating labels attached to each record."
+    ],
+    "controls": "",
+    "data": "illustration: operating condition comparison procedure",
+    "rationale": "Matching tags operationalises how to keep a condition change out of a health comparison.",
+    "talk": [
+      "A baseline refers to a known comparison condition.",
+      "Speed and load can affect amplitude and timing.",
+      "For validation, unseen machines should be separated from training by machine, not by random windows alone."
+    ],
+    "plan_refs": [
+      "5.8.3",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Use a baseline for the same condition and validate separately on unseen machines."
+  },
+  {
+    "topic": 8,
+    "id": "condition-shift-signal",
+    "kind": "signal",
+    "concept": "condition-shift",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A changed amplitude can move RMS without any new impacts.",
+    "text": [
+      "Teaching load change: D scales by 2. RMS goes from 1.58 to 3.16 m/s².",
+      "K and crest factor stay constant here."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Same pattern"
+    ],
+    "visual": "D and twice D on indices 1–8 and ±4 m/s², with trailing eight-sample brackets. Moves: the two streams feed left one stem per beat while the scaled copy expands vertically about zero.",
+    "animation": [
+      "[Text 1] Each paired stem moves through the same index while the scaled tip reaches twice as far from zero, so students compare full-frame RMS.",
+      "[Text 2] The paired windows replay with proportional heights and the same standardized pattern, so both unitless shape results agree.",
+      "[Remember] Both runs replay through their windows with unchanged timing, so students see an amplitude change can happen without new events."
+    ],
+    "controls": "",
+    "data": "synthetic: amplitude scaling of shared D used as an illustrative condition change",
+    "rationale": "The example isolates one possible condition effect with no simulated fault added.",
+    "talk": [
+      "Real changes of load or speed can affect shape too.",
+      "Uniform positive scaling in this toy example preserves standardised shape.",
+      "A new machine warrants its own independent check."
+    ],
+    "plan_refs": [
+      "5.8.3",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "An RMS increase alone can reflect an operating condition change, so compare with an appropriate baseline."
+  },
+  {
+    "topic": 8,
+    "id": "why-averaging",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why check averaging? Long sunlight averages understated fast changes.",
+    "text": [
+      "Point-sensor data from six places showed that averages longer than about 1 s underestimated fast changes under broken clouds.",
+      "Use a short enough average to retain the fast changes you need."
+    ],
+    "labels": [
+      "Six locations",
+      "About 1 s",
+      "Schematic"
+    ],
+    "visual": "Schematic broken clouds above point sunlight sensors and a fixed reported-duration annotation. Moves: clouds drift left to right at a steady illustrated wind speed while their shadows travel across the ground below.",
+    "animation": [
+      "[Text 1] Shadows cross the point sensors as the clouds move, so students see why the sunlight input can vary quickly.",
+      "[Text 2] Another gap between clouds moves across the scene, so students relate the moving boundary to the limitation of the longer averages."
+    ],
+    "controls": "",
+    "data": "E62; point sensors and averaging finding only",
+    "rationale": "A documented point-sensor example motivates preserving short events when duration is part of the decision.",
+    "talk": [
+      "The reported result concerns point sensors.",
+      "A wide solar field can smooth variation by area as well.",
+      "Our separate noise demonstration is a synthetic teaching example.",
+      "The cloud scene illustrates the study setting. The separate synthetic noise example is our classroom demonstration."
+    ],
+    "plan_refs": [
+      "5.8.4"
+    ],
+    "evidence": [
+      "E62"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 8,
+    "id": "stamp-on-stack",
+    "kind": "analogy",
+    "concept": "event-visibility",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.05,
+    "headline": "One dark page can disappear into the impression of a thick stack.",
+    "text": [
+      "The dark page still exists when the average looks pale."
+    ],
+    "labels": [
+      "Dark page",
+      "Pale stack"
+    ],
+    "visual": "A marked page travels through a feed under a preview of the stack’s mean appearance. Moves: light pages slide in one per beat and the sampled stack thickens around the same marked page.",
+    "animation": [
+      "[Text 1] Light pages slide into the selected stack and the preview pales, so students see the fixed dark mark contribute less to the aggregate.",
+      "[Remember] The marked page slides out for inspection as the preview stays pale, so students see why the original remains useful."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Pages represent samples and the preview an average. The actual sample stays intact before numerical averaging.",
+    "talk": [
+      "One mark contributes a smaller fraction when more background enters.",
+      "We draw shade as a metaphor for level.",
+      "A positive event can also be obscured by variability in the underlying trace."
+    ],
+    "plan_refs": [
+      "5.8.4"
+    ],
+    "evidence": [],
+    "remember": "Averages spread a short event over all the samples included in the calculation."
+  },
+  {
+    "topic": 8,
+    "id": "short-event-definition",
+    "kind": "definition",
+    "concept": "event-visibility",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A short event’s contribution shrinks in a longer average.",
+    "text": [
+      "One 4 m/s² sample among seven zeros gives 4 ÷ 8 = 0.5 m/s².",
+      "A four-sample frame containing the same event gives 1.00 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "Eight-stem pulse record with nested frames over 1–8 and 1–4, axis 0–4 m/s². Moves: stems feed left one per beat while the shorter bracket remains nested in the longer replay.",
+    "animation": [
+      "[Text 1] The pulse runs in and the long frame’s filled record sends one nonzero height into the sum divided by eight.",
+      "[Text 2] The short frame closes around the same pulse during replay and sends the smaller count into the division, so students see why its average is larger.",
+      "[Remember] The pulse passes both bindings again and the readouts update when their selected groups fill, so students compare dilution at equal height."
+    ],
+    "controls": "",
+    "data": "synthetic: assigned isolated pulse in zero background",
+    "rationale": "One held-fixed event and two divisors link averaging directly to the hidden peak.",
+    "talk": [
+      "The event contributes the same four units to both totals.",
+      "The longer denominator spreads those units thinner.",
+      "Averages describe a selected time span and do not report a local maximum."
+    ],
+    "plan_refs": [
+      "5.8.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A longer average can reduce the visible contribution of an unchanged short pulse."
+  },
+  {
+    "topic": 8,
+    "id": "noise-hides-event",
+    "kind": "before_after",
+    "concept": "event-visibility",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "A weak event can blend into background variation.",
+    "text": [
+      "Clean trace: one 1 m/s² event at sample 4.",
+      "Added background produces several similarly sized swings."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Clean",
+      "With background"
+    ],
+    "visual": "Aligned clean and noisy eight-sample clips on ±1.5 m/s², with dashed index-4 alignment. Moves: samples feed left one per beat and the added background combines point by point at the noisy recorder front.",
+    "animation": [
+      "[Text 1] The clean cursor advances across sample four and draws the isolated pulse, so students locate it on the shared time base.",
+      "[Text 2] The added background draws swings of similar size and cancels the pulse height at its sample, so students see how the event can blend into the noisy clip.",
+      "[Remember] Both traces replay in sync, so students compare the original and combined signals before choosing a summary."
+    ],
+    "controls": "",
+    "data": "synthetic: assigned clean pulse and background addition, independent of E62",
+    "rationale": "The overlaid construction shows why known events can be hard to locate in observed data.",
+    "talk": [
+      "We know the event time here because we made the example.",
+      "A single noisy recording may not reveal that timing.",
+      "Noise can hide weak events independently of long averaging."
+    ],
+    "plan_refs": [
+      "5.8.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A weak pulse can be lost in background variation, even without increasing the averaging window."
+  },
+  {
+    "topic": 8,
+    "id": "visibility-limit",
+    "kind": "limits",
+    "concept": "event-visibility",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Keep the time detail your decision needs.",
+    "text": [
+      "State the shortest event that must remain visible and check the chosen summary against it."
+    ],
+    "labels": [
+      "Event duration",
+      "Summary",
+      "Raw trace"
+    ],
+    "visual": "Running recorder and adjustable summary window above a retained trace. Moves: new samples feed left evenly as the bracket closes or opens around the brief event on replay.",
+    "animation": [
+      "[Text 1] The pulse enters the selected window and the raw replay cursor retraces its duration, so students can compare which settings retain it.",
+      "[Remember] The bracket width changes while the trace keeps running, so students see whether the chosen summary follows the event they need."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The closing limit ties the choice of summary to the event a student needs to detect.",
+    "talk": [
+      "A useful summary depends on the decision’s time scale.",
+      "Check whether noise is comparable to the event size.",
+      "Keep the original observations when practical."
+    ],
+    "plan_refs": [
+      "5.8.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Before trusting a summary, check which events its window and measurement quality can hide."
+  }
+]

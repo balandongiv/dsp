@@ -1,0 +1,107 @@
+[
+  {
+    "slides": [
+      "new-peak"
+    ],
+    "action": "rewrite",
+    "area": "animation",
+    "problem": "Training-only fitting is buried in speech.",
+    "why_it_matters": "A student may use the test peak to choose the ruler.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "new-peak",
+        "topic": 5,
+        "kind": "limits",
+        "concept": "scaling",
+        "stage": "Apply",
+        "format": "I",
+        "minutes": 2.5,
+        "headline": "Should tomorrow’s peak change yesterday’s score?",
+        "text": [],
+        "labels": [
+          "Training",
+          "Later",
+          "Locked",
+          "Refitted",
+          "Clamped",
+          "Example"
+        ],
+        "visual": "Two stacked 0–2 score rulers with a blue training pin for input 2. Training endpoints 0 and 4. Amber later input 6. Keep both pins labelled by value.",
+        "animation": [
+          "Fit both rulers on 0 to 4. Place both blue pins at 0.5 and lock the top ruler.",
+          "Admit 6. Put amber at 1.5 above. Below extend the fitted maximum to 6. Amber lands at 1 and blue retreats to 0.333.",
+          "Undo the lower refit. Lock both rulers. Clamp only the lower amber marker at 1 with a black stop.",
+          "Enable the slider. Track the true scaled value above and the clamped value below."
+        ],
+        "controls": "New value | 0–8 | step 0.5 | start 6. After reset show x/4 above and min(x/4,1) below. Change lower label to Clamped.",
+        "data": "synthetic: teaching inputs 0, 2, 4 for training and 6 later. Compare 2/4 with 2/6.",
+        "rationale": "An old example moves when a future value enters the fit. This connects the motor refit to a fair test.",
+        "talk": [
+          "Which old reading changed? Neither. We changed its ruler.",
+          "Split training and test cases first. Using a test maximum to set the training scale leaks test information.",
+          "Save the training endpoints. Six divided by four is 1.5.",
+          "Predict what happens at eight. The fixed scale gives two and clamping shows one.",
+          "Would you clamp a vibration alarm?"
+        ],
+        "plan_refs": [
+          "4.6.1",
+          "4.6.5",
+          "LO3"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  },
+  {
+    "slides": [
+      "changepoint-analogy"
+    ],
+    "action": "rewrite",
+    "area": "analogy",
+    "problem": "A walking crowd moves its centre.",
+    "why_it_matters": "The next motor scene preserves its mean.",
+    "confidence": "high",
+    "new_rows": [
+      {
+        "id": "changepoint-analogy",
+        "topic": 5,
+        "kind": "analogy",
+        "concept": "changepoint",
+        "stage": "Apply",
+        "format": "M",
+        "minutes": 1.5,
+        "headline": "A swing can move farther around the same centre.",
+        "text": [],
+        "labels": [
+          "Small swings",
+          "Large swings",
+          "Same centre"
+        ],
+        "visual": "Front view of a playground swing with a grey vertical plumb line. Two thumbnail frames below share the same pivot. Draw blue seat ghosts at symmetric left and right extremes.",
+        "animation": [
+          "Rock through a small arc and stamp both endpoints in the left frame.",
+          "Push at the centre. Rock through a larger symmetric arc and stamp both ends on the right.",
+          "Drop a divider between frames at the push. Bring each pair of ghosts halfway together. Both meet on the same vertical line."
+        ],
+        "controls": "",
+        "data": "illustration",
+        "rationale": "Seat displacement represents signed acceleration, the centre represents the common level, the push marks the state change and arc width suggests spread.",
+        "talk": [
+          "Which pair has the wider span? The second. Where is its middle?",
+          "Both pairs balance at the same centre. One width would hide the change.",
+          "The span illustrates spread. It does not calculate standard deviation. The stopped motor has noise rather than small regular swings.",
+          "Before choosing a scale, find the change in the motor."
+        ],
+        "plan_refs": [
+          "4.6.6"
+        ],
+        "evidence": []
+      }
+    ],
+    "place_after": "",
+    "minutes_change": 0
+  }
+]

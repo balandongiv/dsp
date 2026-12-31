@@ -1,0 +1,208 @@
+[
+  {
+    "slide": "quality",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The listening instruction prepares the café well.",
+    "animation_critique": "One reveal is enough for navigation.",
+    "new_row": null
+  },
+  {
+    "slide": "target",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The short claim leaves room for the surprise.",
+    "animation_critique": "Shutters let students see spread before error.",
+    "new_row": null
+  },
+  {
+    "slide": "accuracy-distance",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Replace ‘magnitude’ with the direction and meaning of the example.",
+    "animation_critique": "The result lands on the distance it measures.",
+    "new_row": {
+      "text": [
+        "Error = reading − reference.",
+        "12 − 10 = +2 mm/s. The plus sign means the reading is too high. An error closer to zero means a closer match."
+      ]
+    }
+  },
+  {
+    "slide": "precision-spread",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Name the range and separate agreement from correctness.",
+    "animation_critique": "Moving brackets select the relevant pair.",
+    "new_row": {
+      "text": [
+        "Repeat the test under the same conditions. Range = maximum − minimum = 12.1 − 11.9 = 0.2 mm/s.",
+        "A narrow range shows close agreement even if all readings are too high."
+      ]
+    }
+  },
+  {
+    "slide": "random-error",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "A neat zero average may look guaranteed.",
+    "animation_critique": "The lower ruler gives each sign a direction.",
+    "new_row": {
+      "text": [
+        "Subtract the fixed reference of 10 mm/s from each reading. Readings of 12, 8 and 10 give errors of +2, −2 and 0 mm/s. They happen to cancel in this example."
+      ]
+    }
+  },
+  {
+    "slide": "systematic-error",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Show how the mean error was obtained.",
+    "animation_critique": "Returning the arrow to the reference explains the persistent part.",
+    "new_row": {
+      "text": [
+        "Subtract 10 mm/s from each reading. The errors are +1.9, +2.0 and +2.1 mm/s.",
+        "Their mean is (1.9 + 2.0 + 2.1) ÷ 3 = +2.0 mm/s. The instrument appears to read high."
+      ]
+    }
+  },
+  {
+    "slide": "repeat-trials",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 2,
+    "wording_critique": "Unpaired numbers force readers to reconstruct the contrast.",
+    "animation_critique": "Shared axes support a fair comparison.",
+    "new_row": {
+      "text": [
+        "The blue readings have a range of 4 mm/s. Their mean matches the 10 mm/s reference.",
+        "The amber readings have a range of only 0.2 mm/s, yet their mean is 12 mm/s."
+      ]
+    }
+  },
+  {
+    "slide": "cafe-voice",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The everyday sentence carries the analogy.",
+    "animation_critique": "A steady voice against growing interference controls the comparison.",
+    "new_row": null
+  },
+  {
+    "slide": "wanted-and-noise",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The word ‘here’ properly limits the addition model.",
+    "animation_critique": "The downward segment explains negative noise.",
+    "new_row": null
+  },
+  {
+    "slide": "signal-power",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The example includes zeros in the divisor.",
+    "animation_critique": "Sharing the squares makes the average tangible.",
+    "new_row": null
+  },
+  {
+    "slide": "power-ratio",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 2,
+    "wording_critique": "‘Clearer’ is vague. Explain why small noise samples give such a large ratio.",
+    "animation_critique": "The hundred-cell comparison earns its space.",
+    "new_row": {
+      "text": [
+        "Signal-to-noise ratio (SNR) = signal power ÷ noise power.",
+        "Here the noise samples are one tenth as tall. Squaring makes their power one hundredth as large.",
+        "2 ÷ 0.02 = 100. The wanted signal has 100 times the noise power."
+      ]
+    }
+  },
+  {
+    "slide": "decibel-ladder",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 2,
+    "wording_critique": "Explain how to read the unfamiliar log symbol.",
+    "animation_critique": "The fixed grey unit makes each step comparable.",
+    "new_row": {
+      "text": [
+        "SNR in dB = 10 log₁₀(power ratio).",
+        "For 100, log₁₀ asks what power of ten gives 100. Since 10² = 100, the answer is 2. So 10 × 2 = 20 dB."
+      ]
+    }
+  },
+  {
+    "slide": "motor-trace",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "Say what stays constant during the gain change.",
+    "animation_critique": "The gain and readouts move together.",
+    "new_row": {
+      "text": [
+        "The motor signal stays the same. At 25.2 dB its cycles stand out. Near 0 dB the noise has as much power as the signal, so the cycles are harder to see."
+      ]
+    }
+  },
+  {
+    "slide": "ceiling-stamp",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The ceiling is memorable and concrete.",
+    "animation_critique": "Ghost travel preserves the information lost on the strip.",
+    "new_row": null
+  },
+  {
+    "slide": "saturation",
+    "wording": "improve",
+    "animation": "keep",
+    "gain": 1,
+    "wording_critique": "State what the lost height means for recovery.",
+    "animation_critique": "The grey excess distinguishes input from output.",
+    "new_row": {
+      "text": [
+        "With a limit of +0.8 m/s², clipping records both 1.0 and 1.4 m/s² as 0.8 m/s². From the recorded value alone we cannot tell which input arrived."
+      ]
+    }
+  },
+  {
+    "slide": "range-test",
+    "wording": "keep",
+    "animation": "keep",
+    "gain": 0,
+    "wording_critique": "The count anchors the visual damage.",
+    "animation_critique": "Only affected samples move and time stays fixed.",
+    "new_row": null
+  },
+  {
+    "slide": "fault-hunt",
+    "wording": "improve",
+    "animation": "improve",
+    "gain": 2,
+    "wording_critique": "A sharp spike deserves review even if the time format is correct.",
+    "animation_critique": "The headline promises a smooth line that never appears.",
+    "new_row": {
+      "text": [
+        "Check for repeated times, missing readings and invalid codes. Uneven spacing can change the timing. Check the spike against an event log before editing it."
+      ],
+      "animation": [
+        "Begin with a thin grey line joining numeric readings. Keep the 24 ms spike visible.",
+        "Fade the line to leave blue dots. Open the ledger and fan out both 4 ms entries on leaders anchored to the same time.",
+        "Expose ERR and the hollow 10 ms slot. Bracket the unequal intervals around 17 ms.",
+        "Mark the 24 ms dot with an amber triangle. Close the magnifier and leave all flags in place."
+      ]
+    }
+  }
+]

@@ -1,0 +1,2156 @@
+{
+  "slides": [
+    {
+      "id": "outline-dwt-wavelet-processing",
+      "topic": 4,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "The DWT and wavelet processing",
+      "text": [
+        "The DWT splits a signal into approximation and detail coefficients, level by level.",
+        "Thresholding, feature extraction and compression all act on these coefficients."
+      ],
+      "labels": [],
+      "visual": "Use the blue outline panel and six roadmap cards. Highlight topic 4 with a blue branch and orange side branches. Keep the earlier cards fully visible and set future cards to 40% opacity. Stack cards on phones.",
+      "animation": [
+        "On arrival show the topic cards and its two take-home lines."
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Link the transform to the operations performed on its output.",
+      "talk": [
+        "Recall the choice of short and long analysing shapes.",
+        "Point to the branching path on the incoming card.",
+        "Connect coefficient changes to the eventual time trace."
+      ],
+      "plan_refs": [
+        "11.6.1",
+        "11.6.2",
+        "11.6.3",
+        "11.6.4",
+        "11.6.5",
+        "11.6.6",
+        "11.7.1",
+        "11.7.2",
+        "11.7.3",
+        "11.7.4",
+        "11.7.5"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "split-levels-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "split-levels",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn multilevel decomposition? Seven levels reached the fetal ECG band.",
+      "text": [
+        "A 2019 study processed abdominal recordings with stationary wavelet methods.",
+        "Seven levels reached the range of interest, about 8–20 Hz.",
+        "The number of splits determines how far down in frequency the analysis reaches."
+      ],
+      "labels": [
+        "Schematic",
+        "Abdominal recording",
+        "Wavelet levels",
+        "Range of interest"
+      ],
+      "visual": "Place an outlined abdominal-record icon left and seven numbered branch junctions descending at right. Use blue for the path that continues and orange for side branches. No waveform. Moves: a blue processing marker follows the descending path.",
+      "animation": [
+        "Start at the unfilled abdominal-record outline with the branch path empty.",
+        "Send the outline from the left to the first junction over 1 s. [Text 1]",
+        "Advance a blue marker down the seven junctions in 2 s and illuminate a bracket labelled 8–20 Hz at the end. [Text 2]",
+        "Sweep back along the same blue path in 1 s and hold at the last junction, with the bracket fixed. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E37",
+      "rationale": "The depth of the split explains why the study analysed progressively slower components.",
+      "talk": [
+        "Name the 2019 fetal ECG post-processing study.",
+        "The authors studied twenty recordings from ten pregnant women at 21–27 weeks of gestation. Seven was their selected analysis depth.",
+        "The next scene isolates the idea of splitting the remaining coarse branch."
+      ],
+      "plan_refs": [
+        "11.6.1"
+      ],
+      "evidence": [
+        "E37"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "split-levels-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "split-levels",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Each sorting pass sends one tray on to the next.",
+      "text": [
+        "Only the coarse tray goes on to the next sieve."
+      ],
+      "labels": [
+        "Schematic",
+        "Coarse tray",
+        "Side trays"
+      ],
+      "visual": "Use three stacked tilted sieves with 8 mm, 4 mm and 2 mm openings, with blue coarse trays and orange catch trays. Eight dry beads of mixed sizes start at the upper rim. Moves: beads roll with gravity, falling at openings.",
+      "animation": [
+        "Hold eight beads behind the closed upper gate, with each exit empty.",
+        "Open the gate and let beads either roll into an orange side tray or fall through to the blue tray over 2 s. Tip the blue tray onto the next sieve. [Text 1]",
+        "Tip the second blue tray onto the third sieve and hold with three orange catch trays separate. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Each blue tray is the branch processed next and each orange tray is a saved band.",
+      "talk": [
+        "Follow beads through one gate.",
+        "A physical sieve sorts by diameter. The signal split uses filters.",
+        "See what the two numerical outputs represent."
+      ],
+      "plan_refs": [
+        "11.6.1"
+      ],
+      "evidence": [],
+      "remember": "One output from each split is saved while the other goes through the next split."
+    },
+    {
+      "id": "dwt-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "split-levels",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "The DWT records a pair as two numbers.",
+      "text": [
+        "The discrete wavelet transform (DWT) gives wavelet measurements at chosen scales and positions.",
+        "a = (L+R)/2, d = (L−R)/2.",
+        "L=2, R=4 give a=3, d=−1."
+      ],
+      "labels": [
+        "Schematic",
+        "Left L",
+        "Right R",
+        "Mean a",
+        "Half-difference d"
+      ],
+      "visual": "Place two dark sample stems at 0 and 1 ms, with heights 2 and 4 units on a −2 to 4 unit axis. Blue a and orange d output slots sit below. Moves: a window slides right to enclose both stems.",
+      "animation": [
+        "Keep the pair window just left of the two stems and both output slots empty.",
+        "Slide the window over both stems in 1 s and separate one blue and one orange route from it. [Text 1]",
+        "Carry copies of the sample labels into the L and R slots in each equation over 1 s. [Text 2]",
+        "Send 3 into the blue slot and −1 into the orange slot, one above and one below their zero lines. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show one invertible Haar pair using averages and half-differences for simple arithmetic.",
+      "talk": [
+        "Read L and R in time order.",
+        "The convention is a rescaled Haar transform.",
+        "A standard orthonormal Haar pair uses √2 in both denominators."
+      ],
+      "plan_refs": [
+        "11.6.1"
+      ],
+      "evidence": [],
+      "remember": "A pair mean and a signed half-difference preserve both input values in this Haar example."
+    },
+    {
+      "id": "split-levels-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "split-levels",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A new level splits the previous coarse output.",
+      "text": [
+        "Multilevel decomposition repeats the split on the coarse output.",
+        "N → N/2 values in each branch per split.",
+        "8 → 4 → 2 → 1 coarse values."
+      ],
+      "labels": [
+        "Schematic",
+        "Coarse branch",
+        "Saved changes",
+        "N input values"
+      ],
+      "visual": "Start with eight dark tiles representing values on a horizontal indexed row. Add three nested levels below with blue and orange lanes. Moves: paired tiles travel down from their row to the next branch joint.",
+      "animation": [
+        "Hold the eight tiles in the top row with three empty rows below.",
+        "Drop each adjacent pair into its first split, leaving four tiles in each lower lane in 1 s. [Text 1]",
+        "Move the four blue tiles into the second split and send two tiles into each output lane in 1 s. [Text 2]",
+        "Use the last two blue tiles to fill one blue and one orange slot on level three. Keep past orange rows fixed. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Separate the one-pair operation from applying it again to its own coarse output.",
+      "talk": [
+        "Count the inputs to one level.",
+        "Each branch has half as many values for this even-length example.",
+        "The saved side rows stay available for reconstruction."
+      ],
+      "plan_refs": [
+        "11.6.1"
+      ],
+      "evidence": [],
+      "remember": "In this dyadic example, only the coarse sequence is split again."
+    },
+    {
+      "id": "split-levels-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "split-levels",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Later splits use wider spans of the same record.",
+      "text": [
+        "First split gives blue values [3, 7, 4, 4].",
+        "The next blue rows are [5, 4] and [4.5]."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Coarse values",
+        "Saved changes"
+      ],
+      "visual": "Sample axis 0–7 ms at 1 ms steps, vertical axis 0–8 units. Dark input [2,4,6,8,4,4,4,4]. Blue rounded tiles for coarse values, orange pointed tiles for signed differences. Moves: a black leading point traces the input left to right over 2 s.",
+      "animation": [
+        "Keep the moving point at 0 ms and the three output rows blank.",
+        "Trace all eight samples and lower adjacent pairs into the first split. Hold blue blocks at 3, 7, 4 and 4. [Text 1]",
+        "Bring the blue blocks together in pairs to form 5 and 4. Merge those to make 4.5, centred over the full span. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Connect the branch diagram to the support of each output along the time axis.",
+      "talk": [
+        "Point to the widening horizontal supports.",
+        "Saved orange changes still represent shorter features.",
+        "Read what the blue numbers mean next."
+      ],
+      "plan_refs": [
+        "11.6.1"
+      ],
+      "evidence": [],
+      "remember": "The final blue value represents eight samples here, while first-level values represent pairs."
+    },
+    {
+      "id": "approximation-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "approximation",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn approximation coefficients? An ECG study removed baseline drift.",
+      "text": [
+        "A 2021 study added baseline drift to MIT-BIH ECG record 100m.",
+        "At eight levels with symlet 8, the method removed the low-band approximation coefficients.",
+        "The slow branch gives you a place to act on drift."
+      ],
+      "labels": [
+        "Schematic",
+        "ECG record",
+        "Added baseline",
+        "Slow branch"
+      ],
+      "visual": "Place two outlined source tiles above a merge junction, then a blue slow branch below an eight-junction path. Show no ECG output or trace. Moves: tiles move down towards the split, with blue blocks exiting the slow branch.",
+      "animation": [
+        "Hold the two source tiles apart above the junction.",
+        "Slide the grey added-baseline tile down into the outlined ECG tile at the junction in 1 s. [Text 1]",
+        "Run a blue marker through the eight junctions and divert the final slow-band blocks to the removal slot over 2 s. [Text 2]",
+        "Move the last blue block out of the path and hold on the empty slot where it sat. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E38",
+      "rationale": "The study operated on coefficients in the band associated with drift.",
+      "talk": [
+        "Name the database record and experimental addition of baseline.",
+        "This scene ends at the coefficient operation.",
+        "Ask what a slow branch contains when there is no drift."
+      ],
+      "plan_refs": [
+        "11.6.2"
+      ],
+      "evidence": [
+        "E38"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "approximation-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "approximation",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A straight bar can balance two unequal weights.",
+      "text": [
+        "The balance point gives one shared position."
+      ],
+      "labels": [
+        "Schematic",
+        "Blue fulcrum",
+        "Equal weights"
+      ],
+      "visual": "Equal masses sit on a horizontal bar at 2 cm and 4 cm. A blue fulcrum rolls on a track under the bar. Moves: in separate supported trials the fulcrum rolls from 2 to 3 cm and the released bar tips or balances.",
+      "animation": [
+        "Hold the bar on temporary stands with the fulcrum under the left mass.",
+        "Lower the stands slightly and let gravity tip the unsupported right end down. Restore the stands and roll the fulcrum right to 3 cm in 1 s. [Text 1]",
+        "Lower the stands again. The centred fulcrum now supports the level bar. Hold the shared midpoint. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The two equal weights map to two samples and the fulcrum location maps to their mean.",
+      "talk": [
+        "Follow the tilt after support is released.",
+        "The bar uses distances and equal masses. Signals use sample values.",
+        "Move that midpoint to a blue sample tile."
+      ],
+      "plan_refs": [
+        "11.6.2"
+      ],
+      "evidence": [],
+      "remember": "The pair mean is the shared level for two equally weighted samples."
+    },
+    {
+      "id": "approximation-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "approximation",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "An approximation coefficient keeps the local level.",
+      "text": [
+        "Approximation coefficients describe the coarse part of a signal.",
+        "a = (L+R)/2.",
+        "L=2, R=4 give a=3."
+      ],
+      "labels": [
+        "Schematic",
+        "Samples L and R",
+        "Pair mean a"
+      ],
+      "visual": "Draw two black stems at 0 and 1 ms, 2 and 4 units, on an amplitude axis from 0 to 4. The blue midpoint rides a vertical guide between them. Moves: the pair window encloses the stems and the guide rises.",
+      "animation": [
+        "Hold the window just before the pair, with the guide at zero.",
+        "Move the pair frame into place and send a blue tile towards the midpoint guide. [Text 1]",
+        "Carry 2 and 4 into the two numerator slots over 1 s, then move the summed tile into the divide-by-two step. [Text 2]",
+        "Land the result 3 on the guide and extend the blue level across the pair. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Give students the blue output in isolation before they interpret omitted variation.",
+      "talk": [
+        "Read the two stems and their shared level.",
+        "Other wavelets use weighted combinations over more samples.",
+        "Now watch the blue row span the record."
+      ],
+      "plan_refs": [
+        "11.6.2"
+      ],
+      "evidence": [],
+      "remember": "In this Haar convention the approximation coefficient is the local pair mean."
+    },
+    {
+      "id": "approximation-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "approximation",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Keeping only the blue branch smooths the sample pairs.",
+      "text": [
+        "First level: [3, 3, 7, 7, 4, 4, 4, 4].",
+        "Second level: [5, 5, 5, 5, 4, 4, 4, 4]."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Coarse-only output"
+      ],
+      "visual": "Sample axis 0–7 ms at 1 ms steps, vertical axis 0–8 units. Dark input [2,4,6,8,4,4,4,4]. Blue rounded tiles for coarse values, orange pointed tiles for signed differences. Moves: a black leading point traces the input left to right over 2 s.",
+      "animation": [
+        "Start the black point at the initial stem, with the blue comparison plot empty.",
+        "Trace the input, then drop each pair to its blue mean and extend that value across its two sample positions. [Text 1]",
+        "Merge adjacent blue sections into spans of four samples. Stop at levels 5 and 4 on the same axes. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Distinguish stored blue coefficients from their coarse-only reconstruction on the original time grid.",
+      "talk": [
+        "The repeated values are reconstructed samples.",
+        "Observe the lost rise across the first four samples.",
+        "Which saved quantities would restore it?"
+      ],
+      "plan_refs": [
+        "11.6.2"
+      ],
+      "evidence": [],
+      "remember": "Setting the saved differences to zero removes within-block changes from the rebuilt trace."
+    },
+    {
+      "id": "detail-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "detail",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn detail coefficients? An ECG study edited the fast changes.",
+      "text": [
+        "A 2025 experiment added muscle noise to the ECG from subject 101.",
+        "A mask selected detail coefficients for smoothing before reconstruction.",
+        "Detail coefficients give you a way to target local changes."
+      ],
+      "labels": [
+        "Schematic",
+        "Added muscle noise",
+        "Mask",
+        "Detail path"
+      ],
+      "visual": "Show a record outline above a splitter, with a blue upper stream and orange lower stream and a grey mask seated over the lower lane. No amplitudes, gain or output waveform. Moves: the record passes the splitter and orange groups pass under the mask.",
+      "animation": [
+        "The outlined record waits at upper left and both lanes are empty.",
+        "Move the added-noise tile into the subject 101 record outline over 1 s. [Text 1]",
+        "Feed the outline into the splitter. Advance the orange packets under the grey mask in 2 s. [Text 2]",
+        "Move selected orange groups into a smoothing slot while the blue lane passes it. Hold before the inverse step. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E39",
+      "rationale": "The documented mask shows that a detail stream can be processed selectively.",
+      "talk": [
+        "Name the stationary wavelet transform used by the authors.",
+        "Muscle noise was added for the experiment.",
+        "Introduce the signed change measured by the orange stream in our example."
+      ],
+      "plan_refs": [
+        "11.6.3"
+      ],
+      "evidence": [
+        "E39"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "detail-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "detail",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "The tilt of a seesaw shows which side is lower.",
+      "text": [
+        "Swapping the loads reverses the tilt."
+      ],
+      "labels": [
+        "Schematic",
+        "Left seat",
+        "Right seat",
+        "Hinge"
+      ],
+      "visual": "Draw a fixed blue hinge with equal orange-marked arms. One puck on the left and two on the right start on a supported level beam. Moves: the beam turns about the fixed hinge as loads act.",
+      "animation": [
+        "Hold the arm level on a stand with the unequal pucks seated.",
+        "Lower the stand and let the right seat fall. Reset the supported arm, then slide one puck from right to left and release again. [Text 1]",
+        "Let the left seat fall to the same stop angle on the opposite side and hold there. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The two seat loads map to sample values. The opposing torque signs map to signed differences.",
+      "talk": [
+        "Watch which end falls as the larger load changes sides.",
+        "The angle need not be proportional to load difference.",
+        "In the sample calculation, use left minus right."
+      ],
+      "plan_refs": [
+        "11.6.3"
+      ],
+      "evidence": [],
+      "remember": "A signed difference gives both the size and direction of a local change."
+    },
+    {
+      "id": "detail-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "detail",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A detail coefficient records signed change.",
+      "text": [
+        "Detail coefficients measure local change at a chosen scale.",
+        "d = (L−R)/2.",
+        "L=2, R=4 give d=−1."
+      ],
+      "labels": [
+        "Schematic",
+        "Samples L and R",
+        "Half-difference d"
+      ],
+      "visual": "Put dark samples at 0 and 1 ms, heights 2 and 4. Place an orange signed rail −2 to 2 units under them. Moves: a bracket spans first the two samples, then the subtraction path.",
+      "animation": [
+        "Hold the bracket above the left sample and the signed rail empty.",
+        "Extend the bracket from the left sample to the right sample in 1 s and track their height difference. [Text 1]",
+        "Move 2 to the left slot and 4 to the right slot in the subtraction, then send −2 through the halving step. [Text 2]",
+        "Move the orange pointer down the signed rail from 0 to −1 in 1 s and hold. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Link the sign of the detail to sample order.",
+      "talk": [
+        "A flat pair gives zero in this Haar convention.",
+        "A large detail can be signal or noise.",
+        "See how changes line up with the original sample pairs."
+      ],
+      "plan_refs": [
+        "11.6.3"
+      ],
+      "evidence": [],
+      "remember": "With left minus right, a rising pair has a negative detail coefficient."
+    },
+    {
+      "id": "detail-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "detail",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Flat pairs leave zeros in the orange row.",
+      "text": [
+        "Rising pairs give −1 and −1.",
+        "Flat pairs give 0 and 0."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Signed detail"
+      ],
+      "visual": "Sample axis 0–7 ms at 1 ms steps, vertical axis 0–8 units. Dark input [2,4,6,8,4,4,4,4]. Blue rounded tiles for coarse values, orange pointed tiles for signed differences. Moves: a black leading point traces the input left to right over 2 s. Add a lower detail rail at pair centres, −2 to 2 units.",
+      "animation": [
+        "Start with the input point at 0 ms and the orange row empty.",
+        "Advance through the first four samples, drawing their two rises. Extend signed orange stems down to −1 at both pair centres. [Text 1]",
+        "Continue over the two flat pairs. Land orange zero marks at 4.5 and 6.5 ms, aligned with their pairs. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Compare falling orange stems against flat orange markers at the matching time positions.",
+      "talk": [
+        "Read the original rise together with the negative sign.",
+        "A zero in this row means the two samples match.",
+        "Recover the whole record by bringing both rows back together."
+      ],
+      "plan_refs": [
+        "11.6.3"
+      ],
+      "evidence": [],
+      "remember": "The orange row answers where and in which direction pairs change."
+    },
+    {
+      "id": "reconstruction-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "reconstruction",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn reconstruction? An ECG study rebuilt two versions for comparison.",
+      "text": [
+        "A 2022 study used MIT-BIH ECG record 117 and a version with added noise.",
+        "The procedure used nine levels and the db8 wavelet.",
+        "The inverse transform returns both versions to the time domain for comparison."
+      ],
+      "labels": [
+        "Schematic",
+        "Original input",
+        "Noisy input",
+        "Inverse transform"
+      ],
+      "visual": "Place blue and grey input outlines at left, separate coefficient lanes across the middle and two outlined time-record destinations at right. No traces or scores. Moves: the record outlines travel through parallel lanes left to right.",
+      "animation": [
+        "Hold the two outlined inputs at the left.",
+        "Move each record into its own lane in 1 s. [Text 1]",
+        "Run branch markers through nine marked junctions in both lanes over 2 s. [Text 2]",
+        "Bring the resulting tiles together in each inverse block and emit two outlines at right in 1 s. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E40",
+      "rationale": "The experiment compares results in time after reassembling the levels.",
+      "talk": [
+        "Identify record 117 and the experimental noisy version.",
+        "The drawing describes a procedure, with no error values plotted.",
+        "Now rebuild a pair by hand."
+      ],
+      "plan_refs": [
+        "11.6.4"
+      ],
+      "evidence": [
+        "E40"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "reconstruction-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "reconstruction",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A frame can be reset from its centre and its offsets.",
+      "text": [
+        "The paired stops move equally in opposite directions."
+      ],
+      "labels": [
+        "Schematic",
+        "Centre carriage",
+        "Linked stops"
+      ],
+      "visual": "Show two orange stops fitted to a blue sliding carriage on a ruler. A centred screw pushes the stops apart by equal distances. Moves: the carriage rolls right and the stops slide along their guides.",
+      "animation": [
+        "Hold the joined stops over the left end of the track.",
+        "Roll the blue carriage to the middle and turn the screw to slide one orange stop each way over 2 s. [Text 1]",
+        "Run both stops firmly against their collars and hold with the carriage centred between them. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The carriage maps to the mean and the equal opposite movements map to addition and subtraction of the half-difference.",
+      "talk": [
+        "Watch both stops stay equally far from the carriage.",
+        "The hardware does not perform the wavelet calculation.",
+        "Use the sign to assign the recovered left and right values."
+      ],
+      "plan_refs": [
+        "11.6.4"
+      ],
+      "evidence": [],
+      "remember": "An inverse split restores the two values from their shared centre and signed offset."
+    },
+    {
+      "id": "reconstruction-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "reconstruction",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "The inverse split recovers both samples.",
+      "text": [
+        "Decomposition splits samples. Reconstruction reverses the split.",
+        "L=a+d, R=a−d.",
+        "a=3, d=−1 give L=2, R=4."
+      ],
+      "labels": [
+        "Schematic",
+        "Mean a",
+        "Half-difference d",
+        "Left L",
+        "Right R"
+      ],
+      "visual": "Place blue 3 and orange −1 tiles above the inverse junction. The empty stems at 0 and 1 ms share a 0–4 unit axis. Moves: tiles route into two formula lines and outputs land at the stem positions.",
+      "animation": [
+        "Keep both source tiles above the junction and the output stems at zero.",
+        "Slide the blue and orange tiles down to the junction in 1 s and fork copies to two paths. [Text 1]",
+        "Carry blue 3 into both equations and orange −1 into the plus and minus positions in 1 s. [Text 2]",
+        "Lower result 2 onto the left stem and raise the right stem to 4. Hold both. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Explain how two saved numbers determine two original values.",
+      "talk": [
+        "Use the signed value −1 on both paths.",
+        "Right subtraction of −1 is addition of 1.",
+        "Undo each split from the deepest one back."
+      ],
+      "plan_refs": [
+        "11.6.4"
+      ],
+      "evidence": [],
+      "remember": "With all Haar outputs kept, combining them in reverse order recovers the original samples."
+    },
+    {
+      "id": "reconstruction-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "reconstruction",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Reconstruction visits the levels in reverse order.",
+      "text": [
+        "The tree restores [5, 4], then [3, 7, 4, 4].",
+        "The original eight samples return in order."
+      ],
+      "labels": [
+        "Schematic",
+        "Original",
+        "Rebuilt"
+      ],
+      "visual": "Sample axis 0–7 ms at 1 ms steps, vertical axis 0–8 units. Dark input [2,4,6,8,4,4,4,4]. Blue rounded tiles for coarse values, orange pointed tiles for signed differences. Moves: a black leading point traces the input left to right over 2 s. Use aligned 0–8 unit axes above and below. The lower trace starts empty.",
+      "animation": [
+        "Draw the original in grey over 2 s and hold it. Park blue 4.5 and orange 0.5 above the lower axis.",
+        "Carry the deepest pair through the inverse junction. Pair 5 and 4 with −2 and 0 to recover [3,7,4,4]. [Text 1]",
+        "Combine that row with [−1,−1,0,0]. As each pair lands, advance the lower point from 0 to 7 ms. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Make level order and coefficient ownership visible before showing edited reconstruction.",
+      "talk": [
+        "Point to the matching time indices and identical vertical scales.",
+        "The side row used must belong to the same split.",
+        "Keep this unedited baseline for the processing slides."
+      ],
+      "plan_refs": [
+        "11.6.4"
+      ],
+      "evidence": [],
+      "remember": "For an unchanged set of coefficients, the rebuilt and input values line up sample for sample."
+    },
+    {
+      "id": "resolution-view-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "resolution-view",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn multiresolution signal representation? Rotor vibration spans bands.",
+      "text": [
+        "A 2009 lab study compared measured vibration from healthy and cracked rotors.",
+        "One detail band covered about 19.53–39.06 Hz.",
+        "Separate bands let you compare vibration over several frequency ranges."
+      ],
+      "labels": [
+        "Schematic",
+        "Healthy rotor",
+        "Cracked rotor",
+        "Frequency band"
+      ],
+      "visual": "Draw two labelled rotor cross-sections with an outline notch fixed to one rotor, and a schematic frequency rail below. D8 has an endpoint bracket. Moves: rotors turn about their shafts at arbitrary display speed. No amplitudes or crack growth.",
+      "animation": [
+        "Start with the two rotor schematics paused and the frequency rail empty.",
+        "Turn both rotors one schematic revolution in 2 s. [Text 1]",
+        "Slide a blue marker along the rail into the D8 bracket, then mark both source endpoints in 1 s. [Text 2]",
+        "Sweep the marker to neighbouring band outlines and hold all the bands on the same rail. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E41",
+      "rationale": "The lab case makes band-by-band comparison a separate task from obtaining the decomposition.",
+      "talk": [
+        "Use the authors’ approximate D8 band.",
+        "The rotor is a moving schematic, with no amplitude comparison shown.",
+        "Ask how time resolution changes from a high band to a low band."
+      ],
+      "plan_refs": [
+        "11.6.5"
+      ],
+      "evidence": [
+        "E41"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "resolution-view-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "resolution-view",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "The same street looks different through two zoom settings.",
+      "text": [
+        "The wide view keeps the route while the close view shows a short bump."
+      ],
+      "labels": [
+        "Schematic",
+        "Wide view",
+        "Close view"
+      ],
+      "visual": "Draw one blue delivery route with a shallow bend and one orange speed cushion. A bicycle rolls smoothly left to right. Two aligned view frames track it with different physical spans. Moves: the wheels turn and rise only when they meet the cushion.",
+      "animation": [
+        "Hold the bicycle to the left of the cushion and show both view frames.",
+        "Roll the bike forward over 2 s. The front wheel rises on contact while the wide frame also retains the surrounding bend. [Text 1]",
+        "Let the rear wheel cross the cushion, then hold both screens at the same route location. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The route maps to the full record, the bump to a local change and view span to scale.",
+      "talk": [
+        "Follow the same bike in both views.",
+        "A zoom changes framing, while a wavelet also filters the signal.",
+        "Look at which time positions the bands describe."
+      ],
+      "plan_refs": [
+        "11.6.5"
+      ],
+      "evidence": [],
+      "remember": "One scale can show a brief change while a coarser view shows the surrounding pattern."
+    },
+    {
+      "id": "resolution-view-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "resolution-view",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Each scale describes a different span of the same record.",
+      "text": [
+        "A multiresolution signal representation keeps one record at several scales.",
+        "At level j, each Haar value spans 2ʲ samples.",
+        "At j=2, the span is 4 samples."
+      ],
+      "labels": [
+        "Schematic",
+        "Level j",
+        "Time span"
+      ],
+      "visual": "Put eight black time ticks at 0–7 ms. Align orange brackets for pairs, then blue-outlined brackets for groups of four, below the same ticks. Moves: a cursor advances 1 ms at a time across eight positions in 2 s.",
+      "animation": [
+        "Hold the cursor at the first tick with the bands blank.",
+        "Advance across all eight positions while alternate bracket widths grow on the aligned rows. [Text 1]",
+        "Carry j from each row title into the exponent as that row’s first bracket closes. [Text 2]",
+        "Join two adjacent two-sample outlines into one four-sample bracket and land 4 beside it. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Build on the earlier multiresolution-analysis definition and express the representation as aligned scale rows.",
+      "talk": [
+        "The example uses dyadic Haar supports.",
+        "These spans do not describe every wavelet filter.",
+        "Now inspect a fast local change over a slower shift."
+      ],
+      "plan_refs": [
+        "11.6.5"
+      ],
+      "evidence": [],
+      "remember": "Align the bands in time before comparing where a change occurs."
+    },
+    {
+      "id": "resolution-view-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "resolution-view",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Neighbouring scale rows can highlight different changes.",
+      "text": [
+        "The first detail row finds two rising pairs.",
+        "The second detail row finds a rise between adjacent pair means."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Level 1 detail",
+        "Level 2 detail"
+      ],
+      "visual": "Sample axis 0–7 ms at 1 ms steps, vertical axis 0–8 units. Dark input [2,4,6,8,4,4,4,4]. Blue rounded tiles for coarse values, orange pointed tiles for signed differences. Moves: a black leading point traces the input left to right over 2 s. Two signed rails each span −2 to 2 units, aligned to input time.",
+      "animation": [
+        "Hold the trace at 0 ms. Beneath it leave both orange rows empty.",
+        "Trace all eight points and lower the first-level stems [−1,−1,0,0] under their two-sample supports. [Text 1]",
+        "Link the first two blue averages, 3 and 7, and drop their half-difference to −2 under the four-sample support. Land the other at 0. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Make each visible difference attributable to the input or to pair means already computed.",
+      "talk": [
+        "Compare the same first four sample positions across both rows.",
+        "Each coefficient has a support interval in this example.",
+        "Now consider letting signal content choose the band edges."
+      ],
+      "plan_refs": [
+        "11.6.5"
+      ],
+      "evidence": [],
+      "remember": "A change can occupy several scales, so read both its coefficient and its time span."
+    },
+    {
+      "id": "adaptive-bands-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "adaptive-bands",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn the Empirical Wavelet Transform? A bearing fault band was missed.",
+      "text": [
+        "A 2024 comparison used compound-fault vibration from the Paderborn bearing dataset.",
+        "In Figures 18 and 19, the inner-race fault was not visible with this method.",
+        "Bands chosen from a spectrum can still miss a weak component."
+      ],
+      "labels": [
+        "Schematic",
+        "Bearing record",
+        "Outer race",
+        "Inner race"
+      ],
+      "visual": "Show a bearing cross-section with a blue inner race on the shaft, orange outer race on a stationary housing and dark rolling elements between. Put two outlined result slots below. Moves: the shaft and inner race turn slowly and the rolling elements orbit. The view is schematic and has no numeric axis.",
+      "animation": [
+        "Hold the bearing cross-section paused, with both result slots unfilled.",
+        "Start the inner race rotating in the fixed housing. The rolling elements orbit as the record tile travels from the bearing to the analysis frame in 2 s. [Text 1]",
+        "Sweep the result cursor from the outer-race slot with a marked band to the empty inner-race slot in 2 s. [Text 2]",
+        "Trace the inner-race circle once while the shaft turns, then pause with its result slot empty. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E4",
+      "rationale": "The comparison documents a miss with data-derived bands in one example.",
+      "talk": [
+        "Locate the Paderborn compound-fault comparison.",
+        "Figures 18 and 19 and their discussion concern the reported configuration.",
+        "The teaching example next isolates how a band boundary may move."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [
+        "E4"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "adaptive-bands-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "adaptive-bands",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A divider can move when two groups move apart.",
+      "text": [
+        "The divider follows the gap between the groups."
+      ],
+      "labels": [
+        "Schematic",
+        "Blue group",
+        "Orange group",
+        "Sliding divider"
+      ],
+      "visual": "Two groups of marbles are held in shallow cups on a table, with cup centres at 2 and 6 grid marks. The divider rides a separate straight track between them. Moves: a hand slides the right cup along the table and then shifts the divider.",
+      "animation": [
+        "Hold the cups at 2 and 6 and the divider at 4.",
+        "Slide the orange cup right to grid mark 8, then slide the divider right from 4 to 5 in 1 s. [Text 1]",
+        "Hold both cups steady and roll one spare marble along the gap until it gently stops against the divider. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Cup centres map to prominent spectral peaks and the moving divider maps to an adaptive band edge.",
+      "talk": [
+        "The divider follows the positions of the cups.",
+        "Real spectra can have weak or overlapping peaks.",
+        "One simple boundary rule uses the midpoint."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [],
+      "remember": "Boundaries chosen from the data can move when prominent groups move."
+    },
+    {
+      "id": "adaptive-bands-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "adaptive-bands",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "The Empirical Wavelet Transform adapts its bands.",
+      "text": [
+        "The Empirical Wavelet Transform builds bands from the signal spectrum.",
+        "Example boundary b=(p+q)/2.",
+        "Peaks p=2 Hz and q=6 Hz give b=4 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Frequency peaks p, q",
+        "Band edge b"
+      ],
+      "visual": "Draw a frequency axis 0–8 Hz with schematic peaks at 2 and 6 Hz, a blue band left and orange band right. Moves: a scan cursor travels from 0 to 8 Hz and a divider slides from the lower edge of the panel to the midpoint.",
+      "animation": [
+        "Hold the scan cursor at 0 Hz and the divider below the chart.",
+        "Trace the two peaks as the cursor crosses the axis in 2 s. Shade each side lightly after the cursor passes. [Text 1]",
+        "Lift the two observed frequency labels into the two numerator positions and halve their sum. [Text 2]",
+        "Move the resulting 4 marker onto the axis midpoint and open both shaded bands from that divider. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show one admissible midpoint rule as an example of adaptive partitioning, followed by filter construction.",
+      "talk": [
+        "The peak locations are illustrative.",
+        "Practical implementations may use different boundary rules.",
+        "Compare two signals holding the rule fixed."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [],
+      "remember": "Estimate spectral boundaries first, then build filters for the resulting bands."
+    },
+    {
+      "id": "adaptive-bands-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "adaptive-bands",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A moved spectral peak shifts the band edge.",
+      "text": [
+        "A 2 Hz and 6 Hz pair gives a 4 Hz boundary.",
+        "Replace 6 Hz with 8 Hz and the boundary moves to 5 Hz."
+      ],
+      "labels": [
+        "Schematic",
+        "Time signal",
+        "Spectrum",
+        "Band edge"
+      ],
+      "visual": "Use x(t)=sin(2π·2t)+0.6 sin(2π·ft), f=6 or 8 Hz. The time axis is 0–1 s, amplitude −1.6 to 1.6. Below, plot Fourier line amplitudes on 0–10 Hz and 0–1 units. Moves: a leading point draws each 1 s trace in 2 s.",
+      "animation": [
+        "Start the first replay at 0 s, with both spectral lines hidden.",
+        "Draw the f=6 trace. As the sweep ends, raise the 2 and 6 Hz stems to 1 and 0.6, then move the divider to 4 Hz. [Text 1]",
+        "Replay with f=8. Raise the new stems and slide the divider from 4 to 5 Hz before widening the blue band. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Connect an actual change in the input sinusoid to a changed partition.",
+      "talk": [
+        "One-second replay gives integer-frequency bins here.",
+        "The upper tone moves while the lower one stays.",
+        "Ask what happens if one tone is too weak to supply a peak."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [],
+      "remember": "The bands can move even when the signal is analysed with the same boundary rule."
+    },
+    {
+      "id": "adaptive-bands-method",
+      "topic": 4,
+      "kind": "method",
+      "concept": "adaptive-bands",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Each adaptive band can supply its own time signal.",
+      "text": [
+        "Split the 2 Hz and 6 Hz lines at the 4 Hz boundary.",
+        "Rebuild each band separately to see its contribution."
+      ],
+      "labels": [
+        "Schematic",
+        "Spectrum",
+        "Blue band",
+        "Orange band"
+      ],
+      "visual": "Reuse the 1 s trace with unit 2 Hz and 0.6-unit 6 Hz sine waves. Show a positive frequency axis 0–8 Hz, amplitude 0–1 units, and two 0–1 s output axes, each −1 to 1 unit. Use ideal disjoint bands for this demonstration. Moves: the divider rises, then a leading point draws the two outputs in sequence.",
+      "animation": [
+        "Hold the two spectral stems at 2 and 6 Hz with both time axes unfilled.",
+        "Raise the divider at 4 Hz and expand the blue shading to its left and orange shading to its right, with one stem in each band. [Text 1]",
+        "Route each stem and its matching negative-frequency counterpart to its output. Draw two blue cycles and six orange cycles over the same 1 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Complete the move from partitioning a spectrum to reconstructing its bands.",
+      "talk": [
+        "The two outputs add to the input in this ideal example.",
+        "Practical EWT uses smooth filters near band boundaries.",
+        "Check how reliable the chosen boundaries are."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [],
+      "remember": "An isolated spectral band can be turned back into a contribution on the original time axis."
+    },
+    {
+      "id": "adaptive-bands-limits",
+      "topic": 4,
+      "kind": "limits",
+      "concept": "adaptive-bands",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Peak selection can miss a weak tone.",
+      "text": [
+        "A 0.6 peak passes an illustrative acceptance line of 0.2.",
+        "At height 0.1, the same 6 Hz peak supplies no boundary."
+      ],
+      "labels": [
+        "Schematic",
+        "Frequency",
+        "Peak acceptance line",
+        "Weak peak"
+      ],
+      "visual": "Show matched spectral axes from 0–8 Hz and 0–1 amplitude, with a unit stem at 2 Hz in both. At 6 Hz the first stem rises to 0.6 and the second to 0.1. The blue acceptance line lies at 0.2 in both. Moves: scan each spectrum left to right in 2 s.",
+      "animation": [
+        "Hold both scans at 0 Hz. Keep both blue acceptance lines at 0.2 and both spectra blank.",
+        "Scan the first spectrum from 0 to 8 Hz and raise the stems at 2 and 6 Hz to 1 and 0.6. Accept both and land their central divider at 4 Hz. [Text 1]",
+        "Scan the second spectrum and raise its stems to 1 and 0.1. Hold it beside the first with the 6 Hz stem below the blue line and no interpeak divider. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Use a transparent toy peak-selection rule to explain a plausible limit without assigning a cause to the cited case.",
+      "talk": [
+        "The acceptance level is a teaching choice.",
+        "The real bearing case does not establish this cause.",
+        "Check robustness by changing how peaks are found."
+      ],
+      "plan_refs": [
+        "11.6.6"
+      ],
+      "evidence": [],
+      "remember": "Missing a weak peak can leave its frequency inside a larger band."
+    },
+    {
+      "id": "wavelet-features-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "wavelet-features",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn wavelet feature extraction? Motor current became summary data.",
+      "text": [
+        "A 2020 motor-bearing study summarised 2,720 one-second current signals.",
+        "The researchers used 11 decomposition levels.",
+        "A few numbers from each band let a classifier compare whole records."
+      ],
+      "labels": [
+        "Schematic",
+        "Current records",
+        "Wavelet levels",
+        "Feature row"
+      ],
+      "visual": "Set an outlined stack of current records at left, 11 level notches in the middle and one table row frame at right. Moves: one record outline travels through the notches and contributes symbol tiles to the row.",
+      "animation": [
+        "Hold the record stack at left and the row empty at right.",
+        "Pull one outlined record right from the stack in 1 s. [Text 1]",
+        "Sweep an orange processing marker past the 11 level notches in 2 s. [Text 2]",
+        "Move summary tiles from the band lane into adjacent cells in the same row and hold. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E42",
+      "rationale": "The study turns each record into summaries suitable for comparing bearing conditions.",
+      "talk": [
+        "Name healthy, inner-race-fault and outer-race-fault cases.",
+        "The counts describe the laboratory dataset.",
+        "Show how one number can summarise all values in one band."
+      ],
+      "plan_refs": [
+        "11.7.1"
+      ],
+      "evidence": [
+        "E42"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-features-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "wavelet-features",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A tally can replace a long list of deliveries.",
+      "text": [
+        "The total summarises the deliveries in one number."
+      ],
+      "labels": [
+        "Schematic",
+        "Parcel lane",
+        "Tally tray"
+      ],
+      "visual": "Place four parcels on an orange belt at equal spacing, with a blue tally tray beside the pickup station. Moves: the belt carries parcels left to right and one tally bead falls for each parcel that meets the station.",
+      "animation": [
+        "Start the belt with the leading parcel just left of the pickup station.",
+        "Move all four parcels through the station over 2 s and release one tally bead per contact. [Text 1]",
+        "Tip the four beads into one tally slot and leave the parcel lane empty. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Parcels map to the values in one band and the tally maps to a summary of the group.",
+      "talk": [
+        "Watch one bead fall at each contact.",
+        "The next summary uses magnitudes and counts every coefficient.",
+        "Many different records can share one tally."
+      ],
+      "plan_refs": [
+        "11.7.1"
+      ],
+      "evidence": [],
+      "remember": "A feature summarises one property of a record or band in a number."
+    },
+    {
+      "id": "wavelet-features-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "wavelet-features",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "One feature can summarise a whole detail band.",
+      "text": [
+        "Wavelet feature extraction summarises wavelet measurements as numbers.",
+        "E = Σd², with d a detail value.",
+        "d=[−1,−1,0,0] gives E=2."
+      ],
+      "labels": [
+        "Schematic",
+        "Detail values d",
+        "Sum E"
+      ],
+      "visual": "Use four orange stems at positions 1–4 and signed heights −1, −1, 0, 0. Blue unit area squares appear in an accumulator. Moves: a cursor scans the four stems left to right over 2 s.",
+      "animation": [
+        "Hold the cursor just before the first stem with the accumulator empty.",
+        "Advance the cursor along all four stems. At each one, copy its magnitude to a square side. [Text 1]",
+        "Move the two unit squares and two zero-area outlines into the sum in sequence. [Text 2]",
+        "Join the unit squares edge to edge and move the total 2 into the output cell. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Replace many signed numbers with one interpretable sum while preserving the connection to its inputs.",
+      "talk": [
+        "Call E the sum of squared coefficient values.",
+        "This rescaled Haar teaching convention does not conserve signal energy numerically.",
+        "To compare records, keep band, window and normalisation consistent."
+      ],
+      "plan_refs": [
+        "11.7.1"
+      ],
+      "evidence": [],
+      "remember": "Squaring removes the sign, so this feature measures strength and loses direction."
+    },
+    {
+      "id": "wavelet-features-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "wavelet-features",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 2,
+      "headline": "More within-pair change raises the band summary.",
+      "text": [
+        "[4,4,4,4] gives details [0,0] and E=0.",
+        "[3,5,3,5] gives details [−1,−1] and E=2."
+      ],
+      "labels": [
+        "Schematic",
+        "Samples",
+        "Detail values",
+        "Sum E"
+      ],
+      "visual": "Compare two sequential replays on 0–3 ms and 0–6 units. The orange detail lane spans −2 to 2 units. Move the sample point at one position per half-second and pin each pair result at its centre.",
+      "animation": [
+        "Begin replay A at 0 ms with a blue mean guide fixed at 4.",
+        "Trace the four values at 4. Deposit two zero marks in the detail lane and send two zero squares to the sum cell. [Text 1]",
+        "Replay B on the same grid. Lower two stems to −1 and move their unit squares into adjacent slots, ending with total 2. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show why a detail feature can distinguish records with identical average levels.",
+      "talk": [
+        "Point to the same blue level at 4.",
+        "The feature alone does not indicate the direction of a change.",
+        "Use a named target before treating those changes as unwanted."
+      ],
+      "plan_refs": [
+        "11.7.1"
+      ],
+      "evidence": [],
+      "remember": "Two windows can share a mean while their detail summaries distinguish how much they change."
+    },
+    {
+      "id": "wavelet-denoising-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "wavelet-denoising",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn wavelet denoising? An ECG study tested power-line removal.",
+      "text": [
+        "A 2024 MIT-BIH database experiment added 50 Hz interference with harmonics to ECG segments.",
+        "Signed correlation improved by 10–72% over adaptive notch filtering.",
+        "Editing wavelet bands offers another way to target interference."
+      ],
+      "labels": [
+        "Schematic",
+        "Added interference",
+        "Reported improvement"
+      ],
+      "visual": "Place ECG and interference input tiles at left, two processing-path outlines in the centre and a 0–100% improvement rail below. Moves: copies of the combined input travel through the two paths. No fabricated ECG trace.",
+      "animation": [
+        "Start with distinct record and interference outlines.",
+        "Slide the interference outline onto the record outline in 1 s. [Text 1]",
+        "Send copies down the two paths and sweep the rail from 10% to 72% in 2 s, leaving the interval marked. [Text 2]",
+        "Move the wavelet-path marker through its edit slot before the exit and hold the interval. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E43",
+      "rationale": "The comparison gives a measured reason to explore editing in the wavelet domain.",
+      "talk": [
+        "The metric is signed correlation, with the reported gain relative to the notch baseline.",
+        "The study added interference to fifty ten-minute segments from the MIT-BIH Normal Sinus Rhythm database.",
+        "Now isolate coefficient editing on a known teaching signal."
+      ],
+      "plan_refs": [
+        "11.7.2"
+      ],
+      "evidence": [
+        "E43"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-denoising-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "wavelet-denoising",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A guide stops a small wheel from rattling sideways.",
+      "text": [
+        "The wheel follows the rail after the loose motion is restrained."
+      ],
+      "labels": [
+        "Schematic",
+        "Blue rail",
+        "Orange rattle"
+      ],
+      "visual": "A wheeled cart rolls along a blue rail with a gentle bend. Its loose wheel rattles sideways between two flanges. Moves: the cart follows the bend as the wheel oscillates, then a guide shoe closes to limit the sideways travel.",
+      "animation": [
+        "Hold the cart left of the bend with the guide shoe open.",
+        "Roll the cart for 2 s. Let the orange wheel oscillate between the flanges, then lower the guide shoe and reduce the clearance. [Text 1]",
+        "Keep rolling as the cart reaches the end of the bend with the wheel centred in the guide. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Blue rail maps to the desired variation, wheel rattle to unwanted variation and guide to editing.",
+      "talk": [
+        "Follow the bend as the wheel motion changes.",
+        "Real interference and important features can share a band.",
+        "The next example chooses a whole band only because its contents are known."
+      ],
+      "plan_refs": [
+        "11.7.2"
+      ],
+      "evidence": [],
+      "remember": "Wavelet editing can reduce a fast unwanted variation while leaving a slower change visible."
+    },
+    {
+      "id": "wavelet-denoising-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "wavelet-denoising",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Wavelet denoising edits and then rebuilds the signal.",
+      "text": [
+        "Wavelet denoising reduces unwanted variation by editing coefficients before reconstruction.",
+        "Set edited d to 0. Rebuild with a±d.",
+        "[4,6] gives a=5, d=−1. Rebuild [5,5]."
+      ],
+      "labels": [
+        "Schematic",
+        "Mean a",
+        "Detail d"
+      ],
+      "visual": "Draw two black stems 4 and 6 on a 0–6 unit axis at 0 and 1 ms. Blue tile 5 and orange tile −1 follow separate lanes through an edit junction. Moves: the scan point travels left to right over the pair.",
+      "animation": [
+        "Hold the point just before the first sample and the edit slot open.",
+        "Advance through the pair and route the mean to the blue path and the signed difference to the orange edit slot. [Text 1]",
+        "Move the orange stem from −1 to 0 and slide the blue and orange numbers into the inverse branches. [Text 2]",
+        "Lower 5 onto both rebuilt positions on the same axis, ending with a level pair. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Teach the transform, edit and inverse sequence with a pair that separates fast variation cleanly.",
+      "talk": [
+        "The pair is a teaching example with known unwanted variation.",
+        "The ± gives a+d on the left and a−d on the right.",
+        "Follow the same rule across a longer record."
+      ],
+      "plan_refs": [
+        "11.7.2"
+      ],
+      "evidence": [],
+      "remember": "Here removing a known unwanted difference leaves the shared level."
+    },
+    {
+      "id": "wavelet-denoising-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "wavelet-denoising",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 2,
+      "headline": "The finest band carries the added ripple in this example.",
+      "text": [
+        "The four pair details all equal −1.",
+        "Setting them to zero keeps the coarse values [5,5,7,7]."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Finest detail",
+        "Coarse values"
+      ],
+      "visual": "Aligned sample axes run 0–7 ms, amplitude 0–9 units. Input is [4,6,4,6,6,8,6,8]. Blue clean reference is [5,5,5,5,7,7,7,7] and orange interference repeats [−1,1]. Moves: a leading point draws the current trace left to right over 2 s. Use a detail lane from −2 to 2 units at pair centres.",
+      "animation": [
+        "Park the moving point at 0 ms and leave the coefficient lanes empty.",
+        "Trace the eight noisy values. Fill the signed orange lane at −1 as each pair completes. [Text 1]",
+        "Move the four orange tips up to zero while the four blue coarse tiles stay anchored to their pair centres. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show why this band edit works under a known construction, with the reconstruction shown next.",
+      "talk": [
+        "State the artificial ripple sequence.",
+        "Each pair contains one positive and one negative interference sample.",
+        "The blue values already carry the sustained step."
+      ],
+      "plan_refs": [
+        "11.7.2"
+      ],
+      "evidence": [],
+      "remember": "With exactly alternating interference, the adjacent pair means cancel that interference here."
+    },
+    {
+      "id": "wavelet-denoising-before-after",
+      "topic": 4,
+      "kind": "before_after",
+      "concept": "wavelet-denoising",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "The rebuilt record keeps the sustained step here.",
+      "text": [
+        "Before editing, each pair differs by 2 units.",
+        "After rebuilding, the ripple is gone and the 2-unit step remains."
+      ],
+      "labels": [
+        "Schematic",
+        "Before",
+        "After",
+        "Clean reference"
+      ],
+      "visual": "Aligned sample axes run 0–7 ms, amplitude 0–9 units. Input is [4,6,4,6,6,8,6,8]. Blue clean reference is [5,5,5,5,7,7,7,7] and orange interference repeats [−1,1]. Moves: a leading point draws the current trace left to right over 2 s. Use one shared axis with the before record grey, rebuilt points blue and reference a dashed line.",
+      "animation": [
+        "Draw the grey input with the leading point and park it at 7 ms. [Text 1]",
+        "Replay from 0 ms as edited pairs emerge at the blue reference levels, with a step between 3 and 4 ms. [Text 2]",
+        "Carry the two blue plateau labels into a difference bracket marked 2 units and hold both traces. [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Make the outcome visible with the original values and known clean reference on matching coordinates.",
+      "talk": [
+        "Compare both traces at the same positions.",
+        "The grey ripple is intentionally stronger than the blue line thickness.",
+        "A brief desired event in that band would also be affected."
+      ],
+      "plan_refs": [
+        "11.7.2"
+      ],
+      "evidence": [],
+      "remember": "Removing one band can work when the unwanted pattern and desired signal occupy different scales."
+    },
+    {
+      "id": "coefficient-cutoff-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "coefficient-cutoff",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn coefficient thresholding? Tunnel strain records were denoised.",
+      "text": [
+        "A 2022 Hong Kong–Zhuhai–Macao Bridge study used immersed-tunnel strain data.",
+        "The zeroing rule sends coefficients below the chosen magnitude to 0.",
+        "The cutoff controls which small coefficients survive."
+      ],
+      "labels": [
+        "Schematic",
+        "Tunnel strain",
+        "Magnitude cutoff",
+        "Zero"
+      ],
+      "visual": "Place an outline of an immersed tunnel and a strain sensor at left and a signed coefficient lane at right. Show no record values or gains. Moves: unscaled coefficient tokens travel from the tunnel sensor icon through a size gate.",
+      "animation": [
+        "Hold a tunnel cross-section and an idle collection point.",
+        "Send a record tile from the collection point to the coefficient lane in 1 s. [Text 1]",
+        "Pass one short token through the magnitude gate and move its tip to the zero line in 1 s, with no amplitude ticks. [Text 2]",
+        "Send a visibly longer token past the gate to remain in the output path. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E60",
+      "rationale": "The paper applies a size-based rule to structural monitoring data.",
+      "talk": [
+        "Name the immersed tunnel and the measured quantity, strain.",
+        "The token motion depicts the zeroing branch of the rule.",
+        "Do not infer perfect separation between signal and noise."
+      ],
+      "plan_refs": [
+        "11.7.3"
+      ],
+      "evidence": [
+        "E60"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "coefficient-cutoff-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "coefficient-cutoff",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Small parcels fall through the sizing grill.",
+      "text": [
+        "The opening sets the smallest parcel that stays on top."
+      ],
+      "labels": [
+        "Schematic",
+        "Size opening",
+        "Retained parcel"
+      ],
+      "visual": "Place a 2 cm opening on a tilted orange grill in a side view. One 1 cm bead and one 3 cm ball roll towards the opening. Moves: they keep rolling until gravity drops the small bead or the larger ball bridges the gap.",
+      "animation": [
+        "Hold both balls uphill from the grill with the smaller one in front.",
+        "Release the gate. Roll the small bead into the opening and let it fall into the tray in 1 s. [Text 1]",
+        "Roll the larger ball across the opening on its rim. Hold it at the output. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Ball diameter maps to magnitude, the opening maps to the cutoff and collected beads map to zeroed values.",
+      "talk": [
+        "The opening stays fixed.",
+        "Coefficient magnitudes can be small even when their contents matter.",
+        "Apply the size rule to signed values."
+      ],
+      "plan_refs": [
+        "11.7.3"
+      ],
+      "evidence": [],
+      "remember": "The cutoff compares size regardless of the coefficient sign."
+    },
+    {
+      "id": "coefficient-cutoff-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "coefficient-cutoff",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Hard thresholding keeps coefficients at or above the cutoff.",
+      "text": [
+        "Coefficient thresholding edits a coefficient according to its magnitude.",
+        "Hard rule: set c=0 if |c|<T.",
+        "T=2: −1 becomes 0, −3 stays −3."
+      ],
+      "labels": [
+        "Schematic",
+        "Coefficient c",
+        "Threshold T"
+      ],
+      "visual": "Draw an orange signed axis from −4 to 4 with stems −1 and −3 in separate lanes. Blue cutoff guides stand at −2 and 2. Moves: a measuring arm sweeps from zero to each stem and then compares its length with 2.",
+      "animation": [
+        "Hold the measuring arm folded at zero and both stems unedited.",
+        "Extend the arm from 0 to −1 and then −3, showing two lengths without changing the sign of either stem. [Text 1]",
+        "Slide the blue guides from zero out to ±2 and place the measured lengths into the comparison. [Text 2]",
+        "Move the −1 tip to zero. Let the −3 tip stay on its tick after its measuring arm passes the cutoff. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show the absolute magnitude comparison and the operation on the original signed coefficient.",
+      "talk": [
+        "Explain that |c| is distance from zero.",
+        "The rule here keeps equality.",
+        "Soft thresholding also shrinks survivors, a different edit."
+      ],
+      "plan_refs": [
+        "11.7.3"
+      ],
+      "evidence": [],
+      "remember": "Hard thresholding retains the original sign and size of surviving values."
+    },
+    {
+      "id": "coefficient-cutoff-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "coefficient-cutoff",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Values at the cutoff survive this hard rule.",
+      "text": [
+        "A cutoff of 2 turns [−3,−1,0,2] into [−3,0,0,2].",
+        "The negative and positive sides use the same magnitude rule."
+      ],
+      "labels": [
+        "Schematic",
+        "Detail input",
+        "Edited detail",
+        "Cutoff guides"
+      ],
+      "visual": "The eight input samples [1,7,3,5,4,4,6,2] have pair means 4 and details [−3,−1,0,2]. Show a sample axis 0–7 ms, 0–8 units, with aligned signed rows −4 to 4. Moves: a leading point draws the input at 4 samples/s.",
+      "animation": [
+        "Start the scan point at 0 ms and park the blue guide pair at zero in the lower rows.",
+        "Trace the input and populate the detail row at pair centres. Then slide the blue guides out to ±2 and copy the edited values to the second row. [Text 1]",
+        "Pass the magnitude arm under the positive edge value and the negative survivor. Hold −3 and 2 fixed. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Make the equality boundary visible and apply it to actual coefficients of the teaching samples.",
+      "talk": [
+        "Point to the 2 exactly on the blue guide.",
+        "The sign is preserved for both retained values.",
+        "Look at the time samples affected by removing −1."
+      ],
+      "plan_refs": [
+        "11.7.3"
+      ],
+      "evidence": [],
+      "remember": "Loss of a small coefficient follows a numerical rule and says nothing by itself about physical importance."
+    },
+    {
+      "id": "coefficient-cutoff-before-after",
+      "topic": 4,
+      "kind": "before_after",
+      "concept": "coefficient-cutoff",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "An edited coefficient changes its reconstructed pair.",
+      "text": [
+        "Before: the second pair is [3,5].",
+        "After: it is [4,4], and the other pairs stay the same."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Rebuilt",
+        "Edited pair"
+      ],
+      "visual": "Use two aligned 0–7 ms, 0–8 unit axes. Input [1,7,3,5,4,4,6,2] and output [1,7,4,4,4,4,6,2]. Orange braces track the pair at 2 and 3 ms. Moves: a black leading point traces the upper record in 2 s and a blue point draws the lower one after the edit.",
+      "animation": [
+        "Start the upper point at 0 ms and leave the lower plot blank.",
+        "Draw the upper trace and extend the orange brace only as the point passes 2 and 3 ms. [Text 1]",
+        "Rebuild pairs in order. At the brace, use mean 4 and edited difference 0 to land twice at 4. Trace the remaining pairs at their original values. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Connect a change in the coefficient row to its physical location on the time axis.",
+      "talk": [
+        "The brace covers the same two positions on both plots.",
+        "The deleted difference is the only edit here.",
+        "Now ask whether retaining fewer values can save storage."
+      ],
+      "plan_refs": [
+        "11.7.3"
+      ],
+      "evidence": [],
+      "remember": "Compare edited and original traces to see which local variation a cutoff removes."
+    },
+    {
+      "id": "wavelet-compression-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "wavelet-compression",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn signal compression? An ECG study measured storage and quality.",
+      "text": [
+        "A 2014 study compressed 4,096-sample ECG segments from the MIT-BIH arrhythmia database.",
+        "It measured compression ratio and reconstruction quality.",
+        "A useful compressed signal saves space and keeps an acceptable reconstruction."
+      ],
+      "labels": [
+        "Schematic",
+        "ECG segment",
+        "Storage",
+        "Reconstruction"
+      ],
+      "visual": "Draw one outlined record at left and two output paths, one to a byte-count comparison and one to a quality gauge. Omit gauge scales and results. Moves: tiles traverse an encoder and decoder left to right.",
+      "animation": [
+        "Hold the unencoded record at the input and both output frames empty.",
+        "Slide the record outline into the encoder in 1 s. [Text 1]",
+        "Move the compressed outline to the byte-count frame and send a copy through the decoder to the quality gauge in 2 s. [Text 2]",
+        "Bring the reconstructed outline next to the source outline and hold both results unscored. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E61",
+      "rationale": "The case makes storage size and acceptable distortion two separate quantities to check.",
+      "talk": [
+        "The reported segment length is 4,096 samples.",
+        "This slide concerns the compression evaluation.",
+        "Watermark embedding is a separate part of the paper. Here we follow the compression and recovery measurements."
+      ],
+      "plan_refs": [
+        "11.7.4"
+      ],
+      "evidence": [
+        "E61"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-compression-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "wavelet-compression",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A packing list can record just the occupied slots.",
+      "text": [
+        "The slot map tells the unpacker where the parts go."
+      ],
+      "labels": [
+        "Schematic",
+        "Slot map",
+        "Packed parts"
+      ],
+      "visual": "Use an eight-slot tray, two orange blocks and a blue reusable slot map. A hand transfers occupied blocks to a smaller box. Moves: blocks lift clear of their recesses before moving along a short horizontal path into the box.",
+      "animation": [
+        "Hold the two blocks in slots 1 and 6 and leave the box empty.",
+        "Lift both blocks into the small box over 2 s. Move the two matching blue position pegs onto the slot map. [Text 1]",
+        "Follow the slot map to return each block into its recess and leave the remaining slots empty. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Blocks map to saved nonzero coefficients and the slot map gives their positions.",
+      "talk": [
+        "Point to the position pegs.",
+        "Metadata also takes space.",
+        "Dropping a nonzero block would make that slot impossible to restore exactly."
+      ],
+      "plan_refs": [
+        "11.7.4"
+      ],
+      "evidence": [],
+      "remember": "Values and their positions both count when you measure compressed storage."
+    },
+    {
+      "id": "wavelet-compression-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "wavelet-compression",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "Include position information in the compression ratio.",
+      "text": [
+        "Signal compression uses fewer coded bytes to represent a signal.",
+        "Ratio = original bytes ÷ coded bytes.",
+        "8 ÷ 3 ≈ 2.67."
+      ],
+      "labels": [
+        "Schematic",
+        "Original bytes",
+        "Coded bytes"
+      ],
+      "visual": "Use eight grey unit-byte squares at left and on the right a blue mask square plus two orange signed-value squares. A bracket compares counts on a ruler 0–8 bytes. Moves: squares slide from their rows into count groups.",
+      "animation": [
+        "Hold all squares in two rows with both count brackets empty.",
+        "Move the coded pieces into a contiguous three-byte packet, with the mask first in blue. [Text 1]",
+        "Slide copies of the left and right bracket counts into the numerator and denominator respectively. [Text 2]",
+        "Land 2.67 at the bottom of the ratio and hold both counted groups. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Make the coding denominator include positions and the saved values in a small fixed-format example.",
+      "talk": [
+        "Use one byte per original sample.",
+        "Assume the length, basis, order, and coding layout are fixed and known.",
+        "The three coded bytes include one mask and two signed coefficients."
+      ],
+      "plan_refs": [
+        "11.7.4"
+      ],
+      "evidence": [],
+      "remember": "A sparse coefficient list saves space only when its full code takes fewer bytes."
+    },
+    {
+      "id": "wavelet-compression-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "wavelet-compression",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 2,
+      "headline": "Two stored values can rebuild this eight-sample record.",
+      "text": [
+        "With only two nonzero coefficients, the mask and values take 3 bytes.",
+        "The decoder restores the input exactly in this example."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Mask and values",
+        "Rebuilt"
+      ],
+      "visual": "Use x=[4,4,4,4,2,6,4,4] on 0–7 ms, 0–7 units. Coefficient order [a3,d3,d2₀,d2₁,d1₀,d1₁,d1₂,d1₃] gives [4,0,0,0,0,0,−2,0]. Moves: a leading point advances at 4 samples/s. Then squared byte tiles slide across the middle lane.",
+      "animation": [
+        "Trace the dark input left to right and assemble its eight coefficients above a blank mask.",
+        "Scan coefficients left to right and set the matching mask positions to 1 only at the first and seventh slots. Slide the mask byte and the values 4 and −2 through the packet slot. [Text 1]",
+        "Unpack the three squares, fill zeros at unmarked positions and run the inverse tree. Draw the eight recovered samples left to right on the original axes. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Show an executable toy coding and decoding path with overhead explicit.",
+      "talk": [
+        "Count mask bit positions from the left in the declared order.",
+        "Both nonzero coefficients are exact signed integers.",
+        "A different input may require more bytes."
+      ],
+      "plan_refs": [
+        "11.7.4"
+      ],
+      "evidence": [],
+      "remember": "Coding zeros by position can save storage without losing information."
+    },
+    {
+      "id": "wavelet-compression-before-after",
+      "topic": 4,
+      "kind": "before_after",
+      "concept": "wavelet-compression",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 1.5,
+      "headline": "Saving one more byte can flatten a real change.",
+      "text": [
+        "Keep both coefficients: 3 bytes and exact recovery.",
+        "Keep only 4: 2 bytes, but samples 2 and 6 become 4."
+      ],
+      "labels": [
+        "Schematic",
+        "Exact recovery",
+        "Smaller packet"
+      ],
+      "visual": "Use the last input on aligned 0–7 ms, 0–7 unit charts. Exact packet has three byte squares. Below it the smaller packet has one mask and one value byte. Moves: packet tiles feed the decoder and a leading point draws each result in 2 s.",
+      "animation": [
+        "Feed the three tiles through the decoder and draw the exact trace, including the dip and rise at 4 and 5 ms. [Text 1]",
+        "Slide the −2 value tile out, reset its bit to zero and feed the two remaining tiles through the inverse tree.",
+        "Advance the blue point along the flattened record. Keep the exact trace in grey on the same axes and hold on the changed pair. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Distinguish exact sparse coding from a lossy retention choice using the same record.",
+      "talk": [
+        "Point to values 2 and 6 at times 4 and 5 ms.",
+        "Both move towards their pair mean, 4.",
+        "A transient detector might care about losing that local change."
+      ],
+      "plan_refs": [
+        "11.7.4"
+      ],
+      "evidence": [],
+      "remember": "Extra savings from dropping a nonzero coefficient come with reconstruction error."
+    },
+    {
+      "id": "wavelet-event-detection-why",
+      "topic": 4,
+      "kind": "why",
+      "concept": "wavelet-event-detection",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn transient detection? A line recorded a switching event.",
+      "text": [
+        "A 2007 Brazilian transmission-line study analysed actual current records.",
+        "Figure 3 shows a capacitor-switching event.",
+        "Local detail energy helps locate the short change in a long trace."
+      ],
+      "labels": [
+        "Schematic",
+        "Transmission line",
+        "Capacitor switch",
+        "Detail energy"
+      ],
+      "visual": "Draw a line and one capacitor-switch contact, with an unscaled time rail below and an energy-analysis slot. No voltage, amplitudes or trigger time. Moves: the switch closes, then a schematic record cursor advances.",
+      "animation": [
+        "Start with the schematic switch open and the record rail empty.",
+        "Advance the record cursor left to right under the circuit over 1 s. [Text 1]",
+        "Close the hinged contact and mark the event on the rail immediately as the cursor passes. [Text 2]",
+        "Move a record tile from the rail into the detail-energy analysis slot and hold. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E46",
+      "rationale": "The switching example illustrates why local energy is worth reading along the time axis.",
+      "talk": [
+        "Refer to Figure 3 for the actual current record.",
+        "The contact animation identifies the kind of event.",
+        "A separate teaching trace will show the detector calculation."
+      ],
+      "plan_refs": [
+        "11.7.5"
+      ],
+      "evidence": [
+        "E46"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-event-detection-analogy",
+      "topic": 4,
+      "kind": "analogy",
+      "concept": "wavelet-event-detection",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A wheel kicks up as it meets a step.",
+      "text": [
+        "The kick is brief even when the wheel stays on the higher road."
+      ],
+      "labels": [
+        "Schematic",
+        "Road step",
+        "Orange suspension"
+      ],
+      "visual": "A bicycle with orange front fork suspension rolls along a blue road that steps up at a fixed point. Moves: the front wheel turns and contacts the edge before the fork compresses, then the bicycle settles onto the raised section.",
+      "animation": [
+        "Start with the bike two wheel widths left of the step and the fork extended.",
+        "Roll forward slowly over 2 s. Let the wheel contact the step before the fork compresses. [Text 1]",
+        "Complete the climb and let the fork extend back as the wheel rolls onto the level upper road. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The raised road maps to a signal step and the brief fork motion maps to a local detail response.",
+      "talk": [
+        "Look at the contact point before the fork reacts.",
+        "A wheel has inertia and suspension. The filter simply compares nearby samples.",
+        "Now use the magnitude of a signed change to locate a candidate."
+      ],
+      "plan_refs": [
+        "11.7.5"
+      ],
+      "evidence": [],
+      "remember": "A short-lived detail response can mark a change that persists in the signal."
+    },
+    {
+      "id": "wavelet-event-detection-definition",
+      "topic": 4,
+      "kind": "definition",
+      "concept": "wavelet-event-detection",
+      "stage": "Understand",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Local detail energy marks where a sample pair changes.",
+      "text": [
+        "Wavelet event detection marks intervals with strong local changes.",
+        "E=d² for one detail d.",
+        "[2,6] gives d=−2 and E=4."
+      ],
+      "labels": [
+        "Schematic",
+        "Detail d",
+        "Local energy E"
+      ],
+      "visual": "Put stems 2 and 6 units at 2 and 3 ms, with an orange signed detail lane −2 to 2 and blue energy lane 0–4. Moves: the sample cursor advances from 2 to 3 ms before the detail and energy marks are drawn.",
+      "animation": [
+        "Hold the point at 2 ms and leave both output lanes blank.",
+        "Move to the higher sample at 3 ms and extend an orange bracket across the pair. [Text 1]",
+        "Drop the signed detail to −2 and slide its magnitude into both sides of a blue square. [Text 2]",
+        "Raise the square area marker to 4 under the same pair and pause at that interval. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Connect the sign-independent score to the local segment that produced it.",
+      "talk": [
+        "Many event rules sum squared details over several coefficients.",
+        "The toy rule uses one coefficient.",
+        "An isolated peak needs context before assigning it a cause."
+      ],
+      "plan_refs": [
+        "11.7.5"
+      ],
+      "evidence": [],
+      "remember": "Energy locates a candidate interval. Check the raw signal to identify the event."
+    },
+    {
+      "id": "wavelet-event-detection-signal",
+      "topic": 4,
+      "kind": "signal",
+      "concept": "wavelet-event-detection",
+      "stage": "Explore",
+      "format": "V",
+      "minutes": 2,
+      "headline": "The energy peak lines up with the step.",
+      "text": [
+        "Pair energies are [0,4,0,0].",
+        "The largest response is at the pair spanning 2–3 ms."
+      ],
+      "labels": [
+        "Schematic",
+        "Input",
+        "Local energy"
+      ],
+      "visual": "Plot samples [2,2,2,6,6,6,6,6] on 0–7 ms and 0–8 units. Align the blue energy stems to pair centres below on 0–4. Moves: a leading point draws the top trace at 4 samples/s.",
+      "animation": [
+        "Hold the point at 0 ms with the energy plot empty.",
+        "Advance through all eight samples. Draw an energy stem only after its pair completes, ending at [0,4,0,0]. [Text 1]",
+        "Move a blue bracket up from the high energy stem to the two samples at 2 and 3 ms. Hold the raw change and its location. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Connect the detector output to a short interval in the measured variable of interest.",
+      "talk": [
+        "A sustained step gives a brief response in this example.",
+        "Some short events last several sample intervals.",
+        "Test a shift because the pair grid is fixed."
+      ],
+      "plan_refs": [
+        "11.7.5"
+      ],
+      "evidence": [],
+      "remember": "Use the time support of the large coefficient to locate the change in the original record."
+    },
+    {
+      "id": "wavelet-event-detection-limits",
+      "topic": 4,
+      "kind": "limits",
+      "concept": "wavelet-event-detection",
+      "stage": "Evaluate",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A one-sample shift can move an edge between pairs.",
+      "text": [
+        "[2,2,6,6] gives two zero pair details.",
+        "The shifted pair [2,6] gives −2."
+      ],
+      "labels": [
+        "Schematic",
+        "Fixed pair grid",
+        "Shifted pair grid",
+        "Detail value"
+      ],
+      "visual": "Draw [2,2,6,6] on 0–3 ms with amplitudes 0–6. Dark pair brackets are [0,1] and [2,3]. A blue bracket for the shifted pair spans [1,2] after it moves. Moves: one point traces the four samples in 2 s, followed by sliding pair brackets.",
+      "animation": [
+        "Trace the step left to right with both bracket grids initially offscreen.",
+        "Slide in the fixed brackets and pass each flat pair to the orange detail row. Land both stems at 0. [Text 1]",
+        "Slide one bracket by 1 ms to span the middle two samples. Lower its orange stem to −2 at the centre of the step. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: illustrative teaching samples, not measured",
+      "rationale": "Expose a failure path of first-level decimated Haar detection and a way to diagnose it.",
+      "talk": [
+        "The edge remains visible in the raw samples.",
+        "This failure concerns the first level and this alignment.",
+        "A shifted or undecimated analysis can be compared in practice."
+      ],
+      "plan_refs": [
+        "11.7.5"
+      ],
+      "evidence": [],
+      "remember": "Downsampling can make the detection sensitive to alignment between the event and the analysis grid."
+    }
+  ],
+  "terms": [
+    {
+      "term": "DWT",
+      "meaning": "The discrete wavelet transform (DWT) gives wavelet measurements at chosen scales and positions.",
+      "maths": "a = (L+R)/2, d = (L−R)/2.",
+      "example": "L=2, R=4 give a=3, d=−1.",
+      "slide": "dwt-definition"
+    },
+    {
+      "term": "multilevel decomposition",
+      "meaning": "Multilevel decomposition repeats the split on the coarse output.",
+      "maths": "N → N/2 values in each branch per split.",
+      "example": "8 → 4 → 2 → 1 coarse values.",
+      "slide": "split-levels-definition"
+    },
+    {
+      "term": "approximation coefficients",
+      "meaning": "Approximation coefficients describe the coarse part of a signal.",
+      "maths": "a = (L+R)/2.",
+      "example": "L=2, R=4 give a=3.",
+      "slide": "approximation-definition"
+    },
+    {
+      "term": "detail coefficients",
+      "meaning": "Detail coefficients measure local change at a chosen scale.",
+      "maths": "d = (L−R)/2.",
+      "example": "L=2, R=4 give d=−1.",
+      "slide": "detail-definition"
+    },
+    {
+      "term": "signal decomposition and reconstruction",
+      "meaning": "Decomposition splits samples. Reconstruction reverses the split.",
+      "maths": "L=a+d, R=a−d.",
+      "example": "a=3, d=−1 give L=2, R=4.",
+      "slide": "reconstruction-definition"
+    },
+    {
+      "term": "multiresolution signal representation",
+      "meaning": "A multiresolution signal representation keeps one record at several scales.",
+      "maths": "At level j, each Haar value spans 2ʲ samples.",
+      "example": "At j=2, the span is 4 samples.",
+      "slide": "resolution-view-definition"
+    },
+    {
+      "term": "Empirical Wavelet Transform",
+      "meaning": "The Empirical Wavelet Transform builds bands from the signal spectrum.",
+      "maths": "Example boundary b=(p+q)/2.",
+      "example": "Peaks p=2 Hz and q=6 Hz give b=4 Hz.",
+      "slide": "adaptive-bands-definition"
+    },
+    {
+      "term": "wavelet feature extraction",
+      "meaning": "Wavelet feature extraction summarises wavelet measurements as numbers.",
+      "maths": "E = Σd², with d a detail value.",
+      "example": "d=[−1,−1,0,0] gives E=2.",
+      "slide": "wavelet-features-definition"
+    },
+    {
+      "term": "wavelet denoising",
+      "meaning": "Wavelet denoising reduces unwanted variation by editing coefficients before reconstruction.",
+      "maths": "Set edited d to 0. Rebuild with a±d.",
+      "example": "[4,6] gives a=5, d=−1. Rebuild [5,5].",
+      "slide": "wavelet-denoising-definition"
+    },
+    {
+      "term": "coefficient thresholding",
+      "meaning": "Coefficient thresholding edits a coefficient according to its magnitude.",
+      "maths": "Hard rule: set c=0 if |c|<T.",
+      "example": "T=2: −1 becomes 0, −3 stays −3.",
+      "slide": "coefficient-cutoff-definition"
+    },
+    {
+      "term": "signal compression",
+      "meaning": "Signal compression uses fewer coded bytes to represent a signal.",
+      "maths": "Ratio = original bytes ÷ coded bytes.",
+      "example": "8 ÷ 3 ≈ 2.67.",
+      "slide": "wavelet-compression-definition"
+    },
+    {
+      "term": "wavelet event detection",
+      "meaning": "Wavelet event detection marks intervals with strong local changes.",
+      "maths": "E=d² for one detail d.",
+      "example": "[2,6] gives d=−2 and E=4.",
+      "slide": "wavelet-event-detection-definition"
+    }
+  ]
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "id": "images-as-signals",
+    "topic": 0,
+    "kind": "cover",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Digitalisation of Images and Multidimensional Signals",
+    "text": [],
+    "labels": [
+      "Simulated image"
+    ],
+    "visual": "A dark workbench with a pale leaf built from 8 by 8 square tiles, including a dark hole inside the leaf.",
+    "animation": [
+      "Show the leaf on its bench with the tile borders hidden and a dark hole visible near its centre.",
+      "Bring up the tile boundaries from the top left, one row at a time, stopping when the whole leaf reads as a grid."
+    ],
+    "controls": "",
+    "data": "Synthetic teaching image, leaf and hole. Rows 1–8, each read left to right: 16, 16, 16, 16, 16, 16, 16, 16 / 16, 16, 16, 144, 176, 16, 16, 16 / 16, 16, 144, 176, 208, 176, 16, 16 / 16, 144, 176, 16, 208, 208, 176, 16 / 16, 144, 176, 176, 208, 176, 144, 16 / 16, 16, 144, 176, 176, 144, 16, 16 / 16, 16, 16, 144, 144, 16, 16, 16 / 16, 16, 16, 16, 16, 16, 16, 16.",
+    "rationale": "The leaf gives students one image they can follow from capture to a decision.",
+    "talk": [
+      "Point first to the hole, then to the squares around it.",
+      "Explain that the picture is a teaching simulation.",
+      "Ask what a computer would have to store to draw it again."
+    ],
+    "plan_refs": [
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "route-through-imaging",
+    "topic": 0,
+    "kind": "roadmap",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "From a scene to a decision",
+    "text": [
+      "Signal dimensions",
+      "Camera to grid",
+      "Ways to store colour",
+      "Image quality",
+      "Reading image values",
+      "Choosing an image"
+    ],
+    "labels": [],
+    "visual": "Blue panel with six tinted cards illustrated by stacked slices, a camera, three lamps, tiled curves, columns of squares and a rover.",
+    "animation": [
+      "On arrival place the blue panel and empty card positions along the main content line.",
+      "Bring in the six cards along the path from scene to decision, revealing each drawing and caption together. [Text 1] [Text 2] [Text 3] [Text 4] [Text 5] [Text 6]"
+    ],
+    "controls": "",
+    "data": "Illustration of the six topics.",
+    "rationale": "The cards make the order visible so later outlines can show where each choice is made.",
+    "talk": [
+      "The first choice is what varies in the signal.",
+      "The camera, storage and analysis choices follow in order.",
+      "The applications return to the same choices in real jobs."
+    ],
+    "plan_refs": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "3.5",
+      "3.6"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "why-images",
+    "topic": 0,
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Why should I learn this?",
+    "text": [
+      "An image is a table of numbers.",
+      "How finely we record it and how we treat the numbers decides what a person or a machine can still see.",
+      "Can copying change what a person reads?"
+    ],
+    "labels": [
+      "Schematic",
+      "Scene",
+      "Stored values",
+      "Reader"
+    ],
+    "visual": "A single diagram of a small scene moving through a row of number cells to an eye and a computer icon. Keep the cells unnumbered.",
+    "animation": [
+      "Show the scene at left beside a blank table, with both readers waiting beyond the table at right.",
+      "Copy the scene into filled cells and send matching blocks from the table toward the two readers. [Text 1]",
+      "Frame the table as their shared input and stop both readers there, leaving the next question underneath. [Text 2] [Text 3]"
+    ],
+    "controls": "",
+    "data": "E43 and E22 motivate the opening; diagram is a teaching schematic.",
+    "rationale": "This picture gives the cases a common question about information that survives recording and processing.",
+    "talk": [
+      "The eye and the program both receive the stored image.",
+      "A table preserves some differences that were present in the scene.",
+      "We start with a copier because a wrong number can still look perfectly readable."
+    ],
+    "plan_refs": [
+      "3.3",
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [
+      "E43",
+      "E22"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "scanner-numbers",
+    "topic": 0,
+    "kind": "why",
+    "concept": "",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "A scanner changed a number on a building plan.",
+    "text": [
+      "In 2013 a scan labelled the larger room 14 m² beside a room of about 22 m².",
+      "Pattern matching replaced image patches. Text recognition was off.",
+      "Check the stored image and its quality (3.3, 3.4). Can processing also help?"
+    ],
+    "labels": [
+      "Schematic",
+      "Scanned plan"
+    ],
+    "visual": "Outline two adjacent rooms without dimensions. Place the reported labels on the scan layer above a schematic pattern-matching tray.",
+    "animation": [
+      "Unfold the schematic scan and attach the reported labels to the two rooms, leaving the larger outline visibly larger. [Text 1]",
+      "Lift the larger room's number patch as a single image tile toward the pattern tray, then return it to the same position without showing an original number. [Text 2]",
+      "Frame both room labels and hold the reported scan state while the question appears. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E43 example and E10 explanation of JBIG2 pattern matching.",
+    "rationale": "The visible contradiction makes the integrity of an image patch matter before any discussion of storage.",
+    "talk": [
+      "Kriesel found the substitutions in Xerox WorkCentre scans.",
+      "Xerox described pattern matching as a way to reduce file size and announced a patch.",
+      "No accident was reported. The error was in the image patches.",
+      "Ask where a measurable benefit has been documented."
+    ],
+    "plan_refs": [
+      "3.3",
+      "3.4",
+      "LO2"
+    ],
+    "evidence": [
+      "E43",
+      "E10"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "screening-detection",
+    "topic": 0,
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "AI-supported reading found more cancers in a Swedish trial.",
+    "text": [
+      "Standard double reading found 5.0 cancers per 1,000 women.",
+      "Reading with AI support found 6.4 per 1,000.",
+      "Report: detection (3.6). Can AI work with any image it receives?"
+    ],
+    "labels": [
+      "Schematic",
+      "Cancers per 1,000 women",
+      "Standard",
+      "AI support"
+    ],
+    "visual": "Two horizontal bars on a shared zero-based axis from 0 to 7 cancers per 1,000 women, with labels at their ends.",
+    "animation": [
+      "Show the empty shared axis and set both bar origins at zero before displaying either trial result.",
+      "Extend the grey standard bar to 5.0 and pin its endpoint to the axis. [Text 1]",
+      "Extend the blue bar to 6.4 next to the first one and bracket their endpoint difference. [Text 2]",
+      "Hold both bars under the detection label and place the question below the scale. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E22, Swedish MASAI trial, about 106,000 women, 2021–2022; schematic chart of reported rates.",
+    "rationale": "A trial result shows the measurable gain possible when an image can support an added reading step.",
+    "talk": [
+      "Radiologists remained involved in both approaches.",
+      "These are detections per 1,000 women, so compare bar lengths from the same zero.",
+      "The study result here is detection, with no claim about fewer deaths."
+    ],
+    "plan_refs": [
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [
+      "E22"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "automatic-capture",
+    "topic": 0,
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "S",
+    "minutes": 1.75,
+    "headline": "Does AI make this unnecessary?",
+    "text": [
+      "Phones and AI can choose capture settings. Some models learn from poor images.",
+      "In Thai clinics, an eye-screening AI rejected more than a fifth of the images for low quality.",
+      "Report: rejected inputs (3.4). What can a usable image tell us?"
+    ],
+    "labels": [
+      "Schematic",
+      "Eye camera",
+      "Quality gate"
+    ],
+    "visual": "A clinic camera at left sends thumbnail outlines to a quality gate. A separate strip shows a one-fifth mark and a bracket extending beyond it, with no endpoint.",
+    "animation": [
+      "Place the camera and gate on arrival, and light the camera's automatic-settings icon next to the first line. [Text 1]",
+      "Move schematic eye thumbnails toward the gate and turn a sample group aside while the bracket begins beyond one fifth. [Text 2]",
+      "Hold the rejected thumbnails at the gate and leave the accepted path open, with no invented repeat scan or outcome. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E49, MIT Technology Review account of the Google Health clinic study; schematic gate and proportion.",
+    "rationale": "The objection is plausible, and the clinic result shows why someone still has to judge whether input is usable.",
+    "talk": [
+      "Automation can choose resolution, exposure and format in everyday use.",
+      "Some models tolerate imperfect inputs when trained for them.",
+      "This system was built to reject unsuitable inputs, and nurses often worked in poor lighting.",
+      "A usable image can still measure a different quantity from the one we want."
+    ],
+    "plan_refs": [
+      "3.4",
+      "LO3"
+    ],
+    "evidence": [
+      "E49"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "thermal-measurement-limit",
+    "topic": 0,
+    "kind": "why",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "A thermal image measures skin temperature.",
+    "text": [
+      "The FDA warned that improper use can give inaccurate readings.",
+      "Correct use can measure skin surface temperature. A thermal image cannot diagnose COVID-19.",
+      "Limit: what the image measures (3.6.5)."
+    ],
+    "labels": [
+      "Schematic",
+      "Skin surface",
+      "Recorded temperatures"
+    ],
+    "visual": "A face outline at left, surface grid at centre and temperature table at right. Leave values blank because the alert reports no individual case.",
+    "animation": [
+      "Show the face outline and the instrument setup warning beside it, without drawing any patient or measured fever. [Text 1]",
+      "Trace the visible skin surface into the grid and carry its outlined cells across to the temperature table. [Text 2]",
+      "Draw a boundary around the table and stop the arrow there, leaving the type of measurement clear. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E9, FDA public alert from March 2021; schematic surface, no patient measurement.",
+    "rationale": "This limit ends the opening at the distinction between what a sensor records and what a decision needs.",
+    "talk": [
+      "The alert warns that improper use may give inaccurate temperatures.",
+      "Point to the surface: it is the quantity measured here.",
+      "To understand what a table can say, we first need to know what its addresses mean."
+    ],
+    "plan_refs": [
+      "3.6.5",
+      "LO3"
+    ],
+    "evidence": [
+      "E9"
+    ],
+    "remember": ""
+  }
+]

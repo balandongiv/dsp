@@ -1,0 +1,40 @@
+[
+  {
+    "id": "close",
+    "topic": 7,
+    "kind": "close",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "A record is shaped before its first number is stored.",
+    "text": [
+      "Choose what to keep, when to read it and how finely to store it."
+    ],
+    "labels": [
+      "Signal",
+      "Recorded values"
+    ],
+    "remember": "",
+    "visual": "Return to the cover's motor and recorder, with clock, staircase and input filter above the connecting path.",
+    "animation": [
+      "Start on the cover image, then carry the target-band tag along the filter, clock and step on its way to the numbers. [Text 1]",
+      "Hold the signal and file together with the three settings visible on their path."
+    ],
+    "controls": "",
+    "data": "Teaching summary",
+    "rationale": "New. Revisiting the opening picture ties the records' strengths and limits to choices students can now make.",
+    "talk": [
+      "The motor still feels the same physical motion.",
+      "Tell me what signal components the recorder should keep.",
+      "Part 3 applies time-grid and code choices to spatial grids in images."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

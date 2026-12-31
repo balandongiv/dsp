@@ -1,0 +1,177 @@
+[
+  {
+    "slide": "rulers",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Changing a ruler changes the number beside a toy. Choosing a new zero also changes what that number measures.",
+      "text": [],
+      "animation": [
+        "Place the eight toys beside two rigid rulers and an upright elastic strip pinned at zero.",
+        "Swap centimetres for millimetres beside one stationary toy.",
+        "Copy all toy heights onto the strip before stretching it vertically. Leave the toys still.",
+        "Release the strip. Pin the shortest and tallest marks, then mark the shared level as an alternative zero. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "unit-change",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A larger unit needs a smaller number for the same speed. Always report the new unit with the value.",
+      "animation": [
+        "Reveal the position at 5 on the top ruler and lock the common marker so it cannot move. [Text 1]",
+        "Translate the bottom ruler into place so the same point now aligns with its 0.005 label. [Text 2]",
+        "Carry the 1000 factor into the worked line and leave both equivalent labels beside the same marker. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "amplitude-gain",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Gain changes the amplitude in the working copy while preserving sample times and physical units.",
+      "text": [
+        "Scaled value = gain × reading.",
+        "With gain 2, 2 × 5 mm/s = 10 mm/s."
+      ],
+      "animation": [
+        "Show original and scaled column tops overlapping at gain one while the position numbers stay fixed. [Text 1]",
+        "Move the gain marker to 2 and lift the blue fill of the 5 column to ten beside its old outline. [Text 2]",
+        "Lift the other seven blue fills to twice their original heights without changing their order on the horizontal axis. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "range-map",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A normalised value gives the fraction of the reference range above the minimum. Equal limits make division impossible.",
+      "text": [
+        "Scaled = (reading−minimum)/(maximum−minimum).",
+        "For 5 mm/s, (5−2)/(9−2) ≈ 0.43."
+      ],
+      "animation": [
+        "Slide a pair of brackets in towards the shortest and tallest blue columns to identify 2 and 9.",
+        "Clone the columns onto the second ruler and shift their baseline by subtracting two from each height. [Text 1]",
+        "Shrink the resulting span of seven to one and attach the 0.43 callout to the two original 5 columns. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "normalised-motor",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "After min-max scaling, zero represents the reference minimum. It need not mean zero acceleration.",
+      "text": [
+        "Set limits using all 101 samples.",
+        "At 10 ms, 0.935 m/s² becomes 0.950.",
+        "Zero acceleration maps to 0.508."
+      ],
+      "animation": [
+        "Show the original first-cycle dots and reveal reference minima and maxima from the full record as fixed dashed rules. [Text 1]",
+        "Copy each dot to the lower chart using the fixed 101-sample scale and anchor the two reference rules at 0 and 1.",
+        "Sweep a vertical guide through 10 ms to show the paired values and carry the original zero rule down to 0.508. [Text 2] [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "standardise",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Standardising by a nonzero SD gives the reference data mean zero and SD one. Later data may differ.",
+      "text": [
+        "Standardised value = (reading−mean)/SD.",
+        "(9−5)/2 = 2 means two SDs above the mean."
+      ],
+      "animation": [
+        "At arrival show the eight columns and lower a small scale marked in SD units beside them.",
+        "Slide copied columns down by five so the mean sits at zero, holding their horizontal positions. [Text 1]",
+        "Compress the copied vertical distances by two and put the new tag +2 at the top of the last copied column. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "new-peak",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Fixed limits preserve earlier comparisons. Later readings can fall outside the original scaled range.",
+      "text": [
+        "Replace 9 with 25.",
+        "Refit moves 5 from 3/7 ≈ 0.43 to 3/23 ≈ 0.13.",
+        "Fixed limits keep 0.43. Now 25 maps to 23/7 ≈ 3.29."
+      ],
+      "animation": [
+        "Pin blue copies of 5 at 0.43 on both lower rulers. Mark 1 on each.",
+        "Raise the last raw column to 25. Highlight the unchanged distance from 2 to 5. [Text 1]",
+        "Extend only the first reference span to 23. Move its blue markers down to 0.13 as the denominator changes. [Text 2]",
+        "Keep the second blue markers at 0.43. Carry an amber copy of 25 up to 3.29 on that ruler and retain the line at 1. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "changepoint-analogy",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Repeated shaking after the spin starts signals a new operating state. One brief shake would be weaker evidence.",
+      "text": [],
+      "animation": [
+        "The drum and tag are still. All six frames are empty.",
+        "Save three successive views of the vertical tag in the first three frames.",
+        "Start the drum. Swing the tag and save three successive tilted positions in the remaining frames.",
+        "Slide the divider between the still and moving groups. Preserve all snapshots. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "state-boundary",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A sustained change in spread can mark a changepoint even if the centre stays steady.",
+      "text": [
+        "The motor switches on at 200 ms.",
+        "Calculate SD separately on each side. It rises from 0.039 to 0.709 m/s²."
+      ],
+      "animation": [
+        "Keep the time rail continuous. Span the off section with a blue band and attach the small SD bracket.",
+        "Advance the cursor across the known switch. Expand an amber band around the same centre over the running section. [Text 1]",
+        "Pin the divider at 200 ms. Attach each SD to its full section and leave both bands touching at the divider. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "motor-changepoint",
+    "new_scene": true,
+    "why": "Splitting and resizing one bracket shows how the pooled SD misrepresents both states while every sample stays in place.",
+    "new_row": {
+      "remember": "Pooling quiet and active periods can overstate vibration during rest and understate it during operation.",
+      "text": [
+        "Combined SD = 0.503 m/s².",
+        "Split at 200 ms.",
+        "Off SD = 0.039 m/s². Running SD = 0.709 m/s²."
+      ],
+      "visual": "Two aligned 0–400 ms plots, −1.2 to 1.2 m/s². Plot the first 100 noise samples then 101 A observations. Use blue before 200 ms and amber from 200 ms.",
+      "labels": [
+        "Simulation",
+        "Time (ms)",
+        "Acceleration (m/s²)",
+        "Known switch"
+      ],
+      "controls": "",
+      "animation": [
+        "Trace the full upper record left to right. Grow a grey band one SD high from the combined mean and label its height 0.503. [Text 1]",
+        "Drop a copy of the trace and band onto the lower axes. Cut only the lower band at the black 200 ms switch line. [Text 2]",
+        "Move each half to its own mean. Shrink the blue height to 0.039 and grow the amber height to 0.709, updating both labels with the brackets. [Text 3]",
+        "Send the upper band outline down over the split bands. Hold its excess over blue and its shortfall over amber as dashed outlines. Keep both records intact. [Remember]"
+      ]
+    }
+  }
+]

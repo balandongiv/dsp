@@ -1,0 +1,991 @@
+[
+  {
+    "id": "outline-capture",
+    "topic": 4,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Explore",
+    "format": "D",
+    "minutes": 0.8,
+    "headline": "Choose what to record",
+    "text": [],
+    "labels": [],
+    "visual": "Blue house panel, current card shows a sample ruler and a duration bracket.",
+    "animation": [
+      "Illuminate the capture card while keeping the earlier readout card visible."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Preview the separate effects of sampling speed and recording length.",
+    "talk": [
+      "One control chooses how often we take a reading.",
+      "Another chooses how long the recorder runs.",
+      "Every change makes a different prediction for the output ruler."
+    ],
+    "plan_refs": [
+      "6.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "why-bat-recorder",
+    "topic": 4,
+    "kind": "why",
+    "concept": "capture-rate",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn sampling frequency? Bat surveys specify a fast recorder.",
+    "text": [
+      "The UK woodland bat guideline sets the recorder to 384 kHz.",
+      "The recorder's rate sets how high a call frequency can be captured."
+    ],
+    "labels": [
+      "Schematic",
+      "Bat recorder",
+      "384 kHz"
+    ],
+    "visual": "Bat and recorder drawing; show settings card without a measured call or assumed reason. Moves: The schematic bat moves rightward past the recorder in two screen seconds while its wings slowly sweep down and up; no acoustic trace is drawn.",
+    "animation": [
+      "Move the bat past the recorder and sweep its wings through one diagram flap above the equipment.",
+      "Move the guide's 384 kHz setting tag out of the report card and dock it on the recorder as the bat clears the frame. [Text 1]",
+      "Keep the schematic wings moving past the recorder as the rate-based capture-range bracket grows upward, without assigning a call frequency. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E31",
+    "rationale": "A specified instrument choice gives the Part 2 recall a concrete purpose.",
+    "talk": [
+      "The guideline gives the 384 kHz setting without explaining it on the page.",
+      "The rate-to-range link is our Part 2 interpretation. Half of 384 kHz gives a boundary of 192 kHz.",
+      "No recorded bat call is reconstructed."
+    ],
+    "plan_refs": [
+      "6.4.1"
+    ],
+    "evidence": [
+      "E31"
+    ]
+  },
+  {
+    "id": "photo-shutter",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "capture-rate",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "A faster shutter catches more positions in the same second.",
+    "text": [],
+    "labels": [
+      "One second",
+      "Slow shutter",
+      "Fast shutter"
+    ],
+    "visual": "Silent rotating marker with two shutters covering the same timed strip. Moves: The marker rotates clockwise once over two screen seconds. The denser shutter flashes more times in that same sweep; each flash freezes one mark.",
+    "animation": [
+      "Open the strip at zero and advance both shutters through the same end mark at one second.",
+      "Finish the marker turn and let the two developing strips slide down together so their equal durations and unequal sample counts line up. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The shutter is the sampler, photos are samples, and strip length is elapsed capture time.",
+    "talk": [
+      "We keep the observation time fixed.",
+      "The fast shutter takes more readings.",
+      "The photos stand for individual measurements, and the actual sensor may measure just one coordinate."
+    ],
+    "plan_refs": [
+      "6.4.1"
+    ],
+    "evidence": [],
+    "remember": "A higher sampling frequency means more readings during the same time interval."
+  },
+  {
+    "id": "sampling-rate",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "capture-rate",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.1,
+    "headline": "Sampling frequency is the number of readings taken per second.",
+    "text": [
+      "100 samples ÷ 1 s = 100 samples/s."
+    ],
+    "labels": [
+      "Time (s)",
+      "Sample dots",
+      "Slowed playback"
+    ],
+    "visual": "One-second ruler over a row of 100 grouped sample dots, one group outlined. Moves: An acquisition cursor runs left to right across the one-second record in three screen seconds, printing the dots at uniform intervals.",
+    "animation": [
+      "Fill the sample row at equal time intervals while the capture bracket remains anchored over one second.",
+      "Move the total count and bracket length into the division and put the result on the recorder. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: E/I/M alias example rate",
+    "rationale": "The first recall distinguishes sample count from a count rate.",
+    "talk": [
+      "A rate needs a time denominator.",
+      "The second here counts acquisition time.",
+      "Pause before introducing what that rate lets us see."
+    ],
+    "plan_refs": [
+      "6.4.1"
+    ],
+    "evidence": [],
+    "remember": "Samples per second are a recorder setting, while the total number of samples also depends on duration."
+  },
+  {
+    "id": "nyquist-recall",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "capture-rate",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.2,
+    "headline": "The Nyquist frequency is half the sampling frequency.",
+    "text": [
+      "100 samples/s ÷ 2 = 50 Hz.",
+      "This is the upper boundary for representing frequencies without ambiguity under uniform sampling."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Range edge"
+    ],
+    "visual": "Frequency ruler 0–100 with visible range shaded only from 0 to 50 Hz. Moves: The sample-count card feeds toward the division mark over one screen second and the valid-range shading then grows from zero to 50 Hz.",
+    "animation": [
+      "Carry the blue 100 samples/s card down to the divide-by-two mark and move its computed half-value to the rate ruler.",
+      "Grow the shaded interval from zero to 50 Hz and stop its leading boundary precisely under the tag. [Text 1]",
+      "Slide the boundary guide across the ruler until it reaches exactly half the recorder rate, then stop the shaded range there. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: alias recall, 100 samples/s",
+    "rationale": "The extent of the axis becomes a different property from its grid spacing.",
+    "talk": [
+      "Part 2 used this boundary to avoid ambiguity.",
+      "Keep desired content below the boundary in practice.",
+      "The exact boundary is phase-sensitive."
+    ],
+    "plan_refs": [
+      "6.4.1"
+    ],
+    "evidence": [],
+    "remember": "Sampling frequency sets the upper edge of the frequency ruler."
+  },
+  {
+    "id": "aliasing-recall",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "capture-rate",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.2,
+    "headline": "Aliasing makes a frequency appear at another rate after sampling.",
+    "text": [
+      "70 Hz sampled at 100 samples/s appears at 30 Hz."
+    ],
+    "labels": [
+      "Time (s)",
+      "Same samples",
+      "70 Hz",
+      "30 Hz",
+      "Slowed playback"
+    ],
+    "visual": "Blue solid 70 Hz cosine and dashed blue 30 Hz cosine on a short crop of the 1 s record with shared dots. Moves: Both curve tips travel left to right across the same small time crop in three screen seconds; sample dots are stamped only at the aligned ticks.",
+    "animation": [
+      "Run the fast-path tip across the crop and flash a shutter each time a shared blue sample dot is printed.",
+      "Draw the dashed slower path through the same dots and mark its 30 Hz result on the rate ruler. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: M alias recall, 100 − 70 = 30 Hz",
+    "rationale": "One overlay recalls the information loss without redoing Part 2.",
+    "talk": [
+      "These two cosines agree at the sample times.",
+      "The 70 Hz curve is above the 50 Hz boundary.",
+      "More transform points cannot tell those sampled curves apart."
+    ],
+    "plan_refs": [
+      "6.4.1"
+    ],
+    "evidence": [],
+    "remember": "Two continuous inputs can share the same samples when a frequency lies beyond the usable range."
+  },
+  {
+    "id": "why-bearing-length",
+    "topic": 4,
+    "kind": "why",
+    "concept": "capture-rate",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.2,
+    "headline": "Why count samples? A bearing study varied the input length.",
+    "text": [
+      "With added noise, the laboratory compared 1,024, 2,048 and 4,096 points. Accuracy improved with more samples.",
+      "Sample count changes how much measured input the method can use."
+    ],
+    "labels": [
+      "Lab study",
+      "Added noise",
+      "Schematic"
+    ],
+    "visual": "Three alternative record cards feed the same network block, no percentages. Moves: Each of the three sample-list icons feeds the network from left to right at equal schematic scrolling speed, so the longer input takes more screen space.",
+    "animation": [
+      "Move the three diagram input lists into the same analysis block in their reported comparison order.",
+      "Move their output markers into the study's comparison area and attach the reported direction without moving markers up a numerical score axis. [Text 1]",
+      "Move the shortest and longest schematic strips past the same rate of sample marks, so their different counts remain visible at the input. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E32",
+    "rationale": "The study raises the choice of how to collect more samples.",
+    "talk": [
+      "The study compared three lengths.",
+      "At a fixed sampling rate more samples also mean more time.",
+      "A faster recorder over the same time is a different experiment."
+    ],
+    "plan_refs": [
+      "6.4.2"
+    ],
+    "evidence": [
+      "E32"
+    ]
+  },
+  {
+    "id": "count-the-dots",
+    "topic": 4,
+    "kind": "method",
+    "concept": "capture-rate",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "Sample count joins the rate and the duration.",
+    "text": [
+      "N = sampling frequency × duration.",
+      "100 samples/s × 2 s = 200 samples."
+    ],
+    "labels": [
+      "Count N",
+      "Sampling frequency",
+      "Duration"
+    ],
+    "visual": "Two adjacent one-second strips with 100 dots each, joined above count tray. Moves: A cursor travels one strip width each screen second, leaving dots along the ruler at a fixed spacing and driving the running count.",
+    "animation": [
+      "Show one filled strip and extend the same-rate capture to the right by a second strip. [Text 1]",
+      "Join both strips under the count brace and move their combined total to the N result card. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: checked M/H-style acquisition arithmetic in draft_values.py",
+    "rationale": "The aligned strips make the meaning of the product explicit.",
+    "talk": [
+      "N is a count.",
+      "Two seconds at this rate doubles the count.",
+      "We can also increase N by making samples closer instead of recording for longer."
+    ],
+    "plan_refs": [
+      "6.4.2"
+    ],
+    "evidence": [],
+    "remember": "A larger N can come from faster sampling or a longer measurement."
+  },
+  {
+    "id": "why-athlete-record",
+    "topic": 4,
+    "kind": "why",
+    "concept": "capture-rate",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 1.3,
+    "headline": "Why learn record duration? Slow heart-rate power needed more time.",
+    "text": [
+      "In the athlete study, RMSSD stayed reliable at 2 minutes. Low-band and total power needed 4 minutes.",
+      "A longer record gives slow changes more time to repeat."
+    ],
+    "labels": [
+      "2 minutes",
+      "4 minutes",
+      "Schematic"
+    ],
+    "visual": "Nested 2- and 4-minute brackets with reported results beneath; no fabricated heart trace. Moves: A cursor sweeps the four-minute duration ruler from left to right in four screen seconds, producing the shorter and longer brackets as it passes their ends.",
+    "animation": [
+      "Draw the two-minute bracket first and attach the reported reliable RMSSD result below it.",
+      "Extend the time cursor to the four-minute endpoint and slide the low-band and total-power finding down to the matching bracket. [Text 1]",
+      "Carry the cursor from the two-minute mark to the end of the four-minute bracket while a slow schematic oscillation is drawn without calibrated height. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E33",
+    "rationale": "A time statistic and slow spectral power depend differently on observation length.",
+    "talk": [
+      "Here short means two minutes relative to four.",
+      "The low band in the report is 0.04–0.15 Hz.",
+      "The reported duration requirement belongs to this study."
+    ],
+    "plan_refs": [
+      "6.4.3"
+    ],
+    "evidence": [
+      "E33"
+    ]
+  },
+  {
+    "id": "stretch-time-bracket",
+    "topic": 4,
+    "kind": "method",
+    "concept": "capture-rate",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 1.4,
+    "headline": "Recording longer adds cycles while the sampling rate stays fixed.",
+    "text": [
+      "At 100 samples/s, 1 s gives 100 samples and 2 s gives 200 samples."
+    ],
+    "labels": [
+      "Time (s)",
+      "Reading (units)"
+    ],
+    "visual": "E 10 Hz sinusoid on 0–2 s, −1 to 1 units with first second initially active. Moves: The sample cursor moves right at one recorded second per screen second; the signal itself draws at the cursor and the dot spacing is fixed.",
+    "animation": [
+      "Draw the first second of evenly spaced dots and attach the count to its endpoint.",
+      "Advance the cursor through another second at the same dot spacing, drawing the new cycles and increasing the displayed total. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: E sinusoid extended to 2 s; draft_values.py",
+    "rationale": "Keeping dot spacing fixed separates capture length from a faster acquisition.",
+    "talk": [
+      "The successive sample spacing is unchanged.",
+      "The time bracket length doubles.",
+      "Watch what that does to the distance between tested frequencies."
+    ],
+    "plan_refs": [
+      "6.4.3"
+    ],
+    "evidence": [],
+    "remember": "Longer duration at the same sampling rate leaves the upper limit unchanged."
+  },
+  {
+    "id": "why-giant-star",
+    "topic": 4,
+    "kind": "why",
+    "concept": "separate-peaks",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why learn resolution? Split lines reveal how red giants rotate.",
+    "text": [
+      "Kepler light curves showed close groups of lines. Models imply cores rotating at least ten times as fast as the surface.",
+      "Close lines must be distinguishable before their separation can support an estimate."
+    ],
+    "labels": [
+      "Schematic",
+      "Observed splitting",
+      "Model inference"
+    ],
+    "visual": "Kepler icon feeds a qualitative line-group symbol and a separate model card. Moves: Starlight glyphs travel from left to right toward the telescope in two screen seconds, then the schematic line group spreads laterally within the observation card.",
+    "animation": [
+      "Move light glyphs into the telescope and raise a schematic set of close line markers out of the observation ruler.",
+      "Push the still-grouped markers into the stellar-model block as the reported rotation inference travels out the other side. [Text 1]",
+      "Spread the schematic line group sideways again and move a small bracket between neighbouring markers before the model stage. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E34",
+    "rationale": "The case gives close lines a physical consequence while keeping the inference separate.",
+    "talk": [
+      "Kepler measured changes in starlight.",
+      "The splitting is observed and the rotation ratio uses models.",
+      "The passage supplies no required observation duration."
+    ],
+    "plan_refs": [
+      "6.4.4"
+    ],
+    "evidence": [
+      "E34"
+    ]
+  },
+  {
+    "id": "nearby-addresses",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "separate-peaks",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "A finer map can separate two nearby addresses.",
+    "text": [],
+    "labels": [
+      "Same street",
+      "Coarse map",
+      "Fine map"
+    ],
+    "visual": "Two blue/orange storefronts share a coarse map cell on one panel and have separate positions on a finer map. Moves: A coarse sheet scrolls right across the shops in one screen second; the fine sheet follows along the same path and resolves their two marks.",
+    "animation": [
+      "Scroll the coarse map over the two shops and stop with both signs showing within the same named cell.",
+      "Scroll the finer map into the same position and slide its two separate address tags beneath the unchanged shops. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Stores are true rates, map grid represents spacing, and separable addresses model distinguishable components.",
+    "talk": [
+      "A finer plotting grid alone is not always enough.",
+      "The next scene takes a longer observation to sharpen the peaks.",
+      "Real peaks are not point-like storefronts."
+    ],
+    "plan_refs": [
+      "6.4.4"
+    ],
+    "evidence": [],
+    "remember": "Longer observation can improve frequency resolution for close components."
+  },
+  {
+    "id": "resolution-ruler",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "separate-peaks",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Frequency resolution tells how closely spaced tones we can distinguish.",
+    "text": [
+      "Basic frequency spacing = 1 ÷ record duration. At 4 s: 1 ÷ 4 s = 0.25 Hz."
+    ],
+    "labels": [
+      "Record length",
+      "Bin spacing"
+    ],
+    "visual": "A four-second ruler above two transformed rulers, one marked at 1 Hz and one at quarter-Hz steps. Moves: The duration bracket extends rightward over two screen seconds and the divider slides its new result into the tighter frequency ruler.",
+    "animation": [
+      "Extend the bracket from one to four seconds while the original frequency ticks stay on the comparison ruler.",
+      "Move the new duration into the denominator and fit the smaller bracket between adjacent ticks. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: H grid",
+    "rationale": "The reciprocal links time and spacing without claiming an exact separability threshold.",
+    "talk": [
+      "This is the basic unpadded bin spacing.",
+      "Window shape, noise and relative amplitudes also affect practical separability.",
+      "One-second records with different sampling rates keep the same basic spacing."
+    ],
+    "plan_refs": [
+      "6.4.4"
+    ],
+    "evidence": [],
+    "remember": "Longer records give finer basic spacing, and actual peak separation also depends on the signal and processing."
+  },
+  {
+    "id": "rate-versus-length",
+    "topic": 4,
+    "kind": "goal",
+    "concept": "capture-rate",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2.2,
+    "headline": "Faster sampling widens the range. Longer capture sharpens the detail.",
+    "text": [
+      "At 100 or 200 samples/s for 1 s, spacing stays 1 Hz.",
+      "At 100 samples/s for 4 s, spacing becomes 0.25 Hz."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Range edge",
+      "Bin spacing",
+      "Sample count",
+      "Slowed playback"
+    ],
+    "visual": "Two control cards over separate rulers for visible range and spacing, with duration strip beneath. Moves: Dots run left to right at a fixed display sweep per recorded second; doubling rate adds dot stamps, and extending duration lets the same cursor run for longer.",
+    "animation": [
+      "Run the first second of dots past the capture cursor and grow the 50 Hz ruler behind the range marker with 1 Hz steps.",
+      "Switch to 200 at one second, lengthen the ruler to 100 Hz and leave all shared ticks fixed. [Text 1]",
+      "Return to 100 and extend capture to four seconds, holding the 50 Hz extent while subdividing the ticks. [Text 2] [Remember]"
+    ],
+    "controls": "Sampling rate switch 100/200, starts 100. Duration switch 1/4 s, starts 1. Update count and both rulers.",
+    "data": "synthetic: acquisition arithmetic, draft_values.py",
+    "rationale": "Two separate controls expose the otherwise easy-to-miss distinction.",
+    "talk": [
+      "The same-second setting collects more dots without more elapsed time.",
+      "Hold the rate fixed for the longer comparison.",
+      "N equals rate times duration in all states."
+    ],
+    "plan_refs": [
+      "6.4.2",
+      "6.4.3",
+      "6.4.4",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Sample rate sets range. Recorded duration sets unpadded bin spacing."
+  },
+  {
+    "id": "separate-ten-eleven",
+    "topic": 4,
+    "kind": "signal",
+    "concept": "separate-peaks",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.7,
+    "headline": "More recorded seconds separate 10 and 11 Hz.",
+    "text": [
+      "At 0.5 s the two tones form one peak. At 2 s two appear. At 4 s they are clear."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Slowed playback"
+    ],
+    "visual": "Three aligned H panels for 0.5, 2 and 4 s. Show 100 samples/s rectangular records, identical 8–13 Hz and 0–1.5 units axes, and dense guides separate from actual grid dots. Moves: In each comparison panel the two component tips travel left to right across a small time inset, then the matching peak outline rises from the baseline. Each pass takes two screen seconds.",
+    "animation": [
+      "Trace the half-second record to its boundary and draw the corresponding single guide with its actual grid points.",
+      "Trace the two-second then four-second records independently, growing their own peaks from their matching data as more of the trace becomes available. [Text 1] [Remember]"
+    ],
+    "controls": "Duration tabs 0.5/2/4 s, start 0.5 s. Highlight a panel and keep the others available after their reveal.",
+    "data": "synthetic: H, dense plotting guide calculated from each finite record",
+    "rationale": "A fixed horizontal range makes the improved separation visible.",
+    "talk": [
+      "The guide lets us see the peak shape between sampled outputs.",
+      "Longer data changed the shape of the peaks themselves.",
+      "This will matter when we compare a plotting grid made finer with zeros."
+    ],
+    "plan_refs": [
+      "6.4.4"
+    ],
+    "evidence": [],
+    "remember": "Collecting more real data can narrow peaks enough to distinguish close tones."
+  },
+  {
+    "id": "why-open-gravity",
+    "topic": 4,
+    "kind": "why",
+    "concept": "split-vote",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Why learn leakage? An open-data guide warns of spreading.",
+    "text": [
+      "The gravitational-wave data guide says spectral leakage appears when the FFT is taken without a window.",
+      "Spreading can put strength in bins away from its true frequency."
+    ],
+    "labels": [
+      "Schematic",
+      "Open-data guide"
+    ],
+    "visual": "Guide page icon and schematic stem-and-neighbours picture, no detector trace. Moves: A cursor follows the documented diagram's signal-to-transform path left to right in two screen seconds; the schematic neighbouring peaks then grow together.",
+    "animation": [
+      "Travel along the guide's illustrated processing path into the FFT card without making a detector trace.",
+      "Grow the central marker and surrounding leakage glyphs as the diagram's output cursor advances across the frequency axis. [Text 1]",
+      "Sweep the output ruler outward from the central marker as schematic leakage markers rise in the adjacent slots. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E35",
+    "rationale": "A real guide names the problem before the class sees its mechanism.",
+    "talk": [
+      "The raw data are dominated by low-frequency noise.",
+      "The guide gives documented processing practice.",
+      "No lost detection is claimed."
+    ],
+    "plan_refs": [
+      "6.4.5"
+    ],
+    "evidence": [
+      "E35"
+    ]
+  },
+  {
+    "id": "between-trays",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "split-vote",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.3,
+    "headline": "A marker between tray centres leaves a wider print.",
+    "text": [],
+    "labels": [
+      "Test centres",
+      "Blue stamp"
+    ],
+    "visual": "Fixed rail with adjacent trays, one soft solid pigment stamp; show darker marks near the centre. Moves: Raise and lower the stamp vertically in one screen second per print, with a horizontal half-tray shift between prints.",
+    "animation": [
+      "Press the blue stamp down at the first centre and lift it vertically to leave the compact print as a reference.",
+      "Move the stamp halfway toward the neighbouring centre and press so the strongest marks sit near both centres.",
+      "Lift the stamp away and trace sideways across the faint adjacent marks, letting the whole row show where the colour spread. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Tray centres model test frequencies, position models true tone rate, and traces model nearby matches.",
+    "talk": [
+      "The stamp is an analogy for a spread pattern.",
+      "Weight in nearby trays does not mean the original signal has extra tones.",
+      "Line heights do not conserve a sum of physical pigment."
+    ],
+    "plan_refs": [
+      "6.4.5"
+    ],
+    "evidence": [],
+    "remember": "Spectral leakage is the spread of a component across nearby tested frequencies."
+  },
+  {
+    "id": "off-grid-leakage",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "split-vote",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.6,
+    "headline": "Spectral leakage spreads a tone across bins of a finite record.",
+    "text": [
+      "10 Hz gives 1.00 at bin 10. At 10.5 Hz: bins 9–12 read 0.23, 0.65, 0.62, 0.20."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "True tone",
+      "Slowed playback"
+    ],
+    "visual": "E, 1 s at 100 samples/s, plot 6–16 Hz and 0–1 unit; fixed grid and true-tone cursor. Moves: The time-trace tip sweeps right over three screen seconds; switching the true-rate marker causes neighbouring stems to adjust on the same update.",
+    "animation": [
+      "Trace the 10 Hz record left to right and grow its one nonzero stem while the true tone marker stays aligned to the 10 Hz tick.",
+      "Slide the marker to 10.5 Hz, grow the neighbouring stems to their computed values and retain the 10 Hz outline. [Text 1] [Remember]"
+    ],
+    "controls": "Tone switch 10/10.5 Hz, start 10; fixed scales.",
+    "data": "synthetic: E, untapered sine examples",
+    "rationale": "The marker stays single while several test outputs grow, so spreading is visibly different from adding tones.",
+    "talk": [
+      "A finite observation cuts the wave at the record edges.",
+      "At an aligned rate the matches to other grid points cancel here.",
+      "The signal's power has not vanished, even though the tallest line is lower."
+    ],
+    "plan_refs": [
+      "6.4.5"
+    ],
+    "evidence": [],
+    "remember": "An off-grid tone can make several nonzero lines even when only one component is present."
+  },
+  {
+    "id": "why-mri-interpolation",
+    "topic": 4,
+    "kind": "why",
+    "concept": "extra-points",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn zero-padding's limit? A smoother image can lack detail.",
+    "text": [
+      "An MRI tutorial zero-fills 32 × 32 data to 1,024 × 1,024. The picture is smoother without recovering detail.",
+      "Finer grid points can smooth a picture while the original information stays fixed."
+    ],
+    "labels": [
+      "Tutorial",
+      "Schematic",
+      "Smoother display"
+    ],
+    "visual": "Coarse and fine schematic pixel grids of equal extent with a detail card between them. Moves: A finer lattice progressively slides right over the unchanged schematic object in three screen seconds; no new detail object moves into view.",
+    "animation": [
+      "Move the coarse grid over the stationary object, carrying the original array-size label at the grid's lower corner.",
+      "Slide a dense lattice across the same object and keep its unchanged shape visible as the tutorial's expanded size tag comes into place. [Text 1]",
+      "Continue sliding the dense lattice right and trace the unchanged object boundary as the revealed grid becomes finer. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E36",
+    "rationale": "The analogy across domains gives students a reason to distinguish interpolation from fresh data.",
+    "talk": [
+      "The tutorial works in two dimensions.",
+      "Smoother pixels cannot recover omitted information.",
+      "The same issue occurs when we sample a one-dimensional spectral curve more densely."
+    ],
+    "plan_refs": [
+      "6.4.6"
+    ],
+    "evidence": [
+      "E36"
+    ]
+  },
+  {
+    "id": "more-ruler-ticks",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "extra-points",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "More ruler marks can locate a hilltop more closely.",
+    "text": [],
+    "labels": [
+      "Same hill",
+      "Coarse marks",
+      "Fine marks"
+    ],
+    "visual": "A cutout hill over two interchangeable ruler strips. Moves: The ruler strips scroll from left to right in two screen seconds; a vertical pointer drops from the unchanged hilltop after each locks in place.",
+    "animation": [
+      "Slide the coarse ruler under the hill and drop two reference pins at the marks either side of the summit.",
+      "Slide a finely divided ruler underneath the same cutout and highlight the mark matching the summit. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The unchanged hill is the finite-record spectral curve; marks are output evaluations.",
+    "talk": [
+      "The hill's width stays the same.",
+      "More marks help label its summit.",
+      "The next picture shows how extra zeros change the marks of the transform."
+    ],
+    "plan_refs": [
+      "6.4.6"
+    ],
+    "evidence": [],
+    "remember": "Zero-padding gives more plotted values on the same underlying curve."
+  },
+  {
+    "id": "zero-pad-peak",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "extra-points",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.6,
+    "headline": "Zero-padding appends zeros before taking the DFT.",
+    "text": [
+      "Pad one second to a four-second transform length. A new point reads 1.00 at 10.5 Hz."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Measured samples",
+      "Appended zeros"
+    ],
+    "visual": "I, 0–4 s inset; spectrum 9–12 Hz and 0–1 unit over one fixed curve. Moves: The time-record tip runs right over two screen seconds, stamps zero dots beyond the original endpoint and feeds new output markers onto the fixed spectral guide.",
+    "animation": [
+      "Run the record tip through the blue 100 samples and slide the integer-hertz markers onto their positions on the fixed curve.",
+      "Continue the sample cursor past the last measurement, dropping grey zero dots until 400 points have passed, then slide the extra rate markers onto the same curve. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: I, normalise by original record length",
+    "rationale": "The new high reading is located without shrinking the band beneath it.",
+    "talk": [
+      "No extra signal was measured.",
+      "Keep amplitude scaling tied to the original samples.",
+      "The peak width stays exactly the same because the underlying finite record stays the same."
+    ],
+    "plan_refs": [
+      "6.4.6"
+    ],
+    "evidence": [],
+    "remember": "Padding can locate the top of an existing peak without making the peak narrower."
+  },
+  {
+    "id": "padding-cannot-separate",
+    "topic": 4,
+    "kind": "limits",
+    "concept": "extra-points",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "Padding the half-second record leaves one peak.",
+    "text": [
+      "The tones are 10 and 11 Hz in both views."
+    ],
+    "labels": [
+      "Original grid",
+      "Denser padded grid",
+      "Frequency (Hz)"
+    ],
+    "visual": "Side-by-side H half-second plots from 8–13 Hz with the same dense guide; 0–1.5 units. Moves: The right-hand cursor traverses the same peak shape in two screen seconds, dropping more points as it crosses the unchanged curve.",
+    "animation": [
+      "Slide the two plots into alignment and run the point cursor along the left ruler to plant the original half-second test dots.",
+      "Fill the right plot with denser points and carry the single-peak outline unchanged across the pair. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: H, same 0.5 s rectangular record and padded guide",
+    "rationale": "The comparison closes the loophole that a more accurate peak location might imply two resolved tones.",
+    "talk": [
+      "Both displays use exactly the same measurements.",
+      "A longer observed record would change the guide itself.",
+      "Extra zeros only change where we evaluate that guide."
+    ],
+    "plan_refs": [
+      "6.4.6"
+    ],
+    "evidence": [],
+    "remember": "A denser plotting grid cannot resolve frequencies that the captured record leaves merged."
+  },
+  {
+    "id": "why-pulsar",
+    "topic": 4,
+    "kind": "why",
+    "concept": "noise-bed",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why learn about measurement noise? A pulsar search had to test peaks.",
+    "text": [
+      "Arecibo data yielded a pulsar at 40.8 rotations per second. The search judged how unlikely peaks were in noise.",
+      "A candidate peak needs to stand out against background fluctuations."
+    ],
+    "labels": [
+      "Arecibo",
+      "40.8 rotations/s",
+      "Schematic"
+    ],
+    "visual": "Telescope to volunteer computing to report card, without a measured spectrum. Moves: A diagram token travels from the radio dish through volunteer computing to the reported discovery card in three screen seconds.",
+    "animation": [
+      "Move the Arecibo record token along the analysis route and through the peak-testing node.",
+      "Send the output token onward to the discovery card and raise the reported rotation-rate marker from the card. [Text 1]",
+      "Send the candidate tag through the peak-test node while schematic background markers continue passing along a separate lane. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E37",
+    "rationale": "Noise affects how credible a peak is, even in a large computing project.",
+    "talk": [
+      "The observations were recorded in February 2007.",
+      "The volunteer discovery was on 11 July 2010.",
+      "The search could combine as many as 16 harmonics."
+    ],
+    "plan_refs": [
+      "6.4.7"
+    ],
+    "evidence": [
+      "E37"
+    ]
+  },
+  {
+    "id": "coherent-claps",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "noise-bed",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "Claps in step add up in the same count.",
+    "text": [],
+    "labels": [
+      "In step",
+      "Uncoordinated"
+    ],
+    "visual": "Silent animation of blue timed stamps and grey scattered stamps over a tally rail. Moves: Blue and grey marks fall toward the count rail two waves per screen second; blue lands on one position while grey lands on several.",
+    "animation": [
+      "Send blue stamps into the same marked phase position on each pass and line up their marks.",
+      "Let grey marks land across different positions while the blue stack continues growing in one place. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Aligned stamps model the steady tone's matched contribution and scattered stamps model random noise.",
+    "talk": [
+      "The blue stamps agree with their test rhythm.",
+      "Noise can still make a tall pile by chance.",
+      "Real noise can be correlated, so longer is not a cure for every type."
+    ],
+    "plan_refs": [
+      "6.4.7"
+    ],
+    "evidence": [],
+    "remember": "A steady tone adds coherently while random contributions are scattered among tested rates."
+  },
+  {
+    "id": "noise-floor",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "noise-bed",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "The noise floor describes typical background height in a spectrum.",
+    "text": [
+      "In the 1 s example, the typical other line is about 0.05 units."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Typical background",
+      "Slowed playback"
+    ],
+    "visual": "J 1 s frequency plot, 0–100 Hz and 0–0.22 units, blue 25 Hz and grey others. Moves: The grey and blue trace tip crosses the sample inset in two screen seconds as the spectrum fills; the median guide then sweeps horizontally.",
+    "animation": [
+      "Run the sample tip across the time inset and grow the grey and blue lines from their corresponding frequencies.",
+      "Sort a side copy of the grey heights, mark the median and move its guide back across the plot. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: J, median of non-tone interior lines",
+    "rationale": "The median makes typical distinct from a particular tall spurious line.",
+    "talk": [
+      "Other definitions of floor depend on display and instrument.",
+      "This median is our simple reference.",
+      "It has amplitude units here."
+    ],
+    "plan_refs": [
+      "6.4.7"
+    ],
+    "evidence": [],
+    "remember": "A noise floor describes typical background; isolated noise peaks can lie above it."
+  },
+  {
+    "id": "part-four-power-ratio",
+    "topic": 4,
+    "kind": "method",
+    "concept": "noise-bed",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "SNR compares total signal power with total noise power.",
+    "text": [
+      "Here 0.02 ÷ 0.25 = 0.08, about −11 dB.",
+      "Part 4 reference: a power ratio of 10 gives 10 dB."
+    ],
+    "labels": [
+      "25 Hz tone",
+      "Noise",
+      "Power ratio"
+    ],
+    "visual": "Separate clean blue tone and grey noise power tiles, numerical values in squared units, next to a small ratio-to-decibel scale. Moves: Blue and grey power tiles travel vertically into the quotient over one screen second, and the ratio cursor slides left along the decibel ruler.",
+    "animation": [
+      "Move the simulated blue tone mean-square tile and expected grey noise variance tile into numerator and denominator of the ratio card.",
+      "Move the 0.08 value along the ratio scale and drop its decibel label directly beneath the stop. [Text 1]",
+      "Slide the Part 4 reference down to its place on the same scale and keep the original marker fixed. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: J designed amplitude 0.2 and noise SD 0.5, expected powers in draft_values.py",
+    "rationale": "Part 4's ratio gives the overall competition a clear scale before students compare individual frequency lines.",
+    "talk": [
+      "We know the clean tone and noise model because this is a simulation.",
+      "The tone power is amplitude squared divided by two. The noise power in this zero-mean model is variance.",
+      "A negative SNR in dB means the noise has higher total power. A tone can still have a noticeable line."
+    ],
+    "plan_refs": [
+      "6.4.7"
+    ],
+    "evidence": [],
+    "remember": "A narrow tone can stand out in frequency even when its power is below the total noise power."
+  },
+  {
+    "id": "noise-record-length",
+    "topic": 4,
+    "kind": "signal",
+    "concept": "noise-bed",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2.1,
+    "headline": "A longer record can make a steady tone stand out from noise.",
+    "text": [
+      "Tone / largest other / typical. 1 s: 0.15 / 0.14 / 0.05.",
+      "4 s: 0.20 / 0.09 / 0.03. 16 s: 0.19 / 0.05 / 0.015."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "25 Hz",
+      "Slowed playback"
+    ],
+    "visual": "J, seed 42, 200 samples/s, grey noise SD 0.5, blue true tone 0.2, fixed 0–100 Hz and 0–0.22 units. Moves: At each duration the leading sample dot runs right for three screen seconds, with final stems growing into place when its recorded interval ends.",
+    "animation": [
+      "Draw the first second with the moving sample tip, then raise the blue and grey lines and sweep a median guide across them. [Text 1]",
+      "Run first four and then sixteen seconds of the seeded record at the slower display pace; redraw each new set of lines on the same frequency and height scales. [Text 2] [Remember]"
+    ],
+    "controls": "Duration switch 1/4/16 s, start 1; use same initial samples from the seeded record.",
+    "data": "synthetic: J; one-sided amplitude, seeded nested records",
+    "rationale": "Students see three summary quantities change while the injected tone stays fixed.",
+    "talk": [
+      "The underlying tone amplitude is constant.",
+      "Part 4's power-ratio ladder still applies: ratio 10 gives 10 dB.",
+      "This display compares amplitude per bin, while the noise density in 6.3 used squared units per hertz."
+    ],
+    "plan_refs": [
+      "6.4.7"
+    ],
+    "evidence": [],
+    "remember": "Here longer capture lowered background lines and made the steady tone clearer."
+  }
+]

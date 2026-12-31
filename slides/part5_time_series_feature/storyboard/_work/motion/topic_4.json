@@ -1,0 +1,572 @@
+[
+  {
+    "topic": 4,
+    "id": "speed-outline",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Fast changes",
+    "text": [
+      "Count threshold crossings, inspect neighbours and compare the speed of changes."
+    ],
+    "labels": [],
+    "visual": "Active bell card on blue outline. Earlier cards full opacity, future cards at 40% including their words and drawings.",
+    "animation": [
+      "Ring the bell icon once and extend a short ripple from its active card."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The outline ties three local computations to measurements of change.",
+    "talk": [
+      "Start with sign changes around a reference.",
+      "Then look at three successive readings.",
+      "Finish by comparing the variation of successive differences."
+    ],
+    "plan_refs": [
+      "5.4"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 4,
+    "id": "why-crossings",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why learn zero crossings? A voice detector used them with direction.",
+    "text": [
+      "A 2007 hands-free method combined adaptively thresholded zero-crossing information with spatial cues in noise.",
+      "Sign changes give a voice detector a cue it can combine with direction."
+    ],
+    "labels": [
+      "Crossing cue",
+      "Spatial cue",
+      "Schematic"
+    ],
+    "visual": "Hands-free microphone schematic with a directional input and an unscaled signal strip. Moves: sound fronts travel from the speaker toward the microphone while the trace cursor advances steadily right.",
+    "animation": [
+      "[Text 1] The fronts spread toward the microphone as the unscaled cursor traces the input, so students locate the two cues named in the study.",
+      "[Text 2] The next fronts pass the microphone as the cursor crosses the centre line, showing what counting sign changes can contribute alongside direction."
+    ],
+    "controls": "",
+    "data": "E35; abstract only, combined method",
+    "rationale": "This use puts a crossing measurement beside an independent cue without implying it separates speech by itself.",
+    "talk": [
+      "The second cue uses the direction of the talker.",
+      "The abstract describes a combined detector.",
+      "We show the simpler crossing rule first."
+    ],
+    "plan_refs": [
+      "5.4.1"
+    ],
+    "evidence": [
+      "E35"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 4,
+    "id": "swing-middle",
+    "kind": "analogy",
+    "concept": "swing-speed",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "A swing can pass its middle more often without going higher.",
+    "text": [
+      "Count a pass each time the swing travels across the line."
+    ],
+    "labels": [
+      "Centre stripe",
+      "Matched reach"
+    ],
+    "visual": "Two swings with the same reach over chalk stripes. Moves: both swing alternately left and right while a shorter suspension sets a visibly faster pace on the right.",
+    "animation": [
+      "[Text 1] Both seats sweep over their stripe as counters register each pass, so students compare frequency with reach.",
+      "[Remember] The faster seat completes another pass while the slower one is between turns, so students see how crossings accumulate."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Swings represent signed excursions, the line is zero and a peg is a selected sign transition. Mechanical swings illustrate the distinction between reach and speed.",
+    "talk": [
+      "A sweep across the centre is one pass.",
+      "A whole cycle would pass twice.",
+      "Discrete samples can miss some passes where a continuous picture cannot."
+    ],
+    "plan_refs": [
+      "5.4.1"
+    ],
+    "evidence": [],
+    "remember": "Crossing counts describe how often a signal changes side relative to a reference."
+  },
+  {
+    "topic": 4,
+    "id": "crossing-definition",
+    "kind": "definition",
+    "concept": "swing-speed",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.8,
+    "headline": "Zero-crossing rate counts changes of sign per chosen interval.",
+    "text": [
+      "Skip exact zeros here. Count opposite nonzero signs.",
+      "D: 7 crossings in 7 ms at 1 kHz, or 1,000 crossings/s."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Crossing ticks"
+    ],
+    "visual": "D on ±2 m/s² with crossing ticks beneath the successive pairs. Moves: D feeds left one sample per beat and paired markers drop as consecutive nonzero signs are compared.",
+    "animation": [
+      "[Text 1] Alternating signs enter and each connecting segment cuts zero, so students see what qualifies for the tally.",
+      "[Text 2] After D fills, seven ticks travel into the numerator and elapsed time into the denominator, and the rate returns under the trace.",
+      "[Remember] Another full sweep retraces the crossings at the same clock rate, so students can read crossings per unit time."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D, assumed 1 kHz for rate example",
+    "rationale": "The sliding pair fixes the counting rule, and the time interval fixes the denominator.",
+    "talk": [
+      "Some implementations make different choices for exact zeros.",
+      "Here positives and negatives alternate and no exact zeros occur.",
+      "Use the same reference and rate convention when comparing channels."
+    ],
+    "plan_refs": [
+      "5.4.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "State the treatment of zeros and the time or sample denominator when reporting crossing rate."
+  },
+  {
+    "topic": 4,
+    "id": "offset-crossings",
+    "kind": "before_after",
+    "concept": "swing-speed",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.55,
+    "headline": "A positive offset can remove all counted zero crossings.",
+    "text": [
+      "D has 7 crossings. D + 4 has 0.",
+      "Peak-to-peak stays 4 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²"
+    ],
+    "visual": "D and translated D on ±6 m/s², fixed zero reference and complete-window counts. Moves: both traces feed left one per beat while the translated replay rises as a whole.",
+    "animation": [
+      "[Text 1] D runs across zero repeatedly while the translated trace passes above it, so students compare the completed counts.",
+      "[Text 2] Both top and bottom guides travel upward with the lifted trace, so its vertical span stays equal to the original.",
+      "[Remember] The paired replay advances with the crossing counters active on complete frames, showing the role of the fixed baseline."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and offset variant",
+    "rationale": "Students see that the reference, rather than the changing waveform shape, removes the crossings.",
+    "talk": [
+      "The signed pattern relative to its own mean is unchanged.",
+      "The fixed reference is the issue here.",
+      "In practice small noisy crossings can also inflate the tally."
+    ],
+    "plan_refs": [
+      "5.4.1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "An offset can change zero crossings without changing peak-to-peak amplitude."
+  },
+  {
+    "topic": 4,
+    "id": "why-tkeo",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.2,
+    "headline": "Why learn TKEO? It improved muscle-onset timing in a gait test.",
+    "text": [
+      "Adding the operator reduced mean onset error from 124 ms to 55 ms across two methods.",
+      "The walking reference was set by eye.",
+      "A local change measure can help locate when a muscle burst begins."
+    ],
+    "labels": [
+      "Without 124 ms",
+      "With 55 ms",
+      "Visual reference",
+      "Schematic"
+    ],
+    "visual": "Schematic person walking beside a fixed plot of reported mean errors. Moves: the walker strides left to right at an even pace as the illustrated leg muscles contract and relax.",
+    "animation": [
+      "[Text 1] Repeated strides carry the walker across the screen while the fixed study bars show the error comparison.",
+      "[Text 2] The leg continues flexing as the learner reads how the reference was set, so the animation stays an illustration of gait.",
+      "[Text 3] The next stride begins with another contraction, so students connect the operator to a rapid local change in muscle activity."
+    ],
+    "controls": "",
+    "data": "E1; reported mean and visually determined experimental reference",
+    "rationale": "The documented onset task gives students a reason to care about a local rather than whole-record measure.",
+    "talk": [
+      "The result compares methods on gait recordings.",
+      "The timing reference was determined by eye.",
+      "The number does not apply to every signal type.",
+      "The walker is schematic. The reported mean onset error refers to the experiment, whose reference was determined visually."
+    ],
+    "plan_refs": [
+      "5.4.2"
+    ],
+    "evidence": [
+      "E1"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 4,
+    "id": "struck-bell",
+    "kind": "analogy",
+    "concept": "local-energy",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "A bell jumps into motion and gradually settles.",
+    "text": [
+      "The first swings are both fast and large."
+    ],
+    "labels": [
+      "Strike",
+      "Fading swing"
+    ],
+    "visual": "A suspended bell with a clapper and three ghost positions at its edge. Moves: the clapper swings into the bell and the bell rocks with steadily shrinking swings after each illustrated strike.",
+    "animation": [
+      "[Text 1] The clapper strikes and the bell wall swings through its widest early excursions, so students see the abrupt start of vibration.",
+      "[Remember] The bell oscillates through successively smaller arcs, so students compare a strong local burst with its fading tail."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Swing size and speed map to local amplitude and frequency. The strike marks a short event rather than a reading of mechanical energy.",
+    "talk": [
+      "A struck bell gives a compact burst rather than a lasting level shift.",
+      "The mark sequence stands for neighbouring observations.",
+      "The formula does not measure all physical energy in the bell."
+    ],
+    "plan_refs": [
+      "5.4.2"
+    ],
+    "evidence": [],
+    "remember": "A local energy-like score can respond to fast and large changes over just a few samples."
+  },
+  {
+    "topic": 4,
+    "id": "tkeo-definition",
+    "kind": "definition",
+    "concept": "local-energy",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.9,
+    "headline": "TKEO compares one squared sample with its neighbours’ product.",
+    "text": [
+      "TKEO[n] = x[n]² − x[n−1]·x[n+1].",
+      "B at +4: 4² − 0 × 0 = 16 (m/s²)²."
+    ],
+    "labels": [
+      "Left neighbour",
+      "Centre sample",
+      "Right neighbour"
+    ],
+    "visual": "B feeds a moving three-sample stencil with formula terms aligned under each position. Moves: B advances left one stem per beat while the stencil steps from one valid centre to the next.",
+    "animation": [
+      "[Text 1] A three-stem group moves under the stencil and copies of the centre and flanks flow into square and product, so students match each term to a position.",
+      "[Text 2] The 0, 4, 0 group advances inside and its result drops below the centre sample as the recorder continues.",
+      "[Remember] The stencil advances to the next neighbour triple, so students see why the two record endpoints have no centred score."
+    ],
+    "controls": "",
+    "data": "synthetic: shared B and three-sample operator",
+    "rationale": "Index-to-slot motion clarifies why the window is local and why two endpoint scores are missing.",
+    "talk": [
+      "TKEO stands for Teager–Kaiser energy operator.",
+      "It reacts to both amplitude and frequency.",
+      "Noise may be magnified. Some valid scores are negative."
+    ],
+    "plan_refs": [
+      "5.4.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "TKEO can be negative. It needs both neighbours and responds to amplitude and frequency."
+  },
+  {
+    "topic": 4,
+    "id": "tkeo-signal",
+    "kind": "signal",
+    "concept": "local-energy",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.7,
+    "headline": "A local score separates two impacts from a smooth swing.",
+    "text": [
+      "A: 4 at each inner sample.",
+      "B: 0, 16, 0, 0, 0, 16."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Score (m/s²)²"
+    ],
+    "visual": "A and B on ±4 m/s² above aligned score strips on 0–16 and moving three-stem stencils. Moves: one marked shaft turn draws one A cycle as both sample streams feed left one position per beat.",
+    "animation": [
+      "[Text 1] The shaft turns and A enters consecutive triples, so students see the inner scores land at the same height.",
+      "[Text 2] B’s stem triples move through the second stencil and tall scores follow the two scored peak centres, so students see the localized response.",
+      "[Remember] Both stencils keep advancing on replay with endpoints blank, so students connect the score to its three-sample neighbourhood."
+    ],
+    "controls": "",
+    "data": "synthetic: shared A and B; A uses exact ±2√2 behind rounded displays",
+    "rationale": "Equal global RMS does not prevent their local score traces from differing strongly.",
+    "talk": [
+      "The smooth wave generates a steady local score.",
+      "B’s tall marks sit at the impact centres.",
+      "Noise can also create local peaks, so the score does not confirm a source."
+    ],
+    "plan_refs": [
+      "5.4.2",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "TKEO preserves where a local event occurred; a high score alone cannot identify it."
+  },
+  {
+    "topic": 4,
+    "id": "why-hjorth",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.1,
+    "headline": "Why learn Hjorth parameters? A seizure study used three per channel.",
+    "text": [
+      "Researchers included activity, mobility and complexity in 13 EEG features per channel across 19 channels.",
+      "Hjorth features describe spread and speed of change in each trace."
+    ],
+    "labels": [
+      "19 EEG channels",
+      "13 inputs each",
+      "Schematic"
+    ],
+    "visual": "Schematic EEG cap beside unscaled recording leads and the fixed study method. Moves: trace cursors sweep steadily right across the unscaled channels in synchrony.",
+    "animation": [
+      "[Text 1] The cursors run together across representative channels, so students see that the three named features belong to each channel’s larger set.",
+      "[Text 2] The traces keep drawing as the aligned cursors advance, so students connect Hjorth parameters to a time-domain channel description."
+    ],
+    "controls": "",
+    "data": "E39; methods, contribution not isolated",
+    "rationale": "Multiple descriptors were used because strength, speed and departure from a simple rhythm are different questions.",
+    "talk": [
+      "EEG records electrical signals from the scalp.",
+      "The study used 19 channels.",
+      "The method does not isolate how much these three contributed to detection."
+    ],
+    "plan_refs": [
+      "5.4.3"
+    ],
+    "evidence": [
+      "E39"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 4,
+    "id": "hjorth-activity-definition",
+    "kind": "definition",
+    "concept": "swing-speed",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.35,
+    "headline": "Hjorth activity measures the variance of the signal.",
+    "text": [
+      "Activity = variance of samples.",
+      "D: variance 2.5 (m/s²)²."
+    ],
+    "labels": [
+      "Mean line",
+      "Activity tile"
+    ],
+    "visual": "D over ±2 m/s² with a moving eight-sample frame and variance area. Moves: the sample strip feeds left one per beat and the squared distances flow down after the window fills.",
+    "animation": [
+      "[Text 1] Each stem approaches the mean guide and projects its distance into a square after selection, so students see what activity measures.",
+      "[Text 2] The areas combine and the mean squared area returns to the full D window, giving the reported activity in squared units.",
+      "[Remember] D advances again and the area reforms at the full window, so students see activity changes with spread."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D, population variance",
+    "rationale": "Activity reuses the spread calculation as the first member of the family.",
+    "talk": [
+      "We already computed this quantity for D.",
+      "A constant offset leaves it unchanged.",
+      "It says how much readings vary, not how fast."
+    ],
+    "plan_refs": [
+      "5.4.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Hjorth activity is the population variance of the original samples."
+  },
+  {
+    "topic": 4,
+    "id": "hjorth-mobility-definition",
+    "kind": "definition",
+    "concept": "swing-speed",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.6,
+    "headline": "Hjorth mobility compares the spread of steps with signal spread.",
+    "text": [
+      "Mobility = √(variance of successive differences ÷ signal variance).",
+      "If the variances are 1 and 4, mobility is 0.5 per sample."
+    ],
+    "labels": [
+      "Successive differences",
+      "Original samples"
+    ],
+    "visual": "Two demonstrations of variance areas labelled 1 and 4 in squared acceleration units, with a symbolic original and difference stream. Moves: matched cursors sweep right evenly while consecutive samples project down into successive differences.",
+    "animation": [
+      "[Text 1] The upper cursor advances across successive samples and their height difference drops into the lower lane, so students distinguish the two variances.",
+      "[Text 2] The illustrated areas travel into the ratio as the cursor keeps sweeping and the root value returns beside the difference lane.",
+      "[Remember] The cursor continues generating differences, so students see mobility is relative and expressed per sample."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative variance inputs",
+    "rationale": "The two trays signal which record goes in each part of the ratio.",
+    "talk": [
+      "The original signal supplies the denominator.",
+      "The difference between neighbours supplies the numerator.",
+      "This version is per sample. Multiply by sampling frequency to express a rate."
+    ],
+    "plan_refs": [
+      "5.4.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Mobility describes typical speed of change relative to amplitude variation."
+  },
+  {
+    "topic": 4,
+    "id": "hjorth-complexity-definition",
+    "kind": "definition",
+    "concept": "swing-speed",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.55,
+    "headline": "Hjorth complexity compares the mobility of steps with signal mobility.",
+    "text": [
+      "Complexity = mobility of successive differences ÷ mobility of signal.",
+      "Example: 0.06 ÷ 0.03 = 2."
+    ],
+    "labels": [
+      "Step mobility",
+      "Signal mobility"
+    ],
+    "visual": "Original and successive-difference strips beside a common mobility ruler from 0 to 0.06 per sample. Moves: synchronized cursors sweep right at an even pace while the illustrative mobility brackets extend along the ruler.",
+    "animation": [
+      "[Text 1] Successive differences descend from the sweeping original cursor and feed the second mobility bracket, so students see the two levels of comparison.",
+      "[Text 2] The two bracket lengths slide into the fraction and return as a unitless ratio while the cursors continue across the strips.",
+      "[Remember] Another group of differences follows the moving cursor, so students can distinguish step mobility from signal mobility."
+    ],
+    "controls": "",
+    "data": "synthetic: two teaching mobility values",
+    "rationale": "The extra difference step explains why this ratio describes more than variation of the raw record.",
+    "talk": [
+      "The mobility of the differences uses their own successive differences.",
+      "A pure sine is near one in our sampled examples.",
+      "A flat record can cause a zero denominator."
+    ],
+    "plan_refs": [
+      "5.4.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Hjorth complexity compares two speeds of change and is unitless."
+  },
+  {
+    "topic": 4,
+    "id": "hjorth-signal",
+    "kind": "signal",
+    "concept": "swing-speed",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2.05,
+    "headline": "Faster and mixed swings change different Hjorth parameters.",
+    "text": [
+      "50 Hz / 100 Hz / mixed: mobility 0.031 / 0.063 / 0.089 per sample.",
+      "Complexity 1.00 / 1.00 / 2.02."
+    ],
+    "labels": [
+      "Time ms",
+      "Amplitude m/s²",
+      "50 Hz",
+      "100 Hz",
+      "50 + 300 Hz"
+    ],
+    "visual": "Three 0–40 ms views at ±1.5 m/s² with readouts from 1 s frames at 10 kHz. Marked phasors for 50, 100 and the mixed 50 plus 300 Hz. Moves: all phasors turn clockwise, slowed together for viewing, and their projections feed new points into the scope in exact phase.",
+    "animation": [
+      "[Text 1] The faster shaft turns twice per slow shaft cycle and the mixed view adds the faster phasor at the drawing cursor, so students compare mobility after the full windows fill.",
+      "[Text 2] The traces keep drawing phase by phase while the complete-window complexity values follow, so students see the two sines agree but the mixture changes.",
+      "[Remember] The phasors advance through more cycles and the difference strips replay in sync, separating faster simple motion from added variation."
+    ],
+    "controls": "",
+    "data": "synthetic: shared 10 kHz sine and mixture examples",
+    "rationale": "Two simple oscillations separate mobility from complexity before the mixed wave raises both.",
+    "talk": [
+      "Known frequencies were set when synthesising the waves. There is no spectrum on this slide.",
+      "Both pure sines have activity 0.5; the mix has 0.625 in squared units.",
+      "Differencing can magnify noise and a high result is not a diagnosis."
+    ],
+    "plan_refs": [
+      "5.4.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A faster single sine raises mobility while complexity can remain near one."
+  },
+  {
+    "topic": 4,
+    "id": "speed-limit",
+    "kind": "limits",
+    "concept": "swing-speed",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.05,
+    "headline": "Different sample clocks can change comparisons of fast motion.",
+    "text": [
+      "Use the same clock and review the raw trace before comparing speed summaries."
+    ],
+    "labels": [
+      "Sample clock",
+      "Original trace"
+    ],
+    "visual": "One continuous curve and two sampling cursors with different tick spacing. Moves: both cursors travel right at the same display speed while sample flashes use different cadences.",
+    "animation": [
+      "[Text 1] The cursors traverse the same slope and leave samples at different gaps, so students see why sample-to-sample changes can differ.",
+      "[Remember] Continued sweeps at matched sampling rates align the dots, so students see what clock consistency gives the comparison."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Sample clock visibility keeps students from comparing per-sample measures as though they were rates on the same clock.",
+    "talk": [
+      "Successive differences are between selected sample times.",
+      "The spacing changes what a typical step looks like.",
+      "We carry that same idea into muscle-signal counts."
+    ],
+    "plan_refs": [
+      "5.4.3",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Per-sample speed measures need a stated sampling rate and consistent handling of noise."
+  }
+]

@@ -1,0 +1,678 @@
+[
+  {
+    "id": "budget-outline",
+    "topic": 5,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Budget the measurement",
+    "text": [
+      "Verify the timing and accuracy the sensor can deliver. Then budget storage, link capacity and energy."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Open the memory-chip card into four small drawings for sensor, file, radio and battery.",
+    "animation": [
+      "Bring forward the linked sensor and file symbols, then underline the radio and battery symbols on the same card."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The sequence makes performance and resource constraints part of the same measurement decision.",
+    "talk": [
+      "A clock setting is a request to the system.",
+      "Check what the hardware actually delivers.",
+      "Then check what happens to the data it sends."
+    ],
+    "plan_refs": [
+      "2.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "phone-why",
+    "topic": 5,
+    "kind": "why",
+    "concept": "device-limit",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn sensor limits? Phones did not keep the same timing.",
+    "text": [
+      "Tests of 36 phones and watches across 13 models found different maximum motion rates.",
+      "Under heavy load, arrivals were less regular and activity recognition got worse."
+    ],
+    "labels": [
+      "Schematic",
+      "Tested devices"
+    ],
+    "remember": "",
+    "visual": "A wall of phone and watch icons opens onto two report lanes labelled creation and arrival.",
+    "animation": [
+      "Bring the device count and model count into view beside a row of differing capability badges. [Text 1]",
+      "Separate the creation and arrival lanes and move only the arrival lane farther from regular spacing to reflect the reported pattern. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E30",
+    "rationale": "New. Requested timing and arrivals can differ even when the application appears to be running normally.",
+    "talk": [
+      "Much of the timing variation appeared at arrival.",
+      "Creation time varied less.",
+      "The device and the processing load both matter."
+    ],
+    "plan_refs": [
+      "2.5.1"
+    ],
+    "evidence": [
+      "E30"
+    ]
+  },
+  {
+    "id": "badge-gate",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "device-limit",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A busy gate can release tickets in bunches.",
+    "text": [],
+    "labels": [],
+    "remember": "A regular request can reach the file at irregular times.",
+    "visual": "At an entrance, a metronome issues tickets and a gate queues them before a bin receives them.",
+    "animation": [
+      "Stamp evenly spaced tickets at the metronome while a closed gate briefly accumulates them.",
+      "Open the gate to release a cluster and keep the original stamps legible beside the arrival clock. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Tickets are values, the gate is the delivery path and the two clocks distinguish creation and receipt.",
+    "talk": [
+      "A gate queue can explain variable arrivals.",
+      "A physical sensor also has a maximum response speed.",
+      "Inspect the component and the actual logged times."
+    ],
+    "plan_refs": [
+      "2.5.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sensor-limits",
+    "topic": 5,
+    "kind": "limits",
+    "concept": "device-limit",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Check which times the device actually delivered.",
+    "text": [
+      "Compare requested timing, creation times and arrival times.",
+      "A fast clock setting cannot make a slow sensor respond faster."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Requested",
+      "Created",
+      "Arrived"
+    ],
+    "remember": "Check the sensor response and the gaps in the logged record.",
+    "visual": "Three 0–50 ms rows share a clock ruler, with example requests and a separate sensor response strip.",
+    "animation": [
+      "Start with the requested ticks at 10 ms intervals, then place aligned creation dots and a visibly bunched arrival row. [Text 1]",
+      "Draw a slow probe response below a fast input change and keep the fast request ticks fixed. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching request and arrival pattern, conceptual sensor response",
+    "rationale": "New. Students can localise the problem by separating physical response, recording time and delivery time.",
+    "talk": [
+      "Device timing may be limited by setting, hardware or processing.",
+      "Use the real clock tags to check the gaps.",
+      "The available rate is only useful inside the sensor's response range."
+    ],
+    "plan_refs": [
+      "2.5.1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "storage-why",
+    "topic": 5,
+    "kind": "why",
+    "concept": "storage",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Why learn storage budgets? Infant movement needed far fewer values.",
+    "text": [
+      "A study reduced 1,248 values/s to 78 with two sensors recording at 13 readings/s.",
+      "That was sixteen times fewer values, with no loss for the analysis studied."
+    ],
+    "labels": [
+      "Schematic",
+      "Movement study"
+    ],
+    "remember": "",
+    "visual": "Two report counters stand beside sensor icons and a shared strip for total values per second.",
+    "animation": [
+      "Bring in the original total and move the two selected sensor icons to the 13 readings-per-second card. [Text 1]",
+      "Extend comparison bars to their reported totals, then bracket the ratio and label it as study-specific. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E31",
+    "rationale": "New. The case shows that both the number of measurement streams and their rate can affect storage.",
+    "talk": [
+      "The two sensors contributed six streams in total.",
+      "Six times thirteen gives 78.",
+      "The finding concerns the movement classes studied."
+    ],
+    "plan_refs": [
+      "2.5.2"
+    ],
+    "evidence": [
+      "E31"
+    ]
+  },
+  {
+    "id": "shelf-boxes",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "storage",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Larger batches fill the shelf faster.",
+    "text": [],
+    "labels": [],
+    "remember": "Storage grows with the number of readings and the space each reading takes.",
+    "visual": "A shelf faces a clock, two labelled sorting bins and bits drawn as blocks inside a box.",
+    "animation": [
+      "Place one batch of boxes from each bin on the shelf when the clock flips one second.",
+      "Repeat for another second and then show a larger box occupying more shelf space for one reading. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Bins are channels, batches are samples gathered over time, and the packed blocks are bits.",
+    "talk": [
+      "Boxes stand for fixed-length codes.",
+      "Files can also contain headers or use compression.",
+      "The following calculation describes raw fixed-width values."
+    ],
+    "plan_refs": [
+      "2.5.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "storage",
+    "topic": 5,
+    "kind": "method",
+    "concept": "storage",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "Multiply sample count by channels and bits per sample.",
+    "text": [
+      "Size in bits = rate × duration × channels × bits/sample.",
+      "1,000 × 2 × 2 × 16 = 64,000 bits = 8,000 bytes."
+    ],
+    "labels": [
+      "Record length",
+      "Channels",
+      "Bits per sample"
+    ],
+    "remember": "Divide the raw bit total by eight to get bytes.",
+    "visual": "Build a two-channel by two-second grid, each cell holding a 1,000-reading batch and a 16-bit code tag.",
+    "animation": [
+      "Copy one 1,000-reading tile into each time cell, then build the formula from the time and channel labels. [Text 1]",
+      "Attach 16-bit tags and transfer the total to a packing tray that groups bits eight at a time. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching two-channel 16-bit uncompressed signal",
+    "rationale": "From deck slide 11. Counting each channel separately turns the deck's sample count into a usable storage decision.",
+    "talk": [
+      "One channel produces 2,000 samples in two seconds.",
+      "Two channels produce 4,000 code words.",
+      "Real files may have time tags, headers and padding."
+    ],
+    "plan_refs": [
+      "2.5.2",
+      "2.3.1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "link-why",
+    "topic": 5,
+    "kind": "why",
+    "concept": "link",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn link capacity? Pluto data took 15 months to arrive.",
+    "text": [
+      "New Horizons gathered about 100 times what it could send before flying on.",
+      "The last of more than 50 gigabits arrived in October 2016."
+    ],
+    "labels": [
+      "Schematic",
+      "Pluto flyby"
+    ],
+    "remember": "",
+    "visual": "A Pluto flyby icon feeds a stored-data pile and a narrow spacecraft-to-Earth link over a July 2015 to October 2016 ruler.",
+    "animation": [
+      "Move the spacecraft past Pluto and compare the data pile with the portion the link could send at encounter. [Text 1]",
+      "Sweep along the 15-month timeline until the final arrival date lights up beside Earth. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E32",
+    "rationale": "New. A visible queue gives a practical reason to compare how fast data are generated with how fast they can be sent.",
+    "talk": [
+      "Much of the data involved images.",
+      "The same queue argument applies to one-dimensional records.",
+      "Make a smaller link calculation with bits per second."
+    ],
+    "plan_refs": [
+      "2.5.3"
+    ],
+    "evidence": [
+      "E32"
+    ]
+  },
+  {
+    "id": "narrow-door",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "link",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A narrow doorway can make a queue grow.",
+    "text": [],
+    "labels": [],
+    "remember": "When data arrive faster than the link can carry them, unsent data accumulate.",
+    "visual": "A stockroom conveyor carries parcels to a doorway with one delivery lane and a row showing the queue.",
+    "animation": [
+      "Send two parcels towards the doorway in each clock beat while one parcel passes through that beat.",
+      "Repeat twice, park the extra parcels in the queue and point to its growing length. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Parcels are bits, incoming parcels show generated throughput and the doorway represents usable transmission capacity.",
+    "talk": [
+      "Real links send groups of bits.",
+      "Their payload rate includes effects of protocol and interference.",
+      "Count outgoing payload when you budget the link."
+    ],
+    "plan_refs": [
+      "2.5.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "data-rate",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "link",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Data rate is how many bits arrive each second.",
+    "text": [
+      "Raw data rate = readings/s × channels × bits/reading.",
+      "1,000 × 2 × 16 = 32,000 bits/s."
+    ],
+    "labels": [
+      "Readings each second",
+      "Bits per code"
+    ],
+    "remember": "Count all channels to find the payload your link must carry.",
+    "visual": "A one-second window receives two stacks of 1,000 readings and fixed 16-bit tags on each code.",
+    "animation": [
+      "Move the two per-second stacks into the second bracket and carry each rate and channel number into the product. [Text 1]",
+      "Multiply by the fixed code width and feed the tagged 32,000 bits into the outgoing lane. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching uncompressed two-channel stream",
+    "rationale": "New. The product is the live version of the file-size calculation before multiplying by duration.",
+    "talk": [
+      "This example produces 4,000 bytes per second.",
+      "Counting bits and bytes consistently avoids an eightfold link error.",
+      "Headers and retransmissions consume extra capacity."
+    ],
+    "plan_refs": [
+      "2.5.3",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "link-bandwidth",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "link",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2,
+    "headline": "A link has a limited payload capacity.",
+    "text": [
+      "Communication bandwidth constrains capacity. Here the usable capacity is 24,000 bits/s and the sensor produces 32,000 bits/s.",
+      "The queue grows by 8,000 bits each second."
+    ],
+    "labels": [
+      "Generated",
+      "Carried",
+      "Waiting"
+    ],
+    "remember": "Budget for usable payload capacity and a margin for overhead.",
+    "visual": "A horizontal ruler in thousands of bits/s has an incoming 32 mark and an outgoing 24 mark to a queue.",
+    "animation": [
+      "Pour the 32 units into one one-second lane and pass 24 through the narrower lane in the same second. [Text 1]",
+      "Carry the uncovered 8-unit segment to a queue icon and repeat to show another equal increase. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching sustained payload capacity and throughput",
+    "rationale": "New. Giving the gap a unit connects the informal word bandwidth with the throughput limit needed for planning.",
+    "talk": [
+      "Radio specifications can use bandwidth to mean a frequency width in hertz.",
+      "Here the decision uses usable payload bits per second.",
+      "A short burst may fit a buffer even when long-term average throughput is constrained."
+    ],
+    "plan_refs": [
+      "2.5.3",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "bird-tag-why",
+    "topic": 5,
+    "kind": "why",
+    "concept": "energy",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn energy budgets? Recording rate changed a bird tag's runtime.",
+    "text": [
+      "A paper reports that at 25 values/s the battery lasted more than twice as long as at 100.",
+      "Memory filled four times more slowly."
+    ],
+    "labels": [
+      "Schematic",
+      "Earlier study via paper"
+    ],
+    "remember": "",
+    "visual": "Draw a bird-tag icon beside 25 and 100 rate cards, with a battery comparison and memory fill arrow below.",
+    "animation": [
+      "Attach the second-hand result badge next to the two rate cards and extend the battery comparison beyond twofold. [Text 1]",
+      "Trace the reported slower memory fill separately, anchoring it to the change in recording rate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E33",
+    "rationale": "New. The reported battery and memory effects are distinct, even though both began with a change to one clock.",
+    "talk": [
+      "The battery result is cited by the paper from earlier work.",
+      "This bird-tag paper itself needed different rates for flight and swallowing.",
+      "Useful energy savings depend on the motion the tag must resolve."
+    ],
+    "plan_refs": [
+      "2.5.4"
+    ],
+    "evidence": [
+      "E33"
+    ]
+  },
+  {
+    "id": "lamp-shifts",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "energy",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A lamp can spend part of its time asleep.",
+    "text": [],
+    "labels": [],
+    "remember": "Less active time can save energy when sleep uses less power.",
+    "visual": "A lamp runs above a little clock strip with lit and dark sections and a battery outline.",
+    "animation": [
+      "Light the lamp for two sections of a ten-section clock strip and leave the other eight dark.",
+      "Show a second strip lit for five sections and compare only the glowing lengths on the same ruler. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Lit sections are active time, dark sections are idle time and each cycle is a repeating recording schedule.",
+    "talk": [
+      "An idle sensor may still draw power.",
+      "Waking up may use energy as well.",
+      "The activity fraction is only one input to an energy budget."
+    ],
+    "plan_refs": [
+      "2.5.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "duty-cycle",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "energy",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Duty cycle is the active fraction of a schedule.",
+    "text": [
+      "Duty cycle = active time ÷ cycle time.",
+      "2 s active in each 10 s gives 2/10 = 20%."
+    ],
+    "labels": [
+      "Time (s)",
+      "Active",
+      "Sleep"
+    ],
+    "remember": "Check what events can occur while the device sleeps.",
+    "visual": "Two 0–10 s timelines show one continuous cycle and one with an active 0–2 s strip.",
+    "animation": [
+      "Slide the short active strip onto the full cycle and carry the two lengths into the fraction. [Text 1]",
+      "Lay a 20% tag across the active strip and outline the eight seconds available for sleep. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching schedule with a 10 s cycle",
+    "rationale": "New. The fraction lets students use a concrete scheduling measure before discussing energy and missed events.",
+    "talk": [
+      "Lower duty can benefit devices whose sleep power is small.",
+      "Storage and radio transfers can have different schedules.",
+      "A brief event can occur during an eight-second gap."
+    ],
+    "plan_refs": [
+      "2.5.4",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "pool-why",
+    "topic": 5,
+    "kind": "why",
+    "concept": "measurement-limit",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn timing accuracy? Two thousandths decided swimming gold.",
+    "text": [
+      "Munich 1972, 400 m medley: both showed 4:31.98.",
+      "The added digits, 4:31.981 versus 4:31.983, decided gold.",
+      "The federation later limited times to hundredths."
+    ],
+    "labels": [
+      "Schematic",
+      "Official timing"
+    ],
+    "remember": "",
+    "visual": "Two scoreboard rows sit beside a 0–3 ms inset and a separate rule card.",
+    "animation": [
+      "Place the matching hundredth-second displays on both boards at the same scale and level. [Text 1]",
+      "Uncover the thousandths in each row and highlight the reported gap on the inset. [Text 2]",
+      "Move the rule card into view and leave the historical finish unchanged. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E34",
+    "rationale": "New. A recorded difference smaller than other uncertainties motivates separating digit spacing from measurement confidence.",
+    "talk": [
+      "The dispute concerned what the timing could support.",
+      "For scale only, a 0.010 m length difference at about 1.5 m/s is roughly 7 ms per length under that teaching assumption.",
+      "This calculation is not a finding about the 1972 pool."
+    ],
+    "plan_refs": [
+      "2.5.5"
+    ],
+    "evidence": [
+      "E34"
+    ]
+  },
+  {
+    "id": "offset-ruler",
+    "topic": 5,
+    "kind": "analogy",
+    "concept": "measurement-limit",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "An offset ruler can show many fine marks.",
+    "text": [],
+    "labels": [],
+    "remember": "Fine markings describe resolution, while agreement with a reference describes accuracy.",
+    "visual": "Two stopwatch strips have different tick spacing, and a trusted finish marker sits above both.",
+    "animation": [
+      "Lay down the reference marker and align two strips with it before showing the ticks.",
+      "Slide only the finer strip sideways and freeze its close ticks beside the now mismatched finish line. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Tick spacing is resolution, the finish marker is the reference and the strip offset is a timing error.",
+    "talk": [
+      "A ruler can have fine divisions even if it starts in the wrong place.",
+      "A reference has uncertainty too.",
+      "Examine the closest readout relative to that reference."
+    ],
+    "plan_refs": [
+      "2.5.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "measurement-accuracy",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "measurement-limit",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Measurement accuracy describes closeness to a trusted value.",
+    "text": [
+      "Reference: 10.000 s. Reading: 10.006 s.",
+      "Error = reading − reference = +0.006 s."
+    ],
+    "labels": [
+      "Reference",
+      "Reading"
+    ],
+    "remember": "Additional digits can describe an offset without making it smaller.",
+    "visual": "Expand a 9.995–10.010 s ruler around the finish marker and show a reference ring and a reading cross.",
+    "animation": [
+      "Pin the ring at 10.000 and land the cross at 10.006, leaving both marks visible. [Text 1]",
+      "Stretch a signed bracket, carry the tags into subtraction and return +0.006 s to the gap. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching finish times",
+    "rationale": "New. The measured offset tests accuracy against a reference regardless of the number of displayed digits.",
+    "talk": [
+      "Positive means this reading is late relative to the reference.",
+      "A calibration check can detect an offset.",
+      "Next compare the intervals the recorder can distinguish."
+    ],
+    "plan_refs": [
+      "2.5.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "temporal-resolution",
+    "topic": 5,
+    "kind": "definition",
+    "concept": "measurement-limit",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Temporal resolution describes how finely time can be distinguished.",
+    "text": [
+      "A clock at 1,000 readings/s places readings 1 ms apart.",
+      "Closely spaced events can fall in one gap."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Reading ticks"
+    ],
+    "remember": "Clock spacing and sensor response both matter for rapid events.",
+    "visual": "Use a 0–4 ms timing strip with one dot per integer and two event arrows at 1.2 and 1.7 ms.",
+    "animation": [
+      "Move the clock count into 1 ÷ 1,000 s and place the resulting 1 ms brace above the tick row. [Text 1]",
+      "Drop the two event arrows into the same interval and keep the clock dots still. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching event positions and regular clock; actual temporal resolution depends on the chain",
+    "rationale": "New. Two events inside one interval make time fineness visible without equating it to accurate clock readings.",
+    "talk": [
+      "Clock spacing is a starting check.",
+      "A slow probe can blur events over more than one interval.",
+      "The timing origin and reference still need verification."
+    ],
+    "plan_refs": [
+      "2.5.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "budget-goal",
+    "topic": 5,
+    "kind": "goal",
+    "concept": "overview",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Budget the whole recording path before choosing hardware.",
+    "text": [
+      "Check the sensor, raw file size, usable link capacity and active time against the job."
+    ],
+    "labels": [
+      "Sensor",
+      "File",
+      "Link",
+      "Battery"
+    ],
+    "remember": "A setup can meet the signal requirements and still run out of storage or energy.",
+    "visual": "A one-second signal envelope travels past four budget checkpoint boxes toward a file.",
+    "animation": [
+      "Move the envelope along the sensor and file boxes, leaving a timing tag and code count behind.",
+      "Carry it past the radio and battery gates and light all four checks together. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching design checklist",
+    "rationale": "New. The practical decisions combine into one path, which prepares the class for a concrete setup decision in every application.",
+    "talk": [
+      "Ask how long the device must keep running.",
+      "Ask how much data must be transmitted during that time.",
+      "Then compare the same checks across use cases."
+    ],
+    "plan_refs": [
+      "2.5",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

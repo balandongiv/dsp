@@ -1,0 +1,272 @@
+[
+  {
+    "slide": "target",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Dart spacing shows precision. Judging accuracy also requires knowing where the target centre lies.",
+      "text": [],
+      "animation": [
+        "On arrival both dartboard shutters are closed, the boards are blank and two groups of darts wait in separate cups below their boards.",
+        "Land the three blue darts across the left shutter while keeping its centre hidden from the audience.",
+        "Land three amber darts tightly on the right and shrink a bracket around them to show their spread.",
+        "Raise both shutters. Draw a line from each group centre to its bullseye and leave both distances visible. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "accuracy-distance",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A positive error means the reading is high. A smaller absolute error means a closer match.",
+      "text": [
+        "Error = reading − reference.",
+        "12 − 10 = +2 mm/s."
+      ],
+      "animation": [
+        "Put the black reference pin at 10 first so students can see what the measurement is judged against.",
+        "Land the amber mark at 12 and stretch an arrow from the pin towards it on the same ruler. [Text 1]",
+        "Sweep an empty measurement bracket from the 10 tick to the 12 mark before showing the result.",
+        "Lift 12 and 10 into the subtraction line and drop the +2 tag onto the arrow. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "precision-spread",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A narrow range supports precision under the same conditions, even when every reading is too high.",
+      "text": [
+        "Repeat the test under the same conditions.",
+        "Range = maximum − minimum = 12.1 − 11.9 = 0.2 mm/s."
+      ],
+      "animation": [
+        "Drop the amber crosses one at a time until the three repeats form a visible narrow stack. [Text 1]",
+        "Move short end brackets in to touch the two outer crosses and pin the middle cross in place.",
+        "Transfer the endpoint values into the range calculation and place the answer back over the group. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "random-error",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Random errors may partly cancel when averaged. A few repeats need not give zero mean error.",
+      "text": [
+        "Subtract the fixed reference of 10 mm/s.",
+        "Readings of 12, 8 and 10 give errors of +2, −2 and 0 mm/s."
+      ],
+      "animation": [
+        "Hold the reference at 10 with the lower ruler empty. [Text 1]",
+        "Land darts at 12, 8 and 10 in that order. Copy each signed arrow onto the error ruler. [Text 2]",
+        "Mark the zero-length arrow with a dot. The centre happens to be zero here. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "systematic-error",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Averaging repeats cannot remove a constant systematic error because every reading carries the same shift.",
+      "text": [
+        "Subtract 10 mm/s. Errors are +1.9, +2.0 and +2.1 mm/s.",
+        "Mean error = (1.9 + 2.0 + 2.1) ÷ 3 = +2.0 mm/s."
+      ],
+      "animation": [
+        "Land the three crosses on the same side of the reference, leaving separate rows so every cross is legible. [Text 1]",
+        "Gather copies of the three signed differences into a single arithmetic mean directly below the crosses. [Text 2]",
+        "Carry the mean error back as a long arrow from the reference to the group centre. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "repeat-trials",
+    "new_scene": true,
+    "why": "Levelling each group while preserving its original range separates agreement between repeats from agreement with the reference.",
+    "new_row": {
+      "remember": "A mean can match the reference even when individual readings miss it widely.",
+      "text": [
+        "Blue range 4 mm/s.",
+        "Amber range 0.2 mm/s.",
+        "Blue mean 10 mm/s matches the reference. Amber mean 12 mm/s misses it."
+      ],
+      "visual": "Stack two plots of trials 1–3, each spanning 7–13 mm/s. Black reference at 10. Blue dots above, amber crosses below. Reserve the right edge for range brackets.",
+      "labels": [
+        "Example",
+        "Wide repeats",
+        "Tight repeats",
+        "Reference 10"
+      ],
+      "controls": "",
+      "animation": [
+        "Plot blue 12, 8, 10. Stretch a blue bracket from 8 to 12 as the second dot lands. [Text 1]",
+        "Plot amber 11.9, 12, 12.1. Fit an amber bracket to the outer readings on the same scale. [Text 2]",
+        "Leave hollow originals. Lower 12 towards 10 as 8 rises by the same amount. Bring the outer crosses together at 12. Extend the two level lines to the right and mark the amber miss. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "cafe-voice",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "The voice stays the same. More background noise makes it harder to hear. SNR measures this.",
+      "text": [],
+      "animation": [
+        "On arrival the friend and listener face each other across a table. The quiet café tables are visible and the word tile at the listener is blank.",
+        "In a quiet café one steady blue ribbon carries “hello” across the table and the listener's word tile becomes clear.",
+        "Animate grey wavefronts from two nearby tables while the same blue pulse shape and spacing cross the foreground unchanged.",
+        "Add more grey bands until they overlap the whole ribbon near the listener; the word tile falls into indistinct pieces. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "wanted-and-noise",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "In an additive measurement, negative noise lowers a reading and positive noise raises it.",
+      "animation": [
+        "Place the blue example segment on zero and highlight its tip at 3 on the small ruler.",
+        "Attach the grey segment at the blue tip and let it extend down one unit towards the origin. [Text 1]",
+        "Bring the black observation tag to the new endpoint and transfer 2 below the addition. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "signal-power",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Squaring gives equal weight to positive and negative samples of the same size. Power has squared units.",
+      "animation": [
+        "Show the positive and negative sample stems and circle both zeros without giving the zeros visible height. [Text 1]",
+        "Move copies of each stem into its own square, giving the two nonzero samples areas of four each.",
+        "Pour those eight unit squares into four equal piles and place the resulting height of two in the output box. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "power-ratio",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "High SNR means the wanted signal dominates. Low SNR means noise competes with it.",
+      "text": [
+        "Signal-to-noise ratio (SNR) = signal power ÷ noise power.",
+        "One-tenth amplitude gives noise power 2 ÷ 100 = 0.02.",
+        "SNR = 2 ÷ 0.02 = 100."
+      ],
+      "animation": [
+        "Hold the previous blue power tile at 2. Show grey copies of the four stems at one tenth height. [Text 1]",
+        "Square the grey heights and share their total across four slots. Carry 0.02 to the denominator and 2 to the numerator. [Text 2]",
+        "Unfold the blue area into 100 grey units. Return 100 to the result and hold one grey unit beside the block. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "decibel-ladder",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "At 0 dB, signal and noise have equal power. Noise is still present.",
+      "text": [
+        "SNR in dB = 10 log₁₀(power ratio).",
+        "log₁₀ counts powers of ten.",
+        "10² = 100 gives log₁₀(100) = 2, so 10 × 2 = 20 dB."
+      ],
+      "animation": [
+        "Set one blue cell beside one grey cell and place the cursor on the bottom rung at 0 dB. [Text 1]",
+        "Multiply the blue group by ten while moving the cursor up exactly one rung to 10 dB. [Text 2]",
+        "Unfold a blue hundred-cell square at the third rung and transfer its ratio into the formula to give 20 dB. [Text 3]",
+        "Hold all three rungs and draw the grey unit beside every blue block to make the denominator visible again. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "motor-trace",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "With signal power fixed, increasing noise power lowers SNR and can obscure repeating cycles.",
+      "text": [
+        "25.2 dB gives clear cycles.",
+        "At 20 dB the noise power reaches 0.0050.",
+        "Near 0 dB the powers match."
+      ],
+      "animation": [
+        "Begin with the dashed five-cycle sine and the black observation at noise gain 1; show 0.500, 0.00150 and 25.2 dB. [Text 1]",
+        "Reveal the grey sample component under an identical ruler and move the gain to about 1.83 for 20 dB and 0.0050 noise power. [Text 2]",
+        "Move the gain to about 18.26; the black trace becomes jagged as grey power reaches 0.500 and SNR reaches about 0 dB. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "ceiling-stamp",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Like a plunger stopped by a ceiling, a saturated sensor cannot record extra height.",
+      "text": [],
+      "animation": [
+        "On arrival all three plungers rest on the same lower stop, with the shared ceiling visible at 0.8 and the recording strip empty.",
+        "Raise the short plunger to 0.6 and let the contact marker record its final position below the ceiling.",
+        "Raise the second and third plungers until both strike the bar at 0.8 while ghost arrows show their intended travel.",
+        "Carry their contact marks to adjacent slots of one strip so the two different inputs leave equal recorded heights. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "saturation",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A clipped reading gives a bound on the input. The exact height beyond the limit is lost.",
+      "text": [
+        "Inputs are 1.0 and 1.4 m/s².",
+        "Clipping at +0.8 m/s² records both as 0.8 m/s²."
+      ],
+      "animation": [
+        "Show the two input arrows ending at different heights above the line after both begin at zero. [Text 1]",
+        "Lower both output columns until their tops land on the single gold line at exactly the same height. [Text 2]",
+        "Transfer their equal outputs into the worked text and grey the excess sections above the limit. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "range-test",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Flat peaks at the instrument limits suggest clipping. Check the range before interpreting the waveform.",
+      "animation": [
+        "Draw the first cycle in the upper strip and copy it into the lower strip while retaining the timing of each dot.",
+        "Bring the two gold lines in to ±0.8 and slide only the eight lower-strip dots outside them to the nearer line. [Text 1]",
+        "Hold the original rounded shapes above the capped flats and bracket each affected cluster without drawing replacement curves. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "fault-hunt",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "A line can bridge an empty slot or hide duplicate times. Inspect timestamps and codes alongside the plot.",
+      "text": [
+        "Two entries share 4 ms.",
+        "ERR, a gap and uneven spacing need review.",
+        "Check the spike against an event log."
+      ],
+      "animation": [
+        "Begin with a thin grey line joining numeric readings. Keep the 24 ms spike visible.",
+        "Fade the line to leave blue dots. Open the ledger and fan out both 4 ms entries on leaders anchored to the same time. [Text 1]",
+        "Expose ERR and the hollow 10 ms slot. Bracket the unequal intervals around 17 ms. [Text 2]",
+        "Mark the 24 ms dot with an amber triangle. Close the magnifier and leave all flags in place. [Text 3] [Remember]"
+      ]
+    }
+  }
+]

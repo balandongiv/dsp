@@ -1,0 +1,107 @@
+[
+  {
+    "slide": "describe-record",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The outline gives each statistic a job.",
+    "animation": "The columns connect to the roadmap without another calculation.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-descriptive-statistics",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Frame the cutoffs as study categories. Explain what varies.",
+    "animation": "Keep the interval bars visible while their spread moves the pointer.",
+    "case": "Good single summary of a day. Avoid making a personal diagnosis from a category.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Doctors measure the time between normal heartbeats over 24 hours.",
+        "One risk scale uses the spread of those times, called SD.",
+        "Learn how one number can describe a day of variation."
+      ],
+      "animation": [
+        "Mark each interval between beats with a bar. [Text 1]",
+        "Group similar bars over the low end of the SD ruler and more varied bars over the high end. [Text 2]",
+        "Fold the row towards its pointer, leaving the interval bars faintly visible. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "column-workshop",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Equal sharing explains the mean. It cannot preserve individual readings.",
+    "animation": "The pinned diamond survives redistribution and keeps the median distinct.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "record-extremes",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The frequency caution makes the extremes useful.",
+    "animation": "Opposing scans give an unambiguous first contact.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "record-mean",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The count and total are easy to audit.",
+    "animation": "Copying blocks protects the original heights until sharing starts.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "record-median",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Both odd and even rules fit comfortably.",
+    "animation": "Sorting tied columns before bracketing makes rank visible.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "record-sd",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Specify that the eight values form the whole record.",
+    "animation": "The square returning to a length explains the root better than narration.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "headline": "Standard deviation (SD) describes spread around the mean of this whole record."
+    }
+  },
+  {
+    "slide": "eight-reading-goal",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "All four answers already appear individually.",
+    "animation": "The four replays add little beyond the final ruler. Cut first.",
+    "case": "",
+    "trim": "drop first",
+    "new_row": null
+  },
+  {
+    "slide": "one-column-moves",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Restrict the median claim to this record.",
+    "animation": "The fixed diamond against the stretching bracket makes the exception memorable.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "remember": "Here changing the largest reading leaves the middle pair in place, so the median stays at 4.5 mm/s."
+    }
+  }
+]

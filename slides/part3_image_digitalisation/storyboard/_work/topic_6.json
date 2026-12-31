@@ -1,0 +1,628 @@
+[
+  {
+    "id": "applications-outline",
+    "topic": 6,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Apply",
+    "format": "",
+    "minutes": 1,
+    "headline": "Choosing an image",
+    "text": [
+      "Start with the decision, then keep the spatial detail, levels, colour and timing it needs."
+    ],
+    "labels": [],
+    "visual": "Blue panel with all six topical cards full strength. Rover, inspection tray and field strip sit on the expanded final card.",
+    "animation": [
+      "Show the six cards and lightly outline the route from sensors to the final decision card.",
+      "Move the rover and inspection icons from the card into an empty work tray as the takeaway appears. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of use cases.",
+    "rationale": "A return to the route frames applications as design decisions rather than a list of products.",
+    "talk": [
+      "Start by stating what the operator or system needs to decide.",
+      "Then name the missing information that could spoil it.",
+      "The six cases emphasise different representation choices."
+    ],
+    "plan_refs": [
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "decision-first",
+    "topic": 6,
+    "kind": "goal",
+    "concept": "representation-choice",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "A useful image preserves the evidence for a decision.",
+    "text": [
+      "Choose detail for the smallest feature, levels for the weakest useful difference, and a sequence when movement matters."
+    ],
+    "labels": [
+      "Decision",
+      "Needed evidence",
+      "Representation"
+    ],
+    "visual": "An empty decision card above three field cards showing feature width, codes and frame sequence, then three matching paths to format choices.",
+    "animation": [
+      "Place the decision card at left and bring the three evidence cards from the route into the centre.",
+      "Match each evidence card to the corresponding image choice while leaving the others available. [Text 1]",
+      "Put a small verification tab where the chosen representation meets the original decision. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of the selection criteria.",
+    "rationale": "This is a reusable method to apply in each case even when the source doesn't specify an exact capture setting.",
+    "talk": [
+      "Ask what has to remain visible for the decision to work.",
+      "This determines which dimension or intensity property to preserve.",
+      "When no value is given, describe how to choose it."
+    ],
+    "plan_refs": [
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Choose the representation after identifying the feature or change that the job needs to see."
+  },
+  {
+    "id": "why-robot-vision",
+    "topic": 6,
+    "kind": "why",
+    "concept": "rover-terrain",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn robot vision? Perseverance drove around a rock.",
+    "text": [
+      "On Mars in July 2023 the rover identified and avoided a 35 cm rock.",
+      "It builds an onboard terrain model from navigation-camera images."
+    ],
+    "labels": [
+      "Schematic",
+      "35 cm rock",
+      "Terrain model"
+    ],
+    "visual": "Plan-view rover and rock with a gently curving schematic path; inset contains stacked navigation-image outlines and a terrain grid.",
+    "animation": [
+      "Place the rover and outlined rock on the schematic map, show the width label and draw the reported avoidance as an unscaled path. [Text 1]",
+      "Move copies of navigation-image outlines into the terrain model inset and keep actual path geometry unspecified. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E11, JPL account of 15 July 2023 drive; path and terrain inset are schematic.",
+    "rationale": "The case puts a physical obstacle between capturing an image and deciding where to move.",
+    "talk": [
+      "The report gives the rock width.",
+      "NASA describes the rover’s onboard terrain model.",
+      "We will reason about which representation keeps an obstacle useful to navigation."
+    ],
+    "plan_refs": [
+      "3.6.1"
+    ],
+    "evidence": [
+      "E11"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "rover-design-choice",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "rover-terrain",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Which representation helps a rover judge a raised obstacle?",
+    "text": [
+      "Use successive paired views to estimate depth. Greyscale can preserve usable shape and shade without needing colour.",
+      "Set spacing and bit depth to keep the smallest obstacle and dim details visible."
+    ],
+    "labels": [
+      "Design example",
+      "Paired views",
+      "Depth grid"
+    ],
+    "visual": "Two schematic navigation views of a test block over a ground grid, feeding an elevation card and a short sequence queue.",
+    "animation": [
+      "Show one greyscale view with a raised block merging into the ground outline, then hold it fixed as a second viewpoint appears.",
+      "Trace the offset of a marked corner into a depth cell, then move a second pair into a queue for the approaching vehicle. [Text 1]",
+      "Set a detail bracket on the smallest block and a shade difference on the scale, keeping both linked to a verification image. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic design exercise linked conceptually to E11, with no claimed rover settings.",
+    "rationale": "The application compares what one still view carries with a spatial depth estimate updated during movement.",
+    "talk": [
+      "This is our representation choice, with no claim that NASA used these settings.",
+      "Greyscale suits the proposed shape task if lighting preserves the relevant details.",
+      "Test near and far obstacles."
+    ],
+    "plan_refs": [
+      "3.6.1",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Obstacle avoidance needs space and depth information refreshed as the vehicle approaches."
+  },
+  {
+    "id": "why-product-inspection",
+    "topic": 6,
+    "kind": "why",
+    "concept": "module-inspection",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn product inspection? A camera-module test ran in a factory.",
+    "text": [
+      "A 2024 study reported 99.811% sensitivity and 0.01578 s processing time under its evaluation conditions."
+    ],
+    "labels": [
+      "Schematic",
+      "Camera module",
+      "Sensitivity",
+      "Processing time"
+    ],
+    "visual": "A module-shaped outline in a test tray, feeding two separate reported-result cards.",
+    "animation": [
+      "Show the module outline in the tray and bring the two measured-result cards beside it without drawing test decisions or rejection rates. [Text 1]",
+      "Connect each result card to its own named metric and leave the module station still."
+    ],
+    "controls": "",
+    "data": "E21, study abstract, factory setting with workers operating the system.",
+    "rationale": "The metrics show why an inspection task needs an image that serves both detection and line timing.",
+    "talk": [
+      "Sensitivity describes the ability to find the target cases.",
+      "The processing time is from the study’s evaluation.",
+      "The source does not prescribe settings for a new defect."
+    ],
+    "plan_refs": [
+      "3.6.2"
+    ],
+    "evidence": [
+      "E21"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "inspection-design-choice",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "module-inspection",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Which image would show a small scratch on a fixed part?",
+    "text": [
+      "Start with a still greyscale image under fixed lighting.",
+      "Sample across the scratch and preserve its shade difference. Keep colour if defects depend on it."
+    ],
+    "labels": [
+      "Design example",
+      "Smallest scratch",
+      "Fixed light"
+    ],
+    "visual": "A flat test part with a fine line, lamp and two stacked sampling overlays. Include two brightness chips beside the scratch.",
+    "animation": [
+      "Hold the lamp and part still while one capture sheet slides into the station over the surface detail. [Text 1]",
+      "Compare how many cells cross the scratch and how its shade differs from nearby material, then light a colour option card. [Text 2]",
+      "Pin the selected representation to a spare test part rather than promising a measured pass rate. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic scratch inspection design exercise; not the reported E21 test defect.",
+    "rationale": "The still image is a defended choice for a fixed part, and the fallback to colour depends on the actual cue.",
+    "talk": [
+      "Watch line timing, but choose detail based on the smallest failure you need to see.",
+      "Fix or test illumination before choosing bit depth.",
+      "Use a video sequence if the defect only appears during motion."
+    ],
+    "plan_refs": [
+      "3.6.2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "One still image works when it preserves the relevant defect reliably."
+  },
+  {
+    "id": "why-surveillance-evidence",
+    "topic": 6,
+    "kind": "why",
+    "concept": "surveillance-review",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn surveillance image quality? A wrong match led to an arrest.",
+    "text": [
+      "In 2020 Detroit police relied on an incorrect face recognition result and wrongfully arrested a man.",
+      "A 2024 settlement forbids arrests based only on such results."
+    ],
+    "labels": [
+      "Schematic",
+      "Incorrect result",
+      "Independent evidence"
+    ],
+    "visual": "A neutral security-camera icon sends a blank thumbnail to a result tile. Place the settlement card below a later review gate.",
+    "animation": [
+      "Move the blank thumbnail into the result tile and attach the incorrect mark beside a factual text panel about the arrest. [Text 1]",
+      "Open the separate 2024 settlement card and add an independent-evidence requirement at the decision gate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E52, ACLU press release and settlement summary; schematic with no face or name.",
+    "rationale": "The case ties representation quality to the limits of what should be inferred from a match.",
+    "talk": [
+      "The settlement summary mentions lower-quality images or security footage.",
+      "No identity is displayed or discussed.",
+      "Our design example next is about retaining enough context for a human to check a scene."
+    ],
+    "plan_refs": [
+      "3.6.3"
+    ],
+    "evidence": [
+      "E52"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "surveillance-design-choice",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "surveillance-review",
+    "stage": "Evaluate",
+    "format": "L",
+    "minutes": 1.5,
+    "headline": "Which representation preserves context for surveillance review?",
+    "text": [
+      "Keep the original time sequence and record its frame rate.",
+      "Choose views and levels that keep relevant scene details visible. Treat a match as a lead requiring independent evidence."
+    ],
+    "labels": [
+      "Design example",
+      "Original sequence",
+      "Detail review"
+    ],
+    "visual": "A row of wide doorway scene frames on a time ruler. One review crop hangs below a frame with its original address linked.",
+    "animation": [
+      "Slide the frames onto their time marks and keep one continuous guide through the complete scene sequence. [Text 1]",
+      "Lift a detail crop into the review tray and connect it to the original frame while exposing a separate evidence slot. [Text 2]",
+      "Hold the original and crop together with space for human review before the decision card. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic retention and review example, not a reconstruction of E52.",
+    "rationale": "Keeping temporal context and provenance makes the limitations of a small crop or candidate match visible.",
+    "talk": [
+      "Greyscale can support a shape or motion task; keep colour when it matters to a cue.",
+      "Resolution, lighting and motion blur constrain what the camera captured.",
+      "A recognition match alone is insufficient to verify identity."
+    ],
+    "plan_refs": [
+      "3.6.3",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Preserve source frames, context and timing so a reviewer can evaluate the available evidence."
+  },
+  {
+    "id": "why-crop-monitoring",
+    "topic": 6,
+    "kind": "why",
+    "concept": "field-monitoring",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn crop imaging? A trial sprayer used less herbicide.",
+    "text": [
+      "Ten maize field trials in 2023 and 2024 saved 25% herbicide on average with a camera-controlled sprayer.",
+      "Yield and weed control did not differ from whole-field spraying."
+    ],
+    "labels": [
+      "Schematic",
+      "Targeted spraying",
+      "Whole-field spraying",
+      "Average saving"
+    ],
+    "visual": "A schematic camera boom and two comparison cards. Use a single 25% savings marker with no per-nozzle reconstruction.",
+    "animation": [
+      "Slide the camera icon onto the boom and move a 25% label to the average-saving card beside the ten-trial bracket. [Text 1]",
+      "Set the two comparison cards side by side and reveal the reported yield and weed-control finding beneath them. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E18, abstract reporting 10 trials and range 2% to 73%; schematic sprayer.",
+    "rationale": "The field decision is visible as a treatment choice that depends on recognizing plants.",
+    "talk": [
+      "The average summary covers both reported years.",
+      "Saving varied across the trials.",
+      "The next slide chooses cues that could distinguish vegetation for a moving sprayer."
+    ],
+    "plan_refs": [
+      "3.6.4"
+    ],
+    "evidence": [
+      "E18"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "field-design-choice",
+    "topic": 6,
+    "kind": "innovate",
+    "concept": "field-monitoring",
+    "stage": "Innovate",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Which image lets a moving sprayer distinguish small weeds?",
+    "text": [
+      "Keep colour if it separates plants. Sample across the smallest weed and preserve shade differences.",
+      "Check the timing between each frame and the sprayer."
+    ],
+    "labels": [
+      "Design example",
+      "Crop",
+      "Weed",
+      "Treatment timing"
+    ],
+    "visual": "A split field-view and moving boom, with a colour frame sequence and target marker waiting beside a time ruler.",
+    "animation": [
+      "Show a frame from above the plants with two shape outlines retained, and move its target marker through shape and colour checks. [Text 1]",
+      "Carry the marker from a timestamp to the boom position along the time ruler, leaving the decision visible. [Text 2]",
+      "Hold the colour card up against a changing-light icon and keep an evaluation tray beside the predicted target. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic design choice inspired by E18; no asserted experimental imaging or nozzle settings.",
+    "rationale": "The scene ties captured plant features to when a changing position becomes actionable.",
+    "talk": [
+      "Simple colour can be helpful, but overlap and lighting can make it unreliable.",
+      "Consider extra wavelength bands when RGB cannot separate useful cues and verify the gain.",
+      "Choose the frame rate from motion and available reaction time."
+    ],
+    "plan_refs": [
+      "3.6.4",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A moving sprayer needs a plant cue and timing that links image to action."
+  },
+  {
+    "id": "why-thermal-reference",
+    "topic": 6,
+    "kind": "why",
+    "concept": "surface-temperature",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn thermal imaging? A reference changed bench readings.",
+    "text": [
+      "FDA bench tests of two thermographs found differences up to 0.97 °C without an external reference and 0.11 °C with it."
+    ],
+    "labels": [
+      "Schematic",
+      "Without reference",
+      "With reference",
+      "Difference (°C)"
+    ],
+    "visual": "Two horizontal bars on a 0–1 °C scale next to a symbolic bench reference and instrument.",
+    "animation": [
+      "Show the two device outlines on the bench and place empty bar tracks at zero on the shared difference axis.",
+      "Extend each track to its reported maximum difference and attach the reference symbol to the 0.11 °C condition. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E7, FDA 2023 poster abstract, bench tests of two devices under study conditions.",
+    "rationale": "The physical reference shows why a thermal picture needs meaningful measurement units and calibration.",
+    "talk": [
+      "These reported differences come from bench testing, with no patient outcomes.",
+      "Simulations were reported separately by FDA.",
+      "Consider how the actual temperature values should be stored."
+    ],
+    "plan_refs": [
+      "3.6.5"
+    ],
+    "evidence": [
+      "E7"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "thermal-design-choice",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "surface-temperature",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Which image would preserve temperature differences?",
+    "text": [
+      "Keep a calibrated 2-D temperature array and its units. Use sufficient bit depth to record the differences and enough pixels to locate the surface region.",
+      "Display colours can help a reader find it."
+    ],
+    "labels": [
+      "Design example",
+      "Surface region",
+      "Temperature values",
+      "Display palette"
+    ],
+    "visual": "A schematic surface region over a calibrated number grid, linked to a separate palette strip with a units badge.",
+    "animation": [
+      "Trace the selected region into the stored array and attach the unit and calibration badge to the numbers. [Text 1]",
+      "Switch the separate display palette and redraw the coloured preview while holding the underlying grid fixed. [Text 2]",
+      "Point at the unchanged stored reading and mark the chosen surface location across both views. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic calibrated thermal representation without patient readings or specified thresholds.",
+    "rationale": "Showing the palette change isolates what is stored from how it is displayed.",
+    "talk": [
+      "The calibrated values are the evidence for temperature comparison.",
+      "A useful scale and instrument setup matter in addition to the number of bits.",
+      "A surface temperature image is not a diagnosis."
+    ],
+    "plan_refs": [
+      "3.6.5",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Store calibrated temperatures for measurement and use the palette as a display aid."
+  },
+  {
+    "id": "why-ai-object-cues",
+    "topic": 6,
+    "kind": "why",
+    "concept": "recognition-cues",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn image cues? A model can prefer texture over shape.",
+    "text": [
+      "In a 2019 study, ImageNet-trained networks favoured texture in images with conflicting texture and shape.",
+      "A ResNet-50 learned more shape-based representations after training on altered images."
+    ],
+    "labels": [
+      "Schematic",
+      "Texture cue",
+      "Shape cue",
+      "Training images"
+    ],
+    "visual": "A generic shape outline and an unrelated hatch pattern, with two unscaled result labels, no invented class prediction.",
+    "animation": [
+      "Layer the hatch pattern within the shape outline and attach the reported texture preference beside the initial training card. [Text 1]",
+      "Replace the training-image card in a second branch and reveal its more shape-based representation label without showing a guessed score. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E8, paper abstract; schematic cues, no percentage or individual model prediction.",
+    "rationale": "It explains that the representation and training examples together influence what a model learns to use.",
+    "talk": [
+      "The study compared controlled conflicts in image cues.",
+      "The same architecture could learn a different preference.",
+      "A new recognition task needs tests where plausible cues disagree."
+    ],
+    "plan_refs": [
+      "3.6.6"
+    ],
+    "evidence": [
+      "E8"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "ai-design-choice",
+    "topic": 6,
+    "kind": "innovate",
+    "concept": "recognition-cues",
+    "stage": "Innovate",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Which image representation keeps the cues a recogniser needs?",
+    "text": [
+      "Keep colour when it distinguishes classes. Keep enough resolution and levels for shape and texture cues.",
+      "Test on fresh images where the usual cues disagree."
+    ],
+    "labels": [
+      "Design example",
+      "Shape cue",
+      "Texture cue",
+      "Held-out test"
+    ],
+    "visual": "A set of schematic two-dimensional object images in a preparation tray and a separate test tray with conflicting cues.",
+    "animation": [
+      "Carry the shape and texture markers from the examples to two different regions of an input image without changing its captured values. [Text 1]",
+      "Put a new conflicting-cue picture in the test tray and display empty result slots for the two tested representations. [Text 2]",
+      "Hold the training and test trays apart while the representation choices remain visible above them. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic recognition design exercise, with no measured gain or model output.",
+    "rationale": "This turns the research observation into a design check students can explain without choosing unsupported specifications.",
+    "talk": [
+      "A still image is a suitable starting point for this still-object task.",
+      "Motion cues would require a sequence.",
+      "Verify the representation on examples collected after choosing how to prepare it."
+    ],
+    "plan_refs": [
+      "3.6.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Evaluate a recognition system on images that test whether it uses reliable cues."
+  },
+  {
+    "id": "six-image-choices",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "representation-choice",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Six decisions call for different image representations.",
+    "text": [
+      "Robot: paired video for depth. Inspection: greyscale still for shape.",
+      "Surveillance: original video for context. Crops: colour frames for plant cues.",
+      "Thermal: calibrated temperature array. Recognition: still images preserving relevant cues."
+    ],
+    "labels": [],
+    "visual": "One vertical comparison strip with six recognisable icons and a revealed line attached to each pair of adjacent cards. Icons and previews remain readable on phones.",
+    "animation": [
+      "Start with six outline icons in their route order and tie each one to a small decision mark without showing the answers yet.",
+      "Pop in the robot and inspection images, pairing depth cues with the rover and the fixed scene with the test tray. [Text 1]",
+      "Reveal the timed surveillance strip and the colour plant frames, keeping their different goals visible. [Text 2]",
+      "Bring in the calibrated grid and still-object cue picture, and tighten an outline around the task choice in all six. [Text 3] [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic comparison of the six teaching choices; illustrative settings.",
+    "rationale": "The comparison makes changing the representation a reasoned choice students can transfer to new applications.",
+    "talk": [
+      "These choices follow the teaching examples.",
+      "Across all six, set spatial resolution and bit depth using the smallest useful feature and weakest useful difference.",
+      "The same application could justify a different option if the cue or operating conditions changed."
+    ],
+    "plan_refs": [
+      "3.6",
+      "3.6.1",
+      "3.6.2",
+      "3.6.3",
+      "3.6.4",
+      "3.6.5",
+      "3.6.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Choose dimensions and values to preserve what the decision needs to see."
+  },
+  {
+    "id": "application-verification-limit",
+    "topic": 6,
+    "kind": "limits",
+    "concept": "representation-choice",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "An image decision is limited by the information it receives.",
+    "text": [
+      "Check missing details, weak differences, unreliable colours and gaps in time.",
+      "Compare borderline decisions with independent evidence."
+    ],
+    "labels": [
+      "Original image",
+      "Decision",
+      "Independent evidence"
+    ],
+    "visual": "A path from a shaded image grid through a decision card. Its input side has four removable inspection flags and the output has a review tray.",
+    "animation": [
+      "Show the full path with a blank decision and keep a set of scene cues aligned above the image grid.",
+      "Place the four flags where feature width, shade level, colour cue and timing can be lost, while leaving their addresses visible. [Text 1]",
+      "Send a borderline decision into the review tray beside its independent check and keep the original image accessible. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of verification across intelligent imaging tasks.",
+    "rationale": "The closing topic limit connects the limits of stored data to the limits of what should be claimed.",
+    "talk": [
+      "Review the smallest feature and weakest difference first.",
+      "Missing colour or time can matter as much as small pixels.",
+      "A higher-confidence verdict needs evidence that the representation actually preserves."
+    ],
+    "plan_refs": [
+      "3.6",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "When a decision depends on a weak or missing cue, verify it against another source of evidence."
+  }
+]

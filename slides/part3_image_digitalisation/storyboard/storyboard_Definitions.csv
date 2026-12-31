@@ -1,0 +1,34 @@
+﻿Term,Meaning in plain words,Basic maths,Example,Defined on slide
+pixel,A stored picture element at one position.,"A(row,column) addresses one element.","Row 4, column 4 holds 16 in the leaf.",pixel-address
+voxel,A volume element with three spatial addresses.,Rows × columns × layers gives the element count.,2 × 2 × 2 gives 8 voxels.,voxel-address
+frame rate,Number of frames recorded per second.,"f = N ÷ T, count divided by window duration.",4 frames in 2 s gives 2 frames/s.,frames-per-second
+spectral band,A selected range of wavelengths.,Width is upper edge minus lower edge.,550 − 500 = 50 nm.,wavelength-range
+multispectral,"Recording across several separate, often broad, bands.",Each image address has one value per band.,Three bands give three values per address.,multispectral-planes
+hyperspectral,Recording many narrow adjacent bands.,One reading per band at each spatial address.,Stack many nearby wavelength measurements at one place.,hyperspectral-planes
+photosite,A light-sensitive location that generates charge in a sensor.,Charge is collected during the exposure.,The more illuminated wells fill higher in the illustration.,photosite-collector
+CCD,A charge-coupled device that transfers charge to one or a few output amplifiers.,Readout clocks advance separate charge packets.,Four wells send their packets to the same amplifier.,ccd-readout
+CMOS,A sensor technology whose typical active pixel amplifies its own signal.,Rows are selected for downstream readout.,The selected row sends separately amplified signals.,cmos-readout
+image sampling,Recording a scene on a grid of positions.,Rows × columns gives the sample count.,8 × 8 yields 64 locations.,sampling-leaf-grid
+spatial resolution,How finely a camera can separate detail on an object.,Sampling scale d = object field width ÷ column count.,16 mm ÷ 8 = 2 mm/pixel.,detail-at-capture
+pixel intensity,The stored code for the light level at an image address.,Compare values on the same code scale.,"The hole is 16, its neighbour 208.",intensity-code
+quantisation,Mapping readings to a finite set of codes.,Uniform bin k = floor(x ÷ 64) for the four-bin leaf example.,144 and 176 both map to code 2.,quantise-leaf
+bit depth,Number of binary places available to code one value.,L = 2ᵇ levels for b bits.,2 bits give 4 possible codes.,bit-combinations
+binary image,An image with two allowed values at each position.,"A(r,c) belongs to {0, 1} in the example.",1 labels leaf and 0 labels other locations.,binary-mask
+grayscale image,An image with one light-to-dark code per position.,"For 8 bits, 256 codes cover 0–255.",144 and 208 show different greys.,one-grey-number
+RGB,"Colour represented by red, green and blue components.","Tuple order is (R,G,B).","(255,255,0) displays yellow.",rgb-triplet
+colour channel,A grid containing one colour component at every address.,"R(r,c) selects the red component at row r and column c.",Red and yellow have the same R code at full red.,colour-planes
+image matrix,Values arranged in a rectangular row and column array.,"A(r,c) means the entry at row r, column c.","A(4,5) = 208 in the leaf.",leaf-matrix
+HSV,"Colour coordinates for hue, saturation and value.",V is the highest RGB component on the chosen normalized scale.,"Pure red gives (0°,100%,100%).",hsv-coordinates
+hue,The angle of a colour family on a wheel.,0° and 360° denote the same direction.,Green is 120° in HSV.,hue-angle
+intensity resolution,Smallest step in an ideal uniform intensity encoding.,Δ = range width ÷ 2ᵇ.,"For R = 256 and b = 2, Δ = 64.",visible-code-step
+pixelation,Visible blockiness from displaying few spatial samples at large size.,2× enlargement by repetition draws each source sample as 2 × 2 output cells.,The 4 × 4 odd-site leaf displays as sixteen large blocks.,large-visible-tiles
+image noise,Unwanted variation in the recorded image values.,"In the additive example, recorded = intended + disturbance.",16 + 4 = 20.,unwanted-image-variation
+contrast,Difference between levels in an image.,"For a gain g about c, output before clipping = c + g(x − c).","With c = 128 and g = 2, input 144 gives 160.",contrast-around-centre
+brightness,"Overall lightness, adjusted here by a common offset to the codes.","Add a to every x, then clip to 0–255.",176 + 64 = 240.,brightness-offset
+uncompressed size,The raw image-data payload before compression.,Width × height × channels × bits per channel gives bits.,512 bits ÷ 8 = 64 bytes for the leaf.,raw-image-size
+intensity distribution,How commonly different image levels occur.,Share = number at the selected level ÷ total positions.,8 ÷ 16 = 1/2 at level 176 in the crop.,leaf-shade-distribution
+histogram,A graph of value-bin counts.,Count the values falling within each bin.,The crop has eight entries at 176.,shade-count-chart
+contrast stretching,Mapping a chosen input range to a wider output range.,y = round(255(x−L)/(H−L)) for the illustrated input range.,"L = 16, H = 208 and x = 144 gives 170.",stretch-leaf-range
+thresholding,Assigning classes by comparing values to a cutoff.,"1 if x ≥ T, otherwise 0 in this rule.","At T = 160, 176 gives 1.",threshold-leaf
+cropping,Keeping a rectangle of an existing image.,Inclusive span from start to end is end − start + 1.,Rows and columns 3–6 keep 16 values.,crop-central-square
+resizing,Creating a grid with a changed width or height.,A 2× enlargement in each direction yields 4× as many output positions.,4 × 4 becomes 8 × 8 by repeating the nearest source value.,resize-the-grid

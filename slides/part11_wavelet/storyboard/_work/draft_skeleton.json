@@ -1,0 +1,278 @@
+{
+  "part": "part11_wavelet",
+  "title": "Wavelet Transform, Multiresolution Analysis & Industry Applications",
+  "relevance": {
+    "verdict": "Relevant",
+    "why": "Wavelet and time-frequency methods are used in current bearing, power-grid, biomedical and seismic studies (E1, E5, E64, E66).",
+    "against": "Results depend on wavelet choice and level (E2, E4, E49); several industry claims rest on lab data or abstracts only."
+  },
+  "topics": [
+    {
+      "n": 1,
+      "name": "Non-stationary signals and the STFT",
+      "take_home": [
+        "A fixed window cannot show a short event and a slow trend equally well.",
+        "The STFT gives local frequency content; window length and overlap set the trade-off."
+      ],
+      "covers": [
+        "11.1",
+        "11.2"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "Reading a spectrogram",
+      "take_home": [
+        "A spectrogram shows when each frequency is present and how strong it is.",
+        "Read onset, duration and band power from the picture before trusting a feature."
+      ],
+      "covers": [
+        "11.3"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "Wavelets and multiresolution",
+      "take_home": [
+        "A wavelet is scaled and translated; small scales locate fast change, large scales show slow trends.",
+        "Multiresolution analysis reads one signal at several time scales."
+      ],
+      "covers": [
+        "11.4",
+        "11.5"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "The DWT and wavelet processing",
+      "take_home": [
+        "The DWT splits a signal into approximation and detail coefficients, level by level.",
+        "Thresholding, feature extraction and compression all act on these coefficients."
+      ],
+      "covers": [
+        "11.6",
+        "11.7"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Comparing FFT, STFT and wavelets",
+      "take_home": [
+        "Choose the method by the question: global, local, or multi-scale.",
+        "Compare results on the same data and report the cost of the wavelet analysis."
+      ],
+      "covers": [
+        "11.8"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Applications in industry and AI",
+      "take_home": [
+        "Wavelet features help find impacts, arcs and cracks in noisy records.",
+        "Every reported result has a test setting; check it before deploying."
+      ],
+      "covers": [
+        "11.9"
+      ]
+    }
+  ],
+  "slides": [],
+  "terms": [],
+  "plan_changes": [
+    {
+      "type": "add",
+      "item": "11.1.6",
+      "current": "",
+      "proposed": "Add: Impulses and slow waves need different time scales at once.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E16"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.4.7",
+      "current": "",
+      "proposed": "Add: Choosing a mother wavelet: Morlet for visual scalograms, db4 or sym for impulses, Haar for basic examples.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E2"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.6.6",
+      "current": "",
+      "proposed": "Add: Empirical Wavelet Transform: adaptive frequency bands taken from the signal's own spectrum.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E4"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.8.6",
+      "current": "",
+      "proposed": "Add: Wavelets complement FFT, PSD and STFT rather than replacing them.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    },
+    {
+      "type": "add",
+      "item": "11.8.7",
+      "current": "",
+      "proposed": "Add: Pitfalls: detrend the signal, limit the decomposition depth, compare against a baseline.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    },
+    {
+      "type": "add",
+      "item": "11.9.6",
+      "current": "",
+      "proposed": "Add: Early bearing impacts in noisy vibration (predictive maintenance).",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E67"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.9.7",
+      "current": "",
+      "proposed": "Add: Tracking gearbox faults as machine speed changes.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E55"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.9.8",
+      "current": "",
+      "proposed": "Add: Solar PV DC arc detection before fires start.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E1"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.9.9",
+      "current": "",
+      "proposed": "Add: Non-stationary DC bias in utility transformers.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    },
+    {
+      "type": "add",
+      "item": "11.9.10",
+      "current": "",
+      "proposed": "Add: Acoustic crack onset timing across structures.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E56"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.9.11",
+      "current": "",
+      "proposed": "Add: Wavelet packet sub-bands against impulsive noise in factory wireless links.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    },
+    {
+      "type": "add",
+      "item": "11.9.12",
+      "current": "",
+      "proposed": "Add: Learnable wavelet layers in fault-detection AI.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": [
+        "E66"
+      ]
+    },
+    {
+      "type": "add",
+      "item": "11.9.13",
+      "current": "",
+      "proposed": "Add: Edge scalogram CNNs on the shop floor.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    },
+    {
+      "type": "add",
+      "item": "11.9.14",
+      "current": "",
+      "proposed": "Add: Digital twins and explainable alarms.",
+      "reason": "Subtopic of slides/part11_wavelet/index.html that the lesson plan does not name. Taught in the storyboard via storyboard/scope.md; the lecturer decides whether it joins the lesson plan.",
+      "evidence": []
+    }
+  ],
+  "no_source": [
+    "11.3.7",
+    "11.4.6",
+    "11.8.1",
+    "11.8.2",
+    "11.8.6",
+    "11.8.7",
+    "11.9.9",
+    "11.9.11",
+    "11.9.13",
+    "11.9.14"
+  ],
+  "items_evidence": {
+    "11.1.1": "E11",
+    "11.1.2": "E12",
+    "11.1.3": "E13",
+    "11.1.4": "E14",
+    "11.1.5": "E15",
+    "11.1.6": "E16",
+    "11.2.1": "E17",
+    "11.2.2": "E18",
+    "11.2.3": "E19",
+    "11.2.4": "E20",
+    "11.2.5": "E21",
+    "11.2.6": "E22",
+    "11.3.1": "E23",
+    "11.3.2": "E24",
+    "11.3.3": "E25",
+    "11.3.4": "E58",
+    "11.3.5": "E27",
+    "11.3.6": "E28",
+    "11.4.1": "E29",
+    "11.4.2": "E30",
+    "11.4.3": "E31",
+    "11.4.4": "E32",
+    "11.4.5": "E33",
+    "11.4.7": "E2",
+    "11.5.1": "E59",
+    "11.5.2": "E35",
+    "11.5.3": "E8",
+    "11.5.4": "E36",
+    "11.6.1": "E37",
+    "11.6.2": "E38",
+    "11.6.3": "E39",
+    "11.6.4": "E40",
+    "11.6.5": "E41",
+    "11.6.6": "E4",
+    "11.7.1": "E42",
+    "11.7.2": "E43",
+    "11.7.3": "E60",
+    "11.7.4": "E61",
+    "11.7.5": "E46",
+    "11.8.3": "E62",
+    "11.8.4": "E49",
+    "11.8.5": "E63",
+    "11.9.1": "E64",
+    "11.9.2": "E9",
+    "11.9.3": "E52",
+    "11.9.4": "E65",
+    "11.9.5": "E5",
+    "11.9.6": "E67",
+    "11.9.7": "E55",
+    "11.9.8": "E1",
+    "11.9.10": "E56",
+    "11.9.12": "E66"
+  }
+}

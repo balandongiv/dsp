@@ -1,0 +1,11 @@
+{
+  "target": "pc",
+  "port": 9343,
+  "chat": "https://gemini.google.com/app",
+  "error": "ConnectionAbortedError: [WinError 10053] An established connection was aborted by the software in your host machine",
+  "exit_code": 2,
+  "timeout": false,
+  "zip": [],
+  "files": [],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\scenes\\jobs\\why-repetition\\helium_r3"
+}

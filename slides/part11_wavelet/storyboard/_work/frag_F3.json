@@ -1,0 +1,1900 @@
+{
+  "slides": [
+    {
+      "id": "outline-wavelets",
+      "topic": 3,
+      "kind": "outline",
+      "concept": "",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Wavelets and multiresolution",
+      "text": [
+        "A wavelet is scaled and translated; small scales locate fast change, large scales show slow trends.",
+        "Multiresolution analysis reads one signal at several time scales."
+      ],
+      "labels": [],
+      "visual": "Use the approved blue outline panel. Highlight topic 3 with a drawing of short and long copies of one wave. Keep earlier cards fully visible and set future cards to 40% opacity.",
+      "animation": [
+        "On arrival, show the six roadmap cards and topic 3 take-home lines in the outline panel."
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Connect the fixed-window discussion to adjustable width and point students towards time-scale pictures.",
+      "talk": [
+        "Recall the fixed-window spectrogram.",
+        "Point to the two widths in the incoming card.",
+        "Ask what holding the shape and changing its width might reveal."
+      ],
+      "plan_refs": [
+        "11.4.1",
+        "11.4.2",
+        "11.4.3",
+        "11.4.4",
+        "11.4.5",
+        "11.4.6",
+        "11.4.7",
+        "11.5.1",
+        "11.5.2",
+        "11.5.3",
+        "11.5.4"
+      ],
+      "evidence": [],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-function-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "wavelet-function",
+      "stage": "Apply",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Why learn wavelet functions? Ricker images helped classify ECGs.",
+      "text": [
+        "A 2024 MIT-BIH database study made ECG images with different functions.",
+        "Ricker images yielded 96.17% classification accuracy.",
+        "The function shapes what the image shows."
+      ],
+      "labels": [
+        "Schematic",
+        "ECG database",
+        "Ricker"
+      ],
+      "visual": "At left a database cylinder, in the middle a Ricker shape (one crest and two flanking troughs), at right a closed image tile and a 0–100% horizontal outcome scale. Moves: one schematic processing path in three beats.",
+      "animation": [
+        "Hold on the database and leave the output scale empty. No traces or other scores are drawn.",
+        "Send one outline record tile from the database through the template slot; an image icon grows from left to right as the tile exits. [Text 1]",
+        "Grow a dark blue line from 0 to 96.17% along the outcome axis in one second and stop there. [Text 2]",
+        "Trace the Ricker outline from left trough through centre to right trough and hold the outcome fixed. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E29",
+      "rationale": "The template function is the variable that matters here because functions produced different inputs for the classifier.",
+      "talk": [
+        "Name the MIT-BIH arrhythmia database.",
+        "Point to the reported accuracy for this experiment.",
+        "Ask what makes a short pattern useful as a template."
+      ],
+      "plan_refs": [
+        "11.4.1"
+      ],
+      "evidence": [
+        "E29"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-function-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "wavelet-function",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A spring strip tests a small patch of floor.",
+      "text": [
+        "Its two feet follow opposite sides of the step."
+      ],
+      "labels": [
+        "High tile",
+        "Low tile",
+        "Schematic"
+      ],
+      "visual": "Side view of a spring strip with blue left foot and orange right foot, above one high tile followed by one low tile. The rest of the floor is level. Moves: lower the strip vertically and test the adjacent tile heights.",
+      "animation": [
+        "Hold the strip level a finger above the floor, feet straddling two tiles at equal height.",
+        "Lower it onto the high and low tiles in one second; the blue foot goes up as the orange foot drops into the step. [Text 1]",
+        "Slide the strip right onto two level tiles, keeping contact during the move; both feet return to equal height and stop. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The two feet represent the two signs of a short template. Bending draws attention to local contrast.",
+      "talk": [
+        "Watch the two feet at contact.",
+        "The strip touches just two tiles at a time.",
+        "A wavelet has signed weights instead of mechanical spring forces."
+      ],
+      "plan_refs": [
+        "11.4.1"
+      ],
+      "evidence": [],
+      "remember": "A short pattern with opposite signs can pick out a local change."
+    },
+    {
+      "id": "wavelet-function-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "wavelet-function",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A wavelet is a local shape with zero mean.",
+      "text": [
+        "Positive and negative areas balance.",
+        "With unit widths, +1 − 1 = 0."
+      ],
+      "labels": [
+        "Time",
+        "+1",
+        "−1",
+        "Schematic"
+      ],
+      "visual": "Draw ψ as a blue +1 rectangle for −1 ≤ t < 0 and an orange −1 rectangle for 0 ≤ t < 1, zero elsewhere. The horizontal axis is time in example units, from −2 to 2. Moves: signed areas sweep out together and cancel.",
+      "animation": [
+        "Show the axis and the two outlines with the time cursor parked at −1; leave both rectangles unfilled.",
+        "Run the cursor across both unit-width halves and fill the two signed areas; reveal the local zero-mean statement when both areas are visible. [Text 1]",
+        "Move +1 and −1 area tokens to opposite sides of the equation, briefly pair them and return a zero marker to the time baseline. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Start with exact signed areas so students can see what zero mean does before meeting a family of copies.",
+      "talk": [
+        "Point to the limited stretch where the shape differs from zero.",
+        "Name ψ as the wavelet shape.",
+        "A wavelet can also have smooth lobes and decaying tails."
+      ],
+      "plan_refs": [
+        "11.4.1"
+      ],
+      "evidence": [],
+      "remember": "Equal positive and negative areas cancel, so a constant input gives zero away from the record ends."
+    },
+    {
+      "id": "wavelet-function-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "wavelet-function",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "A step responds where the template straddles it.",
+      "text": [
+        "On the falling step the products add.",
+        "On the level stretch the products cancel."
+      ],
+      "labels": [
+        "Time, s",
+        "Input",
+        "Local score",
+        "Schematic"
+      ],
+      "visual": "Top: input +1 before 2 s and −1 after, on 0–5 s. Bottom: unnormalised two-half template score, vertical range 0–2 for this traversal. Blue positive and orange negative halves span 1 s each. Moves: template centre sweeps from 2 to 4 s as its score is drawn below.",
+      "animation": [
+        "On arrival hold the template just above the trace with its centre at 2 s and the score line empty.",
+        "Lower the two halves into alignment with the input levels and draw the first point at 2 from the two unit positive contributions. [Text 1]",
+        "Sweep the centre to 4 s over two seconds, drawing 2(3−b) until b=3 and then zero; hold the zero line where both halves see −1. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two-level step and rectangular wavelet",
+      "rationale": "Students see why balance rejects a flat level and why the response has a location.",
+      "talk": [
+        "Point to the signs on both halves at 2 seconds.",
+        "Two negatives give a positive product in the right half.",
+        "Now keep the operation and ask what shape to copy."
+      ],
+      "plan_refs": [
+        "11.4.1"
+      ],
+      "evidence": [],
+      "remember": "At a falling step, opposite input signs can make both wavelet contributions positive."
+    },
+    {
+      "id": "mother-wavelet-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "mother-wavelet",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn mother wavelets? Two templates matched one ECG differently.",
+      "text": [
+        "A 2017 study compared shapes on apnea ECG a01m, scales 1–32.",
+        "The matching ratios were 0.9621 for Morlet and 0.0549 for Haar.",
+        "The starting shape affects the match."
+      ],
+      "labels": [
+        "Schematic",
+        "Same ECG",
+        "Matching ratio"
+      ],
+      "visual": "One dataset tile above blue Morlet and orange Haar template slots, then a shared 0–1 horizontal bar axis. Moves: the same record feeds two template paths and the two reported scores grow.",
+      "animation": [
+        "Arrive on the record label and two empty parallel paths; the ratio axis is unmarked apart from its endpoints.",
+        "Send identical copies of the record tile into both paths in one second and hold them in the template slots. [Text 1]",
+        "Grow both bars from zero to their exact endpoints on the shared axis; print the ratios when the bars stop. [Text 2]",
+        "Return focus up the paths to the distinct blue and orange outlines while both bars stay fixed. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E30",
+      "rationale": "The comparison holds the record fixed and changes its template, exposing what mother wavelet means in practice.",
+      "talk": [
+        "The authors call this a collinearity ratio.",
+        "A higher number is a closer match by this study’s criterion.",
+        "Point back from the bars to the two starting shapes."
+      ],
+      "plan_refs": [
+        "11.4.2"
+      ],
+      "evidence": [
+        "E30"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "mother-wavelet-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "mother-wavelet",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "One stamp leaves the same outline at each spot.",
+      "text": [
+        "Each print comes from the same stamp."
+      ],
+      "labels": [
+        "Master stamp",
+        "Schematic"
+      ],
+      "visual": "A blue two-lobed rubber stamp on a roller above a strip of paper with three unmarked positions. Moves: the roller advances from left to right, pressing one print at a time.",
+      "animation": [
+        "Park the stamp just above the first blank position with the blue outline visible in profile.",
+        "Roll the stamp onto the paper at the first position so the ink appears only where rubber meets paper. [Text 1]",
+        "Roll to the second and third positions in two seconds, leaving two more copies; lift off and hold all three prints. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The stamp is the starting shape, and its prints are copies at different positions.",
+      "talk": [
+        "Follow the point of contact.",
+        "Every outline came from one master.",
+        "Ink only adds a print. Wavelet copies are mathematical and have signed values."
+      ],
+      "plan_refs": [
+        "11.4.2"
+      ],
+      "evidence": [],
+      "remember": "One starting shape gives a family of copies."
+    },
+    {
+      "id": "mother-wavelet-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "mother-wavelet",
+      "stage": "Understand",
+      "format": "I",
+      "minutes": 2,
+      "headline": "A mother wavelet is the shape we copy.",
+      "text": [
+        "ψ is the starting shape.",
+        "At scale 1 and shift 0, the copy is ψ."
+      ],
+      "labels": [
+        "ψ: starting shape",
+        "Scale 1",
+        "Shift 0",
+        "Schematic"
+      ],
+      "visual": "Top left a blue two-lobe trace ψ, bottom a registered copy slot on a matching time axis −2 to 2 in example units. Moves: transfer the curve as one object and align its midpoint and width.",
+      "animation": [
+        "The midpoint and ends of the blue master are visible, and the target axis below is empty.",
+        "Carry a pale blue duplicate down from the master and align its midpoint with zero, leaving the master fixed. [Text 1]",
+        "Carry the scale 1 and shift 0 settings to the target brackets; overlay the two outlines and hold their exact alignment. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The unchanged case gives a reference point before students meet adjusted width and position.",
+      "talk": [
+        "Name ψ aloud.",
+        "Point to the matching midpoint and width.",
+        "Next use the same master on different local patterns."
+      ],
+      "plan_refs": [
+        "11.4.2"
+      ],
+      "evidence": [],
+      "remember": "Changing the position or width makes a new copy of the same mother wavelet."
+    },
+    {
+      "id": "mother-wavelet-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "mother-wavelet",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "The starting shape changes the local score.",
+      "text": [
+        "This step gives the two-part shape a score of 2.",
+        "The three-part shape scores 0 here."
+      ],
+      "labels": [
+        "Time, s",
+        "Two-part shape",
+        "Three-part shape",
+        "Schematic"
+      ],
+      "visual": "Show a 0–4 s signal with four 1 s samples +1, +1, −1, −1. Compare unit-norm templates [1,1,−1,−1]/2 and [1,−1,−1,1]/2. Moves: cursor samples the four sign products in order on a fixed trace.",
+      "animation": [
+        "At arrival the four-level trace is blue and both template strips are parked above their four sample positions.",
+        "Lower the two-part strip first. Run the cursor across the cells to accumulate four products of +0.5 and stop its score at 2. [Text 1]",
+        "Lift that strip and lower the three-part strip to the same location. Replay the four cells with +0.5, −0.5, +0.5, −0.5 and hold at 0. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: four one-second samples, two unit-norm shape vectors",
+      "rationale": "Holding position and norm fixed isolates what a change of shape can do to a coefficient.",
+      "talk": [
+        "The two shapes each have squared norm one.",
+        "The same signal and position are used twice.",
+        "This is one dot product comparison with no classification claim."
+      ],
+      "plan_refs": [
+        "11.4.2"
+      ],
+      "evidence": [],
+      "remember": "Even at equal scale and energy, wavelet shapes give different scores when their sign patterns differ."
+    },
+    {
+      "id": "scale-and-shift-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "scale-and-shift",
+      "stage": "Apply",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Why learn scaling and translation? A seismic classifier used both.",
+      "text": [
+        "A 2025 study analysed earthquake and noise recordings.",
+        "Five levels yielded 84 features per signal.",
+        "Width and position organise the local measurements."
+      ],
+      "labels": [
+        "Schematic",
+        "Seismic records",
+        "Five levels",
+        "Feature set"
+      ],
+      "visual": "Left earthquake and noise record icons with no drawn traces, centre five nested bands, right a single feature bundle. Moves: one sheet docks in the bank, then a bracket spans the reported total.",
+      "animation": [
+        "Show the two record types at left and five empty positions in the centre; no event times appear.",
+        "Feed a record sheet into the centre; a width bracket opens one level at a time until all five are visible. [Text 1]",
+        "Gather the five level bands into one right-hand feature bundle; set its brace to 84 without assigning counts to individual levels. [Text 2]",
+        "Move the focus along a single band horizontally while its width holds; stop with width and position brackets both visible. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E31",
+      "rationale": "This case shows scale and shift organising the representation used before feature calculation.",
+      "talk": [
+        "The features came from several kinds of measurement.",
+        "The study defines integer indices for scale and translation.",
+        "The moving bracket is a diagram of the parameters, with no claim about which positions mattered."
+      ],
+      "plan_refs": [
+        "11.4.3"
+      ],
+      "evidence": [
+        "E31"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "scale-and-shift-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "scale-and-shift",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A divider can widen and move without doing both.",
+      "text": [
+        "Open the legs to change width.",
+        "Move the hinge to change position."
+      ],
+      "labels": [
+        "Hinge",
+        "Schematic"
+      ],
+      "visual": "Side view of blue divider straddling a ruler. Tips begin at 1 and 3, hinge vertically above 2. Moves: widen about the fixed centre to tips 0 and 4, then carry right to tips 2 and 6.",
+      "animation": [
+        "Hold the divider at centre 2, with its two tips above 1 and 3 and ruler fixed.",
+        "Rotate both legs out equally over one second, keeping the hinge above 2, to put the tips at 0 and 4. [Text 1]",
+        "Slide the divider right across the ruler without moving either joint until tips are at 2 and 6; let it settle. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The leg spacing stands for time width, and the hinge location stands for the copy centre.",
+      "talk": [
+        "Watch what stays fixed during each movement.",
+        "The two settings can be chosen separately.",
+        "The divider only shows horizontal geometry, not amplitude."
+      ],
+      "plan_refs": [
+        "11.4.3"
+      ],
+      "evidence": [],
+      "remember": "Scale changes width. Translation moves the centre along time."
+    },
+    {
+      "id": "scale-and-shift-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "scale-and-shift",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Scale sets width and translation sets centre.",
+      "text": [
+        "In ψ((t−b)/a), t is time, a is scale and b is centre.",
+        "At a = 2 and b = 3 s, width doubles around 3 s."
+      ],
+      "labels": [
+        "Time, s",
+        "Original edges",
+        "New edges",
+        "Schematic"
+      ],
+      "visual": "Blue ψ shape has reference endpoints at −1 and 1 s. Show only horizontal geometry. Axis runs −2 to 6 s. Moves: double width about zero and move centre to 3 s so edges fall at 1 and 5 s.",
+      "animation": [
+        "Hold the outline at centre 0 and start with the endpoint markers tethered at −1 and 1 s.",
+        "Open the two endpoints symmetrically to −2 and 2 s in one second; move the width setting into the divisor a. [Text 1]",
+        "Translate the outline right by 3 s with ends fixed relative to its centre; send 3 s to b and highlight 1 and 5 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Two independent motions map directly to the two parameters without a normalisation formula yet.",
+      "talk": [
+        "Explain what the parentheses do to the horizontal argument.",
+        "Point to the new left and right endpoints.",
+        "The vertical normalisation comes with the transform definition."
+      ],
+      "plan_refs": [
+        "11.4.3"
+      ],
+      "evidence": [],
+      "remember": "A scale of 2 doubles the duration. The shift sets the new centre."
+    },
+    {
+      "id": "scale-and-shift-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "scale-and-shift",
+      "stage": "Explore",
+      "format": "S",
+      "minutes": 1.5,
+      "headline": "One shape can follow two widths at two times.",
+      "text": [
+        "This copy centres at 3 s and spans 2 s.",
+        "At 8 s a doubled copy spans 4 s."
+      ],
+      "labels": [
+        "Time, s",
+        "Input",
+        "Template edges",
+        "Schematic"
+      ],
+      "visual": "Input comprises two triangular lobes with heights 1 and 1 on a 0–11 s axis, one over 2–4 s and one over 6–10 s. A blue two-lobe outline stands above it with a span bracket. Moves: translate from 3 to 8 s first, then widen without moving centre.",
+      "animation": [
+        "At arrival draw the input from left to right with an orange recording tip, leaving both events fixed when the tip reaches 11 s.",
+        "Bring the blue span to 2–4 s and hold the centre at 3 s above the first lobe. [Text 1]",
+        "Slide the blue outline right to 8 s and widen about that centre until its edges are 6 and 10 s; keep the trace untouched. [Text 2] [Remember]"
+      ],
+      "controls": "Mode buttons: Separate motions (default), Together. Each ends at centre 8 s and width 4 s.",
+      "data": "synthetic: two triangular events and one analysing outline",
+      "rationale": "The two events make independent width and centre choices visible on one record.",
+      "talk": [
+        "These events illustrate width and location.",
+        "Matching duration alone leaves the actual coefficient undetermined.",
+        "Next compare what fast and slow activity ask of the template."
+      ],
+      "plan_refs": [
+        "11.4.3"
+      ],
+      "evidence": [],
+      "remember": "Use width to span an event and shift to place the copy at that event."
+    },
+    {
+      "id": "small-and-large-scales-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "small-and-large-scales",
+      "stage": "Apply",
+      "format": "H",
+      "minutes": 1,
+      "headline": "Why learn small and large scales? The strongest response shifted.",
+      "text": [
+        "At California’s Wildlife site, researchers analysed 300 s of pore pressure at 5.7 m.",
+        "In the 4 April 2010 earthquake record, the strongest response shifted to smaller scales.",
+        "The change in scale shows a shift from slower to faster activity."
+      ],
+      "labels": [
+        "Schematic",
+        "Earlier",
+        "Later",
+        "Large → small"
+      ],
+      "visual": "At left a schematic vertical sensor with a depth bracket, at right two ordinal scale lanes and an earlier-to-later arrow without ticks. Moves: a marker changes lanes in ordinal time; display no invented curve, coefficient or transition time.",
+      "animation": [
+        "Hold the ground cutaway with the sensor icon on the surface edge; the two ordered lanes are still blank.",
+        "Lower the icon on its fixed guide to the 5.7 m depth bracket, then trace the 300 s recording span on a separate strip. [Text 1]",
+        "Move the earlier response marker along the time arrow into the later smaller-scale lane; use a dashed connection without a timing scale. [Text 2]",
+        "Contract a width bracket beside the marker and let the marker hold on the small lane, beside its faster-motion icon. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E32",
+      "rationale": "The same field record demonstrates movement across ordered scales, the skill this item introduces.",
+      "talk": [
+        "The earthquake occurred in Baja California and the measurement shown was in California.",
+        "The marker shows the direction reported by the authors.",
+        "No exact transition time is given by this schematic."
+      ],
+      "plan_refs": [
+        "11.4.4"
+      ],
+      "evidence": [
+        "E32"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "small-and-large-scales-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "small-and-large-scales",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Two rollers make marks at different spacings.",
+      "text": [
+        "At the same speed, the narrow spacing makes more marks."
+      ],
+      "labels": [
+        "Close ribs",
+        "Wide ribs",
+        "Schematic"
+      ],
+      "visual": "A blue roller with 8 evenly spaced ribs above an orange roller of equal radius with 2 ribs. Both roll without slipping along separate parallel strips at one revolution per 2 s. Moves: paint touches paper only at rib contact.",
+      "animation": [
+        "Align the first rib of both rollers with the left edge of clean parallel paper strips.",
+        "Roll both equal distances in two seconds; each new mark forms only where the next rib passes through the contact point. [Text 1]",
+        "Hold the completed prints and sweep one ruler between successive marks in both rows; the blue interval stays shorter. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Rib spacing stands for the time between cycles inside a copy. The rate of marks is the counterpart of cycle rate.",
+      "talk": [
+        "Both rollers turn at the same speed.",
+        "The blue paper pattern repeats sooner.",
+        "Paper spacing stands for time here, and a roller makes a repetitive pattern."
+      ],
+      "plan_refs": [
+        "11.4.4"
+      ],
+      "evidence": [],
+      "remember": "A compressed pattern changes faster than a stretched copy of the same shape."
+    },
+    {
+      "id": "small-and-large-scales-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "small-and-large-scales",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "Small scales fit shorter durations.",
+      "text": [
+        "Copy width = scale × starting width.",
+        "A 2 s starting width becomes 1 s or 4 s."
+      ],
+      "labels": [
+        "Scale 0.5",
+        "Scale 2",
+        "Time, s",
+        "Schematic"
+      ],
+      "visual": "Two blue copies share a centre at 3 s on parallel 0–6 s timelines. Both start with edges at 2 and 4 s. Moves: upper edges contract to 2.5 and 3.5 s, lower edges open to 1 and 5 s.",
+      "animation": [
+        "Hold both original widths with a single reference bracket spanning 2 to 4 s above them.",
+        "Contract the upper copy and expand the lower one simultaneously, anchored at 3 s; slide each scale badge into its multiplication slot. [Text 1]",
+        "Carry the new width results back to their brackets and hold both outlines. Point out the blue outline still has the same number of lobes. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "This makes the numerical direction of scale visible and preserves the distinction from centre shift.",
+      "talk": [
+        "A scale is a relative width, with no unit in this example.",
+        "Read both durations off their brackets.",
+        "For one family the same shape has to fit into less or more time."
+      ],
+      "plan_refs": [
+        "11.4.4"
+      ],
+      "evidence": [],
+      "remember": "Small scales inspect short intervals. Large scales inspect long intervals of the same signal."
+    },
+    {
+      "id": "small-and-large-scales-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "small-and-large-scales",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "One trace can need both small and large scales.",
+      "text": [
+        "The short copy spans two fast cycles.",
+        "The long copy spans two slow cycles."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale 0.5",
+        "Scale 2",
+        "Schematic"
+      ],
+      "visual": "Input on 0–6 s consists of sin(4π(t−0.5)) during 0.5–1.5 s and sin(π(t−2)) during 2–6 s, zero elsewhere. Use a compact two-cycle pattern; short copy spans 1 s and long copy 4 s. Moves: record left to right at 2 s of data per second, then place each copy in turn.",
+      "animation": [
+        "Start with the input point at time zero and both coloured outlines parked above their slots.",
+        "Trace the first second-long burst; bring the blue short copy from above to span 0.5–1.5 s and align its two cycles. [Text 1]",
+        "Continue the trace into the longer burst; bring the orange copy down to span 2–6 s and hold the two matched durations. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 1 s at 2 Hz and 4 s at 0.5 Hz",
+      "rationale": "The two durations explain why an adjustable shape is useful on a mixed trace.",
+      "talk": [
+        "Count both pairs of cycles.",
+        "Here the scaling changes the duration and the internal rate together.",
+        "Next put a frequency number on that relationship."
+      ],
+      "plan_refs": [
+        "11.4.4"
+      ],
+      "evidence": [],
+      "remember": "Choose smaller scales for fast bursts and larger scales for slow cycles when the shape is suitable."
+    },
+    {
+      "id": "scale-frequency-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "scale-frequency",
+      "stage": "Apply",
+      "format": "S",
+      "minutes": 1,
+      "headline": "Why learn scale and frequency? Sea records gave a frequency band.",
+      "text": [
+        "The study examined a 200 s South China Sea recording from 22 May 2021.",
+        "Suspected P-wave power concentrated at scales 4–6, corresponding to 0.3–1.7 Hz.",
+        "Translate scale bands to hertz to interpret the event."
+      ],
+      "labels": [
+        "Schematic",
+        "Recording span",
+        "Scales 4–6",
+        "0.3–1.7 Hz"
+      ],
+      "visual": "Stack a 200 s acquisition ruler, three adjacent scale bins and one frequency bracket. No drawn seismogram or individual scale-to-frequency endpoints. Moves: a cursor completes the acquisition span and a common brace maps the group to one band.",
+      "animation": [
+        "Start at the instrument icon with a blank 0–200 s strip and scale slots below.",
+        "Sweep the record bracket across 0–200 s and hold the time span beside the site and date. [Text 1]",
+        "Join the three highlighted scale slots with one brace then extend it to the frequency band as a single interval. [Text 2]",
+        "Let the lower band settle on its hertz axis while the group of top bins remains outlined. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E33",
+      "rationale": "This case needs a scale-to-frequency mapping to express the suspected signal in hertz.",
+      "talk": [
+        "The suspicion concerns P-waves in the analysed recording.",
+        "Those scale indices are specific to the study.",
+        "The diagram gives the reported range only, with no proposed conversion for individual scale numbers."
+      ],
+      "plan_refs": [
+        "11.4.5"
+      ],
+      "evidence": [
+        "E33"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "scale-frequency-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "scale-frequency",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Wider road stripes arrive less often.",
+      "text": [
+        "At one speed, doubling the spacing doubles the wait."
+      ],
+      "labels": [
+        "Fixed speed",
+        "Stripe crossing",
+        "Schematic"
+      ],
+      "visual": "Top-view cart with a front axle marker drives along two parallel example strips in sequence. Equally spaced crossings start 1 m apart and then 2 m apart. Moves: cart drives at 1 m/s in both passes and axle contact sends one tick to the clock.",
+      "animation": [
+        "Park the cart at the first stripe and align its axle line with the first clock tick.",
+        "Run three stripe gaps in the first strip and drop a clock tick at each axle crossing, one second apart. [Text 1]",
+        "Replay at the same speed on the wider strip; place the next clock tick after two seconds and hold the two gap arrows in view. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Stripe spacing stands for the period after stretching and axle ticks stand for successive cycles.",
+      "talk": [
+        "Keep watching the axle.",
+        "The speed stays fixed while the crossings spread out.",
+        "The road has distance units, whereas the analysing pattern has time units."
+      ],
+      "plan_refs": [
+        "11.4.5"
+      ],
+      "evidence": [],
+      "remember": "If the time between cycles doubles, the number of cycles per second halves."
+    },
+    {
+      "id": "scale-frequency-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "scale-frequency",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Scale converts to an approximate centre frequency.",
+      "text": [
+        "f ≈ f₀/a. Here f₀ is the reference in hertz and a is scale.",
+        "At f₀ = 8 Hz and a = 2, f ≈ 4 Hz."
+      ],
+      "labels": [
+        "Reference period",
+        "Stretched period",
+        "Schematic"
+      ],
+      "visual": "An 8 Hz reference example sampled at 32 Hz: one 0.125 s centre-period bracket spans 4 samples. Its scaled counterpart spans 0.25 s and 8 samples. Moves: widen sample-aligned brackets and feed values into a divided frequency display.",
+      "animation": [
+        "Hold the reference wave and 4-sample bracket on a common time ruler from 0 to 0.5 s.",
+        "Draw the stretched wave from the same start as the bracket opens to 8 samples; place f₀ and a in the formula above the two brackets. [Text 1]",
+        "Send 8 Hz and 2 into the two slots, then attach the 4 Hz result to the longer bracket and hold the two periods. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Students can map scale into hertz while keeping the reference tied to the chosen shape and sampling.",
+      "talk": [
+        "The reference frequency depends on the wavelet and sampling interval.",
+        "Say centre frequency because the shape spans a band.",
+        "A level number from a discrete transform needs its own mapping."
+      ],
+      "plan_refs": [
+        "11.4.5"
+      ],
+      "evidence": [],
+      "remember": "For one wavelet and sampling rate, doubling scale halves the approximate centre frequency."
+    },
+    {
+      "id": "scale-frequency-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "scale-frequency",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A wider copy follows the lower-frequency burst.",
+      "text": [
+        "Here scale 1 is centred near 8 Hz.",
+        "Here scale 4 is centred near 2 Hz."
+      ],
+      "labels": [
+        "Time, s",
+        "Frequency, Hz",
+        "Schematic"
+      ],
+      "visual": "Recorded-look trace from 0 to 3 s, with 8 Hz sine during 0–1 s, zero during 1–2 s, and 2 Hz sine during 2–3 s. Use the same 8 Hz reference and a three-cycle sketch. Moves: blue band centre moves down as the pattern width grows. This is a calibration overlay with no computed spectrum.",
+      "animation": [
+        "Begin left of the trace with the recording tip at time zero and a frequency marker parked off the axis.",
+        "Draw the 8 Hz burst left to right and align the reference copy inside it; the connected frequency marker lands at 8 Hz. [Text 1]",
+        "Draw through the gap to the 2 Hz burst while the copy widens by four; the connected marker slides to 2 Hz and holds there. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two timed sine bursts with a calibrated template overlay",
+      "rationale": "The same calibration carries into a signal and connects an axis in scale to a familiar unit.",
+      "talk": [
+        "The plotted burst rates were set by construction.",
+        "The marker is the predicted centre, not a measured maximum.",
+        "Ask what a wider view reveals and what timing detail it can lose."
+      ],
+      "plan_refs": [
+        "11.4.5"
+      ],
+      "evidence": [],
+      "remember": "Convert scale to a frequency band using the calibration for that wavelet and sample rate."
+    },
+    {
+      "id": "multiresolution-analysis-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "multiresolution-analysis",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Grouping tiles changes which gaps stand out.",
+      "text": [
+        "First look across the whole row.",
+        "Then lift the covers to see individual gaps."
+      ],
+      "labels": [
+        "Wide cover",
+        "Narrow cover",
+        "Schematic"
+      ],
+      "visual": "Four orange tiles sit on a rail at heights 2, 4, 6, 8 in schematic units. An overhead horizontal guide has a four-tile frame and two hinged half frames. Moves: the wide cover lowers to hide local differences, then folds up in halves to reveal the finer arrangement.",
+      "animation": [
+        "Hold above the rail with the four-tile frame raised and the two hinged halves joined.",
+        "Lower the wide frame over all four tiles; its single midpoint aligns between the middle two heights. [Text 1]",
+        "Fold the two halves outward and let two shorter frames settle over the pairs; then tilt one short frame up to reveal the two tiles inside it. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Frame width stands for the resolution level. Revealing more tiles restores the differences that a coarse view hides.",
+      "talk": [
+        "Look from the one grouping to the two smaller groups.",
+        "The frame does not perform arithmetic.",
+        "We will calculate what each coarse number keeps."
+      ],
+      "plan_refs": [
+        "11.4.6"
+      ],
+      "evidence": [],
+      "remember": "At coarse resolution, one group hides differences that a finer view can reveal."
+    },
+    {
+      "id": "multiresolution-analysis-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "multiresolution-analysis",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "Multiresolution analysis organises nested views.",
+      "text": [
+        "Average pairs: (2 + 4)/2 = 3 and (6 + 8)/2 = 7.",
+        "Average those two: (3 + 7)/2 = 5."
+      ],
+      "labels": [
+        "Samples",
+        "Pair levels",
+        "Whole record",
+        "Schematic"
+      ],
+      "visual": "Four equal-width blue bars on sample positions 0–3, heights 2, 4, 6, 8. Below are empty pair and whole-record strips on the same horizontal scale. Moves: bar tops travel along joiners down into two averages then into one.",
+      "animation": [
+        "Hold the original bar tops at their measured-in-example heights and leave empty positions below.",
+        "Draw horizontal connectors across each pair and move each pair’s two height tokens into an average; fill pair spans at 3 and 7. [Text 1]",
+        "Bring the two average tokens together in the bottom strip and draw 5 across all four positions; keep all three aligned views. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Pair averaging gives a small example of nested approximation spaces before the DWT topic.",
+      "talk": [
+        "Each pair contributes equally because the groups have equal size.",
+        "The finer view distinguishes samples within each group.",
+        "These averages illustrate one simple case of multiresolution analysis."
+      ],
+      "plan_refs": [
+        "11.4.6"
+      ],
+      "evidence": [],
+      "remember": "Nested views keep the broad shape first and reveal smaller differences at finer levels."
+    },
+    {
+      "id": "multiresolution-analysis-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "multiresolution-analysis",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Fine detail can vanish in a coarse view.",
+      "text": [
+        "This four-sample average is 4.",
+        "The finest view keeps the peaks at 6."
+      ],
+      "labels": [
+        "Sample index",
+        "Four-sample view",
+        "Schematic"
+      ],
+      "visual": "Stair plot with eight samples at indices 0–7: [2,2,6,6,2,6,2,6]. Aligned detail strips show pair averages [2,6,4,4] and four-sample averages [4,4]. Moves: a common recording tip then grouping braces track each strip.",
+      "animation": [
+        "Trace the eight samples left to right in two seconds and hold the extrema at 2 and 6.",
+        "Sweep grouped brackets over pairs and fours, drawing the coarser traces only when each group closes; hold the lowest row flat at 4. [Text 1]",
+        "Move the pointer from a flat four-sample group back up to sample 5, where the fine view still rises to 6. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: eight known samples and nested Haar-style averages",
+      "rationale": "Students can see exactly what averaging discards before interpreting a coarse representation.",
+      "talk": [
+        "Both groups of four have mean 4.",
+        "The first group changes once and the second alternates.",
+        "The original samples stay visible while their summaries are drawn."
+      ],
+      "plan_refs": [
+        "11.4.6"
+      ],
+      "evidence": [],
+      "remember": "A flat coarse view can hide changing samples inside its groups."
+    },
+    {
+      "id": "choose-wavelet-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "choose-wavelet",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn wavelet choice? Some settings lowered ECG quality.",
+      "text": [
+        "A 2024 study added white noise to dry-electrode ECGs from 19 newborns.",
+        "At 30 dB input SNR, db1, db2 and db3 each lowered SNR for at least one ECG.",
+        "Test the wavelet choice on the signals you will use."
+      ],
+      "labels": [
+        "Schematic",
+        "Input SNR",
+        "db1 / db2 / db3",
+        "Lower output SNR"
+      ],
+      "visual": "Show a record stack, a 30 dB input reference and three horizontal condition lanes without an output-value axis. Moves: copies of the record stack enter the three settings, with each lane ending at the lower category.",
+      "animation": [
+        "Hold the dark record stack beside a separate striped added-noise tile; no ECG shape is drawn.",
+        "Slide the noise tile over the record stack to show the study’s test conditions and stop at the input reference. [Text 1]",
+        "Send copies into the three setting lanes and bend each output arrow towards the lower-SNR category; use no output tick or common failed-record identity. [Text 2]",
+        "Keep the three arrows fixed while moving the focus back to the selectable wavelet names at the lane entrances. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E2",
+      "rationale": "The outcome depended on selecting the wavelet family member in a single test setting.",
+      "talk": [
+        "SNR is signal-to-noise ratio.",
+        "White noise was added to recorded ECGs.",
+        "The reported failures need not all refer to the same newborn."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [
+        "E2"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "choose-wavelet-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "choose-wavelet",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A camera lens serves a particular view.",
+      "text": [
+        "Turn the ring to change what fills the frame."
+      ],
+      "labels": [
+        "Wide view",
+        "Close view",
+        "Schematic"
+      ],
+      "visual": "A fixed camera faces a patterned wall and one tile on it. A blue zoom ring turns, the glass moves along the optical axis, and the dark framing guides narrow around the tile. Moves: one smooth zoom in and a return.",
+      "animation": [
+        "Hold the camera fixed with the ring at wide and the frame including the entire patterned wall.",
+        "Turn the ring a quarter-turn in one second; move the lens group along its barrel and narrow the framed area to the single tile. [Text 1]",
+        "Turn the ring back smoothly and restore the wider view so the wall pattern reads again. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Lens choice maps to template choice and the target view maps to the signal feature of interest.",
+      "talk": [
+        "Choosing a wavelet is like choosing a camera lens. Start with a standard one.",
+        "Ask which information the closer view helps you see.",
+        "A wavelet scores a signed shape, while the lens changes the optical view."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [],
+      "remember": "Choose the analysing shape for the feature you want to see."
+    },
+    {
+      "id": "choose-wavelet-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "choose-wavelet",
+      "stage": "Understand",
+      "format": "G",
+      "minutes": 2,
+      "headline": "Different wavelet families suit different tasks.",
+      "text": [
+        "Morlet is a trial choice for oscillation maps.",
+        "Try db4 or Symlets for impulses, and Haar for a first calculation.",
+        "Haar score: (3 − 1)/√2 = √2."
+      ],
+      "labels": [
+        "Morlet",
+        "db4",
+        "Symlet",
+        "Haar",
+        "Schematic"
+      ],
+      "visual": "At left four wavelet silhouettes, with db4 and sym4 compact shapes sourced from their standard filters or marked schematic here. Right: compact sinusoid, brief impulse, and two equal-width bars. Moves: each silhouette sweeps into the target lane it is being offered for; only Haar is scored.",
+      "animation": [
+        "Hold on the source silhouettes; draw a dotted guide around each target with the names parked at left.",
+        "Slide the Morlet silhouette along the sinusoid lane until its central oscillations align with the example burst. [Text 1]",
+        "Move db4 and sym4 over the impulse lane, and hold their silhouettes alongside the pulse. [Text 2]",
+        "Tuck a Haar pair over [3,1] and move the signed heights into the normalised difference. Land √2 beside the pair. [Text 3] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "These are reasonable starts for different tasks and the Haar calculation provides a transparent signed comparison.",
+      "talk": [
+        "Name Symlets as the sym family and sym4 as one member.",
+        "For normalised Haar the pair weights are +1/√2 and −1/√2.",
+        "These are trial choices to evaluate on the record."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [],
+      "remember": "Start with a wavelet suited to the task and compare against a simple baseline."
+    },
+    {
+      "id": "choose-wavelet-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "choose-wavelet",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A short pulse and an oscillation pose different tasks.",
+      "text": [
+        "Track the oscillation across several cycles.",
+        "Compare candidate shapes near the short pulse."
+      ],
+      "labels": [
+        "Time, s",
+        "Oscillatory burst",
+        "Brief pulse",
+        "Schematic"
+      ],
+      "visual": "One 0–4 s plot at 32 samples/s: a 4 Hz sine supported on [0.5,1.5) s, plus a one-sample pulse of height 2 at 3 s. Below, matching template silhouettes. Moves: recording point starts at 0, then a Morlet outline and a compact db4 or sym4 outline translate to their intended features.",
+      "animation": [
+        "Hold the trace empty with the recording point at 0 and the candidate outlines below their start slots.",
+        "Draw the oscillation and slide a Morlet outline towards 1 s so several template cycles sit within the burst. [Text 1]",
+        "Continue to the one-sample pulse, then sweep the selected compact candidate towards 3 s and hold both locations. No uncomputed score is drawn. [Text 2] [Remember]"
+      ],
+      "controls": "Mode buttons: db4 (default), sym4. Swap the short candidate outline only.",
+      "data": "synthetic: four-cycle sinusoidal burst and a single-sample pulse",
+      "rationale": "Showing the two signal targets connects selection to what is actually in the record.",
+      "talk": [
+        "Morlet is a common starting point for a visual scalogram.",
+        "db4 or a Symlet can be tried for impulsive detail.",
+        "Compare timing and repeatability before choosing."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [],
+      "remember": "Pick a criterion tied to the feature, such as timing repeatability for brief impacts."
+    },
+    {
+      "id": "choose-wavelet-limits",
+      "topic": 3,
+      "kind": "limits",
+      "concept": "choose-wavelet",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A local score depends on the chosen template.",
+      "text": [
+        "A falling pair [3, 1] gives a Haar score of √2.",
+        "A flat pair [2, 2] gives 0."
+      ],
+      "labels": [
+        "Sample index",
+        "Haar score",
+        "Schematic"
+      ],
+      "visual": "Two two-sample strips with bars [3,1] and [2,2], both mean 2. One blue-orange Haar pair repeats over each; lower score axis runs 0–2. Moves: contacts sample bars in order and builds the signed result.",
+      "animation": [
+        "Park the Haar template midway between the equal-mean strips and leave the score axis blank.",
+        "Lower the template onto the falling pair; turn 3 and −1 into a result bar at √2 after the common division. [Text 1]",
+        "Carry it without changing shape to the flat pair; equal signed contributions cancel and the second score marker stays at zero. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: two sample pairs with equal mean",
+      "rationale": "The signed comparison is interpretable, but lack of a response in one template can reflect the feature it tests.",
+      "talk": [
+        "Students can verify both results mentally.",
+        "The averaging result is 2 in each strip.",
+        "In practice verify whether a low score reflects absence, shape mismatch or placement."
+      ],
+      "plan_refs": [
+        "11.4.7"
+      ],
+      "evidence": [],
+      "remember": "A weak score can come from the signal, the wavelet shape or where the copy was placed."
+    },
+    {
+      "id": "continuous-wavelet-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "continuous-wavelet",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn continuous scale and shift? A seabed study used both.",
+      "text": [
+        "A 2025 marine study used wavelets to examine sub-bottom profiler returns.",
+        "The profiler source was nominally centred at 400 Hz.",
+        "Changing scale and position shows which bands appear at which times."
+      ],
+      "labels": [
+        "Schematic",
+        "Profiler",
+        "Seabed",
+        "Scale",
+        "Time"
+      ],
+      "visual": "Top a Bubble Pulser symbol above a seabed line; below a blank sampled recording strip and an analysing outline. Moves: show one outgoing and returning pulse schematically, with no plotted return value, travel time, depth estimate or detection.",
+      "animation": [
+        "Hold the profiler above the seabed cross-section and leave the schematic processing strip below inactive.",
+        "Send one outline pulse down to the interface and the reflected front back to the receiver over one schematic beat; advance the input strip without drawing a measured return. [Text 1]",
+        "At fixed width, translate the analysing outline along the completed strip to one position. Trace a line from the source icon to its nominal 400 Hz annotation as the copy docks. [Text 2]",
+        "Park the outline at one time and widen it smoothly to span another band. Hold both independent parameter guides. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E59",
+      "rationale": "The marine example makes scale and shift two useful independent coordinates of the same analysis.",
+      "talk": [
+        "400 Hz is a nominal source centre frequency.",
+        "The paper uses frequency bands and time positions to examine recorded returns.",
+        "This scene shows the analysis geometry, with no survey trace or depth."
+      ],
+      "plan_refs": [
+        "11.5.1"
+      ],
+      "evidence": [
+        "E59"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "continuous-wavelet-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "continuous-wavelet",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A scanner can move between marked positions.",
+      "text": [
+        "Glide along the page or turn the dial to change width."
+      ],
+      "labels": [
+        "Scanner head",
+        "Width dial",
+        "Schematic"
+      ],
+      "visual": "Side view of a document scanner head above a ruled page with short and long marks. A blue light aperture has movable shutters. Moves: head glides continuously from left to right, and the two shutters can slide continuously apart.",
+      "animation": [
+        "Start over the first mark with narrow aperture and show the rail ticks along the paper.",
+        "Glide to a point between two rail ticks in one second and stop with the aperture unchanged. [Text 1]",
+        "Stay between the ticks and turn the dial, sliding both shutters outward to an intermediate width before stopping. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The rail represents shift and the two shutters represent scale, each adjustable between ticks.",
+      "talk": [
+        "Watch the position at the half tick.",
+        "Width can change while the head stays put.",
+        "A scanner sees light. The transform combines signed or complex products."
+      ],
+      "plan_refs": [
+        "11.5.1"
+      ],
+      "evidence": [],
+      "remember": "Position and width can vary independently, even between marked settings."
+    },
+    {
+      "id": "continuous-wavelet-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "continuous-wavelet",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "The continuous wavelet transform varies width and centre.",
+      "text": [
+        "CWT adds local products: W(a,b) = ∫ x(t)ψ*((t−b)/a) dt / √a.",
+        "For two 1 s halves at scale 1: 1 + 1 = 2."
+      ],
+      "labels": [
+        "x: input",
+        "a: scale",
+        "b: centre",
+        "t: time",
+        "*: conjugate",
+        "Schematic"
+      ],
+      "visual": "Use real ψ(t) = +1 on [−1,0) and −1 on [0,1), zero elsewhere; time is in seconds. x=+1 before 4 s and −1 after; a=1, b=4 s, range 1–7 s. Place the formal typeset W(a,b)=∫ x(t)ψ*((t−b)/a)dt/√a with the first line of slide text when the product areas are filled. The star marks complex conjugation; it leaves this real shape unchanged. Moves: the copy seats on x and the signed product areas sum.",
+      "animation": [
+        "Park the blue-orange copy above the step and leave the product pane empty, with time ticks at 3, 4 and 5 s.",
+        "Lower the copy into registration with the trace; sweep a cursor through the two halves to fill positive products on both. [Text 1]",
+        "Move the two areas, 1 and 1, into the sum; send their coefficient 2 to the marked coordinate (a=1, b=4 s) and hold. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "One coefficient supplies a numerical meaning for the operation before the two-dimensional representation appears.",
+      "talk": [
+        "Explain that dt turns the sum into an area for continuous time.",
+        "The factor 1/√a keeps the copy’s energy consistent as width changes.",
+        "Read the formula over the drawing. The star has no effect on this real example."
+      ],
+      "plan_refs": [
+        "11.5.1"
+      ],
+      "evidence": [],
+      "remember": "CWT measures local agreement at many widths and times."
+    },
+    {
+      "id": "continuous-wavelet-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "continuous-wavelet",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A sliding copy measures the fall at several widths.",
+      "text": [
+        "At scale 1 the score falls from 2 to 0 in 1 s.",
+        "At scale 4 it falls from 4 to 3 over the same shift."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale 1",
+        "Scale 4",
+        "Schematic"
+      ],
+      "visual": "Input on 0–10 s is +1 before 4 s, −1 after. Signed step wavelet ψ has support [−1,1); use scaled amplitude 1/√a. Beneath, coefficient axes cover b=4–5 s and W=0–4. Moves: blue and orange copies sweep the same 1 s with their scores traced in turn.",
+      "animation": [
+        "On arrival record the step with a moving tip, then hold its full trace and both parked copy outlines.",
+        "Seat scale 1 at centre 4 s, then glide to 5 s over one second while its lower trace moves linearly from 2 to 0. [Text 1]",
+        "Reset the scan centre to 4 s; repeat with scale 4 and append the orange line from 4 to 3, holding both curves for comparison. [Text 2] [Remember]"
+      ],
+      "controls": "Shift slider: 4–5 s, start 4 s. Scale slider: 1–4, start 1. Update copy and coefficient together.",
+      "data": "synthetic: analytic CWT of a falling step on 0–10 s",
+      "rationale": "Students follow the coefficient for non-integer shifts and see the effect of using a different width at the same time.",
+      "talk": [
+        "The square-root factor halves the scale-4 template amplitude.",
+        "Between the displayed ticks the coefficient moves continuously.",
+        "Computers evaluate a finite set of shifts and scales."
+      ],
+      "plan_refs": [
+        "11.5.1"
+      ],
+      "evidence": [],
+      "remember": "The continuous transform allows intermediate shifts and widths. A computed plot samples those settings."
+    },
+    {
+      "id": "local-signal-features-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "local-signal-features",
+      "stage": "Apply",
+      "format": "I",
+      "minutes": 1,
+      "headline": "Why learn local signal features? Wavelet peaks marked EEG features.",
+      "text": [
+        "A 2014 EEG study used local highs and lows in wavelet maps to flag peaks or oscillations.",
+        "It tested recorded EEG from 14 healthy participants.",
+        "A local extreme points to a time and scale to inspect."
+      ],
+      "labels": [
+        "Schematic",
+        "Recorded EEG",
+        "Wavelet map",
+        "Local extreme"
+      ],
+      "visual": "Left a head and electrode icon, right a schematic map frame with no timing ticks. Show one unnumbered signed region and a marker without giving an observed time or sign from a participant. Moves: send an EEG record into the map view and track a neighbourhood into its centre.",
+      "animation": [
+        "Hold the electrode icon in place and leave the map frame empty before the method starts.",
+        "Send an outline record into the processing slot; let an illustrative map region grow inside its frame around an unnumbered marker. [Text 1]",
+        "Move the neighbourhood ring inward over the marker and leave the participant count beside the input icon. [Text 2]",
+        "Extend two guide lines from the marker to the unnumbered axes and hold them. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E35",
+      "rationale": "Local extrema are the actual cues the study uses, and the coordinates explain what students will read next.",
+      "talk": [
+        "EEG is a recording of electrical activity from the scalp.",
+        "The method tested candidate extrema for significance.",
+        "The drawn region is a schematic location, with no value from a participant."
+      ],
+      "plan_refs": [
+        "11.5.2"
+      ],
+      "evidence": [
+        "E35"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "local-signal-features-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "local-signal-features",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "Feeling a bump means comparing nearby points.",
+      "text": [
+        "The follower climbs, then comes down."
+      ],
+      "labels": [
+        "Follower",
+        "Schematic"
+      ],
+      "visual": "A grey wheeled follower runs over a single low blue hump in a track. Its top pointer slides in a vertical guide above the axle. Moves: roll from flat approach to crest then back down under continuous contact.",
+      "animation": [
+        "Park the follower on level track just before the rising part with its height pointer at baseline.",
+        "Roll to the crest in one second; the pointer rises with the axle and pauses at its highest point. [Text 1]",
+        "Roll beyond the crest until the track levels; retain a small mark at the crest height above the track. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Follower position stands for shift and axle height stands for the local coefficient at one scale.",
+      "talk": [
+        "Ask which nearby positions establish the high point.",
+        "The crest belongs to a small neighbourhood.",
+        "A coefficient map can have lows as well as highs and also has a scale axis."
+      ],
+      "plan_refs": [
+        "11.5.2"
+      ],
+      "evidence": [],
+      "remember": "A local high or low stands out against neighbouring values."
+    },
+    {
+      "id": "local-signal-features-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "local-signal-features",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A local extreme stands out among nearby values.",
+      "text": [
+        "At this scale, 2 exceeds the scores 1 and 1 on either side.",
+        "The middle time is a feature candidate."
+      ],
+      "labels": [
+        "Time, s",
+        "W: coefficient",
+        "Schematic"
+      ],
+      "visual": "Draw one three-point coefficient row at times 3.5, 4, 4.5 s, heights 1, 2, 1. Thin neighbour brackets with directional arrows flank the middle point. Moves: a comparison cradle rolls across all three points and returns to the middle.",
+      "animation": [
+        "Leave the row unfilled except for its axes and the comparison cradle at 3.5 s.",
+        "Fill the three values as the cradle sweeps right; move the three height tokens to a common level ruler to compare them. [Text 1]",
+        "Retract the ruler and take the higher value back to its coordinate at 4 s; pin the time with a guide to the baseline. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "A three-point comparison makes a neighbourhood test concrete and keeps a candidate separate from a diagnosis.",
+      "talk": [
+        "The slope changes sign across the middle.",
+        "A local low uses the reverse comparison.",
+        "This is a time-direction example at one scale. A map can also compare across scales."
+      ],
+      "plan_refs": [
+        "11.5.2"
+      ],
+      "evidence": [],
+      "remember": "A local extreme gives a candidate location. Check nearby scales and the original trace."
+    },
+    {
+      "id": "local-signal-features-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "local-signal-features",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A local peak can locate a falling edge.",
+      "text": [
+        "At scale 1, the positive peak lines up with 4 s.",
+        "A broader copy spreads the response in time."
+      ],
+      "labels": [
+        "Time, s",
+        "Input step",
+        "Local score",
+        "Schematic"
+      ],
+      "visual": "Same documented falling step, 0–10 s, same two-half ψ and amplitude 1/√a. Lower score plot over b=1–7 s. Moves: overlay generates W=2 max(0,a−|b−4|)/√a at scale 1 then scale 2, staying inside the record.",
+      "animation": [
+        "Trace the input to 10 s with the step at 4 s; park the template at centre 2 s for the next pass.",
+        "Sweep the scale-1 copy across 2–6 s; draw a triangular score with 3 and 5 s zeros and height 2 at 4 s; snap a guide to the step. [Text 1]",
+        "Sweep scale 2 across 2–6 s; draw the wider triangle, with zeros at 2 and 6 s and height 2√2 at 4 s. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: analytic two-scale CWT of a falling step",
+      "rationale": "The signal demonstrates alignment with a real feature in an analytic example, including the change of precision with width.",
+      "talk": [
+        "The local positive response comes from this orientation of the two lobes.",
+        "Flipping the step flips the sign for this wavelet.",
+        "A normalisation across scale may affect which response appears largest."
+      ],
+      "plan_refs": [
+        "11.5.2"
+      ],
+      "evidence": [],
+      "remember": "Use the peak position to suggest a time and the response width to judge timing precision."
+    },
+    {
+      "id": "wavelet-scalogram-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "wavelet-scalogram",
+      "stage": "Apply",
+      "format": "G",
+      "minutes": 1,
+      "headline": "Why learn scalograms? A motor study used wavelet images.",
+      "text": [
+        "In 2023, researchers combined wavelet images from vibration sensors with a neural network.",
+        "They used two test platforms: a motor and a rotor.",
+        "An image keeps the location and scale of signal features."
+      ],
+      "labels": [
+        "Schematic",
+        "Motor test",
+        "Rotor test",
+        "Sensor images",
+        "Network"
+      ],
+      "visual": "Place schematic motor and rotor test stand silhouettes on the left, two generic sensor-image frames and a network icon on the right. The frames are ordinal processing symbols with no colour values or fabricated measured features. Moves: each rig turns in place, then its record is routed through the diagram.",
+      "animation": [
+        "Hold both rig silhouettes with visible shafts and no diagnostic result drawn.",
+        "Turn each shaft one schematic revolution and move blank image frames from the sensor path to the network input. [Text 1]",
+        "Bring the two rig silhouettes under a brace labelled as test platforms, leaving the image frames associated with the sensor path. [Text 2]",
+        "Sweep a time pointer and width bracket across the face of a single frame without filling it; hold the link to the network. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E8",
+      "rationale": "This study used vibration image representations and gives a concrete reason to learn how a time-scale image keeps information.",
+      "talk": [
+        "The published abstract describes test rigs.",
+        "Two means the two kinds of test platform.",
+        "The network does not announce a class in the schematic."
+      ],
+      "plan_refs": [
+        "11.5.3"
+      ],
+      "evidence": [
+        "E8"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "wavelet-scalogram-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "wavelet-scalogram",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A bulb grid keeps brightness at each position.",
+      "text": [
+        "Brighter bulbs carry a stronger reading."
+      ],
+      "labels": [
+        "Columns",
+        "Rows",
+        "Schematic"
+      ],
+      "visual": "A vertical grid of lamps has two columns and two rows with a driving contact head and patch leads. Moves: the contact head traverses a row, shifts upward and scans the other row; lamps stay at the set brightness.",
+      "animation": [
+        "Park the contact head beside the lower-left lamp with all lamps dark and the first row at eye level.",
+        "Sweep the lower row to the right; one lamp lights strongly as soon as the moving contact reaches it, and its neighbour lights weakly. [Text 1]",
+        "Raise the head to the top row and scan back across it; two more bulbs take their own brightness while the lower row holds. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Columns stand for times, rows for scales, and brightness for score magnitude squared.",
+      "talk": [
+        "The head visits one row at a time so students see what accumulates.",
+        "There is no motion inside the finished pattern.",
+        "Lamps are a picture of computed cells, not a measurement device here."
+      ],
+      "plan_refs": [
+        "11.5.3"
+      ],
+      "evidence": [],
+      "remember": "A grid can show how strength varies across two coordinates."
+    },
+    {
+      "id": "wavelet-scalogram-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "wavelet-scalogram",
+      "stage": "Understand",
+      "format": "S",
+      "minutes": 2,
+      "headline": "A wavelet scalogram shows squared coefficient size.",
+      "text": [
+        "At each time and scale, intensity = |W|².",
+        "A coefficient of −2 or +2 gives intensity 4."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale",
+        "W: coefficient",
+        "Intensity",
+        "Schematic"
+      ],
+      "visual": "A source row contains two teaching values −2 and +2 at 1 and 2 s, same scale 1. A two-cell image shares these coordinates with a 0–4 intensity key. Moves: signed tokens move from their coordinate along a magnitude-and-square path back into the corresponding image cell.",
+      "animation": [
+        "Show the two signed positions with the blue token below zero and orange token above, and the two image cells empty.",
+        "Pull the two tokens to their distance of 2 from zero, then route them through the square operation to the common intensity level 4. [Text 1]",
+        "Drop both intensity tokens into their original coordinate cells; both fill to the same dark tone and hold including numeric labels. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The conversion from signed or complex coefficient to image intensity explains why the picture cannot recover sign.",
+      "talk": [
+        "W is the coefficient at that location.",
+        "The vertical coordinate is scale, while darkness encodes a third value.",
+        "Some software displays magnitude or logarithmic colour, so read the legend."
+      ],
+      "plan_refs": [
+        "11.5.3"
+      ],
+      "evidence": [],
+      "remember": "A squared-magnitude scalogram keeps strength and location while discarding coefficient sign or phase."
+    },
+    {
+      "id": "wavelet-scalogram-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "wavelet-scalogram",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "Each scalogram cell has one time and scale.",
+      "text": [
+        "At 4 s, the two scales give intensities 4 and 16.",
+        "At 5 s, they give 0 and 9."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale",
+        "Intensity",
+        "Schematic"
+      ],
+      "visual": "Use the previous falling step and exactly four cells: columns b=4,5 s and scale rows a=1,4. Single fixed light-to-dark 0–16 key with printed values. Moves: input trace finishes, then the blue-orange copy scores one column before advancing to the next.",
+      "animation": [
+        "Record to 10 s with the input tip and hold the trace above the four empty registered cells.",
+        "Seat copies at 4 s one after the other; move coefficients 2 and 4 through the square operation into their cells as 4 and 16. [Text 1]",
+        "Move the centre to 5 s and fill that column from 0 and 3 before holding the completed grid. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: four analytic squared CWT coefficients for a falling step",
+      "rationale": "This turns earlier CWT values into a picture that is reproducible cell by cell.",
+      "talk": [
+        "Read the left column as two widths at one time.",
+        "Read the top row as two times at one width.",
+        "Darkness changes with normalisation, so compare only with a stated convention."
+      ],
+      "plan_refs": [
+        "11.5.3"
+      ],
+      "evidence": [],
+      "remember": "Read time and scale from position, then read coefficient strength from the legend."
+    },
+    {
+      "id": "time-scale-patterns-why",
+      "topic": 3,
+      "kind": "why",
+      "concept": "time-scale-patterns",
+      "stage": "Apply",
+      "format": "V",
+      "minutes": 1,
+      "headline": "Why learn time-scale patterns? Three daily rhythms looked different.",
+      "text": [
+        "A 2018 analysis compared two-week activity records from three people.",
+        "All had a strong ridge near 1,440 min, with different shorter-period patterns.",
+        "Read the time and period together to see how rhythms differ."
+      ],
+      "labels": [
+        "Schematic",
+        "Two weeks",
+        "Period, min",
+        "Near 1,440 min"
+      ],
+      "visual": "One diagram with three narrow, aligned period-versus-time strips. A common horizontal guide at about 1,440 min locates the reported ridges, without exact ridge tracks, powers or timings. At the shorter-period end use neutral region brackets, not invented patches. Moves: a shared ruler advances across the strips, then two comparison brackets move together to a shorter-period region.",
+      "animation": [
+        "Hold the three aligned strip outlines blank and the shared time ruler at the left edge of a two-week label.",
+        "Sweep the common cursor across the strips over two seconds, keeping the ridges hidden until the period comparison begins. [Text 1]",
+        "Extend three horizontal guide segments near 1,440 min, one in each strip, and highlight the shorter-period regions where the paper describes differences. [Text 2]",
+        "Move the common time cursor across the marked regions while the period guide stays fixed; end with both time and period coordinates in view. [Text 3]"
+      ],
+      "controls": "",
+      "data": "E36",
+      "rationale": "The shared daily band and differing shorter rhythms require interpretation of two dimensions rather than a single peak.",
+      "talk": [
+        "Records were continuous activity counts.",
+        "The paper relates about 1,440 min to a daily rhythm.",
+        "The guide shows the shared region; the study reports variation in intensity and instantaneous period."
+      ],
+      "plan_refs": [
+        "11.5.4"
+      ],
+      "evidence": [
+        "E36"
+      ],
+      "remember": ""
+    },
+    {
+      "id": "time-scale-patterns-analogy",
+      "topic": 3,
+      "kind": "analogy",
+      "concept": "time-scale-patterns",
+      "stage": "Understand",
+      "format": "M",
+      "minutes": 1,
+      "headline": "A track that continues tells a different story.",
+      "text": [
+        "One wheel stays in its lane. The other crosses briefly."
+      ],
+      "labels": [
+        "Long track",
+        "Short track",
+        "Schematic"
+      ],
+      "visual": "Two wheeled suitcases move along a dark mat from left to right in parallel lanes, one following a lane throughout and one crossing a pale lane only midway. Wheel marks are left only on the mat. Moves: fixed speed left to right with rolling contact.",
+      "animation": [
+        "Hold the first case at the left edge of the mat; the second waits off the pale lane before entering.",
+        "Roll the first case across the full length, leaving a continuous dark track behind its turning rear wheels. [Text 1]",
+        "Replay alongside it while the second case rolls onto the pale lane halfway across, then turns off it; keep both marks and hold the brief intersection. [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "Forward distance stands for elapsed time, lanes for scale, and the continuous mark for a ridge that persists.",
+      "talk": [
+        "Follow the wheel contact point and see how long each mark continues.",
+        "Movement across a lane represents a scale change later.",
+        "The drawn marks have sharp edges; transform patterns generally spread."
+      ],
+      "plan_refs": [
+        "11.5.4"
+      ],
+      "evidence": [],
+      "remember": "In a time-scale map, a long mark and a short patch suggest different durations."
+    },
+    {
+      "id": "time-scale-patterns-definition",
+      "topic": 3,
+      "kind": "definition",
+      "concept": "time-scale-patterns",
+      "stage": "Understand",
+      "format": "V",
+      "minutes": 2,
+      "headline": "A ridge tracks strong responses across time.",
+      "text": [
+        "A ridge held near scale 4 from 2 to 6 s lasts about 4 s.",
+        "A patch covers a brief time or a limited range of scales."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale",
+        "Ridge",
+        "Patch",
+        "Schematic"
+      ],
+      "visual": "On x=0–8 s and a=1–6 draw one simplified strong band at scale 4 from 2–6 s and one patch around time 5 s near scale 1.5, with no quantitative intensity key. Moves: reading cursor builds the ridge then encloses the patch.",
+      "animation": [
+        "Start with the time cursor at 2 s and both features faintly outlined without filling.",
+        "Run the cursor to 6 s along the constant-scale ridge, filling behind it; move the endpoint difference 6−2 into the 4 s span bracket. [Text 1]",
+        "Scan a small connected patch near 5 s and let its bounding brace close over adjacent scales and times, keeping the ridge visible. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "illustration",
+      "rationale": "The geometry names two patterns and translates their horizontal extent into an interpretable number.",
+      "talk": [
+        "A ridge follows a local maximum across scale as time changes.",
+        "A flat ridge indicates a roughly stable characteristic scale.",
+        "The colour threshold or edge blur can move a duration estimate."
+      ],
+      "plan_refs": [
+        "11.5.4"
+      ],
+      "evidence": [],
+      "remember": "A ridge tracks a repeated local response. A short patch suggests activity confined in time."
+    },
+    {
+      "id": "time-scale-patterns-signal",
+      "topic": 3,
+      "kind": "signal",
+      "concept": "time-scale-patterns",
+      "stage": "Explore",
+      "format": "H",
+      "minutes": 1.5,
+      "headline": "A short burst can share a map with a steady rhythm.",
+      "text": [
+        "The 4 Hz ridge persists through the middle of the record.",
+        "A 12 Hz burst contributes a short patch near 3 s."
+      ],
+      "labels": [
+        "Time, s",
+        "Scale",
+        "4 Hz guide",
+        "12 Hz guide",
+        "Schematic"
+      ],
+      "visual": "Sample x at 96 Hz over 0 ≤ t < 6 s: x=sin(2π·4t)+2g(t)sin(2π·12t), where g=sin²(π(t−2.5)) on 2.5–3.5 s, zero elsewhere. Display 1–5 s and scales 4–27 at 0.1 increments. Use ψ(u)=(exp(i6u)−exp(−18))exp(−u²/2), unitless scale in samples, sum x[n]ψ*((n−b)/a)/√a with |n−b|≤4a. Fixed 0–45 intensity key. Dashed equivalent-frequency guides a=6·96/(2πf). Moves: one common recording and map reveal cursor, with retrospective column reveal.",
+      "animation": [
+        "Begin with x-axis, curve and computed map hidden right of the 1 s cursor. No cells extend beyond the computed data.",
+        "Draw the trace and its completed map columns left to right to 2.5 s; follow the dark band near the 4 Hz guide. [Text 1]",
+        "Advance past the burst to 5 s as the short patch appears near the 12 Hz guide and fades. Hold the map with both guides visible. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: 4 Hz tone plus tapered 12 Hz burst; sampled Morlet CWT",
+      "rationale": "The persistent oscillation and short added burst produce distinct structures whose positions can be checked against the synthesised trace.",
+      "talk": [
+        "The scale guides give approximate centre frequencies for this shape.",
+        "Show the known burst envelope on the trace in the debrief.",
+        "Wavelet spread makes the intensity patch wider than a precise timing marker."
+      ],
+      "plan_refs": [
+        "11.5.4"
+      ],
+      "evidence": [],
+      "remember": "A long ridge can survive alongside a short burst at a different scale."
+    },
+    {
+      "id": "time-scale-patterns-edge-limits",
+      "topic": 3,
+      "kind": "limits",
+      "concept": "time-scale-patterns",
+      "stage": "Evaluate",
+      "format": "V",
+      "minutes": 2,
+      "headline": "The record ends can distort the map.",
+      "text": [
+        "At large scales, the copy can extend past the last sample.",
+        "Use the marked region as a caution when reading edge patterns."
+      ],
+      "labels": [
+        "Record end",
+        "Observed samples",
+        "Outside record",
+        "Schematic"
+      ],
+      "visual": "Use the prior 0–6 s synthetic record, showing only the last 2 s of its trace and two analysing footprints with radii 0.25 and 1.0 s. These footprints illustrate finite reach, not a computed cone boundary. Moves: a shared centre advances from 4.5 to 5.9 s, and diagonal hatching grows only where a footprint enters t ≥ 6 s.",
+      "animation": [
+        "With both footprints centred at 4.5 s, show exactly the same visible samples below them and an unfilled region beyond 6 s.",
+        "Move their centres to 5.5 s in one second. Hatch the wide footprint’s part beyond 6 s while leaving the narrow footprint unchanged. [Text 1]",
+        "Advance centres to 5.9 s and let both show missing support beyond 6 s; keep the observed samples frozen behind the edge line. [Text 2] [Remember]"
+      ],
+      "controls": "",
+      "data": "synthetic: finite six-second record and schematic footprints",
+      "rationale": "Students see why the map near the ends needs more caution, especially at larger scales.",
+      "talk": [
+        "Real software may pad, reflect or mark an edge region.",
+        "Cone-of-influence conventions depend on the wavelet and display.",
+        "Inspect the trace and the padding rule before reading a late patch."
+      ],
+      "plan_refs": [
+        "11.5.4"
+      ],
+      "evidence": [],
+      "remember": "Wider copies reach the record boundary earlier, so their edge responses need greater caution."
+    }
+  ],
+  "terms": [
+    {
+      "term": "wavelet function",
+      "meaning": "A localised analysing shape with zero mean.",
+      "maths": "The integral of ψ(t) over time is zero.",
+      "example": "Unit signed areas +1 and −1 cancel.",
+      "slide": "wavelet-function-definition"
+    },
+    {
+      "term": "mother wavelet",
+      "meaning": "The reference shape from which analysing copies are made.",
+      "maths": "At scale 1 and shift 0 the copy is ψ itself.",
+      "example": "Copy the original two-lobe ψ at its original position and width.",
+      "slide": "mother-wavelet-definition"
+    },
+    {
+      "term": "scaling and translation",
+      "meaning": "Scaling dilates the analysing shape in time; translation moves its centre.",
+      "maths": "Horizontal argument (t−b)/a for a > 0.",
+      "example": "Reference edges −1 and 1 move to 1 s and 5 s with a=2 and b=3 s.",
+      "slide": "scale-and-shift-definition"
+    },
+    {
+      "term": "small and large scales",
+      "meaning": "A smaller scale shortens the analysing copy and a larger scale lengthens it.",
+      "maths": "Width = a × reference width.",
+      "example": "A 2 s reference gives 1 s at a=0.5 and 4 s at a=2.",
+      "slide": "small-and-large-scales-definition"
+    },
+    {
+      "term": "scale-frequency relationship",
+      "meaning": "For a fixed wavelet and sampling rate, characteristic frequency varies inversely with scale.",
+      "maths": "f ≈ f₀/a, or f ≈ f_c/(aΔt) for reference f_c in cycles per sample.",
+      "example": "With f₀=8 Hz and a=2, f≈4 Hz.",
+      "slide": "scale-frequency-definition"
+    },
+    {
+      "term": "multiresolution analysis",
+      "meaning": "An organisation of signal approximations into nested levels of detail.",
+      "maths": "Average adjacent pairs, then average equal-size groups again in the Haar example.",
+      "example": "[2,4,6,8] gives pair levels 3 and 7 and a whole-record level 5.",
+      "slide": "multiresolution-analysis-definition"
+    },
+    {
+      "term": "wavelet family selection",
+      "meaning": "Choose a wavelet shape for the target feature and check it on representative signals.",
+      "maths": "For a normalised Haar pair, score = (left−right)/√2.",
+      "example": "Samples 3 and 1 give a Haar score √2; this is a simple baseline.",
+      "slide": "choose-wavelet-definition"
+    },
+    {
+      "term": "CWT",
+      "meaning": "The continuous wavelet transform compares the signal with copies over continuously variable scale and shift.",
+      "maths": "W(a,b) = ∫ x(t)ψ*((t−b)/a)dt/√a, a>0; the star is complex conjugation.",
+      "example": "Two 1 s halves with unit positive products give W(1,4 s)=2.",
+      "slide": "continuous-wavelet-definition"
+    },
+    {
+      "term": "local extremum",
+      "meaning": "A value higher or lower than the nearby values being compared.",
+      "maths": "A strict three-point local maximum obeys W₂>W₁ and W₂>W₃.",
+      "example": "The middle score in [1,2,1] is a local maximum at that scale.",
+      "slide": "local-signal-features-definition"
+    },
+    {
+      "term": "scalogram",
+      "meaning": "A time–scale picture of wavelet coefficient strength, here defined as squared magnitude.",
+      "maths": "Intensity(a,b)=|W(a,b)|².",
+      "example": "W=−2 and W=+2 each give intensity 4.",
+      "slide": "wavelet-scalogram-definition"
+    },
+    {
+      "term": "time-scale ridge",
+      "meaning": "A line of local strength maxima across scales that can be followed through time.",
+      "maths": "Duration estimate = end time − start time along the ridge.",
+      "example": "From 2 to 6 s, the visible ridge lasts about 4 s.",
+      "slide": "time-scale-patterns-definition"
+    }
+  ]
+}

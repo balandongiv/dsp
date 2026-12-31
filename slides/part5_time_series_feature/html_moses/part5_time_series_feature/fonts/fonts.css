@@ -1,0 +1,2 @@
+/* Put the font files of the deck in this folder; never load a font from the network. */
+@font-face { font-family: 'Inter'; font-weight: 400 800; src: url('inter-latin-wght-normal.woff2') format('woff2'); }

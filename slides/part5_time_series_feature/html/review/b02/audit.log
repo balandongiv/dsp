@@ -1,0 +1,17 @@
+full screen 1920x1080 (stage): 35/35 slides pass
+full screen 16:10 1280x800 (stage): 35/35 slides pass
+full screen, large 2560x1440 (stage): 35/35 slides pass
+window, large monitor 1920x945 (stage): 35/35 slides pass
+window, laptop 1536x730 (stage): 35/35 slides pass
+window, small laptop 1366x650 (stage): 35/35 slides pass
+half window 960x945 (reading): 35/35 slides pass
+narrow window 683x650 (reading): 35/35 slides pass
+tablet portrait 768x1024 (reading): 35/35 slides pass
+full screen, 4K 3840x2160 (stage): 35/35 slides pass
+tablet landscape 1024x700 (stage): 35/35 slides pass
+phone 390x844 (reading): 35/35 slides pass
+phone landscape 844x390 (reading): 35/35 slides pass
+OVERFLOW content or card area below 80% (words and pictures there fail as DEAD ZONE), on 9 slides (slide:lowest point): 2:83.3% 9:83.3% 10:83.3% 11:83.3% 30:83.3% 31:83.3% 32:83.3% 33:83.3% 34:83.3%
+WARNING words over 36 on 18 slides (slide:words): 3:41 4:52 5:51 6:50 7:43 8:46 12:40 14:37 15:37 17:43 19:45 20:42 21:38 23:50 24:51 25:39 27:49 28:44
+STRUCTURE 1 problems: "Closing" does not open with a lecture outline (slide 35)
+navigation: pass

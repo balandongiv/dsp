@@ -1,0 +1,11 @@
+{
+  "target": "pc",
+  "port": 9341,
+  "chat": "https://gemini.google.com/app/052a61d3a6dd3af6",
+  "timeout": false,
+  "zip": [],
+  "files": [
+    "scene.svg.js"
+  ],
+  "out": "C:\\Users\\balan\\orca\\dsp\\slides\\part5_time_series_feature\\html\\gemini\\jobs\\ai-question\\medium_r1"
+}

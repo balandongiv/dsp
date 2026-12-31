@@ -1,0 +1,411 @@
+[
+  {
+    "id": "scaling",
+    "topic": 6,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Scale and split",
+    "text": [
+      "Convert units to communicate a physical quantity.",
+      "Choose a scale for the comparison you need.",
+      "Mark where the operating state changes."
+    ],
+    "labels": [],
+    "visual": "Show the sixth road-map card with two rulers and a divider.",
+    "animation": [
+      "Move the rulers and divider into the foreground in the order they will be taught."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The two rulers and the divider give students two distinct decisions to make about an unchanged record.",
+    "talk": [
+      "Units can change while the physical quantity stays the same.",
+      "A display or model may use a different scale.",
+      "If the equipment changes state, one comparison can mix two very different kinds of motion."
+    ],
+    "plan_refs": [
+      "4.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rulers",
+    "topic": 6,
+    "kind": "analogy",
+    "concept": "scale-values",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "The same toys can be measured with different rulers.",
+    "text": [],
+    "labels": [
+      "Two rulers",
+      "Stretch mat",
+      "Movable zero"
+    ],
+    "visual": "Line up eight toys with heights proportional to the familiar eight columns. Use a centimetre ruler, a millimetre ruler and an elastic strip with moveable reference pins.",
+    "animation": [
+      "On arrival the toys stand in a row above the unstretched mat. The two rulers and loose reference pins wait beside the toys.",
+      "Set a centimetre ruler beside one toy, then slide a millimetre ruler into the exact same physical position.",
+      "Stretch a mat under the line of toys and transfer their height marks onto it so distances between marks expand.",
+      "Move two reference pins to the shortest and tallest marks, then move a separate zero pin to the level of the group."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The rigid rulers represent unit conversion, the elastic mat represents multiplication, and the pins represent chosen anchors for comparing sizes.",
+    "talk": [
+      "Changing units leaves the physical toy unchanged.",
+      "On the stretch mat the numerical representation is changed by a factor.",
+      "Real readings can be signed and may later fall beyond the reference pins."
+    ],
+    "plan_refs": [
+      "4.6.1",
+      "4.6.2",
+      "4.6.3",
+      "4.6.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "unit-change",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "scale-values",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Unit conversion expresses the same quantity in another unit.",
+    "text": [
+      "1 m = 1000 mm.",
+      "5 mm/s ÷ 1000 = 0.005 m/s."
+    ],
+    "labels": [
+      "Example",
+      "Same speed"
+    ],
+    "visual": "Place one marker across two aligned rulers, 0–10 mm/s above and 0–0.010 m/s below. Use blue columns at the eight shared speeds.",
+    "animation": [
+      "Reveal the position at 5 on the top ruler and lock the common marker so it cannot move.",
+      "Translate the bottom ruler into place so the same point now aligns with its 0.005 label.",
+      "Carry the 1000 factor into the worked line and leave both equivalent labels beside the same marker."
+    ],
+    "controls": "",
+    "data": "synthetic: one value from the shared eight readings",
+    "rationale": "A stationary marker demonstrates that changing the unit changes the number while preserving the measured speed.",
+    "talk": [
+      "The denominator seconds stays the same.",
+      "Converting millimetres to metres shrinks the numerical value.",
+      "Only use the physical conversion factor for a unit conversion."
+    ],
+    "plan_refs": [
+      "4.6.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "amplitude-gain",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "scale-values",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Amplitude scaling multiplies all values by a chosen factor.",
+    "text": [
+      "Scaled = gain × reading.",
+      "Gain 2: 5 mm/s → 10 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Gain 2",
+      "Same sample positions"
+    ],
+    "visual": "Keep the eight teaching columns on a 0–20 mm/s axis. Light blue outlines hold the original values; dark blue fills show the gain-applied values.",
+    "animation": [
+      "Show original and scaled column tops overlapping at gain one while the position numbers stay fixed.",
+      "Move the gain marker to 2 and lift the blue fill of the 5 column to ten beside its old outline.",
+      "Lift the other seven blue fills to twice their original heights without changing their order on the horizontal axis."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings with a numerical gain of two",
+    "rationale": "A single moving gain makes clear how one multiplier changes amplitude and preserves time positions.",
+    "talk": [
+      "Here the factor changes the values in the same unit.",
+      "A known calibration factor can be useful if the sensor conversion requires it.",
+      "A display gain alone cannot measure a missing peak."
+    ],
+    "plan_refs": [
+      "4.6.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "range-map",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "scale-values",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Min-max normalisation maps the reference extremes to zero and one.",
+    "text": [
+      "Scaled = (reading−minimum)/(maximum−minimum).",
+      "(5−2)/(9−2) ≈ 0.43."
+    ],
+    "labels": [
+      "Example",
+      "Original (mm/s)",
+      "New values (unitless)"
+    ],
+    "visual": "Use the shared eight columns and two aligned vertical rulers, one at 0–10 mm/s and one at 0–1. Paint the 2 and 9 anchors black.",
+    "animation": [
+      "Slide a pair of brackets in towards the shortest and tallest blue columns to identify 2 and 9.",
+      "Clone the columns onto the second ruler and shift their baseline by subtracting two from each height.",
+      "Shrink the resulting span of seven to one and attach the 0.43 callout to the two original 5 columns."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings",
+    "rationale": "The shift and stretch show why the minimum is subtracted from both the reading and the top of the reference span.",
+    "talk": [
+      "The endpoints come from a chosen reference set.",
+      "The new values are unitless.",
+      "If all reference readings are equal, the denominator is zero and this expression is undefined."
+    ],
+    "plan_refs": [
+      "4.6.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "normalised-motor",
+    "topic": 6,
+    "kind": "before_after",
+    "concept": "scale-values",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2,
+    "headline": "The motor cycles keep their timing on the new scale.",
+    "text": [
+      "10 ms: 0.935 m/s² → 0.950.",
+      "Original zero maps to 0.508."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (ms)",
+      "Original (m/s²)",
+      "Scaled (unitless)"
+    ],
+    "visual": "Stack the first motor cycle over a scaled copy on the same 0–40 ms time axis. Use −1.2 to 1.2 m/s² above and 0–1 below. Fit extrema over all 101 A samples.",
+    "animation": [
+      "Show the original first-cycle dots and reveal reference minima and maxima from the full record as fixed dashed rules.",
+      "Copy each dot to the lower chart using the fixed 101-sample scale and anchor the two reference rules at 0 and 1.",
+      "Sweep a vertical guide through 10 ms to show the paired values and carry the original zero rule down to 0.508."
+    ],
+    "controls": "",
+    "data": "synthetic: A with min-max parameters fit over its 101 samples",
+    "rationale": "The paired timings show what the scale preserves and the displaced zero shows what the numerical zero now means.",
+    "talk": [
+      "The reference extrema were estimated from the full simulation record.",
+      "The original physical zero is generally somewhere inside the new interval.",
+      "A new peak can alter fit parameters if we estimate them again."
+    ],
+    "plan_refs": [
+      "4.6.1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "standardise",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "scale-values",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Standardisation puts every reading on a z-score scale.",
+    "text": [
+      "Standardised = (reading−mean)/SD.",
+      "(9−5)/2=2. The reference has mean 0 and SD 1."
+    ],
+    "labels": [
+      "Example",
+      "Original (mm/s)",
+      "New values (unitless)"
+    ],
+    "visual": "Reuse the same eight teaching columns above a transformed copy. Mark original mean 5 with a dashed line and one SD ruler segment as 2 mm/s.",
+    "animation": [
+      "At arrival show the eight columns and lower a small scale marked in SD units beside them.",
+      "Slide copied columns down by five so the mean sits at zero, holding their horizontal positions.",
+      "Compress the copied vertical distances by two and put the new tag +2 at the top of the last copied column."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings and nonzero population SD",
+    "rationale": "Connecting the earlier individual score to a transformed record avoids teaching the same operation as a new formula.",
+    "talk": [
+      "This applies the z-score formula to every reading.",
+      "Mean zero and SD one refer to the data used to set the parameters.",
+      "If SD is zero the expression is undefined."
+    ],
+    "plan_refs": [
+      "4.6.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "new-peak",
+    "topic": 6,
+    "kind": "limits",
+    "concept": "scale-values",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2,
+    "headline": "A new peak can change values you already scaled.",
+    "text": [
+      "Refit after 9 → 25: the reading 5 maps from 0.43 to 0.13.",
+      "With fixed 2–9 anchors, 25 maps to 3.29."
+    ],
+    "labels": [
+      "Example",
+      "Refit anchors",
+      "Fixed anchors"
+    ],
+    "visual": "Show the same eight raw columns on 0–26 mm/s and two small output rulers on common 0–3.5 axes. One uses refit anchors, one preserves original anchors.",
+    "animation": [
+      "Begin with both panels mapping the two 5 columns to 0.43 while their two range anchors match.",
+      "Raise only the last raw column to 25 and move the refit top anchor with it; the 5 callout sinks to 0.13.",
+      "Hold the fixed anchors steady and float the 25 callout to 3.29 above the old upper edge at one."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings and the 25 variant, compared using two reference choices",
+    "rationale": "Different handling of later data makes the choice of scale operational and exposes a false expectation of guaranteed 0–1 values.",
+    "talk": [
+      "Use physical units for physical limits, a fixed interval for a display contract, or SD units when the centre and spread are meaningful.",
+      "Large extremes can move both types of fitted scale.",
+      "In an AI workflow fit on training data, then apply those parameters to later data.",
+      "A result above one says the reference range was exceeded."
+    ],
+    "plan_refs": [
+      "4.6.1",
+      "4.6.2",
+      "4.6.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "changepoint-analogy",
+    "topic": 6,
+    "kind": "analogy",
+    "concept": "state-change",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A washing machine shakes differently when the spin starts.",
+    "text": [],
+    "labels": [
+      "Still drum",
+      "Start marker",
+      "Spinning drum"
+    ],
+    "visual": "One washing machine cutaway and a horizontal strip of six hanging paper tags. Place a switch marker at the boundary between tags three and four.",
+    "animation": [
+      "On arrival the washing drum is stationary and all six paper tags hang straight. The switch marker is visible between tags three and four.",
+      "Keep the empty drum still as three paper tags hang straight above the machine during the first phase.",
+      "Start the spin at the switch mark and shake the next three tags sideways without moving the earlier tags.",
+      "Slide a separator into the gap and park the two groups of tags with their order preserved."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The spin switch represents a change in operating state and the tag motion stands for spread before and after it.",
+    "talk": [
+      "The start is visible because the animation supplies a switch marking.",
+      "A record may only supply evidence of the change.",
+      "One brief bump need not be a lasting change."
+    ],
+    "plan_refs": [
+      "4.6.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "state-boundary",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "state-change",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "A changepoint marks a lasting shift in signal behaviour.",
+    "text": [
+      "Example: at 200 ms, SD changes from 0.039 to 0.709 m/s² across the two sections."
+    ],
+    "labels": [
+      "Simulation",
+      "Motor off",
+      "Motor running"
+    ],
+    "visual": "Two schematic rectangles display spread while sharing a time ruler 0–400 ms. The division at 200 ms is a black solid line.",
+    "animation": [
+      "Give the left section a tiny spread bracket during the off interval and hold both rectangles at the same centre height.",
+      "Move the cursor past 200 ms, open the right bracket to 0.709, and pin the dividing line at the known switch time.",
+      "Lift the two halves slightly apart along the time rail so the marker remains between complete sections."
+    ],
+    "controls": "",
+    "data": "synthetic: off and running sections from the existing A-based switch simulation",
+    "rationale": "The example establishes that a sustained change in spread can define a boundary even when the level barely shifts.",
+    "talk": [
+      "A changepoint can mark a change of level or variability.",
+      "Here the switching time is known.",
+      "In a real series a changepoint estimate has uncertainty and needs context."
+    ],
+    "plan_refs": [
+      "4.6.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "motor-changepoint",
+    "topic": 6,
+    "kind": "before_after",
+    "concept": "state-change",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 3,
+    "headline": "Splitting the motor record keeps its two states visible.",
+    "text": [
+      "Off SD 0.039. Running SD 0.709. Combined SD 0.503 m/s²."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (ms)",
+      "Acceleration (m/s²)",
+      "Known switch"
+    ],
+    "visual": "Two matched 0–400 ms, −1.2 to 1.2 m/s² plots. Both contain A's first 100 noise-only samples then all 101 A observations. The lower plot adds a vertical divider at 200 ms.",
+    "animation": [
+      "Draw the combined record above and lay its single 0.503 spread marker over both operating states.",
+      "Copy the dots into the lower chart on the same axes and drop the divider at the known 200 ms switch.",
+      "Replace the single lower marker with separate spread brackets, one for each state, keeping both traces intact.",
+      "Hold the smaller bracket beside the much larger one and leave all raw dots in the upper panel."
+    ],
+    "controls": "",
+    "data": "synthetic: existing A-based switch simulation, 201 samples",
+    "rationale": "The comparison shows why one scale calibrated over several operating states can give misleading context.",
+    "talk": [
+      "The combined spread is a statistic for this mixture of states.",
+      "Whether to scale sections separately depends on what differences the analysis should retain.",
+      "We stopped at a known split. Part 5 develops windows for features.",
+      "Next we choose decisions for four realistic contexts."
+    ],
+    "plan_refs": [
+      "4.6.5",
+      "4.6.6",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

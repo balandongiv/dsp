@@ -1,0 +1,80 @@
+﻿Topic,Slide,What the slide says,Remember,Term and basic maths
+1. Signal dimensions,9,=Storyboard!E10,=Storyboard!H10,
+1. Signal dimensions,11,=Storyboard!E12,=Storyboard!H12,
+1. Signal dimensions,12,=Storyboard!E13,=Storyboard!H13,
+1. Signal dimensions,14,=Storyboard!E15,=Storyboard!H15,
+1. Signal dimensions,15,=Storyboard!E16,=Storyboard!H16,"pixel: A(row,column) addresses one element."
+1. Signal dimensions,16,=Storyboard!E17,=Storyboard!H17,
+1. Signal dimensions,18,=Storyboard!E19,=Storyboard!H19,
+1. Signal dimensions,19,=Storyboard!E20,=Storyboard!H20,voxel: Rows × columns × layers gives the element count.
+1. Signal dimensions,21,=Storyboard!E22,=Storyboard!H22,
+1. Signal dimensions,22,=Storyboard!E23,=Storyboard!H23,"frame rate: f = N ÷ T, count divided by window duration."
+1. Signal dimensions,23,=Storyboard!E24,=Storyboard!H24,
+1. Signal dimensions,25,=Storyboard!E26,=Storyboard!H26,
+1. Signal dimensions,26,=Storyboard!E27,=Storyboard!H27,spectral band: Width is upper edge minus lower edge.
+1. Signal dimensions,27,=Storyboard!E28,=Storyboard!H28,multispectral: Each image address has one value per band.
+1. Signal dimensions,28,=Storyboard!E29,=Storyboard!H29,hyperspectral: One reading per band at each spatial address.
+1. Signal dimensions,29,=Storyboard!E30,=Storyboard!H30,
+2. Camera to grid,32,=Storyboard!E33,=Storyboard!H33,
+2. Camera to grid,33,=Storyboard!E34,=Storyboard!H34,photosite: Charge is collected during the exposure.
+2. Camera to grid,35,=Storyboard!E36,=Storyboard!H36,
+2. Camera to grid,36,=Storyboard!E37,=Storyboard!H37,CCD: Readout clocks advance separate charge packets.
+2. Camera to grid,37,=Storyboard!E38,=Storyboard!H38,CMOS: Rows are selected for downstream readout.
+2. Camera to grid,39,=Storyboard!E40,=Storyboard!H40,
+2. Camera to grid,40,=Storyboard!E41,=Storyboard!H41,image sampling: Rows × columns gives the sample count.
+2. Camera to grid,42,=Storyboard!E43,=Storyboard!H43,
+2. Camera to grid,43,=Storyboard!E44,=Storyboard!H44,spatial resolution: Sampling scale d = object field width ÷ column count.
+2. Camera to grid,45,=Storyboard!E46,=Storyboard!H46,pixel intensity: Compare values on the same code scale.
+2. Camera to grid,47,=Storyboard!E48,=Storyboard!H48,
+2. Camera to grid,48,=Storyboard!E49,=Storyboard!H49,quantisation: Uniform bin k = floor(x ÷ 64) for the four-bin leaf example.
+2. Camera to grid,50,=Storyboard!E51,=Storyboard!H51,bit depth: L = 2ᵇ levels for b bits.
+2. Camera to grid,51,=Storyboard!E52,=Storyboard!H52,
+2. Camera to grid,52,=Storyboard!E53,=Storyboard!H53,
+3. Ways to store colour,55,=Storyboard!E56,=Storyboard!H56,
+3. Ways to store colour,56,=Storyboard!E57,=Storyboard!H57,"binary image: A(r,c) belongs to {0, 1} in the example."
+3. Ways to store colour,58,=Storyboard!E59,=Storyboard!H59,"grayscale image: For 8 bits, 256 codes cover 0–255."
+3. Ways to store colour,60,=Storyboard!E61,=Storyboard!H61,
+3. Ways to store colour,61,=Storyboard!E62,=Storyboard!H62,"RGB: Tuple order is (R,G,B)."
+3. Ways to store colour,63,=Storyboard!E64,=Storyboard!H64,"colour channel: R(r,c) selects the red component at row r and column c."
+3. Ways to store colour,65,=Storyboard!E66,=Storyboard!H66,"image matrix: A(r,c) means the entry at row r, column c."
+3. Ways to store colour,67,=Storyboard!E68,=Storyboard!H68,
+3. Ways to store colour,68,=Storyboard!E69,=Storyboard!H69,hue: 0° and 360° denote the same direction.
+3. Ways to store colour,69,=Storyboard!E70,=Storyboard!H70,HSV: V is the highest RGB component on the chosen normalized scale.
+3. Ways to store colour,70,=Storyboard!E71,=Storyboard!H71,
+3. Ways to store colour,71,=Storyboard!E72,=Storyboard!H72,
+4. Image quality,74,=Storyboard!E75,=Storyboard!H75,
+4. Image quality,76,=Storyboard!E77,=Storyboard!H77,intensity resolution: Δ = range width ÷ 2ᵇ.
+4. Image quality,78,=Storyboard!E79,=Storyboard!H79,pixelation: 2× enlargement by repetition draws each source sample as 2 × 2 output cells.
+4. Image quality,80,=Storyboard!E81,=Storyboard!H81,
+4. Image quality,81,=Storyboard!E82,=Storyboard!H82,"image noise: In the additive example, recorded = intended + disturbance."
+4. Image quality,83,=Storyboard!E84,=Storyboard!H84,
+4. Image quality,84,=Storyboard!E85,=Storyboard!H85,"contrast: For a gain g about c, output before clipping = c + g(x − c)."
+4. Image quality,85,=Storyboard!E86,=Storyboard!H86,
+4. Image quality,87,=Storyboard!E88,=Storyboard!H88,
+4. Image quality,88,=Storyboard!E89,=Storyboard!H89,"brightness: Add a to every x, then clip to 0–255."
+4. Image quality,89,=Storyboard!E90,=Storyboard!H90,
+4. Image quality,91,=Storyboard!E92,=Storyboard!H92,
+4. Image quality,92,=Storyboard!E93,=Storyboard!H93,uncompressed size: Width × height × channels × bits per channel gives bits.
+4. Image quality,93,=Storyboard!E94,=Storyboard!H94,
+5. Reading image values,96,=Storyboard!E97,=Storyboard!H97,
+5. Reading image values,97,=Storyboard!E98,=Storyboard!H98,intensity distribution: Share = number at the selected level ÷ total positions.
+5. Reading image values,99,=Storyboard!E100,=Storyboard!H100,histogram: Count the values falling within each bin.
+5. Reading image values,101,=Storyboard!E102,=Storyboard!H102,
+5. Reading image values,103,=Storyboard!E104,=Storyboard!H104,contrast stretching: y = round(255(x−L)/(H−L)) for the illustrated input range.
+5. Reading image values,104,=Storyboard!E105,=Storyboard!H105,
+5. Reading image values,106,=Storyboard!E107,=Storyboard!H107,
+5. Reading image values,107,=Storyboard!E108,=Storyboard!H108,"thresholding: 1 if x ≥ T, otherwise 0 in this rule."
+5. Reading image values,108,=Storyboard!E109,=Storyboard!H109,
+5. Reading image values,110,=Storyboard!E111,=Storyboard!H111,
+5. Reading image values,111,=Storyboard!E112,=Storyboard!H112,cropping: Inclusive span from start to end is end − start + 1.
+5. Reading image values,112,=Storyboard!E113,=Storyboard!H113,resizing: A 2× enlargement in each direction yields 4× as many output positions.
+5. Reading image values,113,=Storyboard!E114,=Storyboard!H114,
+6. Choosing an image,115,=Storyboard!E116,=Storyboard!H116,
+6. Choosing an image,117,=Storyboard!E118,=Storyboard!H118,
+6. Choosing an image,119,=Storyboard!E120,=Storyboard!H120,
+6. Choosing an image,121,=Storyboard!E122,=Storyboard!H122,
+6. Choosing an image,123,=Storyboard!E124,=Storyboard!H124,
+6. Choosing an image,125,=Storyboard!E126,=Storyboard!H126,
+6. Choosing an image,127,=Storyboard!E128,=Storyboard!H128,
+6. Choosing an image,128,=Storyboard!E129,=Storyboard!H129,
+6. Choosing an image,129,=Storyboard!E130,=Storyboard!H130,

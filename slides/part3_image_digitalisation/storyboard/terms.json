@@ -1,0 +1,209 @@
+[
+ {
+  "term": "pixel",
+  "words": [
+   "pixel",
+   "pixels"
+  ]
+ },
+ {
+  "term": "voxel",
+  "words": [
+   "voxel",
+   "voxels"
+  ]
+ },
+ {
+  "term": "frame rate",
+  "words": [
+   "frame rate"
+  ]
+ },
+ {
+  "term": "spectral band",
+  "words": [
+   "spectral band",
+   "spectral bands"
+  ]
+ },
+ {
+  "term": "multispectral",
+  "words": [
+   "multispectral"
+  ]
+ },
+ {
+  "term": "hyperspectral",
+  "words": [
+   "hyperspectral"
+  ]
+ },
+ {
+  "term": "photosite",
+  "words": [
+   "photosite",
+   "photosites"
+  ]
+ },
+ {
+  "term": "CCD",
+  "words": [
+   "CCD"
+  ]
+ },
+ {
+  "term": "CMOS",
+  "words": [
+   "CMOS"
+  ]
+ },
+ {
+  "term": "image sampling",
+  "words": [
+   "image sampling"
+  ]
+ },
+ {
+  "term": "spatial resolution",
+  "words": [
+   "spatial resolution"
+  ]
+ },
+ {
+  "term": "pixel intensity",
+  "words": [
+   "pixel intensity"
+  ]
+ },
+ {
+  "term": "quantisation",
+  "words": [
+   "quantisation"
+  ]
+ },
+ {
+  "term": "bit depth",
+  "words": [
+   "bit depth"
+  ]
+ },
+ {
+  "term": "binary image",
+  "words": [
+   "binary image",
+   "binary images"
+  ]
+ },
+ {
+  "term": "grayscale image",
+  "words": [
+   "grayscale image",
+   "grayscale images"
+  ]
+ },
+ {
+  "term": "RGB",
+  "words": [
+   "RGB"
+  ]
+ },
+ {
+  "term": "colour channel",
+  "words": [
+   "colour channel",
+   "colour channels"
+  ]
+ },
+ {
+  "term": "image matrix",
+  "words": [
+   "image matrix",
+   "image matrices"
+  ]
+ },
+ {
+  "term": "HSV",
+  "words": [
+   "HSV"
+  ]
+ },
+ {
+  "term": "hue",
+  "words": [
+   "hue"
+  ]
+ },
+ {
+  "term": "intensity resolution",
+  "words": [
+   "intensity resolution"
+  ]
+ },
+ {
+  "term": "pixelation",
+  "words": [
+   "pixelation"
+  ]
+ },
+ {
+  "term": "image noise",
+  "words": [
+   "image noise"
+  ]
+ },
+ {
+  "term": "contrast",
+  "words": [
+   "contrast"
+  ]
+ },
+ {
+  "term": "brightness",
+  "words": [
+   "brightness"
+  ]
+ },
+ {
+  "term": "uncompressed size",
+  "words": [
+   "uncompressed size"
+  ]
+ },
+ {
+  "term": "intensity distribution",
+  "words": [
+   "intensity distribution"
+  ]
+ },
+ {
+  "term": "histogram",
+  "words": [
+   "histogram",
+   "histograms"
+  ]
+ },
+ {
+  "term": "contrast stretching",
+  "words": [
+   "contrast stretching"
+  ]
+ },
+ {
+  "term": "thresholding",
+  "words": [
+   "thresholding"
+  ]
+ },
+ {
+  "term": "cropping",
+  "words": [
+   "cropping"
+  ]
+ },
+ {
+  "term": "resizing",
+  "words": [
+   "resizing"
+  ]
+ }
+]

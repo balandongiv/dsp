@@ -1,0 +1,156 @@
+[
+  {
+    "slide": "describe-record",
+    "verdict": "revise",
+    "student_learns": "Extremes, centre and spread answer different questions.",
+    "philosophy": {
+      "P1": "n/a",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "partly",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The outline names SD before the blocks demonstrate spread. Give students questions to follow.",
+    "new_row": {
+      "text": [
+        "How low and how high?",
+        "Where is the centre?",
+        "How far do readings spread around it?"
+      ]
+    }
+  },
+  {
+    "slide": "column-workshop",
+    "verdict": "accept",
+    "student_learns": "Sharing preserves the total while the middle depends on order.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "n/a",
+      "P6": "yes"
+    },
+    "feedback": "The ghosts retain the original heights so spread survives levelling.",
+    "new_row": null
+  },
+  {
+    "slide": "record-extremes",
+    "verdict": "accept",
+    "student_learns": "The minimum and maximum are the lowest and highest readings.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "yes",
+      "P3": "yes",
+      "P4": "yes",
+      "P5": "n/a",
+      "P6": "yes"
+    },
+    "feedback": "Opposing rulers select the actual endpoints.",
+    "new_row": null
+  },
+  {
+    "slide": "record-mean",
+    "verdict": "accept",
+    "student_learns": "The mean shares the total equally among all readings.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "yes",
+      "P3": "yes",
+      "P4": "yes",
+      "P5": "n/a",
+      "P6": "yes"
+    },
+    "feedback": "The tray and tags explain both numbers in the division.",
+    "new_row": null
+  },
+  {
+    "slide": "record-median",
+    "verdict": "accept",
+    "student_learns": "The median depends on sorted positions and can fall between readings.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "yes",
+      "P3": "yes",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "Stable identities and inward brackets make the even case particularly clear.",
+    "new_row": null
+  },
+  {
+    "slide": "record-sd",
+    "verdict": "accept",
+    "student_learns": "SD measures typical distance by averaging squares and taking the root.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "yes",
+      "P3": "yes",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The area returning to a length explains the unit and the whole-record divisor is stated aloud.",
+    "new_row": null
+  },
+  {
+    "slide": "squared-departures",
+    "verdict": "revise",
+    "student_learns": "One large departure can contribute half the squared total.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "yes",
+      "P3": "partly",
+      "P4": "yes",
+      "P5": "n/a",
+      "P6": "yes"
+    },
+    "feedback": "Acquisition order conflicts with the shuffled example. Preserve sorted order and keep negative signs visible until squaring.",
+    "new_row": {
+      "animation": [
+        "Keep the sorted columns and the line at 5 visible.",
+        "Lower signed differences in sorted order into matching slots. Keep each sign in view.",
+        "Grow a square from each distance. Leave an empty outline for each zero.",
+        "Bracket the last 16 cells against the full 32."
+      ]
+    }
+  },
+  {
+    "slide": "eight-reading-goal",
+    "verdict": "revise",
+    "student_learns": "Choose a summary according to the question about the readings.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "yes",
+      "P4": "partly",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The four answers need their questions on the screen so students can use the comparison later.",
+    "new_row": {
+      "text": [
+        "How low and high? 2 and 9.",
+        "Equal share? Mean 5. Middle? Median 4.5.",
+        "Typical distance from mean? SD 2. All in mm/s."
+      ]
+    }
+  },
+  {
+    "slide": "one-column-moves",
+    "verdict": "accept",
+    "student_learns": "A single extreme can increase mean and SD while leaving the median fixed.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "yes",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "Matched axes and a stationary diamond isolate the effect.",
+    "new_row": null
+  }
+]

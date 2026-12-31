@@ -1,0 +1,3 @@
+{'shapes': 428, 'groups': 57, 'svg_kb': 54.9, 'js_kb': 10.2} made in script: 1
+RETURN: double ids: ['stencil-repeat-drying-rack', 'stencil-repeat-film-clip', 'stencil-repeat-print-1', 'stencil-repeat-print-2', 'stencil-repeat-svg', 'stencil-repeat-table-legs', 'stencil-repeat-wall']
+1 faults

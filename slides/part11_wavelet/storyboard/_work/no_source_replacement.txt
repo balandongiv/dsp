@@ -1,0 +1,6 @@
+11.8.1: No suitable distinct real case verified for global versus local analysis.
+11.8.2: No suitable distinct real case verified comparing fixed and multiresolution analysis.
+11.9.9: No suitable downloaded replacement verified for non-stationary transformer DC bias; the 2024 candidate discusses wavelets as prior work but does not establish their use in its own case.
+Opening 1: No additional distinct opening case verified.
+Opening 2: No additional distinct opening case verified.
+Opening 3: No additional distinct opening case verified.

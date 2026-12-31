@@ -1,0 +1,309 @@
+[
+ {
+  "time": "2026-12-30T15:54:37",
+  "batch": "pilot-1",
+  "login": "moses",
+  "asked": 3,
+  "made": 3,
+  "tokens": 32288,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T15:55:11",
+  "batch": "pilot-2",
+  "login": "olivia",
+  "asked": 3,
+  "made": 3,
+  "tokens": 32008,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T15:57:04",
+  "batch": "redo-1556-0",
+  "login": "moses",
+  "asked": 3,
+  "made": 0,
+  "tokens": null,
+  "result": "rc=1"
+ },
+ {
+  "time": "2026-12-30T15:57:11",
+  "batch": "redo-1556-3",
+  "login": "olivia",
+  "asked": 3,
+  "made": 0,
+  "tokens": null,
+  "result": "rc=1"
+ },
+ {
+  "time": "2026-12-30T16:04:16",
+  "batch": "redo-1559-3",
+  "login": "olivia",
+  "asked": 3,
+  "made": 3,
+  "tokens": 42541,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T16:05:37",
+  "batch": "redo-1559-0",
+  "login": "moses",
+  "asked": 3,
+  "made": 3,
+  "tokens": 46100,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T17:15:53",
+  "batch": "redo-1715-0",
+  "login": "moses",
+  "asked": 4,
+  "made": 0,
+  "tokens": null,
+  "result": "limit reached"
+ },
+ {
+  "time": "2026-12-30T17:19:35",
+  "batch": "redo-1715-4",
+  "login": "olivia",
+  "asked": 3,
+  "made": 3,
+  "tokens": 41025,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T17:22:00",
+  "batch": "redo-1715-0",
+  "login": "olivia",
+  "asked": 4,
+  "made": 4,
+  "tokens": 52043,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T17:31:21",
+  "batch": "t0-1",
+  "login": "moses",
+  "asked": 7,
+  "made": 0,
+  "tokens": null,
+  "result": "limit reached"
+ },
+ {
+  "time": "2026-12-30T17:34:47",
+  "batch": "t0-1",
+  "login": "olivia",
+  "asked": 7,
+  "made": 0,
+  "tokens": 25237,
+  "result": "limit reached"
+ },
+ {
+  "time": "2026-12-30T17:35:16",
+  "batch": "redo-1734-0",
+  "login": "moses",
+  "asked": 2,
+  "made": 0,
+  "tokens": null,
+  "result": "limit reached"
+ },
+ {
+  "time": "2026-12-30T17:35:40",
+  "batch": "redo-1734-0",
+  "login": "olivia",
+  "asked": 2,
+  "made": 0,
+  "tokens": null,
+  "result": "limit reached"
+ },
+ {
+  "time": "2026-12-30T17:43:06",
+  "batch": "redo-1736-0",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 2,
+  "made": 2,
+  "tokens": 41903,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T17:48:32",
+  "batch": "redo-1744-0",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 2,
+  "made": 2,
+  "tokens": 40481,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T18:05:12",
+  "batch": "t0-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 7,
+  "made": 7,
+  "tokens": 48165,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T18:10:29",
+  "batch": "redo-1805-4",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 3,
+  "made": 3,
+  "tokens": 44589,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-30T18:11:34",
+  "batch": "redo-1805-0",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 4,
+  "made": 4,
+  "tokens": 48144,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T06:58:56",
+  "batch": "g1-2",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 5,
+  "made": 5,
+  "tokens": 36128,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:06:46",
+  "batch": "g1-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 6,
+  "made": 6,
+  "tokens": 45744,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:17:00",
+  "batch": "scene-310652-3",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 3,
+  "made": 3,
+  "tokens": 76762,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:34:55",
+  "batch": "scene-310652-6",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 3,
+  "made": 3,
+  "tokens": 55645,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:36:22",
+  "batch": "g3-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 10,
+  "made": 10,
+  "tokens": 52275,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:37:06",
+  "batch": "g2-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 7,
+  "made": 7,
+  "tokens": 47578,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:44:05",
+  "batch": "scene-310652-0",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 3,
+  "made": 3,
+  "tokens": 89946,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:44:30",
+  "batch": "scene-310652-9",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 1,
+  "made": 1,
+  "tokens": 56355,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:45:06",
+  "batch": "g4-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 7,
+  "made": 7,
+  "tokens": 49079,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:46:15",
+  "batch": "g4-2",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 7,
+  "made": 7,
+  "tokens": 43938,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:54:54",
+  "batch": "g5-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 8,
+  "made": 8,
+  "tokens": 50338,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T07:56:58",
+  "batch": "g6-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 9,
+  "made": 9,
+  "tokens": 53586,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T08:02:37",
+  "batch": "g7-1",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 4,
+  "made": 4,
+  "tokens": 37951,
+  "result": "rc=0"
+ },
+ {
+  "time": "2026-12-31T09:32:19",
+  "batch": "scene-310915-6",
+  "model": "gpt-6.2-sol",
+  "login": "cisir4",
+  "asked": 3,
+  "made": 3,
+  "tokens": 75933,
+  "result": "rc=0"
+ }
+]

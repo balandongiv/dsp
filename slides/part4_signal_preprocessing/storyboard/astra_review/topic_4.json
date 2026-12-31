@@ -1,0 +1,307 @@
+[
+  {
+    "slide": "gaps",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The outline puts detection before estimation.",
+    "animation": "An empty tile sets the right expectation.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-missing-data",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Name COVID-19 so the count has context.",
+    "animation": "Compare totals without inventing a daily distribution.",
+    "case": "A direct missing transfer. The statement supports the total and automated failure.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "England, 2020. An automated transfer of COVID-19 results failed.",
+        "Daily reports missed 15,841 positive cases in total.",
+        "Learn to compare what was sent with what arrived."
+      ],
+      "animation": [
+        "Move result cards along the belt and drop some through the flap. [Text 1]",
+        "Bracket the missing cards together above the daily bars. Show the combined count only. [Text 2]",
+        "Align the sent and received stacks and outline the shortfall. [Text 3]"
+      ],
+      "talk": [
+        "The official statement names a technical problem.",
+        "The count covers several days.",
+        "Compare totals at both ends."
+      ]
+    }
+  },
+  {
+    "slide": "bridge",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The hidden tile makes a test possible.",
+    "animation": "The pocket protects the originals. Colour mixing suggests an estimate without proving it.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "unobserved-slot",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Expected time is the key condition.",
+    "animation": "The skipped interior tick explains why two intervals mean one gap.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "why-forward-backward",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "The expert caution concerns carrying a value forward only.",
+    "animation": "Stay with the six visits. The sudden door switch distracts from uncertainty.",
+    "case": "Good warning for forward fill. Backward copying needs a distinct explanation in speech.",
+    "trim": "shorten",
+    "new_row": {
+      "animation": [
+        "Plot three visits and carry the last value flat to visit six. [Text 1]",
+        "Draw a dashed possible path away from the copy. [Text 2]",
+        "Bracket the distance between the two endings and keep the actual endpoint unknown. [Text 3]"
+      ],
+      "talk": [
+        "The panel discusses forward copying.",
+        "Both directions assume something about the gap.",
+        "Copying backwards also needs a later observation."
+      ]
+    }
+  },
+  {
+    "slide": "scoreboard",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "The unchanged score represents stale information.",
+    "animation": "A cheer alone fails on silent phones. Make the hidden change readable visually.",
+    "case": "",
+    "trim": "keep",
+    "new_row": {
+      "animation": [
+        "Show 2 : 1 and close the field curtain.",
+        "Advance the clock. Hold 2 : 1 while a player silhouette celebrates behind the curtain.",
+        "Open the curtain and update the board to 3 : 1. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "forward-value",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Last observation and assumption are clear.",
+    "animation": "The dashed copy moves right without overwriting the observation.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "backward-value",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The waiting cost matters for live monitoring.",
+    "animation": "The clock on the later tile makes that cost visible.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-interpolation",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "Keep the three hours local to Oak Ridge.",
+    "animation": "The paired gaps show why a sudden solar change defeats the same line.",
+    "case": "Strong procedural source and contrasting signal. Avoid extending the window to every sensor.",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "straight-fill",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Only linear interpolation assumes a straight path. Identify the endpoint symbols.",
+    "animation": "The fixed query and moving endpoint explain the changing fraction.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "At time t, estimate x between points (t₁,x₁) and (t₂,x₂).",
+        "x=x₁+(x₂−x₁)(t−t₁)/(t₂−t₁).",
+        "At 1 s, x=2+(10−2)×¼=4 mm/s."
+      ],
+      "remember": "Linear interpolation assumes a straight path. A long gap can hide a peak."
+    }
+  },
+  {
+    "slide": "why-mark-gaps",
+    "verdict": "wrong",
+    "gain": 3,
+    "wording": "Most of the Arctic was missing. The trend is an estimate over a named period.",
+    "animation": "Keep estimated regions distinct from coverage. Avoid implying direct observations.",
+    "case": "Strong location effect. The historical comparison concerns a particular record.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "One record covered about 5/6 of Earth, missing most of the Arctic.",
+        "Filling gaps gave 2.5 times the estimated warming rate for 1997–2012.",
+        "Learn to mark where observations are missing."
+      ],
+      "animation": [
+        "Rotate the globe to show gaps across much of the Arctic. Raise the original trend arrow. [Text 1]",
+        "Hatch the estimated areas. Draw the second arrow over the same time span with 2.5 times the slope. [Text 2]",
+        "Fade the hatching and outline the gaps. Retain both arrows. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "missing-peak",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Clarify the sample was hidden for testing.",
+    "animation": "The axis ring avoids guessing an amplitude before interpolation.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Hide the 10 ms reading to test a gap.",
+        "Use the readings at 8 and 12 ms as neighbours."
+      ]
+    }
+  },
+  {
+    "slide": "peak-loss",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The unrounded qualifier protects the arithmetic.",
+    "animation": "The short bracket between estimate and hidden truth is the payoff.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-mean-fill",
+    "verdict": "improve",
+    "gain": 2,
+    "wording": "Keep the comparison with observed spread. Unknown missing values preclude a true spread claim.",
+    "animation": "Different marks should identify estimates from first appearance.",
+    "case": "Direct measured reduction. No frequency claim is needed.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Some ozone readings were missing.",
+        "Filling each gap with the observed mean reduced SD from 33 to 28.7.",
+        "Learn how filling changes the spread you report."
+      ],
+      "animation": [
+        "Drop the observed dots around the mean and leave hollow gaps. [Text 1]",
+        "Add striped marks on the mean at each gap. Shrink the SD bracket from 33 to 28.7. [Text 2]",
+        "Dim the measured dots to expose the stripe of estimates. [Text 3]"
+      ],
+      "talk": [
+        "The observed mean stays fixed.",
+        "The calculated spread falls.",
+        "We do not know the missing measurements."
+      ]
+    }
+  },
+  {
+    "slide": "absent-student",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "A guess can coincide with the missing mark.",
+    "animation": "The returning student tests the guess. Real gaps may never be resolved.",
+    "case": "",
+    "trim": "keep",
+    "new_row": {
+      "remember": "The class average estimates the missing mark. It cannot tell us what the student actually scored."
+    }
+  },
+  {
+    "slide": "centre-copy",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The extra slot preserves the eight observations.",
+    "animation": "Restoring the blank avoids including the first estimate in the second.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-fill-limits",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The alternate site makes provenance concrete.",
+    "animation": "Keep the second colour and boundary bracket after the transition.",
+    "case": "Strong limit on recovery. Site substitution does not establish a general preference.",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "noon-gap",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The endpoints and noon discrepancy support revision.",
+    "animation": "The cord remains fixed as the hidden peak returns, a clear test.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "why-regular-grid",
+    "verdict": "improve",
+    "gain": 1,
+    "wording": "Specify that each value is a beat interval.",
+    "animation": "Delay the first interval until the second beat.",
+    "case": "The guideline supports regular interpolation for some analyses. Preserve that qualification.",
+    "trim": "shorten",
+    "new_row": {
+      "text": [
+        "Times between heartbeats are recorded at uneven intervals.",
+        "For some frequency analyses, a medical standard describes estimating values at equal times.",
+        "Learn to build the equal steps these methods expect."
+      ],
+      "animation": [
+        "Wait for two beats. Drop the interval at the second beat and repeat at each later beat. [Text 1]",
+        "Join the interval dots and project estimates onto equally spaced lower ticks. [Text 2]",
+        "Lower the comb over both rows. Only the new row fits. [Text 3]"
+      ]
+    }
+  },
+  {
+    "slide": "time-grid-analogy",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "A striped card signals a constructed value.",
+    "animation": "Keeping the late peg fixed prevents confusion with retiming. The analogy does not calculate height.",
+    "case": "",
+    "trim": "keep",
+    "new_row": null
+  },
+  {
+    "slide": "regular-time",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The requested time is distinct from actual acquisition.",
+    "animation": "The two guides identify the bracketing observations.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  },
+  {
+    "slide": "room-time-grid",
+    "verdict": "keep",
+    "gain": 0,
+    "wording": "The displayed fraction and final rounded value agree.",
+    "animation": "Vertical copying at noon protects the late sample time.",
+    "case": "",
+    "trim": "shorten",
+    "new_row": null
+  }
+]

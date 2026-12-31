@@ -1,0 +1,961 @@
+[
+  {
+    "id": "time-outline",
+    "topic": 1,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Read time records",
+    "text": [
+      "Keep the reading, its time and which input it came from."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Show the clock card at full strength with a row of ink dots. Tint later cards to 40%.",
+    "animation": [
+      "Widen the clock card to show the time and value columns while keeping the six-card outline visible."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The outline makes the clock and the source of each number part of the record from the start.",
+    "talk": [
+      "Think about what one row has to carry.",
+      "A list in order is useful.",
+      "We will see when we need actual clock readings too."
+    ],
+    "plan_refs": [
+      "2.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "time-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "record",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn time-domain representation? Apollo 13 sent a last pressure.",
+    "text": [
+      "Oxygen tank 2 reported 995.7 psia at 55:54:52.703.",
+      "Telemetry was then lost for 1.8 seconds.",
+      "The time ties the reading to the event sequence."
+    ],
+    "labels": [
+      "Schematic",
+      "Mission clock"
+    ],
+    "remember": "",
+    "visual": "Show a report strip with a single reported dot and a separate bracket for the reported communications loss.",
+    "animation": [
+      "Carry the pressure slip to its clock position and stamp the mission time beneath the point. [Text 1]",
+      "Open the communications-loss bracket on a separate row so it cannot be mistaken for measured pressure. [Text 2]",
+      "Draw a vertical guide from the clock to the pressure slip and hold the other spaces empty. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E6",
+    "rationale": "New. One reported value becomes useful in an investigation when its position in the sequence is known.",
+    "talk": [
+      "Psia means pressure relative to vacuum, in pounds per square inch.",
+      "The timeline excerpt gives individual events.",
+      "Leave the spaces between reported values empty."
+    ],
+    "plan_refs": [
+      "2.1.1"
+    ],
+    "evidence": [
+      "E6"
+    ]
+  },
+  {
+    "id": "plant-log",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "record",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A plant notebook shows growth across days.",
+    "text": [],
+    "labels": [],
+    "remember": "Time series keep readings in the order they were taken.",
+    "visual": "On an open notebook show three dated slots and a plant whose changing height is marked against a ruler.",
+    "animation": [
+      "Open the book to the empty slots, with the plant on the left and the ruler beside its pot.",
+      "Write three ruler slips on their matching days and slide their copies into increasing order along a shelf. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Plant height is the value, the date is its time and the row of slips is the record.",
+    "talk": [
+      "Ask what one height tells us about growth.",
+      "Read the down-page order aloud.",
+      "A real recorder can record many values within one second."
+    ],
+    "plan_refs": [
+      "2.1.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "time-series",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "record",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A time series keeps values in time order.",
+    "text": [
+      "Three readings: 2, 4 and 3 V on days 1, 2 and 3."
+    ],
+    "labels": [
+      "Day",
+      "Voltage (V)"
+    ],
+    "remember": "Keep the order even when a later reading is smaller.",
+    "visual": "Three numbered rows keep date and voltage side by side.",
+    "animation": [
+      "Drop the dated voltage slips into the two-column record, one row for each day in order. [Text 1]",
+      "Guide the eye down the day column and circle the lower third value without moving the row. [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching values, simulated voltages",
+    "rationale": "New. The last value falls, so students distinguish chronological order from sorting by height.",
+    "talk": [
+      "Each day has one value in this example.",
+      "Real series can have many thousands of rows.",
+      "Put the same rows on a graph next."
+    ],
+    "plan_refs": [
+      "2.1.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "time-domain",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "record",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "The time domain places time along the horizontal axis.",
+    "text": [
+      "Each point pairs a time with its value.",
+      "At day 2, the value is 4 V."
+    ],
+    "labels": [
+      "Day",
+      "Voltage (V)"
+    ],
+    "remember": "Read across for when and up for how much.",
+    "visual": "A blank day 1–3 by 0–5 V graph stands beside the three rows from the notebook.",
+    "animation": [
+      "Send rails from the second row's day and voltage cells to their matching ticks. [Text 1]",
+      "Drop the 4 V point at their crossing, then add the other two as separate blue circles. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching voltages 2, 4, 3 V",
+    "rationale": "New. Mapping one row onto two axes makes the time-domain view readable as a measurement.",
+    "talk": [
+      "Trace the two guides to the dot.",
+      "The chart encodes all the rows supplied.",
+      "A connected line would require a rule about the spaces."
+    ],
+    "plan_refs": [
+      "2.1.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "record-signal",
+    "topic": 1,
+    "kind": "signal",
+    "concept": "record",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A voltage record shows when a value changed.",
+    "text": [
+      "The largest of these three readings occurred on day 2."
+    ],
+    "labels": [
+      "Day",
+      "Voltage (V)"
+    ],
+    "remember": "The largest observed point is the largest value among readings we have.",
+    "visual": "A recorder feeds three blue dots to a 1–3 day, 0–5 V plot beside the notebook icon.",
+    "animation": [
+      "Advance the day strip one position at a time and light the stored dot at the corresponding voltage.",
+      "Rest a horizontal ruler on the highest observed dot and trace its day down to the axis. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching voltages 2, 4, 3 V",
+    "rationale": "New. The same visual coding transfers the plant record's order to a voltage and makes a safe reading of its peak.",
+    "talk": [
+      "Point to the stored values alone.",
+      "A higher value could occur between these days.",
+      "For repeating motion, look for the same phase returning."
+    ],
+    "plan_refs": [
+      "2.1.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rope-cycle",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "cycles",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "One rope turn ends where the next starts.",
+    "text": [],
+    "labels": [
+      "Rope overhead"
+    ],
+    "remember": "A repeat has both a duration and a count over time.",
+    "visual": "A stylised jumper and rope are shown in profile with a hoop-shaped counter beside their feet.",
+    "animation": [
+      "Set the rope overhead and hold its outline as a fixed guide behind the drawing.",
+      "Rotate through one jump to the same overhead position, then advance the turn counter by one. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "From deck slide 9. The rope position stands for phase, one turn for a cycle and its return for the end of one period.",
+    "talk": [
+      "Use the same position and direction to recognise a repeat.",
+      "Real jump times wander.",
+      "The next picture uses a regular repeating motion."
+    ],
+    "plan_refs": [
+      "2.1.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "cycle-measures",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "cycles",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Frequency counts repeats and period times one repeat.",
+    "text": [
+      "T = period (seconds). f = frequency (Hz).",
+      "f = 1/T and T = 1/f.",
+      "T = 0.01 s gives f = 100 Hz."
+    ],
+    "labels": [
+      "Time (ms)"
+    ],
+    "remember": "A shorter cycle means more cycles each second.",
+    "visual": "A repeating motor trace shows three crests on 0–30 ms and a one-second counter sits under the graph.",
+    "animation": [
+      "Carry the endpoints of one crest-to-crest gap to a brace marked T and set f beside the empty counter. [Text 1]",
+      "Move the brace into the reciprocal equation and show the one-second span filled by equal gaps. [Text 2]",
+      "Replace T with 0.01 s and return the 100 Hz tag to the motor. [Text 3] [Remember]"
+    ],
+    "controls": "",
+    "data": "Simulated 100 Hz motor hum",
+    "rationale": "From deck slide 9. The linked measurements give the units and the repeat time before students meet the recorder clock.",
+    "talk": [
+      "One hertz means one cycle in a second.",
+      "Ten milliseconds is one hundredth of a second.",
+      "A recorder's ticks are a second, separate pattern."
+    ],
+    "plan_refs": [
+      "2.1.1",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "interval-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "interval",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn sampling intervals? Flight recorders have prescribed gaps.",
+    "text": [
+      "US rules list 1 s for pressure altitude.",
+      "Pitch entries give intervals of 0.5 or 0.25 s.",
+      "The required gap depends on the recorded quantity."
+    ],
+    "labels": [
+      "Schematic",
+      "Pressure altitude",
+      "Pitch"
+    ],
+    "remember": "",
+    "visual": "Three rows of ticks beneath a shared 0–2 s ruler carry labels from the flight-recorder table.",
+    "animation": [
+      "Snap the altitude ticks into place at whole seconds, stretching a labelled brace across one gap. [Text 1]",
+      "Insert both alternative pitch rows under the same ruler and bracket each listed gap. [Text 2]",
+      "Hold the common horizontal scale and align the three gap labels for comparison. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E7",
+    "rationale": "New. The table shows that an interval is a concrete part of a recording specification for each quantity.",
+    "talk": [
+      "Read the rule in seconds rather than as a count.",
+      "It gives the values without explaining their selection.",
+      "A faster change generally calls for a closer look in time."
+    ],
+    "plan_refs": [
+      "2.1.2"
+    ],
+    "evidence": [
+      "E7"
+    ]
+  },
+  {
+    "id": "footsteps",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "interval",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A gap is visible between each pair of steps.",
+    "text": [],
+    "labels": [],
+    "remember": "The sampling interval is the time from one reading to the next.",
+    "visual": "A footprint trail crosses three paving slabs. A timer token lands with each footstep.",
+    "animation": [
+      "Stamp the first two footprints and stretch a small clock ribbon from one stamp to the next.",
+      "Stamp a third footprint late and grow its ribbon while leaving the first one unchanged. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Footsteps are reading events and the timer ribbons are elapsed times from each event to the next.",
+    "talk": [
+      "The ribbon measures waiting time.",
+      "A real walker can take the same time over different distances.",
+      "The drawing uses distance only to show the timing."
+    ],
+    "plan_refs": [
+      "2.1.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sample-gap",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "interval",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "The sampling interval is the gap between readings.",
+    "text": [
+      "Tₛ is the gap for equally spaced readings.",
+      "tₙ = n × Tₛ. With Tₛ = 1 ms, reading n = 3 lands at tₙ = 3 ms."
+    ],
+    "labels": [
+      "Elapsed time (ms)",
+      "Reading index n"
+    ],
+    "remember": "Count gaps from the first reading, whose index is zero.",
+    "visual": "A 0–4 ms strip holds a blue dot on each integer tick and numbered index cards above the dots.",
+    "animation": [
+      "Stretch a bracket between the first two dots and transfer the 1 ms gap to the Tₛ label. [Text 1]",
+      "Move three unit brackets together from the origin, insert 3 and 1 ms into the equation and land the tₙ tag on dot 3. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching clock with 1 ms gaps",
+    "rationale": "From deck slide 10 and 30. The index sits above a physical time so that students can translate a row number into a moment under the equal-gap assumption.",
+    "talk": [
+      "The moment of the first reading defines elapsed time zero here.",
+      "Integer n counts completed gaps.",
+      "A device can record clock times with the values too."
+    ],
+    "plan_refs": [
+      "2.1.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "stamp-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "stamps",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn time stamps? Blackout investigators had to cross-check clocks.",
+    "text": [
+      "After the 2003 US–Canada blackout, some computer event times were inaccurate.",
+      "Backlogs or clocks out of step complicated the event order.",
+      "Investigators cross-checked records."
+    ],
+    "labels": [
+      "Schematic"
+    ],
+    "remember": "",
+    "visual": "Two event-log stacks sit above an empty timeline with clock and queue symbols.",
+    "animation": [
+      "Fan out the two logs and flag their time columns without inventing event names or time offsets. [Text 1]",
+      "Slide the queue and clock symbols next to the flags to show the two reported sources of error. [Text 2]",
+      "Lay a comparison ruler between the logs while leaving disputed times unfilled. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E8",
+    "rationale": "New. The issue was how to order the evidence after the event, so timestamps themselves require scrutiny.",
+    "talk": [
+      "The clock issue belongs to the investigation.",
+      "A time in a file can reflect the clock or the queue.",
+      "Ask which event the clock tag describes."
+    ],
+    "plan_refs": [
+      "2.1.3"
+    ],
+    "evidence": [
+      "E8"
+    ]
+  },
+  {
+    "id": "mail-stamp",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "stamps",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A stamp keeps a letter tied to a time.",
+    "text": [],
+    "labels": [],
+    "remember": "A time stamp can travel with its reading when the file is moved.",
+    "visual": "Two envelopes arrive at a sorting desk with loose clock slips nearby and a stamp fixed above the desk.",
+    "animation": [
+      "Push the two envelopes into the desk one at a time and stamp a clock face on each corner.",
+      "Swap their arrival order at a second desk and circle the stamps still on their own envelopes. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The envelopes are readings, their stamps are recorded times, and the two desks are measurement and receipt.",
+    "talk": [
+      "A postmark tells us when the letter got stamped.",
+      "It can differ from the writing time.",
+      "A device's clock tag needs the same interpretation."
+    ],
+    "plan_refs": [
+      "2.1.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "time-stamp",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "stamps",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A time stamp records when an event occurred.",
+    "text": [
+      "This value of 4 V was measured at 09:00:02.",
+      "The next clock tag, 09:00:05, is 3 s later."
+    ],
+    "labels": [
+      "Clock time",
+      "Reading"
+    ],
+    "remember": "Subtract comparable time stamps to find an elapsed gap.",
+    "visual": "Two voltage cards sit beside an empty clock column and a separate span ruler.",
+    "animation": [
+      "Attach the first time tag to its voltage card and carry both into the same table row. [Text 1]",
+      "Attach the second time tag, then carry both times onto the ruler and fill the 3 s bracket. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching times and voltage",
+    "rationale": "New. Building the row shows which value the clock describes and gives students a practical subtraction test.",
+    "talk": [
+      "Check both stamps use the same clock basis.",
+      "Time recorded by the sensor can differ from time received.",
+      "Apply that check before comparing gaps."
+    ],
+    "plan_refs": [
+      "2.1.3",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "uneven-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "spacing",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn uneven sampling? Observation times could mimic a planet.",
+    "text": [
+      "An Alpha Centauri B candidate repeated every 3.24 days.",
+      "A simulation without a planet repeated the detection at the same observing times.",
+      "The signal almost certainly came from those times."
+    ],
+    "labels": [
+      "Schematic",
+      "Candidate",
+      "Simulation"
+    ],
+    "remember": "",
+    "visual": "A star sits above two aligned report strips with shared uneven time marks shown schematically, without a plotted observation series.",
+    "animation": [
+      "Place the 3.24-day candidate tag beside the star and illuminate its report strip. [Text 1]",
+      "Copy the observing-time guides to the simulation strip and place the same detection tag beside it. [Text 2]",
+      "Keep both tags visible while framing the matching timing marks as the authors' explanation. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E9",
+    "rationale": "New. An identical set of observation times can matter even when the physical explanation changes.",
+    "talk": [
+      "The abstract supports the qualified conclusion.",
+      "The second strip is a simulation.",
+      "The timing pattern is the shared feature."
+    ],
+    "plan_refs": [
+      "2.1.4"
+    ],
+    "evidence": [
+      "E9"
+    ]
+  },
+  {
+    "id": "two-paths",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "spacing",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Some walkers leave gaps of different lengths.",
+    "text": [],
+    "labels": [],
+    "remember": "Look at individual gaps before treating the times as equally spaced.",
+    "visual": "Two footprint trails cross a tiled floor, one on successive tiles and one skipping a tile.",
+    "animation": [
+      "Stamp the upper sequence at regular positions, then stamp the lower sequence with a missing middle position.",
+      "Carry ribbons of the actual gap lengths from each trail to matching rows below. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Tile positions represent times, footprints represent readings, and the ribbons show equal or unequal waits.",
+    "talk": [
+      "Foot placement stands for the clock in the drawing.",
+      "Actual timing can vary by small fractions of a gap.",
+      "The comparison still uses consecutive times."
+    ],
+    "plan_refs": [
+      "2.1.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "equal-times",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "spacing",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Uniform sampling gives equal gaps between readings.",
+    "text": [
+      "Times 0, 1 and 2 s give gaps of 1 and 1 s."
+    ],
+    "labels": [
+      "Time (s)"
+    ],
+    "remember": "A single gap describes the schedule when all gaps match.",
+    "visual": "Place three numbered blue circles on a 0–3 s ruler at 0, 1 and 2.",
+    "animation": [
+      "Slide a one-second bracket along the first two gaps and snap a copy above each one. [Text 1]",
+      "Stack the two bracket copies under the axis to show their ends land together. [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching times",
+    "rationale": "New. The sliding bracket defines uniformity as a property of the gaps that students can test from timestamps.",
+    "talk": [
+      "Equal gaps do not imply equal values.",
+      "The test works with fractions of a second.",
+      "Check the corresponding unequal case."
+    ],
+    "plan_refs": [
+      "2.1.4",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "unequal-times",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "spacing",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Non-uniform sampling gives unequal gaps between readings.",
+    "text": [
+      "Times 0, 1 and 3 s give gaps of 1 and 2 s."
+    ],
+    "labels": [
+      "Time (s)"
+    ],
+    "remember": "Keep individual time stamps when the gaps vary.",
+    "visual": "Three amber diamonds sit on a 0–3 s ruler opposite three slots in a clock table.",
+    "animation": [
+      "Drop the three numbered time tags onto their matching clock positions and draw the unequal brackets. [Text 1]",
+      "Move the brackets to a common left edge, keeping the longer one visibly extended past one second. [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching times",
+    "rationale": "New. A familiar set of times makes visible which missing instant breaks the equal spacing.",
+    "talk": [
+      "Calling them first, second and third still works.",
+      "Later calculations can require equal gaps.",
+      "Retaining clock times lets us check that assumption."
+    ],
+    "plan_refs": [
+      "2.1.4",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "leads-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "inputs",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Why learn about channels? More ECG leads helped detect heart attacks.",
+    "text": [
+      "One Greek hospital studied 186 patients.",
+      "Twelve leads identified the severe heart attack type in 158. Three extra back leads were needed in the other 28."
+    ],
+    "labels": [
+      "Schematic",
+      "158 patients",
+      "28 patients"
+    ],
+    "remember": "",
+    "visual": "A clinical lead sketch stands beside one 186-patient bar divided by the reported counts.",
+    "animation": [
+      "Extend the outline of the full study bar to 186 and centre the hospital label above it. [Text 1]",
+      "Fill the 158 portion, then light the rear-lead icons beside the remaining 28. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E10",
+    "rationale": "New. The extra measurements had diagnostic value in this study because they described the heart from other locations.",
+    "talk": [
+      "Lead signals are separate channels in our vocabulary.",
+      "This study compares twelve with fifteen leads.",
+      "Each lead can add a different view at the same time."
+    ],
+    "plan_refs": [
+      "2.1.5"
+    ],
+    "evidence": [
+      "E10"
+    ]
+  },
+  {
+    "id": "stage-mics",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "inputs",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Two microphones hear different parts of one stage.",
+    "text": [],
+    "labels": [],
+    "remember": "Keep simultaneous readings separate when their sources matter.",
+    "visual": "A drum and a singer stand on a stage with one microphone close to each and two labelled wires.",
+    "animation": [
+      "Send an illustrated drum pulse chiefly down the drum wire and freeze its colour and stripe at the recorder.",
+      "Send a voice cue chiefly down the other wire and stack the two slips at one clock mark. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Each microphone and wire stand for an input, and the paired slips show readings from one moment.",
+    "talk": [
+      "Each microphone can hear some of both sources.",
+      "Separate cables preserve two perspectives.",
+      "The clock lets us compare those views."
+    ],
+    "plan_refs": [
+      "2.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "channel",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "inputs",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "A channel is one stream of readings from an input.",
+    "text": [
+      "One voltage probe gives a single-channel record.",
+      "Two inputs give two columns in a multichannel record."
+    ],
+    "labels": [
+      "Time",
+      "Probe A",
+      "Probe B"
+    ],
+    "remember": "A common time column lets you compare simultaneous readings.",
+    "visual": "An empty table has a time spine and a removable second voltage column.",
+    "animation": [
+      "Drop probe A's 2 V value into the first slot at 1 s and trace its wire upward. [Text 1]",
+      "Unfold probe B's column and drop its 5 V value on the same row while keeping the streams distinct. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching values at 1 s",
+    "rationale": "New. A second column establishes the independent input without confusing the number of rows with the number of streams.",
+    "talk": [
+      "A channel may have a different unit from its neighbour.",
+      "Two columns need a shared time basis for direct row comparisons.",
+      "Input and time can both be recorded explicitly."
+    ],
+    "plan_refs": [
+      "2.1.5",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "glucose-now-why",
+    "topic": 1,
+    "kind": "why",
+    "concept": "delivery",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Why learn when data arrive? Glucose alarms were available during activity.",
+    "text": [
+      "Over four active days in the CORRIDA trial, adults spent 6.8% versus 11.4% of time with low sugar.",
+      "The first device showed values with alarms. The other showed them later, when scanned."
+    ],
+    "labels": [
+      "Schematic",
+      "60 adults"
+    ],
+    "remember": "",
+    "visual": "Two percentage bars share a 0–12% scale with an alarm icon and a scan icon parked at the sides.",
+    "animation": [
+      "Extend the bars to 6.8% and 11.4% on the same ruler, then frame the active days. [Text 1]",
+      "Move the alarm and scan icons to their corresponding bars without animating a change in anyone's glucose. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E11",
+    "rationale": "New. Delivery time changes the opportunities for a person to see and act on a reading.",
+    "talk": [
+      "The trial compared two devices with different features.",
+      "The comparison includes alarms.",
+      "The scan device illustrates later access, with the archive distinction developed next."
+    ],
+    "plan_refs": [
+      "2.1.6"
+    ],
+    "evidence": [
+      "E11"
+    ]
+  },
+  {
+    "id": "live-match",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "delivery",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A match can be followed live or replayed later.",
+    "text": [],
+    "labels": [],
+    "remember": "The same event can support an immediate decision or a later review.",
+    "visual": "A pitch drawing feeds two display cards, a live scoreboard and an archive replay with a clock badge.",
+    "animation": [
+      "Move one score event straight onto the scoreboard and file a copy in a closed folder.",
+      "Advance the wall clock, then open the folder and show the same event with its original time badge. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The score event is the reading, the scoreboard is immediate use and the replay is later use of a saved record.",
+    "talk": [
+      "Even a live broadcast has some delay.",
+      "Useful speed depends on the decision to make.",
+      "A record needs its original times in both uses."
+    ],
+    "plan_refs": [
+      "2.1.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "real-time",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "delivery",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Real-time data arrive in time to act.",
+    "text": [
+      "A reading made at 12:00:01 arrives at 12:00:02.",
+      "The one-second delay fits this task."
+    ],
+    "labels": [
+      "Made",
+      "Received"
+    ],
+    "remember": "A useful delay depends on how soon the task needs a decision.",
+    "visual": "A sensor arrow goes to a display under two clock badges and a teaching deadline at 12:00:03.",
+    "animation": [
+      "Put the first badge on the moving reading and attach the second badge when it reaches the display. [Text 1]",
+      "Sweep a brace across one second and stop it before the deadline marker. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching clocks and task deadline",
+    "rationale": "New. One elapsed second becomes meaningful only against a task deadline, which makes the idea practical.",
+    "talk": [
+      "Immediate use can tolerate a short delay.",
+      "Name the task and deadline before choosing equipment.",
+      "The same record can also be stored."
+    ],
+    "plan_refs": [
+      "2.1.6",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "historical-data",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "delivery",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.5,
+    "headline": "Historical data are stored readings used later.",
+    "text": [
+      "A reading made at noon can be opened at 4 pm.",
+      "Its measurement time remains noon."
+    ],
+    "labels": [
+      "Recorded",
+      "Read later"
+    ],
+    "remember": "Keep measurement time separate from the time a file is opened.",
+    "visual": "A folder sits between a noon recorder badge and a review screen with a 4 pm badge.",
+    "animation": [
+      "Slide a tagged reading into the folder at noon, then move the wall clock to 4 pm. [Text 1]",
+      "Reopen the folder and match the noon tag to the original recorder badge. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching clock times",
+    "rationale": "New. The original tag survives the delay, which distinguishes event time from the process of reading an archive.",
+    "talk": [
+      "Reading later still lets us compare earlier events.",
+      "A factory alert may need the value earlier.",
+      "This distinction applies regardless of the number of inputs."
+    ],
+    "plan_refs": [
+      "2.1.6",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "record-goal",
+    "topic": 1,
+    "kind": "goal",
+    "concept": "overview",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Keep the information that makes each reading useful.",
+    "text": [
+      "Record the value, unit, measurement time and input."
+    ],
+    "labels": [
+      "Time",
+      "Input",
+      "Value",
+      "Unit"
+    ],
+    "remember": "A value can be compared once we know what it measures and when.",
+    "visual": "Four tags surround a single record card beside two voltage probes.",
+    "animation": [
+      "Release a bare value tile from the recorder and pause before it reaches the empty card.",
+      "Attach the correct probe, volts and clock tags and place the completed row in the file. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching record format",
+    "rationale": "New. The goal makes a usable row the common result of the time, units and input examples.",
+    "talk": [
+      "Read the bare value first.",
+      "Add each tag and ask what decision it enables.",
+      "Then inspect what the filled row still cannot tell us."
+    ],
+    "plan_refs": [
+      "2.1",
+      "2.1.3",
+      "2.1.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "record-limits",
+    "topic": 1,
+    "kind": "limits",
+    "concept": "record",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "A plotted line can hide missing knowledge.",
+    "text": [
+      "Only the dots were read from the probe. The path between them is an estimate."
+    ],
+    "labels": [
+      "Time (s)",
+      "Voltage (V)"
+    ],
+    "remember": "A smooth drawing can hide a change between measured moments.",
+    "visual": "Two blue dots at 0 and 2 s sit on a 0–3 V plot beside removable dashed curve overlays.",
+    "animation": [
+      "Plant the two solid dots first and draw two alternative dashed paths between them without moving the dots. [Text 1]",
+      "Toggle between the two paths while keeping the measured dots fully dark and their positions fixed. [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching dot pair",
+    "rationale": "From deck slide 29. Two visible paths that meet the same dots show what a line added to a time record can assume.",
+    "talk": [
+      "Both paths match the stored points.",
+      "The recorder never observed the dashed portions.",
+      "Next we see how a real measurement becomes one of those points."
+    ],
+    "plan_refs": [
+      "2.1.1",
+      "LO3"
+    ],
+    "evidence": []
+  }
+]

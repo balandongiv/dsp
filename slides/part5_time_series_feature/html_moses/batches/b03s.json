@@ -1,0 +1,271 @@
+[
+ {
+  "topic": 1,
+  "id": "fixed-window",
+  "kind": "definition",
+  "concept": "windows",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 2,
+  "headline": "A window is a consecutive group of samples.",
+  "text": [
+   "Fixed blocks move by one full block each time.",
+   "At 4 samples/s, 4 samples cover a 1 s block."
+  ],
+  "labels": [
+   "Sample index",
+   "Block width N"
+  ],
+  "visual": "Twelve index dots on one line under a blue four-position bracket. Moves: a recorder feeds dots left at four dots per display second while the bracket advances by a full block.",
+  "animation": [
+   "[Text 1] The first four dots stream underneath the bracket, which advances a complete block after the fourth dot, so students see the contiguous grouping.",
+   "[Text 2] The next four dots feed in while the first block sends its count and sample rate into the division, making one second.",
+   "[Remember] The last block advances into place while its duration drops over the indices it covers, showing equal block lengths."
+  ],
+  "controls": "",
+  "data": "synthetic: twelve teaching positions",
+  "rationale": "The exact end indices show adjacent blocks share no samples, avoiding an inclusive-boundary error.",
+  "talk": [
+   "A block contains four samples here.",
+   "Its duration is four sample periods, although the first and last timestamps are three periods apart.",
+   "A short event can straddle a block boundary."
+  ],
+  "plan_refs": [
+   "5.1.1",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Nonoverlapping fixed blocks assign each included sample to exactly one block."
+ },
+ {
+  "topic": 1,
+  "id": "fixed-window-signal",
+  "kind": "signal",
+  "concept": "windows",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.4,
+  "headline": "A short event can fall across two blocks.",
+  "text": [
+   "Samples 4 and 5 belong to different blocks."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Blue eight-stem replay over indices 1–8, −1 to 4 m/s². Block boundaries after indices 4 and 8. Moves: samples feed left at one per display beat and the fixed-block cursor advances with them.",
+  "animation": [
+   "The first stems travel left under the advancing cursor so students see the first block fill.",
+   "[Text 1] The two tall stems arrive on either side of the boundary, so students see one event split across blocks.",
+   "[Remember] The second block keeps filling beyond the tall stems as the first exits, showing what the boundary leaves apart."
+  ],
+  "controls": "",
+  "data": "synthetic: two adjacent event samples",
+  "rationale": "The divided stems give a reason to move by less than one block.",
+  "talk": [
+   "The boundary is set by our computation.",
+   "There is no physical break between the two event samples.",
+   "A smaller step gives another view of this pair."
+  ],
+  "plan_refs": [
+   "5.1.1",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "A fixed boundary can split one event across two calculations."
+ },
+ {
+  "topic": 1,
+  "id": "moving-window",
+  "kind": "definition",
+  "concept": "windows",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.9,
+  "headline": "A sliding window can keep samples from its previous position.",
+  "text": [
+   "Overlap is the sample count shared by consecutive frames.",
+   "Length N = 4, step h = 2, overlap = N − h = 2."
+  ],
+  "labels": [
+   "Old frame",
+   "New frame",
+   "Shared pair"
+  ],
+  "visual": "Indices 1–6, a solid four-dot bracket and a dashed previous position. Amber marks the shared pair. Moves: the sample stream advances one position per beat and the bracket steps right after every second addition.",
+  "animation": [
+   "[Text 1] Four dots enter the bracket and the next two push it to indices 3–6, so students see which two stayed inside.",
+   "[Text 2] The sliding frame carries its width and step into the subtraction, and the result lands on the shared pair.",
+   "[Remember] The dots keep feeding as the sweep repeats, so students notice a half-window step preserves half the membership."
+  ],
+  "controls": "",
+  "data": "synthetic: six teaching positions",
+  "rationale": "Holding the old frame in place makes overlap a count of shared samples rather than a visual impression.",
+  "talk": [
+   "The same pane now moves less than its width.",
+   "When the step equals the length there is no overlap.",
+   "Repeated samples mean neighbouring results are related."
+  ],
+  "plan_refs": [
+   "5.1.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "With step h smaller than length N, consecutive windows share N − h samples."
+ },
+ {
+  "topic": 1,
+  "id": "moving-window-signal",
+  "kind": "signal",
+  "concept": "windows",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.5,
+  "headline": "A two-sample step can keep the short event together.",
+  "text": [
+   "Samples 4 and 5 both fit in the frame from 3 to 6.",
+   "Shared readings make adjacent results related."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "Eight-stem event replay on −1 to 4 m/s² with dashed previous positions. Moves: the waveform feeds right to left one stem per beat and the bracket advances in two- or four-stem steps.",
+  "animation": [
+   "The stems feed into the first bracket so students can count the distance to its next position.",
+   "[Text 1] The next two arrivals push the bracket to indices 3–6, so students see the two tall stems together.",
+   "[Text 2] The next step carries two earlier readings onward, making the shared membership visible.",
+   "[Remember] The recorder replays under the selected step size so students compare how the event travels through the frames."
+  ],
+  "controls": "Step mode buttons: 2 or 4 samples; start at 2",
+  "data": "synthetic: same two-sample event",
+  "rationale": "Reusing the same trace isolates the effect of the step size.",
+  "talk": [
+   "The event itself has not moved.",
+   "Only the membership of the frame changes.",
+   "The step button shows the earlier split again."
+  ],
+  "plan_refs": [
+   "5.1.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Overlap can capture an event together, but neighbouring summaries then reuse some samples."
+ },
+ {
+  "topic": 1,
+  "id": "feature-definition",
+  "kind": "definition",
+  "concept": "windows",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.5,
+  "headline": "A feature is one number that describes a chosen property of a window.",
+  "text": [
+   "Samples 3 to 6 hold 0, 4, 4, 0 m/s².",
+   "Largest reading: 4 m/s². It does not say when the event came."
+  ],
+  "labels": [
+   "Sample index",
+   "Acceleration m/s²",
+   "Feature"
+  ],
+  "visual": "Eight-stem event plot, indices 1–8 and −1 to 4 m/s², with a blue four-sample bracket and a peak readout. Moves: the recorder advances one stem per beat and the bracket advances by two once it has a complete group.",
+  "animation": [
+   "[Text 1] The bracket moves onto samples 3–6 as the second tall stem arrives, so students see the complete group.",
+   "[Text 2] Both tall stems sweep under the maximum ruler and one value travels to the readout, so students see how the location disappears.",
+   "[Remember] The next stems enter and the complete-window peak is recalculated, showing how the summary follows the window."
+  ],
+  "controls": "",
+  "data": "synthetic: same two-sample event",
+  "rationale": "Students need the central word of the lecture before they meet the first feature, and this window already lies on the screen. The fading positions show at once what a feature leaves out.",
+  "talk": [
+   "The property comes first: here we asked how large the readings get.",
+   "A different question gives a different feature from the same four samples.",
+   "A person or a small chip can compare one number much faster than a whole record.",
+   "Keep the record, because the number has lost the timing."
+  ],
+  "plan_refs": [
+   "5.1.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "A feature describes one property of a window and drops the rest. Keep the source record."
+ },
+ {
+  "topic": 1,
+  "id": "window-mean",
+  "kind": "definition",
+  "concept": "centre-and-spread",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.55,
+  "headline": "The mean gives each sample an equal share of the total.",
+  "text": [
+   "Mean = sum of samples ÷ sample count.",
+   "For −2, −1, +1, +2, the mean is 0 m/s²."
+  ],
+  "labels": [
+   "Acceleration m/s²",
+   "Equal share"
+  ],
+  "visual": "Four signed stems at ±2 m/s², with a blue trailing bracket and a tray for signed unit chips. Moves: stems feed left one per beat while chips travel down from the complete frame.",
+  "animation": [
+   "[Text 1] Positive and negative chips descend from the four run-in stems and pair off, so students see the addition.",
+   "[Text 2] The remaining total travels into the division by the sample count and zero returns as an overlay at the centre.",
+   "[Remember] The recorder replays behind the complete frame so students can see the same balance form again."
+  ],
+  "controls": "",
+  "data": "synthetic: four teaching readings",
+  "rationale": "Opposite chips expose cancellation in a signal, which the stack analogy could not show.",
+  "talk": [
+   "You know the mean from Part 4. Here its inputs come from one window.",
+   "All four samples get equal weight.",
+   "Zero mean leaves the swing amplitudes unknown."
+  ],
+  "plan_refs": [
+   "5.1.3",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "A zero mean can result from cancellation between large positive and negative readings."
+ },
+ {
+  "topic": 1,
+  "id": "window-median",
+  "kind": "definition",
+  "concept": "centre-and-spread",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.6,
+  "headline": "The median is the middle of the ordered sample values.",
+  "text": [
+   "Odd count: middle value. Even count: halfway between the two middle values.",
+   "(−1 + 1) ÷ 2 = 0 m/s²."
+  ],
+  "labels": [
+   "Sorted values",
+   "Middle pair"
+  ],
+  "visual": "A four-stem running strip above a sorted row and a mark midway between the middle ranks. Moves: the four values arrive at one per beat and their copies slide horizontally into rank.",
+  "animation": [
+   "[Text 1] Each arriving stem sends a copy down into rank, so students see which positions count as the middle.",
+   "[Text 2] The middle pair rolls together and its values travel into the average, which drops back between the two stems.",
+   "[Remember] Another sweep sends the same values into rank in recorder order, so students see why position in the recording is irrelevant."
+  ],
+  "controls": "",
+  "data": "synthetic: same four teaching values",
+  "rationale": "Sorting copies preserves time order and separates a rank-based answer from sharing.",
+  "talk": [
+   "You know the median from Part 4. Sort the values of this window only.",
+   "The middle can be a value nobody recorded.",
+   "The next comparison keeps these centres and changes one reading."
+  ],
+  "plan_refs": [
+   "5.1.3",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "A very large sample can move the mean while leaving the median’s middle ranks unchanged."
+ }
+]

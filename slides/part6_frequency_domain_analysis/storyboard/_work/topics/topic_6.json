@@ -1,0 +1,624 @@
+[
+  {
+    "id": "outline-use-lines",
+    "topic": 6,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Apply",
+    "format": "D",
+    "minutes": 0.8,
+    "headline": "Use lines to make a decision",
+    "text": [],
+    "labels": [],
+    "visual": "Blue panel with the application card current and an icon of a motor.",
+    "animation": [
+      "Reveal the active card with its decision arrow; future timing card stays pale."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Shift from interpreting plots to acting on them.",
+    "talk": [
+      "Decide which physical quantity you want.",
+      "Read the parts of the spectrum that address it.",
+      "Then check what else could produce the same reading."
+    ],
+    "plan_refs": [
+      "6.6"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "why-gearbox",
+    "topic": 6,
+    "kind": "why",
+    "concept": "condition-check",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "Why monitor vibration spectra? A gearbox's overall level missed a clue.",
+    "text": [
+      "Before a bearing failure, overall RMS showed no change. The envelope spectrum showed bearing peaks months earlier with a well-chosen band."
+    ],
+    "labels": [
+      "Schematic",
+      "Overall RMS",
+      "Selected-band envelope"
+    ],
+    "visual": "Two schematic instrument lanes with textual study findings, no reconstructed measured spectrum. A marked schematic gearbox shaft rotates clockwise once per screen second while a date cursor moves left to right across the study timeline. No trace is reconstructed.",
+    "animation": [
+      "Rotate the shaft as the chronology cursor traverses the observed interval and place the unchanged RMS result along that path.",
+      "Continue turning the shaft and move the cursor to the earlier reported envelope-peak timing under the selected-band condition. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E43",
+    "rationale": "This case gives a condition in which an overall vibration number concealed useful differences.",
+    "talk": [
+      "The envelope is the outline of vibration after band selection.",
+      "A fixed band in the study did not show a clear difference.",
+      "The classifier also made errors."
+    ],
+    "plan_refs": [
+      "6.6.1"
+    ],
+    "evidence": [
+      "E43"
+    ]
+  },
+  {
+    "id": "equal-level-motor",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "condition-check",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.8,
+    "headline": "Two motor records can share a power while their spectra differ.",
+    "text": [
+      "Baseline: only 25 Hz, total power 0.645 units². Comparison: 25, 50 and 75 Hz, same total."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Baseline",
+      "Comparison",
+      "Slowed playback"
+    ],
+    "visual": "Two motor spectra, 0–80 Hz and 0–1.2 units. Baseline is a 25 Hz cosine with peak size √(2 × 0.645). Comparison is M: blue 25 Hz, orange 50 Hz, purple 75 Hz. The same power badge stands above each panel. Two rotating shaft marks make one clockwise turn per screen second; two inset tips draw one shaft cycle per turn, then stems grow together.",
+    "animation": [
+      "Draw the first spectrum with only its blue line and attach the 0.645 power card.",
+      "Draw the M spectrum with its three lines, then highlight the orange and purple additions under unchanged power cards. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: M compared with equal-power 25 Hz cosine; draft_values.py",
+    "rationale": "Holding the aggregate fixed shows precisely what is gained from inspecting line composition.",
+    "talk": [
+      "The single-tone baseline amplitude was chosen to match mean-square power.",
+      "The comparison has 0.5 and 0.2 unit lines at the higher multiples.",
+      "Flag a repeatable change against baseline and inspect operating conditions before naming a fault."
+    ],
+    "plan_refs": [
+      "6.6.1"
+    ],
+    "evidence": [],
+    "remember": "Equal overall power can hide a changed pattern of vibration components."
+  },
+  {
+    "id": "why-whale-call",
+    "topic": 6,
+    "kind": "why",
+    "concept": "event-matching",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why identify acoustic events by frequency? Buoys listened for whales.",
+    "text": [
+      "In 2022, buoys searched changing frequencies for right-whale upcalls around 80–250 Hz and about 1 s long."
+    ],
+    "labels": [
+      "Schematic",
+      "Buoy",
+      "Upcall profile"
+    ],
+    "visual": "Buoy by coast sketch, schematic rising trace labelled as call profile; no recordings or acoustic playback. A schematic buoy rises and falls with the sea while an independent display cursor traces the documented upward-call profile in two screen seconds.",
+    "animation": [
+      "Bob the buoy gently and move a signal token up its schematic hydrophone line into the monitor card.",
+      "Run the display point right and upward along the supported call band, keeping the point labelled schematic. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E44",
+    "rationale": "The call description has a frequency range as well as a change over time.",
+    "talk": [
+      "This was an offshore wind construction-area demonstration.",
+      "On one day whales were detected and located repeatedly over two hours.",
+      "This slide gives no detection rate or claim about ship strikes."
+    ],
+    "plan_refs": [
+      "6.6.2"
+    ],
+    "evidence": [
+      "E44"
+    ]
+  },
+  {
+    "id": "sound-event-match",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "event-matching",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "An event's frequency band can help select it for review.",
+    "text": [
+      "This example contains 5 and 20 Hz components. A match at 20 Hz flags the higher-rate event for a timing check."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Review band"
+    ],
+    "visual": "L full record spectrum over 0–25 Hz and 0–1 unit. Blue at 5 and orange at 20; include the actual neighbouring values. The full-record spectral cursor moves left to right in two screen seconds, then the selected band bracket slides toward the orange candidate.",
+    "animation": [
+      "Draw both stems and the surrounding spectral values, then lower a narrow reference band around 20 Hz.",
+      "Mark the orange candidate and send only its candidate tag to a separate timing-review tray. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: L; equal-amplitude segments, full record magnitude",
+    "rationale": "The procedure answers whether a candidate frequency is present and leaves timing as a separate question.",
+    "talk": [
+      "The simulated event templates are grouped by rate.",
+      "A full-record line cannot show when the likely event happened.",
+      "A real identification also needs a pattern, threshold and context."
+    ],
+    "plan_refs": [
+      "6.6.2"
+    ],
+    "evidence": [],
+    "remember": "Use characteristic frequency content to flag a candidate event, then verify its timing and shape."
+  },
+  {
+    "id": "why-valve-speed",
+    "topic": 6,
+    "kind": "why",
+    "concept": "shaft-speed",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why read motor speed? A valve patent uses a current spectrum.",
+    "text": [
+      "The patent example reports a speed peak at 29.3 Hz and a slip-frequency peak at 2.8 Hz from motor current."
+    ],
+    "labels": [
+      "Patent example",
+      "Motor current",
+      "Peak locations",
+      "Schematic"
+    ],
+    "visual": "Valve and motor-current icons feeding two labelled frequency markers without line heights. A schematic rotor mark rotates clockwise continuously once per screen second; a current-record icon then moves from it toward the analysis ruler.",
+    "animation": [
+      "Route the current measurement icon from the motor to the patent example result card above the horizontal ruler.",
+      "Slide the two reported result tags along the ruler, stopping at 29.3 and 2.8 Hz and leaving their distinct roles attached. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E45",
+    "rationale": "The example shows where speed can be visible when a valve sensor is unavailable.",
+    "talk": [
+      "This is the inventors' own example in a patent.",
+      "The motor has four poles and a 60 Hz electrical supply.",
+      "The two peak labels answer different questions."
+    ],
+    "plan_refs": [
+      "6.6.3"
+    ],
+    "evidence": [
+      "E45"
+    ]
+  },
+  {
+    "id": "read-shaft-rpm",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "shaft-speed",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.6,
+    "headline": "Use the shaft line to estimate motor rpm.",
+    "text": [
+      "25 turns/s × 60 s/min = 1,500 rpm. The 50 and 75 Hz lines are multiples."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Shaft candidate",
+      "Slowed playback"
+    ],
+    "visual": "M spectrum, 0–80 Hz and 0–1 unit; an independently confirmed shaft-rate band encloses 25 Hz, and spacing brackets mark multiples. One clockwise shaft mark turn takes one screen second and moves the corresponding blue waveform tip through one cycle in an inset.",
+    "animation": [
+      "Spin the shaft-reference mark and grow the three candidate stems in order while the reference band slides over the blue one.",
+      "Move 25 to the conversion tray, add the seconds-per-minute factor and return 1,500 rpm to the motor. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: M, known shaft reference",
+    "rationale": "A verified reference and equal multiples justify selecting the correct line instead of taking an arbitrary peak.",
+    "talk": [
+      "Check a plausible speed range or a tachometer reference when available.",
+      "The higher peaks may still be larger in other machines.",
+      "Frequency times sixty converts turns per second to turns per minute."
+    ],
+    "plan_refs": [
+      "6.6.3"
+    ],
+    "evidence": [],
+    "remember": "Identify the shaft component using operating information before converting its frequency to rpm."
+  },
+  {
+    "id": "why-robot-arm",
+    "topic": 6,
+    "kind": "why",
+    "concept": "robot-ring",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why detect resonance? A modelled robot arm rang after moving.",
+    "text": [
+      "In a computer model of an unloaded shuttle arm, shaped commands reduced residual vibration by a factor of 25."
+    ],
+    "labels": [
+      "Schematic",
+      "Model study",
+      "Residual vibration"
+    ],
+    "visual": "Draper arm-model icon beside reported command comparison, no measured curve or frequency. A schematic arm joint moves slowly clockwise once through an unmeasured teaching arc, then returns; the factor card represents the separate report result.",
+    "animation": [
+      "Rotate a schematic robot arm segment through its unscaled training arc as the model-condition tokens move into the comparison card.",
+      "Return the unscaled arm outline to its starting place, and route the two condition tokens to the published residual-vibration factor. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E46",
+    "rationale": "The comparison makes a post-move measurement matter to command design.",
+    "talk": [
+      "The result is from a computer model.",
+      "The checked passage gives no natural-frequency values.",
+      "We next use a separate simple oscillation to show how to locate a candidate peak."
+    ],
+    "plan_refs": [
+      "6.6.4"
+    ],
+    "evidence": [
+      "E46"
+    ]
+  },
+  {
+    "id": "push-in-step",
+    "topic": 6,
+    "kind": "analogy",
+    "concept": "robot-ring",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.3,
+    "headline": "A push at the right moment makes a swing build up.",
+    "text": [],
+    "labels": [
+      "Swing",
+      "In-step pushes",
+      "Out-of-step pushes"
+    ],
+    "visual": "Silent small swing inset beside two impulse cue rails; keep initial excursions equal. The seats swing back and forth over two seconds per modal cycle at a display pace, with impulse marks meeting the blue arc at the same phase each time.",
+    "animation": [
+      "Set both illustrated swings at the same starting position and cue a push as the blue swing passes its marked point.",
+      "Align later blue pushes with the same phase; cue mismatched orange pushes and compare the resulting excursions. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Swing models a natural mode, pushes model a driving input, and excursion models response.",
+    "talk": [
+      "The timing of the pushes matters.",
+      "The swing is a single simple mode here.",
+      "A robot can have several modes and their response depends on load and damping."
+    ],
+    "plan_refs": [
+      "6.6.4"
+    ],
+    "evidence": [],
+    "remember": "A forcing rate near a natural mode can make a response build through resonance."
+  },
+  {
+    "id": "define-resonance",
+    "topic": 6,
+    "kind": "definition",
+    "concept": "robot-ring",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Resonance is a strong response when forcing is near a natural frequency.",
+    "text": [
+      "Illustration: forcing at 25 Hz matches a 25 Hz mode. Their frequency ratio is 1."
+    ],
+    "labels": [
+      "Forcing rate",
+      "Natural rate",
+      "Response",
+      "Schematic"
+    ],
+    "visual": "Schematic response peak over forcing rate, two 25 Hz tags meet at its central marker; no invented gain. The forcing tag sweeps right across the ruler over two screen seconds; a schematic response marker climbs the curve until the tag meets the fixed natural rate.",
+    "animation": [
+      "Set the forcing marker moving toward the stationary natural-frequency tag and start tracing the response before the two coordinates meet.",
+      "Move the forcing tag onto the mode, divide the two equal rates and highlight the high-response region. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: matched rate derived from M as an illustrative mode, draft_values.py; schematic response",
+    "rationale": "Two rate tags make clear what needs to be compared before calling a response resonant.",
+    "talk": [
+      "The one-mode example is illustrative.",
+      "Damping and sensor position affect the measured size and peak shape.",
+      "A coincident line alone does not prove a causal mechanism."
+    ],
+    "plan_refs": [
+      "6.6.4"
+    ],
+    "evidence": [],
+    "remember": "Compare forcing frequency with the independently estimated natural mode."
+  },
+  {
+    "id": "robot-review-peak",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "robot-ring",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.7,
+    "headline": "A post-move vibration spectrum locates a mode to check.",
+    "text": [
+      "The simulated ring-down has its largest line near 25 Hz. Compare that rate with the command's forcing."
+    ],
+    "labels": [
+      "Time (s)",
+      "Reading (units)",
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Slowed playback"
+    ],
+    "visual": "Simulated 25 Hz cosine decaying as exp(−2t), 1,000 samples/s for 2 s. Time plot: 0–2 s and ±1 unit. Frequency plot: 0–80 Hz, 0–0.3 peak units. A front dot travels along the damped trace left to right over four screen seconds and its shrinking excursions align with the modelled oscillator to the left.",
+    "animation": [
+      "Mark command end at the first sample and draw the decaying motion after it on the time axes.",
+      "Bring the analysis across to the peak near 25 Hz and carry only its frequency tag to a command-review card. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: M-based damped cosine, parameters and checks in draft_values.py",
+    "rationale": "The spectrum identifies a place to investigate while the trace confirms it is post-move motion.",
+    "talk": [
+      "Find a peak and then compare it with the command content.",
+      "Change in input and reproducible response provide stronger evidence.",
+      "The original case used command shaping in a simulation."
+    ],
+    "plan_refs": [
+      "6.6.4"
+    ],
+    "evidence": [],
+    "remember": "Look for repeatable post-move peaks and check them against how the robot was driven."
+  },
+  {
+    "id": "why-whisper-input",
+    "topic": 6,
+    "kind": "why",
+    "concept": "spectral-feature",
+    "stage": "Innovate",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why extract frequency features for AI? Whisper uses an audio picture.",
+    "text": [
+      "Whisper was trained on 680,000 hours of audio and takes an 80-channel mel spectrogram from 25 ms windows."
+    ],
+    "labels": [
+      "Audio",
+      "Model input",
+      "Whisper",
+      "Schematic"
+    ],
+    "visual": "Published audio-to-feature-to-model diagram; channels and frame duration attached to the input card. An audio token travels left to right past the published representation card to the network over three screen seconds; no speech is played.",
+    "animation": [
+      "Route the audio icon through the input representation block instead of straight to the model box.",
+      "Carry the input token onward with its channel-count and frame-duration labels, and dock it at the model box below the training-volume badge. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E47",
+    "rationale": "The published model makes preprocessing a concrete part of the AI system.",
+    "talk": [
+      "Whisper reads the transformed representation shown.",
+      "The paper does not attribute model quality to that representation alone.",
+      "For our example, choose features that answer a known operating question."
+    ],
+    "plan_refs": [
+      "6.6.5"
+    ],
+    "evidence": [
+      "E47"
+    ]
+  },
+  {
+    "id": "feature-two-heights",
+    "topic": 6,
+    "kind": "innovate",
+    "concept": "spectral-feature",
+    "stage": "Innovate",
+    "format": "V",
+    "minutes": 1.7,
+    "headline": "Two line heights can form a small feature vector.",
+    "text": [
+      "For A with both tones: [2, 1]. With only blue: [2, 0]."
+    ],
+    "labels": [
+      "3 Hz height",
+      "8 Hz height",
+      "Feature vector",
+      "Slowed playback"
+    ],
+    "visual": "A stems on 0–10 Hz and 0–2 units, with two ordered feature slots below. The waveform leading tip travels left to right over three screen seconds per recorded second; the two feature tags drop vertically when the matching stems finish growing.",
+    "animation": [
+      "Trace both wave components to the record's end, grow their stems and slide the two height tags into the fixed feature slots.",
+      "Remove the orange component and replace only its feature slot with zero while keeping the first slot fixed. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: A switch states",
+    "rationale": "This demonstrates feature extraction and an interpretable comparison before any model training.",
+    "talk": [
+      "Both feature columns need stable definitions.",
+      "If acquisition changes, recheck what the fixed bins mean.",
+      "A model can learn from these features only if they track something relevant to its task."
+    ],
+    "plan_refs": [
+      "6.6.5"
+    ],
+    "evidence": [],
+    "remember": "Choose feature bins to match the task and keep their ordering fixed across records."
+  },
+  {
+    "id": "why-drive-current",
+    "topic": 6,
+    "kind": "why",
+    "concept": "current-quality",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.3,
+    "headline": "Why analyse power quality? A factory drive drew distorted current.",
+    "text": [
+      "One 112 kW drive showed 129.88% current distortion on one phase. The third harmonic was 80% of the fundamental."
+    ],
+    "labels": [
+      "Machine current",
+      "One phase",
+      "Third harmonic",
+      "Schematic"
+    ],
+    "visual": "Machine icon and sourced numerical cards; do not illustrate grid-limit breach. A schematic drive shaft turns at a constant clockwise diagram pace while the measured phase's evidence tags travel right into the two result cards.",
+    "animation": [
+      "Rotate the schematic drive while moving a reading token from the one highlighted measurement point to the single-phase card.",
+      "Split the token into separate reported tags and slide the third-harmonic percentage below the total distortion value. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E48",
+    "rationale": "A machine-level result gives distortion and one harmonic distinct meanings.",
+    "talk": [
+      "The values concern current at one machine.",
+      "IEEE 519 limits cited by the report concern the grid connection.",
+      "The source describes a risk, so the slide makes no compliance decision."
+    ],
+    "plan_refs": [
+      "6.6.6"
+    ],
+    "evidence": [
+      "E48"
+    ]
+  },
+  {
+    "id": "current-third",
+    "topic": 6,
+    "kind": "apply",
+    "concept": "current-quality",
+    "stage": "Apply",
+    "format": "G",
+    "minutes": 1.6,
+    "headline": "A current spectrum shows whether a third harmonic is present.",
+    "text": [
+      "Bench example: 60 Hz line at 1 A peak; 180 Hz line at 0.5 A peak. Third harmonic: 50% of the fundamental."
+    ],
+    "labels": [
+      "Frequency (Hz)",
+      "Peak current (A)",
+      "Base",
+      "Third",
+      "Slowed playback"
+    ],
+    "visual": "One-second bench record at 1,000 samples/s: blue base cosine and purple third harmonic. Spectrum shows 0–200 Hz and 0–1 A peak. The simulated current trace sweeps right from time zero, with one second covered in three screen seconds; matched output stems then grow on the fixed axis.",
+    "animation": [
+      "Run the simulated current tip through its record and step three base-rate spans rightward from zero toward the third-rate marker.",
+      "Read both stem tips and place 0.5 over 1 in the ratio panel, carrying 50% back to the purple line. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: bench current, parameters and computation in draft_values.py",
+    "rationale": "A selected line answers a narrower question than total distortion, which includes all harmonics.",
+    "talk": [
+      "Read peak currents on the same basis.",
+      "The lab example was chosen independently from the report.",
+      "An engineering decision also needs the measurement point and operating condition."
+    ],
+    "plan_refs": [
+      "6.6.6"
+    ],
+    "evidence": [],
+    "remember": "Use the known supply frequency to locate multiples and compare their current on the same scale."
+  },
+  {
+    "id": "compare-operating-condition",
+    "topic": 6,
+    "kind": "limits",
+    "concept": "condition-check",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 1.3,
+    "headline": "A changed spectrum can have more than one explanation.",
+    "text": [
+      "Check speed, load and sensor position before calling a change a fault."
+    ],
+    "labels": [
+      "Reference",
+      "New record",
+      "Operating notes",
+      "Schematic"
+    ],
+    "visual": "Two schematic spectra and three note slots; do not assign a diagnosis or numerical threshold. Sweep a spectral comparison cursor over both rulers at the same pace, filling the curves in two screen seconds before sliding up the context notes.",
+    "animation": [
+      "Sweep a common cursor rightward and draw both schematic spectra as it passes, pausing at their higher-line difference.",
+      "Slide operating notes beneath both plots and leave the fault decision card open for further evidence. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "A deliberate unresolved conclusion mirrors the opening warning about a frequency match.",
+    "talk": [
+      "A changed load can change normal vibration.",
+      "Speed changes move the expected line locations.",
+      "Use a further measurement or an independent check before deciding the cause."
+    ],
+    "plan_refs": [
+      "6.6.1"
+    ],
+    "evidence": [],
+    "remember": "Treat a changed line as a clue, then compare records taken under comparable conditions."
+  },
+  {
+    "id": "decision-target",
+    "topic": 6,
+    "kind": "goal",
+    "concept": "condition-check",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 1.2,
+    "headline": "Start with the decision the measurement must support.",
+    "text": [
+      "A speed estimate needs a shaft line. A vibration comparison needs a reference under matching conditions."
+    ],
+    "labels": [
+      "Speed question",
+      "Condition question",
+      "Schematic"
+    ],
+    "visual": "Two paths from a single measurement card to a marked shaft coordinate and a baseline comparison. A cursor follows two paths from the same diagram record over two screen seconds per path; its endpoint moves to the chosen reading.",
+    "animation": [
+      "Move the speed-path cursor from the measurement to the shaft line and drop a rate marker to its foot.",
+      "Move the condition-path cursor across both aligned traces, then stop at the point where their shapes differ. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The two plots give students distinct end products for similar-looking data.",
+    "talk": [
+      "The fastest useful readout depends on the decision.",
+      "The whole spectrum is available, but every number need not be reported.",
+      "Next we ask what data to keep if the change happened at a particular time."
+    ],
+    "plan_refs": [
+      "6.6.1",
+      "6.6.3"
+    ],
+    "evidence": [],
+    "remember": "Choose the frequency readout that corresponds to the physical question."
+  }
+]

@@ -1,0 +1,523 @@
+[
+  {
+    "id": "outliers",
+    "topic": 4,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Detect outliers",
+    "text": [
+      "Use a rule to flag a reading.",
+      "Compare rules when a very large value changes the statistics.",
+      "Use context before changing a flagged point."
+    ],
+    "labels": [],
+    "visual": "Show the parcel inspection road-map card with one amber triangle carried over from the opening.",
+    "animation": [
+      "Bring the parcel card forward and leave the marked object in the intake area."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The outline separates the numerical flag from the evidence needed to make a repair.",
+    "talk": [
+      "Today we will apply several rules to one set of readings.",
+      "Different rules can disagree.",
+      "The flag belongs to the observation until we know more."
+    ],
+    "plan_refs": [
+      "4.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "parcel",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "distance-rules",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "An unusually tall parcel goes to a review tray.",
+    "text": [],
+    "labels": [
+      "Usual group",
+      "Tall parcel",
+      "Review tray"
+    ],
+    "visual": "A conveyor with eight blue parcels under a height gauge. Draw a tall amber parcel, a removable inspection gate, and a separate tray with a folded packing slip.",
+    "animation": [
+      "On arrival seven blue parcels and one much taller amber parcel wait at the conveyor entrance. An empty tray is beside the height gate.",
+      "Run the blue parcels past the gauge so they leave a narrow set of height marks on its white ruler.",
+      "Bring the tall parcel under the gauge and move it sideways into the review tray when it clears the gate.",
+      "Unfold the packing slip to show the outline of a tall lamp and keep the intact parcel visible in the tray."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "A parcel height is a reading, the group is its usual context, the gate is a rule and the slip is independent evidence of an expected large event.",
+    "talk": [
+      "Tall is a reason to check.",
+      "The slip can explain why the parcel belongs.",
+      "Unlike the parcel, one sample can reflect several overlapping causes."
+    ],
+    "plan_refs": [
+      "4.4.1",
+      "4.4.2",
+      "4.4.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "unusual-reading",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "distance-rules",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "An outlier is a value unusually far from the rest.",
+    "text": [
+      "Example: 25 mm/s with all other readings from 2 to 7.",
+      "A flag asks for review."
+    ],
+    "labels": [
+      "Example",
+      "Usual group",
+      "Flagged reading"
+    ],
+    "visual": "Use the same eight columns on a 0–26 mm/s ruler, with the last at 25. Park an empty amber review tray under the ruler.",
+    "animation": [
+      "Bring up the first seven columns and put a slim bracket around their 2–7 mm/s heights.",
+      "Raise column eight to 25 on the same axis and run an arrow from the other group towards its top.",
+      "Attach an amber outline to the last column and move a copy of its label into the tray while leaving the column in place."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings with 25 variant",
+    "rationale": "The detached flag establishes that spotting an unusual value and correcting an error are separate decisions.",
+    "talk": [
+      "Compare like conditions when deciding what is unusual.",
+      "The reading may be right or wrong.",
+      "The following rules specify what counts as far."
+    ],
+    "plan_refs": [
+      "4.2.4",
+      "4.4.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "threshold",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "distance-rules",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A threshold is a cutoff that triggers a flag.",
+    "text": [
+      "Example rule: flag x > 8 mm/s. Reading x = 9 crosses it."
+    ],
+    "labels": [
+      "Example",
+      "Cutoff 8",
+      "Reading x"
+    ],
+    "visual": "Use the shared eight columns, at original heights, on the 0–10 mm/s ruler. Give the adjustable line a labelled handle.",
+    "animation": [
+      "Sweep a horizontal gate down from the top until it locks at 8 above the eight blue columns.",
+      "Move a thin vertical arrow upward along column eight through the gate and attach an amber triangle at 9.",
+      "Drop a small strict-greater-than tag onto the gate as the 8 tick itself remains on the allowed boundary."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings and an illustrative fixed cutoff",
+    "rationale": "One line establishes which side triggers a flag and what to do at equality for this rule.",
+    "talk": [
+      "This example is a one-sided cutoff.",
+      "A real engineering limit can come from a sensor specification or domain knowledge.",
+      "A useful fixed line can still flag a genuine event."
+    ],
+    "plan_refs": [
+      "4.4.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "standard-distance",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "distance-rules",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "A z-score counts SDs from the mean.",
+    "text": [
+      "z = (reading − mean) ÷ SD.",
+      "(9 − 5) ÷ 2 = 2. Positive means above."
+    ],
+    "labels": [
+      "Example",
+      "Mean 5",
+      "One SD"
+    ],
+    "visual": "Keep eight blue columns on 0–10 mm/s. Put a dashed mean line at 5 and a movable ruler whose unit segment is 2 mm/s.",
+    "animation": [
+      "Draw a four-unit arrow from the mean line at five to the top of the reading at nine.",
+      "Move two equal SD ruler blocks onto that arrow, filling 5→7 and 7→9 without gaps.",
+      "Drop the arrow length and the segment size into the equation and return the count 2 to the stacked blocks."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings",
+    "rationale": "The repeated ruler segment makes the unitless score a count with a direction.",
+    "talk": [
+      "The reference mean and SD come from these eight readings here.",
+      "Negative scores show readings below the mean.",
+      "With zero SD the division is undefined, so choose a suitable policy instead."
+    ],
+    "plan_refs": [
+      "4.4.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "self-masking",
+    "topic": 4,
+    "kind": "method",
+    "concept": "distance-rules",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "A bigger reading can stretch its own measuring ruler.",
+    "text": [
+      "9 gives z = 2.00. 25 gives z = 2.60.",
+      "Both miss the rule ∣z∣ > 3."
+    ],
+    "labels": [
+      "Example",
+      "Mean moves",
+      "SD grows"
+    ],
+    "visual": "Two shared eight-column panels on identical 0–30 mm/s axes. Upper holds 9, mean 5, SD 2. Lower animates 25, mean 7, SD 6.93.",
+    "animation": [
+      "Attach a three-SD bracket to the mean in both panels at 5, reaching the upper flag line at 11.",
+      "Raise only the last lower column to 25, then lift its mean line to 7 while its SD blocks stretch.",
+      "Move the lower flag line to about 27.8 and place the 2.60 tag below it beside the lower last column."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings with 9 and 25 variants; fit mean and SD separately within each record",
+    "rationale": "The supposedly bigger anomaly changes both the reference centre and the ruler used to judge it.",
+    "talk": [
+      "This illustrates a limit of estimating centre and spread using the candidate itself.",
+      "With population SD and only eight readings, no internal score can exceed three.",
+      "A stable reference from other data is a different detector."
+    ],
+    "plan_refs": [
+      "4.4.2",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "parcel-ranks",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "rank-rules",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2,
+    "headline": "Sorting parcels gives fixed places to compare.",
+    "text": [],
+    "labels": [
+      "Ordered parcels",
+      "Middle marker",
+      "Distance tags"
+    ],
+    "visual": "Place eight labelled parcels on a low inspection shelf with four equal empty sections. Use a flexible tape and small detachable tags.",
+    "animation": [
+      "On arrival the eight parcels wait on the conveyor and the inspection shelf is empty, with three movable separators parked at the left.",
+      "Walk the parcels from the conveyor onto the shelf in increasing height and slide three separators across their rank rail.",
+      "Attach a tag to each parcel by stretching a tape from the shelf's middle-height marker to its top.",
+      "Sort the detached lengths on a second rail so a new middle can be found without taking the parcels off the shelf."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The ranked shelf stands for ordered readings, the section dividers for cut values and each tape length for distance from the middle height.",
+    "talk": [
+      "Growing the last parcel can leave the middle ranks unchanged.",
+      "The spacing along the shelf shows order, not time.",
+      "Rules for the exact cut between ranks can differ."
+    ],
+    "plan_refs": [
+      "4.4.3",
+      "4.4.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "quartiles",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "rank-rules",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "Quartiles cut ordered readings into four equal groups.",
+    "text": [
+      "Linear rank = 1+(count−1)×fraction.",
+      "With eight: Q1 at 25% = 4. Q3 at 75% = 5.5 mm/s."
+    ],
+    "labels": [
+      "Example (mm/s)",
+      "Rank 2.75",
+      "Rank 6.25"
+    ],
+    "visual": "Keep the eight shared columns on 0–10 mm/s. Place rank marks 1–8 above them and guide lines at ranks 2.75, 4.5 and 6.25.",
+    "animation": [
+      "Stretch an ordered rank rail from the first to the eighth column and put three cut markers at quarter fractions of its length.",
+      "Move the first marker between ranks two and three, then show that both values are 4.",
+      "Move the third marker a quarter of the way from rank six at 5 to rank seven at 7, then lower its 5.5 value to the ruler."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings, linearly interpolated sample quartiles",
+    "rationale": "The exact rank positions and neighbouring heights show why this convention gives 5.5 for Q3.",
+    "talk": [
+      "The groups are conceptual when values tie or ranks fall between readings.",
+      "Q2 is the median, here 4.5.",
+      "Some textbooks use a different convention, so state yours."
+    ],
+    "plan_refs": [
+      "4.4.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "iqr-width",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "rank-rules",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "The IQR measures the width of the middle half.",
+    "text": [
+      "Interquartile range = Q3 − Q1.",
+      "5.5 − 4 = 1.5 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Q1 lower quartile",
+      "Q3 upper quartile"
+    ],
+    "visual": "Keep the eight blue columns visible beside a vertical ruler. Use two thick dividers at 4 and 5.5 and a pale band between.",
+    "animation": [
+      "Raise the bottom divider to Q1 and lower the top divider to Q3 while the column heights stand fixed.",
+      "Bring the two numbers into the subtraction beneath the plot and grow a bracket only across the middle band.",
+      "Tag that bracket with 1.5 mm/s while the tallest column remains well above it."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings",
+    "rationale": "A bracket between cut heights distinguishes the width in value units from the count of readings between ranks.",
+    "talk": [
+      "Q1 and Q3 are the two outer quartiles.",
+      "IQR is a spread in mm/s here.",
+      "A rule can use that width to build review boundaries."
+    ],
+    "plan_refs": [
+      "4.4.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "quartile-fences",
+    "topic": 4,
+    "kind": "method",
+    "concept": "rank-rules",
+    "stage": "Explore",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "The upper IQR fence stays below both tall readings.",
+    "text": [
+      "Lower fence = Q1−1.5×IQR = 1.75.",
+      "Upper = Q3+1.5×IQR = 7.75 mm/s.",
+      "9 and 25 exceed 7.75."
+    ],
+    "labels": [
+      "Example (mm/s)"
+    ],
+    "visual": "Use the familiar eight columns on 0–26 mm/s axes. Dark outlines at 1.75 and 7.75 bracket a pale allowed zone.",
+    "animation": [
+      "Draw the middle band at 4–5.5 and pull out a length of 2.25 from each end in opposite directions.",
+      "Fix both fence markers on the axis and tag the last column at 9 above the upper fence.",
+      "Raise that last column to 25 without moving either cut height, then transfer the same flag to the enlarged top."
+    ],
+    "controls": "",
+    "data": "synthetic: shared readings with 9 and 25 variants, linear quartiles",
+    "rationale": "The stationary band links quartile robustness to a detection decision on both records.",
+    "talk": [
+      "The factor 1.5 is a conventional flagging rule.",
+      "It does not describe a physical maximum.",
+      "The rule is stable here because the last reading does not move the ranks contributing to Q1 and Q3."
+    ],
+    "plan_refs": [
+      "4.4.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "median-distance",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "rank-rules",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "MAD is the median of distances from the median.",
+    "text": [
+      "Median absolute deviation.",
+      "Median 4.5 mm/s. Middle distances 0.5 and 0.5 give MAD 0.5 mm/s."
+    ],
+    "labels": [
+      "Example",
+      "Absolute distances"
+    ],
+    "visual": "Show the same eight columns and a dashed line at 4.5. Below, reserve an ordered distance rail scaled 0–5 mm/s for 0.5 five times, 2.5 twice, 4.5 once.",
+    "animation": [
+      "Stretch an unsigned tape from the 4.5 line to each top and copy the tape lengths to a lower rail.",
+      "Sort the length tags, with the five half-unit tags first, without changing the columns on the upper ruler.",
+      "Move a brace to the fourth and fifth sorted distances and return their midpoint tag to the result."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings",
+    "rationale": "The two distinct middle operations prevent students confusing MAD with the distance from the mean.",
+    "talk": [
+      "Take absolute distance first, so there are no negative lengths.",
+      "Then find the middle of the lengths.",
+      "Changing the largest distance can leave the middle lengths fixed."
+    ],
+    "plan_refs": [
+      "4.4.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "local-median",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "rank-rules",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "The Hampel filter flags readings far from a local median.",
+    "text": [
+      "Flag distance > 3×1.4826×MAD in the window.",
+      "MAD 0.5 gives limit 2.22 mm/s. Distance 20.5 mm/s flags."
+    ],
+    "labels": [
+      "Example",
+      "Current window",
+      "Local limit"
+    ],
+    "visual": "Frame all eight example columns as one window on 0–26 mm/s. The candidate is the last column at 25 and participates in this example window. Show the median at 4.5.",
+    "animation": [
+      "Open a frame around the eight readings and draw the vertical distance from the current window median to 25.",
+      "Move local MAD 0.5 from the lower rail into the product and raise a shorter bracket of 2.22 beside it.",
+      "Attach an amber outline to the candidate when the comparison is made. Keep the observation in its slot."
+    ],
+    "controls": "",
+    "data": "synthetic: eight-value teaching window, 25 variant",
+    "rationale": "The local bracket shows the three-part rule and allows the next slide to apply it to a sliding window.",
+    "talk": [
+      "The 1.4826 constant is a normal-distribution scale convention.",
+      "Here the fixed window teaches the arithmetic. In a trace the window moves with the candidate.",
+      "A Hampel replacement uses the local median when a flagged value is judged an error.",
+      "A zero MAD requires an explicit fallback or review policy."
+    ],
+    "plan_refs": [
+      "4.4.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "repair",
+    "topic": 4,
+    "kind": "before_after",
+    "concept": "rank-rules",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "The fault log can justify repairing a flagged reading.",
+    "text": [
+      "At 24 ms: 3.00 → −0.270 m/s² after a confirmed injected fault."
+    ],
+    "labels": [
+      "Simulation",
+      "Raw",
+      "Working copy",
+      "Local median",
+      "Fault log"
+    ],
+    "visual": "Stack identical 16–32 ms, −1.5 to 3.5 m/s² charts of A indices 8–16. In each, index 12 is 3.0. Put a closed injection log under the lower chart.",
+    "animation": [
+      "Open the nine-point window around 24 ms and mark distance 3.27 against the local limit of 2.92 m/s².",
+      "Open the log and match the injected-fault row to the amber mark at 24 ms while retaining both raw plots.",
+      "Move only the working-copy point down to the window median, leaving a distinct green outline at the replacement."
+    ],
+    "controls": "",
+    "data": "synthetic: A with index 12 set to 3 and a matching simulated injection log",
+    "rationale": "The matching log supplies the reason to alter the copy after the statistical rule has supplied a flag.",
+    "talk": [
+      "The local median replacement is an estimate.",
+      "The original masked value is about −0.584 m/s² in the simulation.",
+      "A genuine impact deserves to stay if another sensor or the event log confirms it.",
+      "Keep the raw observation and record the decision."
+    ],
+    "plan_refs": [
+      "4.4.4",
+      "4.4.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rule-choice",
+    "topic": 4,
+    "kind": "limits",
+    "concept": "distance-rules",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Different rules call attention to different readings.",
+    "text": [
+      "25 mm/s: z-score misses at 3. IQR and Hampel flag. A confirmed impact stays."
+    ],
+    "labels": [
+      "Example",
+      "Rule flags",
+      "Context decides"
+    ],
+    "visual": "Use the same eight columns on 0–30 mm/s axes. Place a shortlist of flag symbols below with the 8, 27.8, 7.75 and 6.72 upper boundaries.",
+    "animation": [
+      "Raise 25 past the fixed-cutoff, IQR and local limits; leave the z-score marker above the column.",
+      "Move copies of the three flag symbols into the review tray while the original observation remains at 25.",
+      "Reveal a separate matching impact log and let the working copy retain the amber-marked reading."
+    ],
+    "controls": "",
+    "data": "synthetic: shared eight readings, current-window Hampel and illustrative event log",
+    "rationale": "Seeing agreement among several rules alongside a genuine-event scenario makes the event decision independent of the vote.",
+    "talk": [
+      "The fixed cutoff models one known boundary.",
+      "IQR here uses the full record and Hampel uses a window.",
+      "A changing operating state can make yesterday's cutoff unsuitable.",
+      "A flagged real event is valuable information."
+    ],
+    "plan_refs": [
+      "4.4.1",
+      "4.4.2",
+      "4.4.3",
+      "4.4.4",
+      "4.4.5",
+      "LO2"
+    ],
+    "evidence": []
+  }
+]

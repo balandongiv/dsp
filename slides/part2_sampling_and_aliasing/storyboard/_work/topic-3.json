@@ -1,0 +1,1277 @@
+[
+  {
+    "id": "rate-outline",
+    "topic": 3,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1,
+    "headline": "Choose how often to measure",
+    "text": [
+      "Check the fastest motion of interest, use a clock above twice its frequency, and reduce unwanted fast motion before conversion."
+    ],
+    "labels": [],
+    "remember": "",
+    "visual": "Open the two-wave card. Place a clock comb beside the two traces with later cards at 40%.",
+    "animation": [
+      "Bring the clock comb forwards without committing to a rate and hold the two wave shapes beside it."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. This section moves from the choice of clock to the input protection it needs.",
+    "talk": [
+      "Hold the two waves in view.",
+      "One may be useful and the other unwanted.",
+      "The clock cannot choose which entered the sensor."
+    ],
+    "plan_refs": [
+      "2.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "motor-goal",
+    "topic": 3,
+    "kind": "goal",
+    "concept": "overview",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 2,
+    "headline": "The probe feels more than the motion we want.",
+    "text": [
+      "Keep motion from 0 to 400 Hz.",
+      "The motor hums at 100 Hz and the probe also feels a 1,800 Hz rattle."
+    ],
+    "labels": [
+      "Hum",
+      "Rattle",
+      "Combined",
+      "Stored dots"
+    ],
+    "remember": "Choose what to keep before deciding how to record it.",
+    "visual": "Four strips cover 0–20 ms with matched relative amplitude axes. Hum unit amplitude, rattle at 0.38, then their sum and its recorded dots.",
+    "animation": [
+      "Draw the slow blue hum and the 0–400 Hz target badge together above the upper strip. [Text 1]",
+      "Draw the smaller rapid amber rattle, then add the two traces point by point in the third strip. [Text 2]",
+      "Drop clock marks onto the sum and copy only their heights to the fourth strip. [Remember]"
+    ],
+    "controls": "Rate 1,000–20,000 samples/s, start 1,000. Hum, Rattle, Combined, Stored dots, All, Overlay.",
+    "data": "Simulated motor, cosines at zero phase, 0.38 times hum amplitude as specified in the brief",
+    "rationale": "From deck slide 4. The four views establish what the sensor feels and why the desired record needs a specific front end.",
+    "talk": [
+      "The 400 Hz edge describes the measurement aim.",
+      "The 1,800 Hz component is real but unwanted in this task.",
+      "Keep this example on hand for the filter."
+    ],
+    "plan_refs": [
+      "2.3",
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rate-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "clock",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Why learn sampling rate? Heartbeat results depended on it.",
+    "text": [
+      "Researchers reduced ECGs from 1,000 readings per second.",
+      "Results agreed very well at 500 and 250. Some agreed at 100. At 50 the results were unacceptable."
+    ],
+    "labels": [
+      "Schematic",
+      "Heartbeat timing study"
+    ],
+    "remember": "",
+    "visual": "A study table has original 1,000 at the top and four blank result cells aligned with the lower rates.",
+    "animation": [
+      "Move the original recording badge down to the four tested rate rows and keep the source rate on top. [Text 1]",
+      "Fill the results from the abstract at 500, 250, 100 and 50 with distinct line patterns and labels. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E18",
+    "rationale": "New. Testing one task at different clocks shows that the choice can change what an analysis can support.",
+    "talk": [
+      "At 100 the authors found time-based results adequate, but not all kinds of results.",
+      "The result concerns their variability measures.",
+      "Define how to count a recorder's clock."
+    ],
+    "plan_refs": [
+      "2.3.1"
+    ],
+    "evidence": [
+      "E18"
+    ]
+  },
+  {
+    "id": "clock-clicks",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "clock",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "More clicks fit in a second with shorter waits.",
+    "text": [],
+    "labels": [],
+    "remember": "For a regular clock, readings per second and seconds per reading are reciprocals.",
+    "visual": "Two mechanical clickers face a clock moving through one marked second and a rack for their tickets.",
+    "animation": [
+      "Advance the wall clock through one second and deposit two tickets at equal intervals in the upper rack.",
+      "Replay that second with four evenly timed clicks below and lay the two ticket gaps beside each other. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. A click is a reading instant, one ticket represents its record and the wait between clicks maps to the sampling interval.",
+    "talk": [
+      "The shown count uses a one-second window.",
+      "Use its left endpoint and exclude its right endpoint.",
+      "The same rule scales to smaller gaps."
+    ],
+    "plan_refs": [
+      "2.3.1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sample-rate",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "clock",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Sampling rate counts readings per second.",
+    "text": [
+      "fₛ is sampling rate and Tₛ is the gap.",
+      "Tₛ = 1/fₛ. At 1,000 readings/s, Tₛ = 0.001 s = 1 ms."
+    ],
+    "labels": [
+      "Gap Tₛ",
+      "Time (ms)"
+    ],
+    "remember": "A faster clock leaves less time between readings.",
+    "visual": "Show adjacent strips at 500 and 1,000 readings/s over 0–4 ms with tick marks and a blank reciprocal line.",
+    "animation": [
+      "Carry a one-second badge above the two tick rows and label the faster row with fₛ. [Text 1]",
+      "Transfer 1,000 into the denominator and return the computed 1 ms gap to neighbouring ticks. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching clock strips",
+    "rationale": "From deck slide 10 and 30. Connecting the reciprocal to a real tick gap prepares students to change the clock in the simulation.",
+    "talk": [
+      "Use readings per second to distinguish the clock from physical cycles per second.",
+      "Both can be expressed in Hz with context.",
+      "At 2,000 readings per second the same calculation gives 0.5 ms."
+    ],
+    "plan_refs": [
+      "2.3.1",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "rate-slider",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "clock",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A faster clock places more dots on the same motion.",
+    "text": [
+      "The blue motion repeats 180 times each second.",
+      "The slider changes the recorder clock."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Relative amplitude"
+    ],
+    "remember": "Changing the clock changes the dots while the physical wave stays fixed.",
+    "visual": "Show the 180 Hz cosine on a 0–50 ms, ±1 plot with amber dots and semitransparent sample guides.",
+    "animation": [
+      "Draw the fixed blue cosine with its label while the recorder's first row of clock guides waits below. [Text 1]",
+      "Raise the 200-per-second dots, then drag towards 1,000 and show more guides fill the same interval. [Text 2]",
+      "Return to 200 while holding the blue trace unchanged and compare the two dot patterns. [Remember]"
+    ],
+    "controls": "Sampling clock 150–1,000 readings/s, start 200.",
+    "data": "Simulated unit cosine at 180 Hz",
+    "rationale": "From deck slide 2. Reuse the interactive scene as a rate experiment because it directly changes the clock while preserving the input.",
+    "talk": [
+      "The slider only controls the recording.",
+      "Avoid drawing a definitive curve through the sparse points yet.",
+      "We will return to the doubt after the birds."
+    ],
+    "plan_refs": [
+      "2.3.1",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "sample-count",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "clock",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Sample count depends on rate and duration.",
+    "text": [
+      "N = fₛ × D. N counts samples, fₛ is rate and D is duration.",
+      "1,000 readings/s × 2 s = 2,000 readings."
+    ],
+    "labels": [
+      "Duration (s)"
+    ],
+    "remember": "A longer record at the same rate adds readings with the same spacing.",
+    "visual": "Two one-second bins each contain a 1,000-reading tile and feed an empty product underneath.",
+    "animation": [
+      "Extend the time brace across both bins and carry the per-second tile and duration tag into the equation. [Text 1]",
+      "Combine the two 1,000 tiles into 2,000 and set the result over the file tray. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching regular clock, left endpoint included and right excluded",
+    "rationale": "From deck slide 11 and 30. Counting fixed-width batches distinguishes collecting for longer from taking closer-spaced readings.",
+    "talk": [
+      "Seconds cancel with per-second in the product.",
+      "At 1,000 readings per second for 3 s the count is 3,000.",
+      "These counts use a window without its final endpoint."
+    ],
+    "plan_refs": [
+      "2.3.1",
+      "2.5.2",
+      "LO1"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "nyquist-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "half-clock",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn the Nyquist frequency? A speech mode has an upper edge.",
+    "text": [
+      "G.711.1 at 8,000 values per second delivers sound up to 4,000 Hz.",
+      "At 16,000 values per second it reaches 7,000 Hz."
+    ],
+    "labels": [
+      "Schematic",
+      "Coder modes"
+    ],
+    "remember": "",
+    "visual": "Two horizontal frequency strips share a 0–8 kHz ruler with isolated coder rate cards above them.",
+    "animation": [
+      "Set the upper rate card to 8,000 and slide its reported sound limit to the 4 kHz tick. [Text 1]",
+      "Set the lower card to 16,000 and move its sound limit to 7 kHz, holding the common scale. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E19",
+    "rationale": "New. The two mode limits motivate comparing half the clock with an actual system specification.",
+    "talk": [
+      "Four thousand is half of eight thousand.",
+      "Seven thousand is less than half of sixteen thousand.",
+      "Real equipment can reserve room below its theoretical edge."
+    ],
+    "plan_refs": [
+      "2.3.2"
+    ],
+    "evidence": [
+      "E19"
+    ]
+  },
+  {
+    "id": "flipbook",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "half-clock",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "A full turn needs room for both halves.",
+    "text": [],
+    "labels": [],
+    "remember": "Half the clock speed marks the sampling edge.",
+    "visual": "A paper flipbook shows a wheel card with one striped spoke and positions at 0°, 180° and 360°.",
+    "animation": [
+      "Stack the starting wheel card, then raise the opposite-facing card above it and mark one half-turn.",
+      "Return the spoke to its original position on the following card and mark the two card gaps across one turn. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. The pages represent readings, the spoke a recurring state and each half turn the gap at the boundary.",
+    "talk": [
+      "Two gaps per turn describe the edge.",
+      "Whether the pages reveal the motion depends on what phase they catch.",
+      "The next equality example shows the trap."
+    ],
+    "plan_refs": [
+      "2.3.2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "nyquist",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "half-clock",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Nyquist frequency equals half the recorder clock.",
+    "text": [
+      "fₙ = fₛ/2. fₙ is the Nyquist frequency and fₛ is the sampling rate.",
+      "1,000 readings/s gives fₙ = 500 Hz."
+    ],
+    "labels": [
+      "Frequency (Hz)"
+    ],
+    "remember": "Keep the desired band below the half-clock boundary.",
+    "visual": "Lay out a 0–1,000 frequency ruler with a hinged halfway pointer and a separate clock badge.",
+    "animation": [
+      "Slide the clock badge over the ruler and fold its length in half to mark the boundary with fₙ. [Text 1]",
+      "Move 1,000 into the equation, then settle the calculated 500 Hz tag at the midpoint. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching clock and frequency ruler",
+    "rationale": "From deck slide 13 and 30. The midpoint gives a calculable boundary without claiming useful operation right on it.",
+    "talk": [
+      "At 44.1 thousand readings per second the limit is 22.05 kHz.",
+      "Equipment specifications can give a smaller usable band.",
+      "Next test what happens at equality."
+    ],
+    "plan_refs": [
+      "2.3.2",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "theorem-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "band-rule",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn the sampling theorem? It gives conditions for recovery.",
+    "text": [
+      "Shannon's theorem uses a signal limited in frequency.",
+      "With limit W, its values at intervals of 1/(2W) seconds determine the signal under the theorem's conditions."
+    ],
+    "labels": [
+      "Schematic",
+      "Spacing 1/(2W) s"
+    ],
+    "remember": "",
+    "visual": "A theorem card has a frequency-edge ruler above it and an ideal row of unfilled, equally spaced markers below.",
+    "animation": [
+      "Draw the W marker across the ruler and shade only the region on its lower side. [Text 1]",
+      "Extend a brace between neighbouring marks and move the theorem's spacing expression onto it. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E20",
+    "rationale": "New. The original theorem gives a reason to know both the signal's frequency limit and the clock's gap.",
+    "talk": [
+      "W is the edge in Shannon's notation.",
+      "Shannon's spacing uses a limit W without a component at that edge. We teach the strict condition fₛ > 2B for the band we want.",
+      "An edge tone and a real filter both deserve care."
+    ],
+    "plan_refs": [
+      "2.3.3"
+    ],
+    "evidence": [
+      "E20"
+    ]
+  },
+  {
+    "id": "swing-flash",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "band-rule",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Flashes can catch a swing only at its centre.",
+    "text": [],
+    "labels": [],
+    "remember": "Exactly two readings per cycle can miss a repeating movement.",
+    "visual": "Draw a child's empty swing as a pendulum, with a flash lamp facing the centre position.",
+    "animation": [
+      "Set the swing moving symmetrically, then flash only at its centre crossings and retain their matching snapshots.",
+      "Illuminate continuously in slow motion and trace the full excursion on both sides while the old snapshots remain. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "From deck slide 14. The swing position is amplitude, one round trip is a cycle and the flash is the measurement clock.",
+    "talk": [
+      "The two centre crossings happen in opposite directions.",
+      "A still flash can hide the direction.",
+      "A sinusoid at this phase can give one row of zeros."
+    ],
+    "plan_refs": [
+      "2.3.3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "band-rule",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "band-rule",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "The sampling theorem requires a frequency limit.",
+    "text": [
+      "B is the highest signal frequency. Choose fₛ > 2B, where fₛ is the sampling rate.",
+      "For B = 400 Hz, choose above 800 readings/s."
+    ],
+    "labels": [
+      "Band edge B"
+    ],
+    "remember": "The ideal recovery claim requires a band-limited signal and regular samples.",
+    "visual": "A band ruler runs from 0 to 400 Hz above a clock ruler marked 0–1,000 readings/s.",
+    "animation": [
+      "Draw the 400 Hz edge and carry B down to a doubled bracket on the clock ruler. [Text 1]",
+      "Transfer 400 and 2 into the comparison, then move the chosen clock marker strictly beyond 800. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching 400 Hz band edge",
+    "rationale": "From deck slide 14 and 30. Two aligned scales separate the physical band from the clock required to represent it.",
+    "talk": [
+      "The theorem is an ideal recovery result given its conditions.",
+      "Real signals are rarely exactly band-limited.",
+      "Extra margin gives a physical filter room to work."
+    ],
+    "plan_refs": [
+      "2.3.3",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "equality",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "band-rule",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "At equality the clock can catch only zeros.",
+    "text": [
+      "A 400 Hz sine read at 800 readings/s lands on zero crossings at phase 0°.",
+      "A different phase moves the sample heights."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Relative amplitude"
+    ],
+    "remember": "Use fₛ > 2B so an edge tone can survive an unknown phase.",
+    "visual": "On 0–10 ms and ±1 draw a 400 Hz sine with ticks 1.25 ms apart.",
+    "animation": [
+      "Plant yellow dots at the zero crossings for phase zero, holding the sine excursions fully visible. [Text 1]",
+      "Sweep phase to 90° and show the dots reach alternating extrema without moving the ticks. [Text 2] [Remember]"
+    ],
+    "controls": "Phase 0–90°, start 0°.",
+    "data": "Simulated sine at 400 Hz and clock at 800 readings/s.",
+    "rationale": "From deck slide 14 and 29. The zero-crossing counterexample establishes why the strict design inequality matters.",
+    "talk": [
+      "At sample n the phase is πn plus starting phase.",
+      "For phase zero, the sine is zero at every recorded time.",
+      "At 90°, the samples alternate at the two extremes, illustrating why the sampled amplitude depends on phase at equality."
+    ],
+    "plan_refs": [
+      "2.3.3",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "under-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "sparse",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn undersampling? A fall detector lost performance with fewer readings.",
+    "text": [
+      "Tests on public motion data showed a drop below about 10–15 values per second.",
+      "The authors found 20 can be enough for their detector."
+    ],
+    "labels": [
+      "Schematic",
+      "Tested detector"
+    ],
+    "remember": "",
+    "visual": "A 0–25 readings/s ruler has a bracket lane for the reported drop region and a separate marker at 20.",
+    "animation": [
+      "Move a test marker from 20 toward the 10–15 range and attach the observed performance warning there. [Text 1]",
+      "Return a separate recommendation token to 20 and keep the original test-region bracket visible. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E21",
+    "rationale": "New. The tests show a useful boundary depends on the task and data rather than on a single mandatory rate.",
+    "talk": [
+      "The study used existing public records.",
+      "Its authors tried a neural network.",
+      "A drawing of fast voltage motion makes the underlying risk visible."
+    ],
+    "plan_refs": [
+      "2.3.4"
+    ],
+    "evidence": [
+      "E21"
+    ]
+  },
+  {
+    "id": "slow-glances",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "sparse",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A few glances miss a runner's in-between moves.",
+    "text": [],
+    "labels": [],
+    "remember": "When readings are too far apart, fast changes can escape the record.",
+    "visual": "A runner moves between balance marks and a shutter reveals their position at marked clock events.",
+    "animation": [
+      "Lift the shutter briefly at two distant clock marks and pin a sketch of each captured pose below.",
+      "Pull back the foreground screen to reveal the turns that took place between the two poses. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Poses are readings, shutter openings are clock ticks and turns are changes missed by sparse timing.",
+    "talk": [
+      "Real runners can have very irregular motion.",
+      "That makes a general rate harder to choose.",
+      "Start by identifying what change matters for the task."
+    ],
+    "plan_refs": [
+      "2.3.4"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "undersampling",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "sparse",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Undersampling uses a clock too slow for the signal.",
+    "text": [
+      "A desired 400 Hz component needs a clock above 800 readings/s.",
+      "At 600 readings/s, fₙ is only 300 Hz."
+    ],
+    "labels": [
+      "Desired edge",
+      "Clock boundary"
+    ],
+    "remember": "Undersampling can change the apparent motion as well as miss detail.",
+    "visual": "Place a desired 400 Hz tag and a movable half-clock boundary on a 0–500 Hz ruler.",
+    "animation": [
+      "Place the desired band tag at 400 and double it into an 800 readings-per-second minimum marker. [Text 1]",
+      "Halve the teaching clock of 600 and slide the resulting 300 Hz boundary left of the desired tag. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching rate and band",
+    "rationale": "New. The comparison gives students a way to diagnose a clock's insufficiency before inspecting a suspicious trace.",
+    "talk": [
+      "Four hundred is part of the band we want.",
+      "Six hundred looks large until we compare its half.",
+      "Slow loggers illustrate a different practical purpose."
+    ],
+    "plan_refs": [
+      "2.3.4",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "solar",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "sparse",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 2.5,
+    "headline": "A slow solar logger misses quick inverter ripple.",
+    "text": [
+      "Cloud drift and ripple both change the voltage.",
+      "A minute-average record cannot establish the switching ripple."
+    ],
+    "labels": [
+      "Cloud drift",
+      "Inverter ripple",
+      "Bus voltage",
+      "Logger"
+    ],
+    "remember": "Use a suitable faster measurement when the fast ripple is the question.",
+    "visual": "Four 0–1 screen-span strips show cloud drift, rapid ripple, weighted sum and sparse logger display with relative voltage on matching vertical rulers.",
+    "animation": [
+      "Run the blue slow drift and amber fast ripple separately; add copies into the third strip. [Text 1]",
+      "Place sparse logger markers below, distinguish them from minute averages in the caption, then overlay the traces and increase marker density. [Text 2] [Remember]"
+    ],
+    "controls": "Display density 5–185 dots, start 5. Cloud, Ripple, Bus, Logger, All, Overlay.",
+    "data": "Simulated 0.62 drift plus 0.38 ripple, display density is illustrative",
+    "rationale": "From deck slide 6 and 26. The paired time scales connect the clock limitation to a measurement goal that may differ from the logger's usual purpose.",
+    "talk": [
+      "Sparse dots illustrate timing, while a minute-average logger also averages over time.",
+      "Minute-average data support no switching-harmonic inference.",
+      "A separate high-rate measurement needs a safety-rated differential probe and isolated digitiser supplied by qualified staff."
+    ],
+    "plan_refs": [
+      "2.3.4",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "over-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "fast-clock",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn oversampling? More readings can improve resolution.",
+    "text": [
+      "Analog Devices calculated 2,000 to 10,000 readings/s followed by filtering.",
+      "With suitable broadband random variation, the gain was about 1 bit."
+    ],
+    "labels": [
+      "Schematic",
+      "Manufacturer calculation"
+    ],
+    "remember": "",
+    "visual": "Two calculator cards show the input rate and an attached digital filter block, with a result cell beyond.",
+    "animation": [
+      "Slide the two rate tags into the manufacturer calculation and connect its higher-rate path to the filter block. [Text 1]",
+      "Move the variation condition above the filter and then open the result cell showing about one bit. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E22",
+    "rationale": "New. The calculation motivates the technique while keeping the required conditions next to the result.",
+    "talk": [
+      "The input in the calculation is a 1,000 Hz signal.",
+      "The result comes from a model calculation.",
+      "It assumes broadly spread random variation."
+    ],
+    "plan_refs": [
+      "2.3.5"
+    ],
+    "evidence": [
+      "E22"
+    ]
+  },
+  {
+    "id": "coin-weights",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "fast-clock",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "Several nearby balance readings can steady an estimate.",
+    "text": [],
+    "labels": [],
+    "remember": "Extra readings may improve a combined estimate when small random differences vary between them.",
+    "visual": "One package sits on a scale with a pointer that jitters and a row of four result slips.",
+    "animation": [
+      "Hold the package still and catch four modest pointer differences on individual slips at consecutive looks.",
+      "Slide the slips towards a shared middle mark, retaining the original slips as light outlines. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Pointer looks represent close samples, small jitter represents input variation and the shared mark represents averaging.",
+    "talk": [
+      "A fixed offset would shift every slip together.",
+      "Real averaging can blur a changing quantity if the window is too wide.",
+      "Use the idea only where the signal is nearly steady across that window."
+    ],
+    "plan_refs": [
+      "2.3.5"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "oversampling",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "fast-clock",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Oversampling reads faster than the signal needs.",
+    "text": [
+      "With suitable small random variation, averaging four times as many readings can give about one extra bit of resolution."
+    ],
+    "labels": [
+      "Close readings",
+      "Combined estimate"
+    ],
+    "remember": "Extra readings alone leave the converter's step unchanged.",
+    "visual": "Over a short, nearly steady voltage segment show four closely spaced samples alternating around a level boundary.",
+    "animation": [
+      "Add three extra clock ticks inside the normal reading window and move their dots to the small simulated variations.",
+      "Gather the four values into a single averaging bracket and show an intermediate estimate between levels. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching jitter crossing a voltage threshold, conceptual averaging",
+    "rationale": "New. The shape shows why averaging can use differing codes, and why repeating an unchanged code cannot add voltage information.",
+    "talk": [
+      "About one bit per fourfold increase is a conditional rule.",
+      "If readings all land at the same code, this example gains nothing.",
+      "A delta-sigma input generally still needs simple analogue protection."
+    ],
+    "plan_refs": [
+      "2.3.5",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "alias-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "false-motion",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 2,
+    "headline": "Why learn aliasing? A satellite tide appeared to last 62.1 days.",
+    "text": [
+      "TOPEX and Jason revisited a place every 9.9156 days.",
+      "A main tide repeating about every 12.4 hours appeared as 62.1 days.",
+      "Tide models correct this known alias."
+    ],
+    "labels": [
+      "Schematic",
+      "Satellite passes"
+    ],
+    "remember": "",
+    "visual": "An orbit inset sits above a visit ruler in days with only the stated interval and apparent-period badges.",
+    "animation": [
+      "Move a satellite icon past a fixed point twice and attach the repeat interval to the matching passes. [Text 1]",
+      "Move the short physical-period tag beside the apparent-period report tag and bracket the contrast. [Text 2]",
+      "Reveal the tide-model correction label alongside the report without inventing a recovered map. [Text 3]"
+    ],
+    "controls": "",
+    "data": "E23",
+    "rationale": "New. The reported long apparent period makes the time-sampling ambiguity consequential in a real measurement programme.",
+    "talk": [
+      "The roughly 12.4-hour tide period is general knowledge and rounded for the screen. The 62.1 days are the reported apparent period.",
+      "The alias is known using additional tide models.",
+      "Residual errors remain in maps."
+    ],
+    "plan_refs": [
+      "2.3.6"
+    ],
+    "evidence": [
+      "E23"
+    ]
+  },
+  {
+    "id": "blinking-birds",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "false-motion",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 2.5,
+    "headline": "Two birds can look alike through a blinking eye.",
+    "text": [],
+    "labels": [
+      "180 beats/s",
+      "20 beats/s",
+      "Flash every 5 ms",
+      "Wing height"
+    ],
+    "remember": "Aliasing can make different motions share every recorded value.",
+    "visual": "An orange hummingbird and blue large bird face opposite sides of a shared wing-height guide. One eye above, 0–50 ms trace window below.",
+    "animation": [
+      "Start in darkness and flash at 0, 5, 10 ms and onward, joining each pair of equal wing heights with a yellow guide.",
+      "Open the eye continuously and run 100 times slower so nine orange beats fit inside one blue beat.",
+      "Preserve the flash dots and draw both paths through them, then lower the birds' opacity while keeping the two traces and dots sharp. [Remember]"
+    ],
+    "controls": "Blink every 5 ms or eyes open. Slow motion 0.25–2×, start 1×. Single blink step +5 ms.",
+    "data": "Simulated cosine wing heights, aligned starting phase",
+    "rationale": "From deck slide 3. The eye is the sampler, the flash is the instant, wing height is signal value and the matching dots are the shared record.",
+    "talk": [
+      "Count the equal heights at the flashes.",
+      "The body and colour would still identify a real bird.",
+      "The signal file has only the recorded heights."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "aliasing",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "false-motion",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Aliasing makes different motions give the same readings.",
+    "text": [
+      "At 200 readings/s the Nyquist frequency is 100 Hz.",
+      "A 180 Hz cosine and a 20 Hz cosine share every dot."
+    ],
+    "labels": [
+      "Time (ms)",
+      "Relative amplitude"
+    ],
+    "remember": "A slow-looking trace can come from a faster physical motion.",
+    "visual": "Reuse the birds' dots on a 0–50 ms graph with blue and orange unit cosines on ±1 and a caption lane above.",
+    "animation": [
+      "Bring the 200 clock badge under the axis and halve it into the 100 Hz boundary in the caption lane. [Text 1]",
+      "Fade in the two curves through their common dots while leaving their between-dot shapes distinct. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Simulated 180 Hz and 20 Hz zero-phase cosines",
+    "rationale": "From deck slide 17 and 18. The revealed curves give the false apparent frequency a precise meaning through equality of the observed points.",
+    "talk": [
+      "A masquerade describes our reading of the file.",
+      "The physical vibration has not slowed.",
+      "A clock-face calculation explains the shared positions."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "cosine-proof",
+    "topic": 3,
+    "kind": "method",
+    "concept": "false-motion",
+    "stage": "Apply",
+    "format": "S",
+    "minutes": 2.5,
+    "headline": "Full turns disappear from sampled cosine values.",
+    "text": [
+      "At reading n, 180/200 gives 0.9n turns.",
+      "That is n full turns minus 0.1n turns.",
+      "Cosine gives the same height for ±0.1n turns."
+    ],
+    "labels": [
+      "Reading index n",
+      "Angle in turns"
+    ],
+    "remember": "At the same instants the two zero-phase cosines agree exactly.",
+    "visual": "Show a clock face beside two point rows, an index strip 0–10, and the 180 and 20 Hz diagrams from the preceding slide.",
+    "animation": [
+      "Carry n and the frequency-to-clock ratio from the dots to the expression for 0.9n turns. [Text 1]",
+      "Rotate the pointer n full turns back towards its reference and show the equivalent endpoint at −0.1n. [Text 2]",
+      "Reflect it to +0.1n on the other side of the horizontal axis and project both endpoints to the equal cosine coordinate. [Text 3] [Remember]"
+    ],
+    "controls": "Index 0–10, start 1.",
+    "data": "Simulated 180 Hz and 20 Hz zero-phase cosines, 200 readings/s",
+    "rationale": "From deck slide 18. Removing full turns and using the even symmetry of cosine explain equality for every reading, beyond a plotted resemblance.",
+    "talk": [
+      "Cosine is the horizontal coordinate on this clock drawing.",
+      "For sine the vertical coordinates have opposite signs at these phases.",
+      "Reflecting the angles accounts for that sign flip."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "wagon-wheel",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "false-motion",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2,
+    "headline": "A filmed wheel can appear to turn backwards.",
+    "text": [
+      "A wheel turns forward 22 times per second.",
+      "At 24 frames/s it appears to turn at −2 turns/s."
+    ],
+    "labels": [
+      "Real wheel",
+      "Filmed wheel",
+      "Time (ms)"
+    ],
+    "remember": "The backward motion comes from the spacing of film frames.",
+    "visual": "Two rotors with a marked spoke above 0–250 ms strips show actual spoke height and sampled dots on matched ±1 rulers.",
+    "animation": [
+      "Turn the true wheel clockwise at 22 turns/s in slow motion and trace the real spoke height below. [Text 1]",
+      "At 24 frames/s move the filmed wheel one frame at a time, highlighting the small reverse angular displacement. [Text 2]",
+      "Raise the camera rate toward 240 and show the smaller forward displacements with the actual wheel unchanged. [Remember]"
+    ],
+    "controls": "Camera 24–240 frames/s, start 24. Real, Filmed, Overlay.",
+    "data": "Simulated 22 turn/s wheel with one marked spoke",
+    "rationale": "From deck slide 7. A direction reversal gives students a second visible consequence of equal sample positions under different motions.",
+    "talk": [
+      "Clockwise is positive here.",
+      "Twenty-two forward minus twenty-four is minus two apparent turns per second.",
+      "Film frames are samples and the example concerns those frames."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "folding",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "false-motion",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 2,
+    "headline": "Folding puts the apparent frequency below the clock boundary.",
+    "text": [
+      "fₐ = |f − k fₛ|. f is input, fₛ is clock, k is an integer.",
+      "Choose k so fₐ lies from 0 to fₛ/2."
+    ],
+    "labels": [
+      "Input frequency",
+      "Apparent frequency"
+    ],
+    "remember": "Find the nearest whole multiple of the clock before taking the distance.",
+    "visual": "An accordion ruler spans 0–2,500 Hz with creases every 500 Hz and clock ticks every 1,000 Hz.",
+    "animation": [
+      "Mark the input and its nearest clock multiple, drawing the distance arrow while the symbols enter the formula. [Text 1]",
+      "Fold the ruler at the half-clock creases until the arrow lands in the 0–500 Hz range. [Text 2] [Remember]"
+    ],
+    "controls": "Input 100–2,400 Hz, start 900. Clock fixed at 1,000 readings/s.",
+    "data": "Teaching frequency ruler",
+    "rationale": "From deck slide 19 and 30. The nearest multiple and distance arrows turn the mechanical folding picture into a method.",
+    "talk": [
+      "A negative difference becomes a positive frequency magnitude.",
+      "The rule leaves a boundary tie at the same magnitude.",
+      "The following calculations put numbers on those arrows."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "folding-calculations",
+    "topic": 3,
+    "kind": "method",
+    "concept": "false-motion",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2.5,
+    "headline": "One distance rule works for each clock setting.",
+    "text": [
+      "180 at 200: |180 − 200| = 20 Hz.",
+      "900 at 1,000: |900 − 1,000| = 100 Hz.",
+      "1,800 at 1,000: |1,800 − 2,000| = 200 Hz.",
+      "1,800 at 5,000: |1,800 − 0| = 1,800 Hz."
+    ],
+    "labels": [
+      "Input Hz",
+      "Clock readings/s"
+    ],
+    "remember": "Unwanted fast motion can appear inside the desired band.",
+    "visual": "Four stacked rulers each span just beyond the nearest clock tick and retain their own labelled Hz scale.",
+    "animation": [
+      "Align 180 with the 200 tick in the first strip and shorten the distance arrow to 20 Hz. [Text 1]",
+      "Align 900 with the 1,000 tick in the second strip and carry back the 100 Hz result. [Text 2]",
+      "Move the third arrow to the nearest clock multiple at 2,000, then land its 200 Hz result inside the motor band. [Text 3]",
+      "Point the final arrow towards zero, keeping 1,800 Hz below the new 2,500 Hz boundary. [Text 4] [Remember]"
+    ],
+    "controls": "",
+    "data": "Teaching cosine input frequencies and clock settings",
+    "rationale": "From deck slide 20. The same interference at two clocks gives the class a controlled comparison of what the calculation does.",
+    "talk": [
+      "The nearest multiple can be zero.",
+      "At 1,000 the motor's rattle lands inside the desired band.",
+      "At 5,000 it is separately represented and still unwanted in this measurement."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "longer-record",
+    "topic": 3,
+    "kind": "limits",
+    "concept": "false-motion",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Recording longer keeps the same spacing between dots.",
+    "text": [
+      "At 200 readings/s, a 180 Hz cosine still looks like 20 Hz."
+    ],
+    "labels": [
+      "Time (s)",
+      "Relative amplitude"
+    ],
+    "remember": "More readings at the same slow clock preserve the same ambiguity.",
+    "visual": "Over 0–0.25 s and ±1 draw the fixed source and apparent cosine with a duration mask starting at 0.05 s.",
+    "animation": [
+      "Reveal 0.05 s of the equal dots and keep both candidate source paths under their shared markers. [Text 1]",
+      "Extend the mask as far as 0.25 s, revealing more equal dots while the 5 ms gap brace stays fixed. [Remember]"
+    ],
+    "controls": "Duration 0.05–0.25 s, start 0.05; clock fixed at 200 readings/s.",
+    "data": "Simulated cosine pair and clock",
+    "rationale": "From deck slide 12 and 29. Keeping the gap fixed isolates why duration can improve count without changing clock ambiguity.",
+    "talk": [
+      "A duration increase gives five times as many readings here.",
+      "A slow solar logger still cannot reveal rapid ripple by waiting a year.",
+      "Protect the input if it must be measured with this clock."
+    ],
+    "plan_refs": [
+      "2.3.6",
+      "2.3.1",
+      "LO3"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "filter-why",
+    "topic": 3,
+    "kind": "why",
+    "concept": "protection",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.5,
+    "headline": "Why learn anti-aliasing filters? Fast vibration can appear inside the useful band.",
+    "text": [
+      "A digital vibration sensor at 4,000 readings/s can show a 3 kHz vibration at 1 kHz.",
+      "The maker warns that false readings can enter the useful band."
+    ],
+    "labels": [
+      "Schematic",
+      "Input 3 kHz",
+      "Output 1 kHz"
+    ],
+    "remember": "",
+    "visual": "A reported sensor signal path sits over two separate frequency rulers labelled input and output.",
+    "animation": [
+      "Bring a 3 kHz token to the sensor running at 4,000 readings per second and place its apparent 1 kHz token below. [Text 1]",
+      "Highlight the output band edge at 1 kHz and stop with the warning beside the marker. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E24",
+    "rationale": "New. A false reading within a useful band shows why specifying only that band leaves a practical problem.",
+    "talk": [
+      "The example uses the frequency distance 4 − 3 = 1 kHz.",
+      "The article warns about readings, with no reported machine failure.",
+      "The next scene puts prevention before capture."
+    ],
+    "plan_refs": [
+      "2.3.7"
+    ],
+    "evidence": [
+      "E24"
+    ]
+  },
+  {
+    "id": "dance-door",
+    "topic": 3,
+    "kind": "analogy",
+    "concept": "protection",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1,
+    "headline": "A doorman screens fast dancers before the photo.",
+    "text": [],
+    "labels": [],
+    "remember": "Reduce unwanted fast motion before the recorder takes its readings.",
+    "visual": "Draw slow dancers and fast dancers approaching a doorway, with a photographer and snapshot tray inside.",
+    "animation": [
+      "Send both groups towards the entrance and draw slower and faster cadence marks by their feet.",
+      "Route most fast dancers away at the door, then flash and preserve the resulting group in the snapshot tray. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "New. Dancers represent components, cadence is frequency, the doorman is the input filter and the flash is the capture clock.",
+    "talk": [
+      "A doorman can reject individuals completely.",
+      "A real filter usually weakens a range of frequencies gradually.",
+      "The photographer still determines the moments recorded."
+    ],
+    "plan_refs": [
+      "2.3.7"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "filter-definition",
+    "topic": 3,
+    "kind": "definition",
+    "concept": "protection",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "An anti-aliasing filter reduces fast motion before conversion.",
+    "text": [
+      "Keep the desired 0–400 Hz band.",
+      "Weaken the 1,800 Hz rattle before the ADC can turn it into a false low frequency."
+    ],
+    "labels": [
+      "Desired band",
+      "Unwanted rattle"
+    ],
+    "remember": "Put analogue protection ahead of the original converter clock.",
+    "visual": "A 0–2,000 Hz input ruler and a low-pass response, with a separate converter block to the right.",
+    "animation": [
+      "Carry the desired band marker along the tall part of the response and restore its arrow height near the converter. [Text 1]",
+      "Move the rattle marker to 1,800 Hz, shorten it under the low response and send only the remaining arrow onward. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Simulated motor and conceptual analogue response",
+    "rationale": "From deck slide 23 and 30. The filter's position and changing response link the analogy to a physical ordering constraint.",
+    "talk": [
+      "The filter attenuates rather than rewrites frequency.",
+      "Choose the useful band and verify what suppression is achieved around the unwanted component.",
+      "Part 7 teaches digital filter design."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "transition-room",
+    "topic": 3,
+    "kind": "method",
+    "concept": "protection",
+    "stage": "Apply",
+    "format": "V",
+    "minutes": 2,
+    "headline": "A real filter needs room to reduce fast motion.",
+    "text": [
+      "With B = 400 Hz and fₛ = 1,000 readings/s, fₙ = 500 Hz.",
+      "The gap fₙ − B is 100 Hz."
+    ],
+    "labels": [
+      "Band edge B",
+      "Nyquist frequency fₙ"
+    ],
+    "remember": "A larger gap can ease the filter transition.",
+    "visual": "A 0–1,200 Hz ruler shows a fixed 400 Hz band edge and a moving 400–1,200 Hz half-clock marker.",
+    "animation": [
+      "Fix the desired edge at 400, carry the 1,000 clock badge into a halve operation and set the 500 Hz marker. [Text 1]",
+      "Pull a 100 Hz brace between the edge and marker, then slide the clock to show the brace change. [Text 2] [Remember]"
+    ],
+    "controls": "Clock 800–2,400 readings/s, start 1,000.",
+    "data": "Teaching band and clock, schematic response",
+    "rationale": "From deck slide 15. The horizontal gap puts a visible quantity behind the real-filter requirement.",
+    "talk": [
+      "B marks the highest desired frequency and fₙ is half the recorder clock.",
+      "This gap is a simple design guide.",
+      "Verify the response and attenuation in the frequencies that would fold into the desired band."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "motor-filter",
+    "topic": 3,
+    "kind": "signal",
+    "concept": "protection",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 2.5,
+    "headline": "Filtering first weakens the motor's false 200 Hz component.",
+    "text": [
+      "At 1,000 readings/s, the 1,800 Hz rattle can appear at 200 Hz.",
+      "The input filter reduces the rattle before the clock acts."
+    ],
+    "labels": [
+      "Hum",
+      "Rattle",
+      "Probe sum",
+      "Converter output"
+    ],
+    "remember": "Check the strength of the unwanted motion before accepting the stored trace.",
+    "visual": "Four matched ±1.5 relative-amplitude strips over 0–20 ms show 100 Hz hum, 1,800 Hz rattle, sum and output.",
+    "animation": [
+      "Run the first three strips, sample at 1,000 and highlight the 200 Hz component supported by the output dots. [Text 1]",
+      "Slide the rattle attenuation upward, draw its smaller copy upstream of the clock and update only the converter dot strip. [Text 2]",
+      "Show an overlay of the reduced input and its dots, retaining a faint outline of the original sum. [Remember]"
+    ],
+    "controls": "Clock 1,000–20,000 readings/s, start 1,000. Rattle attenuation 0–40 dB, start 0. Four track toggles and overlay. Set simulated playback 0.1–1.5×, start 0.5×.",
+    "data": "Simulated 100 Hz hum and 1,800 Hz rattle at 0.38 times hum amplitude, independently varied front-end attenuation",
+    "rationale": "From deck slide 4 and 23. Repeating the initial four tracks locates the only stage where the 1,800 Hz rattle is still distinct from 200 Hz motion at the chosen clock.",
+    "talk": [
+      "The filter setting is illustrative rather than a universal requirement.",
+      "At higher rates the rattle can appear at its own frequency.",
+      "The objective remains the 0–400 Hz band."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "LO2"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "software-limit",
+    "topic": 3,
+    "kind": "limits",
+    "concept": "protection",
+    "stage": "Evaluate",
+    "format": "V",
+    "minutes": 2,
+    "headline": "Software cannot identify the original from aliased samples alone.",
+    "text": [
+      "A 100 Hz digital low-pass filter passes the apparent 20 Hz component.",
+      "Prevent the ambiguity at the input."
+    ],
+    "labels": [
+      "Input 180 Hz",
+      "Captured 20 Hz",
+      "Digital filter"
+    ],
+    "remember": "After capture, the same stored numbers can support multiple physical explanations.",
+    "visual": "Two schematic paths share a 180 Hz input, one protected before capture and one filtered after capture.",
+    "animation": [
+      "Move the unprotected input through the 200 readings-per-second clock and let the resulting 20 Hz tile pass the digital filter. [Text 1]",
+      "On the second path, attenuate the 180 Hz tile upstream of the clock and show the smaller false component downstream. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Simulated 180 Hz input and illustrative filters",
+    "rationale": "From deck slide 21 and 29. Comparing the order of the same operations shows when the unwanted component stops being identifiable from the data alone.",
+    "talk": [
+      "The digital filter sees a supported 20 Hz component in its pass region.",
+      "Outside information can sometimes identify a known interferer.",
+      "From the stored sequence alone, removal cannot recover the original unique source."
+    ],
+    "plan_refs": [
+      "2.3.7",
+      "2.3.6",
+      "LO2"
+    ],
+    "evidence": []
+  }
+]

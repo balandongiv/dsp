@@ -1,0 +1,547 @@
+[
+ {
+  "topic": 2,
+  "id": "why-crest",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "I",
+  "minutes": 1.15,
+  "headline": "Why learn crest factor? A bearing’s peak can grow faster than its level.",
+  "text": [
+   "A laboratory study of 11 bearings used peak divided by RMS as a bearing sign.",
+   "It may fall in late damage.",
+   "Crest factor helps distinguish a tall peak from a generally stronger vibration."
+  ],
+  "labels": [
+   "Laboratory study",
+   "11 bearings",
+   "Schematic"
+  ],
+  "visual": "Schematic bearing cross-section with the reported laboratory scope beside it. Moves: the shaft rotates clockwise steadily and the cage carries eight balls more slowly around it.",
+  "animation": [
+   "[Text 1] The inner race turns as its balls roll past the fixed housing so students locate the rotating part whose vibration is summarised.",
+   "[Text 2] The cage keeps revolving at the same pace as students read the reported possibility of a late fall.",
+   "[Text 3] The shaft and cage continue together while the report comparison stays fixed, helping students connect the ratio with peak prominence."
+  ],
+  "controls": "",
+  "data": "E4; lab use and reported caveat",
+  "rationale": "The study shows the peak-to-level comparison is used in practice without making its change a universal diagnosis.",
+  "talk": [
+   "The peak is absolute magnitude here.",
+   "The paper reports a tendency with deterioration and a possible later fall.",
+   "Our next two windows hold the level fixed."
+  ],
+  "plan_refs": [
+   "5.2.1"
+  ],
+  "evidence": [
+   "E4"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 2,
+  "id": "group-height",
+  "kind": "analogy",
+  "concept": "peak-ratios",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.15,
+  "headline": "The tallest person can stand out by different amounts.",
+  "text": [
+   "Two groups share the same reference height."
+  ],
+  "labels": [
+   "Reference mark",
+   "Tallest head"
+  ],
+  "visual": "Two walking groups pass the same horizontal height guide. Moves: both groups walk left to right at the same pace while their head heights bob gently with each stride.",
+  "animation": [
+   "[Text 1] The groups walk under the same reference as their tallest heads clear it by different amounts, so students see the role of the shared baseline.",
+   "[Remember] Their next strides carry the groups past a second sightline, so students compare each maximum against the same height."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Tallest head maps to absolute peak, reference height to a magnitude summary and the two labels to comparison scales.",
+  "talk": [
+   "Relative height is the picture of the ratio.",
+   "The reference is drawn here. In a record we calculate it.",
+   "A person’s height is positive. Samples need magnitudes first."
+  ],
+  "plan_refs": [
+   "5.2.1"
+  ],
+  "evidence": [],
+  "remember": "Crest factor asks how large the biggest magnitude is relative to RMS."
+ },
+ {
+  "topic": 2,
+  "id": "crest-definition",
+  "kind": "definition",
+  "concept": "peak-ratios",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.9,
+  "headline": "Crest factor divides absolute peak by RMS.",
+  "text": [
+   "A: 2.83 ÷ 2.00 = 1.41. B: 4.00 ÷ 2.00 = 2.00.",
+   "The ratio has no unit."
+  ],
+  "labels": [
+   "Peak",
+   "RMS"
+  ],
+  "visual": "A and B on ±4 m/s², with eight-sample frames and a ratio beneath each. Moves: A’s marked shaft completes one clockwise rotation per eight display beats as both records feed left one stem per beat.",
+  "animation": [
+   "[Text 1] A and B fill together and their maxima and RMS values travel into separate fractions, so students see the different numerators.",
+   "[Text 2] Each quotient travels back beside the full window while the recorder starts a new pass, showing the acceleration units cancel.",
+   "[Remember] Their guides rise again during replay so students see a larger relative peak even when RMS matches."
+  ],
+  "controls": "",
+  "data": "synthetic: shared A and B, values rounded after calculation",
+  "rationale": "Fixed denominators show why B’s relatively isolated peaks increase the result.",
+  "talk": [
+   "Remove offset before this comparison of vibration swing sizes.",
+   "Use nonzero RMS. An all-zero trace has an undefined ratio.",
+   "One isolated sample can determine the numerator.",
+   "The ratio is undefined for an all-zero window. Remove an offset before comparing oscillations."
+  ],
+  "plan_refs": [
+   "5.2.1",
+   "LO1",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "High crest factor means a large peak relative to this record’s RMS."
+ },
+ {
+  "topic": 2,
+  "id": "crest-signal",
+  "kind": "signal",
+  "concept": "peak-ratios",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.45,
+  "headline": "The same crest factor can conceal different sample patterns.",
+  "text": [
+   "B and C both have a 4.00 m/s² absolute peak and 2.00 m/s² RMS.",
+   "Both crest factors are 2.00."
+  ],
+  "labels": [
+   "B two impacts",
+   "C one-sided",
+   "Sample index",
+   "Acceleration m/s²"
+  ],
+  "visual": "B and C on matching ±4 m/s² scales beside live complete-window peak, RMS and ratio. Moves: the two records feed left one stem per beat while the pattern cursor travels right through the saved frames.",
+  "animation": [
+   "[Text 1] The streams fill with different patterns and their peak and RMS guides align at the completed windows.",
+   "[Text 2] The matched guide values flow into both fractions and return equal ratios while the cursors cross their different shapes.",
+   "[Remember] The records replay together so students can see the ratio preserve neither polarity distribution nor order."
+  ],
+  "controls": "",
+  "data": "synthetic: shared B and C",
+  "rationale": "The equality shows exactly what this ratio omits before introducing other choices of denominator.",
+  "talk": [
+   "Both share their peak magnitude and level.",
+   "C has several intermediate swings that B lacks.",
+   "Another ratio can emphasise that difference."
+  ],
+  "plan_refs": [
+   "5.2.1",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "Crest factor hides differences in timing and distribution when peak and RMS match."
+ },
+ {
+  "topic": 2,
+  "id": "why-other-ratios",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.2,
+  "headline": "Why learn other ratios? One motor study compared their responses.",
+  "text": [
+   "For the motors tested, shape factor reacted least to stray impulses.",
+   "It was 1.25–1.27 in a healthy motor and over 1.3 in the critical state.",
+   "Compare ratios because they respond differently to stray impulses."
+  ],
+  "labels": [
+   "Ultrasound study",
+   "Healthy",
+   "Critical",
+   "Schematic"
+  ],
+  "visual": "Schematic running motor beside fixed ultrasound-study comparisons. Moves: its shaft and cooling fan rotate clockwise at a constant illustrative pace.",
+  "animation": [
+   "[Text 1] The fan turns as the shaft passes the same reference point, so students identify the motor whose ratios were compared.",
+   "[Text 2] The rotor keeps turning evenly as students read the two reported conditions beside it.",
+   "[Text 3] The shaft completes another turn against the unchanged report markers, so students see why ratio choice matters for stray impulses."
+  ],
+  "controls": "",
+  "data": "E33; ultrasound study, changes specific to tested motors",
+  "rationale": "A real comparison motivates changing the reference in a ratio without treating the reported values as alarm thresholds.",
+  "talk": [
+   "The paper discusses all four ratios.",
+   "These are measured ultrasound features for the study motors.",
+   "The authors caution against one limit for every motor."
+  ],
+  "plan_refs": [
+   "5.2.2"
+  ],
+  "evidence": [
+   "E33"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 2,
+  "id": "shape-definition",
+  "kind": "definition",
+  "concept": "peak-ratios",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.4,
+  "headline": "Shape factor divides RMS by mean absolute value.",
+  "text": [
+   "For B, 2.00 ÷ 1.00 = 2.00.",
+   "Both inputs describe level."
+  ],
+  "labels": [
+   "RMS",
+   "MAV"
+  ],
+  "visual": "B on ±4 m/s² with a trailing eight-sample frame and RMS and MAV rulers. Moves: B feeds left one stem per beat and the two level guides expand after the full frame arrives.",
+  "animation": [
+   "[Text 1] The complete frame sends RMS and MAV from the two guides into the fraction, and the quotient returns beside B.",
+   "[Text 2] B runs again while both level guides follow their separate calculations, so students see why this ratio uses two summaries.",
+   "[Remember] The guides resolve to different heights after the replay fills, showing the source of the unitless ratio."
+  ],
+  "controls": "",
+  "data": "synthetic: shared B",
+  "rationale": "Students first change both quantities in a known ratio without introducing a new waveform.",
+  "talk": [
+   "RMS reflects squared magnitudes.",
+   "MAV reflects ordinary magnitudes.",
+   "The distance between them can be wide for brief large swings."
+  ],
+  "plan_refs": [
+   "5.2.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "Shape factor compares two level summaries that weight large magnitudes differently."
+ },
+ {
+  "topic": 2,
+  "id": "impulse-definition",
+  "kind": "definition",
+  "concept": "peak-ratios",
+  "stage": "Understand",
+  "format": "G",
+  "minutes": 1.4,
+  "headline": "Impulse factor divides absolute peak by mean absolute value.",
+  "text": [
+   "For B, 4.00 ÷ 1.00 = 4.00."
+  ],
+  "labels": [
+   "Peak",
+   "MAV"
+  ],
+  "visual": "B on ±4 m/s² with an amber maximum guide and blue mean magnitude guide. Moves: the stream advances left at one stem per beat and the guides update for completed eight-sample frames.",
+  "animation": [
+   "[Text 1] The two large stems enter and, once the frame fills, the amber peak and blue average travel to the fraction and send the ratio back beside B.",
+   "[Remember] The peaks sweep through again and the average follows the complete frame, so students see the ratio grows when a large peak has a low average magnitude."
+  ],
+  "controls": "",
+  "data": "synthetic: shared B",
+  "rationale": "The denominator replacement shows how zeros can lower the reference for a peak.",
+  "talk": [
+   "The peak is the same one used in crest factor.",
+   "The denominator is now MAV.",
+   "A small denominator can make the peak look more exceptional."
+  ],
+  "plan_refs": [
+   "5.2.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "A high unitless impulse factor means the largest magnitude is large relative to the average magnitude."
+ },
+ {
+  "topic": 2,
+  "id": "clearance-definition",
+  "kind": "definition",
+  "concept": "peak-ratios",
+  "stage": "Understand",
+  "format": "S",
+  "minutes": 1.8,
+  "headline": "Clearance factor uses a smaller reference for sparse impacts.",
+  "text": [
+   "Reference = square of the mean of √magnitudes.",
+   "B: two roots of 2, six zeros. Reference = (4 ÷ 8)² = 0.25 m/s².",
+   "Clearance factor = 4 ÷ 0.25 = 16.0."
+  ],
+  "labels": [
+   "Eight roots",
+   "Absolute peak"
+  ],
+  "visual": "B feeds an eight-position window above a row of square-root lengths, an area square and an absolute peak guide. Moves: B advances left at one stem per beat while the root lengths flow down from their magnitudes.",
+  "animation": [
+   "[Text 1] The stems advance under the frame and each magnitude projects to a root length, so students see which quantity is averaged before squaring.",
+   "[Text 2] After all eight arrive, the two nonzero lengths join and their average grows the area square, so students see the smaller reference.",
+   "[Text 3] The peak and area travel into the fraction and the returned ratio lands beside B while the stream restarts.",
+   "[Remember] B sweeps through the frame again and zeros leave empty root positions, showing why sparse peaks drive a high ratio."
+  ],
+  "controls": "",
+  "data": "synthetic: shared B",
+  "rationale": "The motion fixes the order of operations and makes the unusually small denominator concrete.",
+  "talk": [
+   "Take each square root first.",
+   "Square the average after dividing by eight.",
+   "All these ratios need a nonzero denominator."
+  ],
+  "plan_refs": [
+   "5.2.2",
+   "LO1"
+  ],
+  "evidence": [],
+  "remember": "High clearance factor means a large peak relative to a reference sensitive to small readings."
+ },
+ {
+  "topic": 2,
+  "id": "ratios-signal",
+  "kind": "signal",
+  "concept": "peak-ratios",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 1.65,
+  "headline": "The denominator changes how strongly the ratios separate records.",
+  "text": [
+   "A / B / C: shape 1.17 / 2.00 / 1.33.",
+   "Impulse 1.66 / 4.00 / 2.67.",
+   "Clearance 2.22 / 16.0 / 4.37."
+  ],
+  "labels": [
+   "Smooth A",
+   "Two impacts B",
+   "One-sided C",
+   "Acceleration m/s²"
+  ],
+  "visual": "Aligned A, B and C on ±4 m/s² with three pairs of ratio guides under each eight-sample window. Moves: the records feed left one sample per beat and the marked shaft synchronised with A circles clockwise once per A cycle.",
+  "animation": [
+   "[Text 1] All three frames fill, sending RMS and MAV into the shape readouts, so students see the denominator response.",
+   "[Text 2] As the records replay, the peak guides send different numerators into the impulse readouts.",
+   "[Text 3] Another completed sweep sends the square-root lengths through the clearance calculation, so students see B separate farther.",
+   "[Remember] The streams advance side by side with all ratios updating after each full frame, showing how one record can stand out by different amounts."
+  ],
+  "controls": "",
+  "data": "synthetic: shared A, B and C",
+  "rationale": "Three ratios on the same records let students judge the effect of replacing the reference.",
+  "talk": [
+   "A’s calculations use exact ±2√2 for the rounded plotted peaks.",
+   "B’s six zeros lower its references.",
+   "The largest spread in these examples does not make clearance a universal winner."
+  ],
+  "plan_refs": [
+   "5.2.2",
+   "LO2"
+  ],
+  "evidence": [],
+  "remember": "Ratios with different denominators answer different peak or level questions even on the same samples."
+ },
+ {
+  "topic": 2,
+  "id": "why-clipping",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "I",
+  "minutes": 1.2,
+  "headline": "Why learn clipping? Two sensors saw the Anchorage quake differently.",
+  "text": [
+   "At station RC01 in the 2018 magnitude 7.1 quake, the broadband sensor clipped.",
+   "The co-located strong-motion sensor recorded on scale.",
+   "Recognise clipping before trusting a measured peak."
+  ],
+  "labels": [
+   "Broadband sensor",
+   "Strong-motion sensor",
+   "Schematic"
+  ],
+  "visual": "Station RC01 schematic with both instruments on the same slab and fixed report outcomes. Moves: a side-on ground-motion illustration oscillates gently around its midpoint at a steady display pace.",
+  "animation": [
+   "[Text 1] The same schematic slab carries both instruments back and forth, so students locate the clipped sensor in the report.",
+   "[Text 2] Both instruments ride the same continuing slab motion as students read the different reported coverage.",
+   "[Text 3] The slab oscillates again while the two fixed outcomes stay in view, so students see why range matters before comparing peaks."
+  ],
+  "controls": "",
+  "data": "E38; station report, no crest ratio supplied",
+  "rationale": "A shared site isolates instrument range as the real issue students need to watch for.",
+  "talk": [
+   "These were two devices at the same site.",
+   "The report compares whether they stayed on scale.",
+   "Its connection to crest factor is our teaching calculation.",
+   "Connecting clipped peaks with crest factor is our teaching link. The station report gives no crest factor."
+  ],
+  "plan_refs": [
+   "5.2.3"
+  ],
+  "evidence": [
+   "E38"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 2,
+  "id": "doorway-limit",
+  "kind": "analogy",
+  "concept": "range",
+  "stage": "Understand",
+  "format": "M",
+  "minutes": 1.05,
+  "headline": "A low doorway hides the tops of tall hats.",
+  "text": [
+   "Several heights leave the same mark at the top."
+  ],
+  "labels": [
+   "Doorway",
+   "Hidden height"
+  ],
+  "visual": "Three striped hats roll under a low gauge beam that occludes the part above the opening. Moves: the hats advance left to right at a steady belt speed while the beam stays fixed.",
+  "animation": [
+   "[Text 1] Different hats roll under the beam and the tallest parts pass behind it, so students see unequal heights produce the same visible top.",
+   "[Remember] The hats emerge beyond the beam at their full heights, so students distinguish the true dimensions from what the opening let them observe."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "Beam sets the measurement ceiling and each tall hat stands for a sample. Occlusion illustrates lost magnitude, not physical deformation.",
+  "talk": [
+   "The beam is fixed while the hats vary.",
+   "Once both exceed it, the visible heights tie.",
+   "Actual devices can have a lower measurement boundary too."
+  ],
+  "plan_refs": [
+   "5.2.3"
+  ],
+  "evidence": [],
+  "remember": "Once a sample reaches a sensor boundary, larger true amplitudes can have the same recorded value."
+ },
+ {
+  "topic": 2,
+  "id": "clipping-definition",
+  "kind": "definition",
+  "concept": "range",
+  "stage": "Understand",
+  "format": "H",
+  "minutes": 1.7,
+  "headline": "Clipping replaces readings above or below a rail with that rail.",
+  "text": [
+   "With rails ±6 m/s²: −8, 2, 9 become −6, 2, 6 m/s²."
+  ],
+  "labels": [
+   "Upper rail +6",
+   "Lower rail −6"
+  ],
+  "visual": "Three stems on ±10 m/s², rails at ±6 and a second aligned output strip. Moves: samples feed left one per beat and the outgoing tips bend to the nearest rail only when outside their range.",
+  "animation": [
+   "The negative stem enters and its tip travels back to the lower rail as students follow the clamp.",
+   "[Text 1] The middle stem passes unchanged and the positive stem retracts to the upper rail, so students see each input map to its output.",
+   "[Remember] The three stems feed past the rails again, showing many possible input amplitudes can share the same output."
+  ],
+  "controls": "",
+  "data": "synthetic: three invented teaching readings",
+  "rationale": "Two rails and one untouched sample show which samples are altered and which are preserved.",
+  "talk": [
+   "You know clipping from Part 4. Here we apply it inside a feature window.",
+   "A rail is the allowed recording boundary.",
+   "Looking only at the capped heights cannot recover the missing part."
+  ],
+  "plan_refs": [
+   "5.2.3",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "Clipping preserves samples inside the measurement range and loses amplitude beyond either rail."
+ },
+ {
+  "topic": 2,
+  "id": "motor-clipping",
+  "kind": "before_after",
+  "concept": "range",
+  "stage": "Explore",
+  "format": "V",
+  "minutes": 2.2,
+  "headline": "At a fixed sensor rail, strong impacts can look mild.",
+  "text": [
+   "Before: RMS 4.37 m/s², crest factor 9.0.",
+   "At ±6 m/s²: RMS 2.36 m/s², crest factor 2.5."
+  ],
+  "labels": [
+   "Before",
+   "After",
+   "Acceleration m/s²",
+   "Time in s"
+  ],
+  "visual": "Synchronised strong simulated motor and capped copy on 0–1 s and ±40 m/s², with matched impact insets. Eight-ball bearing shows a fixed notch at six o’clock. Moves: slowed 30 times, the shaft turns clockwise about once in two seconds, the cage at 0.42 shaft speed and the recorder scrolls left in sample lockstep.",
+  "animation": [
+   "[Text 1] At sample 50 a cage ball crosses the six-o’clock notch and starts a ring-down on both traces, with the true side reaching full height as its window fills.",
+   "[Text 2] After 200 more samples the next ball crosses the notch and the capped tips hit the rails, so students connect the lower full-record RMS and crest factor with lost peak height.",
+   "[Remember] The paired traces continue left in synchrony as the cage delivers another pass, so students see why the capped recording still represents strong impacts."
+  ],
+  "controls": "",
+  "data": "synthetic: shared seeded strong-impact simulation before and after ±6 cap",
+  "rationale": "Aligned views let students see a lower feature value arise through measurement loss.",
+  "talk": [
+   "Both the level and ratio fall in this example.",
+   "A ratio can behave differently on other records because its denominator also changes.",
+   "Later compare the fourth-moment result as well."
+  ],
+  "plan_refs": [
+   "5.2.3",
+   "LO2",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "A falling crest factor can result from a measurement ceiling. Check for repeated samples at a rail."
+ },
+ {
+  "topic": 2,
+  "id": "peak-diagnosis-limit",
+  "kind": "limits",
+  "concept": "range",
+  "stage": "Evaluate",
+  "format": "I",
+  "minutes": 1.2,
+  "headline": "A flat top asks for an instrument check first.",
+  "text": [
+   "Compare raw samples with both stated rails before ranking the bearing condition."
+  ],
+  "labels": [
+   "Rail metadata",
+   "Repeated limit values"
+  ],
+  "visual": "Short capped motor inset, both rails and a range annotation. Moves: a bright cursor progresses right at a slow constant replay rate across repeated capped excursions.",
+  "animation": [
+   "[Text 1] The cursor moves onto repeated rail hits and leaves them at the same height, so students compare the exact values with the stated range.",
+   "[Remember] It traverses the other rail as the inset replays, so students see how matching the range changes their next check."
+  ],
+  "controls": "",
+  "data": "synthetic: same capped motor inset and simulated rail metadata",
+  "rationale": "The decision step transfers the visual clue to verification against the listed range.",
+  "talk": [
+   "Finite resolution can give ties away from rails.",
+   "A rail match across a flattened impact makes saturation plausible.",
+   "Look at distribution shape after you have checked the recorder."
+  ],
+  "plan_refs": [
+   "5.2.3",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": "Verify the measurement range before treating a low ratio as evidence of mild impacts."
+ }
+]

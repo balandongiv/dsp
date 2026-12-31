@@ -1,0 +1,238 @@
+[
+ {
+  "term": "window",
+  "words": [
+   "window",
+   "windows"
+  ]
+ },
+ {
+  "term": "sliding window",
+  "words": [
+   "sliding window",
+   "sliding windows"
+  ]
+ },
+ {
+  "term": "overlap",
+  "words": [
+   "overlap"
+  ]
+ },
+ {
+  "term": "mean",
+  "words": [
+   "mean"
+  ]
+ },
+ {
+  "term": "median",
+  "words": [
+   "median"
+  ]
+ },
+ {
+  "term": "variance",
+  "words": [
+   "variance"
+  ]
+ },
+ {
+  "term": "standard deviation",
+  "words": [
+   "standard deviation",
+   "SD"
+  ]
+ },
+ {
+  "term": "peak-to-peak",
+  "words": [
+   "peak-to-peak"
+  ]
+ },
+ {
+  "term": "RMS",
+  "words": [
+   "RMS",
+   "root mean square"
+  ]
+ },
+ {
+  "term": "mean absolute value",
+  "words": [
+   "mean absolute value",
+   "MAV"
+  ]
+ },
+ {
+  "term": "log detector",
+  "words": [
+   "log detector"
+  ]
+ },
+ {
+  "term": "MAD",
+  "words": [
+   "MAD",
+   "median absolute deviation"
+  ]
+ },
+ {
+  "term": "IQR",
+  "words": [
+   "IQR",
+   "interquartile range"
+  ]
+ },
+ {
+  "term": "crest factor",
+  "words": [
+   "crest factor"
+  ]
+ },
+ {
+  "term": "shape factor",
+  "words": [
+   "shape factor"
+  ]
+ },
+ {
+  "term": "impulse factor",
+  "words": [
+   "impulse factor"
+  ]
+ },
+ {
+  "term": "clearance factor",
+  "words": [
+   "clearance factor"
+  ]
+ },
+ {
+  "term": "clipping",
+  "words": [
+   "clipping",
+   "clipped"
+  ]
+ },
+ {
+  "term": "histogram",
+  "words": [
+   "histogram"
+  ]
+ },
+ {
+  "term": "skewness",
+  "words": [
+   "skewness"
+  ]
+ },
+ {
+  "term": "kurtosis",
+  "words": [
+   "kurtosis"
+  ]
+ },
+ {
+  "term": "outlier",
+  "words": [
+   "outlier",
+   "outliers"
+  ]
+ },
+ {
+  "term": "zero-crossing rate",
+  "words": [
+   "zero-crossing rate"
+  ]
+ },
+ {
+  "term": "TKEO",
+  "words": [
+   "TKEO",
+   "Teager-Kaiser"
+  ]
+ },
+ {
+  "term": "Hjorth activity",
+  "words": [
+   "Hjorth activity"
+  ]
+ },
+ {
+  "term": "Hjorth mobility",
+  "words": [
+   "mobility"
+  ]
+ },
+ {
+  "term": "Hjorth complexity",
+  "words": [
+   "Hjorth complexity"
+  ]
+ },
+ {
+  "term": "waveform length",
+  "words": [
+   "waveform length"
+  ]
+ },
+ {
+  "term": "slope sign changes",
+  "words": [
+   "slope sign changes",
+   "SSC"
+  ]
+ },
+ {
+  "term": "deadband",
+  "words": [
+   "deadband"
+  ]
+ },
+ {
+  "term": "Willison amplitude",
+  "words": [
+   "Willison amplitude",
+   "WAMP"
+  ]
+ },
+ {
+  "term": "Shannon entropy",
+  "words": [
+   "Shannon entropy"
+  ]
+ },
+ {
+  "term": "permutation entropy",
+  "words": [
+   "permutation entropy"
+  ]
+ },
+ {
+  "term": "autocorrelation",
+  "words": [
+   "autocorrelation"
+  ]
+ },
+ {
+  "term": "lag",
+  "words": [
+   "lag"
+  ]
+ },
+ {
+  "term": "feature",
+  "words": [
+   "feature",
+   "features"
+  ]
+ },
+ {
+  "term": "step summary",
+  "words": [
+   "step summary",
+   "step summaries"
+  ]
+ }
+]

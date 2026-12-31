@@ -1,0 +1,241 @@
+[
+ {
+  "term": "frequency",
+  "words": [
+   "frequency"
+  ]
+ },
+ {
+  "term": "period",
+  "words": [
+   "period"
+  ]
+ },
+ {
+  "term": "sinusoid",
+  "words": [
+   "sinusoid",
+   "sinusoids",
+   "sinusoidal",
+   "sine wave",
+   "sine waves"
+  ]
+ },
+ {
+  "term": "amplitude",
+  "words": [
+   "amplitude",
+   "amplitudes"
+  ]
+ },
+ {
+  "term": "phase",
+  "words": [
+   "phase"
+  ]
+ },
+ {
+  "term": "time domain",
+  "words": [
+   "time domain"
+  ]
+ },
+ {
+  "term": "frequency domain",
+  "words": [
+   "frequency domain"
+  ]
+ },
+ {
+  "term": "spectrum",
+  "words": [
+   "spectrum",
+   "spectra"
+  ]
+ },
+ {
+  "term": "fundamental frequency",
+  "words": [
+   "fundamental",
+   "fundamental frequency"
+  ]
+ },
+ {
+  "term": "harmonic",
+  "words": [
+   "harmonic",
+   "harmonics"
+  ]
+ },
+ {
+  "term": "frequency decomposition",
+  "words": [
+   "decomposition"
+  ]
+ },
+ {
+  "term": "Fourier series",
+  "words": [
+   "Fourier series"
+  ]
+ },
+ {
+  "term": "Fourier Transform",
+  "words": [
+   "Fourier Transform"
+  ]
+ },
+ {
+  "term": "Discrete Fourier Transform",
+  "words": [
+   "DFT",
+   "Discrete Fourier Transform"
+  ]
+ },
+ {
+  "term": "Fast Fourier Transform",
+  "words": [
+   "FFT",
+   "Fast Fourier Transform"
+  ]
+ },
+ {
+  "term": "frequency bin",
+  "words": [
+   "bin",
+   "bins"
+  ]
+ },
+ {
+  "term": "magnitude spectrum",
+  "words": [
+   "magnitude spectrum"
+  ]
+ },
+ {
+  "term": "phase spectrum",
+  "words": [
+   "phase spectrum"
+  ]
+ },
+ {
+  "term": "power spectrum",
+  "words": [
+   "power spectrum"
+  ]
+ },
+ {
+  "term": "power spectral density",
+  "words": [
+   "PSD",
+   "power spectral density"
+  ]
+ },
+ {
+  "term": "dominant frequency",
+  "words": [
+   "dominant frequency"
+  ]
+ },
+ {
+  "term": "band power",
+  "words": [
+   "band power"
+  ]
+ },
+ {
+  "term": "sampling frequency",
+  "words": [
+   "sampling frequency"
+  ]
+ },
+ {
+  "term": "Nyquist frequency",
+  "words": [
+   "Nyquist"
+  ]
+ },
+ {
+  "term": "frequency resolution",
+  "words": [
+   "frequency resolution"
+  ]
+ },
+ {
+  "term": "spectral leakage",
+  "words": [
+   "leakage"
+  ]
+ },
+ {
+  "term": "zero-padding",
+  "words": [
+   "zero-padding",
+   "zero padding"
+  ]
+ },
+ {
+  "term": "noise floor",
+  "words": [
+   "noise floor"
+  ]
+ },
+ {
+  "term": "window function",
+  "words": [
+   "window",
+   "windows",
+   "windowing"
+  ]
+ },
+ {
+  "term": "rectangular window",
+  "words": [
+   "rectangular window"
+  ]
+ },
+ {
+  "term": "Hann window",
+  "words": [
+   "Hann"
+  ]
+ },
+ {
+  "term": "Hamming window",
+  "words": [
+   "Hamming"
+  ]
+ },
+ {
+  "term": "main lobe",
+  "words": [
+   "main lobe"
+  ]
+ },
+ {
+  "term": "side lobe",
+  "words": [
+   "side lobe",
+   "side lobes"
+  ]
+ },
+ {
+  "term": "resonance",
+  "words": [
+   "resonance",
+   "resonant"
+  ]
+ },
+ {
+  "term": "spectrogram",
+  "words": [
+   "spectrogram"
+  ]
+ },
+ {
+  "term": "time-frequency analysis",
+  "words": [
+   "time-frequency"
+  ]
+ }
+]

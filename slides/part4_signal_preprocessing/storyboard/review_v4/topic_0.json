@@ -1,0 +1,176 @@
+[
+  {
+    "slide": "preprocessing",
+    "verdict": "accept",
+    "student_learns": "A peak alone cannot settle whether to erase it.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The stopped eraser makes uncertainty visible and gives the ending a job.",
+    "new_row": null
+  },
+  {
+    "slide": "route",
+    "verdict": "revise",
+    "student_learns": "Description comes before the decision to edit.",
+    "philosophy": {
+      "P1": "n/a",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "partly",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The route follows several records, so promising one makes later switches confusing.",
+    "new_row": {
+      "headline": "How we decide whether to change a reading"
+    }
+  },
+  {
+    "slide": "angle-offset",
+    "verdict": "accept",
+    "student_learns": "A sensor can disagree with its calibration reference by a consequential angle.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The arc quantifies the discrepancy and the narration limits the causal claim.",
+    "new_row": null
+  },
+  {
+    "slide": "ozone-flag",
+    "verdict": "accept",
+    "student_learns": "Nearby low readings give a reason to investigate a flag.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "Mapping the flags preserves the underlying evidence.",
+    "new_row": null
+  },
+  {
+    "slide": "wearable-loss",
+    "verdict": "accept",
+    "student_learns": "A model can use an estimate when a channel disappears.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "partly",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The missing connector shows exactly what failed and the spoken caution separates a useful input from a measurement.",
+    "new_row": null
+  },
+  {
+    "slide": "ai-objection",
+    "verdict": "revise",
+    "student_learns": "An AI advantage in one signal shape may disappear in another.",
+    "philosophy": {
+      "P1": "partly",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "partly",
+      "P5": "partly",
+      "P6": "yes"
+    },
+    "feedback": "Markers move without showing what wins or what it beats. Name the comparison and link each outcome to the changing shape.",
+    "new_row": {
+      "text": [
+        "One study compared transformers with simpler methods.",
+        "Transformers helped with frequent changes. They showed no advantage for one-way changes."
+      ],
+      "animation": [
+        "Both gaps are open. Keep the study results hidden.",
+        "Trace the upper strip to each turn, reversing the direction arrow each time. Attach the first result to those arrows.",
+        "Follow the lower strip with one unchanged arrow. Attach the second result and leave both gaps open."
+      ]
+    }
+  },
+  {
+    "slide": "preprocessing-cleanup",
+    "verdict": "revise",
+    "student_learns": "Preprocessing prepares readings for analysis while preserving the original.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "partly",
+      "P3": "n/a",
+      "P4": "partly",
+      "P5": "partly",
+      "P6": "yes"
+    },
+    "feedback": "The lecture title still lacks a definition. Three asserted changes imply that a flag demands an edit.",
+    "new_row": {
+      "headline": "Preprocessing prepares a record for analysis.",
+      "text": [
+        "Work on a copy. Reduce interference, correct known errors and mark doubtful readings.",
+        "Part 7 covers filtering."
+      ]
+    }
+  },
+  {
+    "slide": "preprocessing-organisation",
+    "verdict": "revise",
+    "student_learns": "Matching times and choosing sections solve different problems.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "partly",
+      "P3": "n/a",
+      "P4": "partly",
+      "P5": "partly",
+      "P6": "yes"
+    },
+    "feedback": "The list requires beginners to translate several unexplained verbs while watching two scenes.",
+    "new_row": {
+      "headline": "Match times and scales, then separate different operating states.",
+      "text": [
+        "Mark interference. Keep each section in time order.",
+        "Part 5 covers windows. Parts 10 and 12 cover alignment."
+      ]
+    }
+  },
+  {
+    "slide": "recap-route",
+    "verdict": "accept",
+    "student_learns": "A review decision needs a traceable reason.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The time on the card connects the review process to the original point.",
+    "new_row": null
+  },
+  {
+    "slide": "handover",
+    "verdict": "accept",
+    "student_learns": "Independent evidence can justify keeping an unusual peak.",
+    "philosophy": {
+      "P1": "yes",
+      "P2": "n/a",
+      "P3": "n/a",
+      "P4": "yes",
+      "P5": "yes",
+      "P6": "yes"
+    },
+    "feedback": "The eraser reverses direction only when the report arrives.",
+    "new_row": null
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 711.5666656494141,
+      "sceneLeft": 27,
+      "sceneRight": 473,
+      "sceneTop": 157.56666564941406
+    },
+    "layout_issues": [],
+    "pageWidth": 500,
+    "viewport": [
+      500,
+      900
+    ],
+    "changed_scene_percent": [
+      9.27
+    ],
+    "slide": "54f992",
+    "steps": [
+      1
+    ],
+    "reading": true,
+    "frames": 100,
+    "draw_ms_median": 6.8,
+    "draw_ms_p95": 9.340000000000146,
+    "draw_ms_max": 11.519999999999982
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 530.5666656494141,
+      "sceneLeft": 27,
+      "sceneRight": 473,
+      "sceneTop": 157.56666564941406
+    },
+    "layout_issues": [],
+    "pageWidth": 500,
+    "viewport": [
+      500,
+      900
+    ],
+    "changed_scene_percent": [
+      11.54
+    ],
+    "slide": "b3e080",
+    "steps": [
+      1
+    ],
+    "reading": true,
+    "frames": 100,
+    "draw_ms_median": 2.85,
+    "draw_ms_p95": 5.639999999999873,
+    "draw_ms_max": 9.019999999999982
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 795.5666656494141,
+      "sceneLeft": 27,
+      "sceneRight": 473,
+      "sceneTop": 157.56666564941406
+    },
+    "layout_issues": [],
+    "pageWidth": 500,
+    "viewport": [
+      500,
+      900
+    ],
+    "changed_scene_percent": [
+      1.92
+    ],
+    "slide": "6b653b",
+    "steps": [
+      1
+    ],
+    "reading": true,
+    "frames": 100,
+    "draw_ms_median": 1.16,
+    "draw_ms_p95": 2.580000000000382,
+    "draw_ms_max": 4.099999999999909
+  },
+  {
+    "errors": [],
+    "labels": [],
+    "layout": {
+      "sceneBottom": 710.5666656494141,
+      "sceneLeft": 27,
+      "sceneRight": 473,
+      "sceneTop": 157.56666564941406
+    },
+    "layout_issues": [],
+    "pageWidth": 500,
+    "viewport": [
+      500,
+      900
+    ],
+    "changed_scene_percent": [
+      7.07
+    ],
+    "slide": "c26403",
+    "steps": [
+      1
+    ],
+    "reading": true,
+    "frames": 100,
+    "draw_ms_median": 4.52,
+    "draw_ms_p95": 5.539999999999964,
+    "draw_ms_max": 7.140000000000327
+  }
+]

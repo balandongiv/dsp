@@ -1,0 +1,19 @@
+
+/* gm scenes */
+.gm { --sk-navy: #173b65; --sk-blue-line: #3976c7; --sk-blue-mid: #3571d5; --sk-blue-band: #2c4b9d; --sk-blue-deep: #26367d; --sk-pale: #eaf2fc; --sk-pale-strong: #dceaf9; --sk-pale-border: #9dbde3; --sk-border: #9dbde3; --sk-card: #ffffff; --sk-accent: #ce6519; --sk-accent-soft: #fde9d7; }
+.gm .gm-scene { position: absolute; left: calc(50% - 50 * var(--u) + 108 * var(--u) / 19.2); top: calc(800 * var(--u) / 19.2); width: calc(9 * var(--u)); height: calc(64 * var(--u) / 19.2); } /* the play strip joins this small corner; the drawing reaches the slide edges */
+.gm .gm-art { position: absolute; left: calc(-108 * var(--u) / 19.2); bottom: 0; width: calc(100 * var(--u)); height: calc(628 * var(--u) / 19.2); overflow: hidden; }
+.gm .label-list { display: none; }
+.gm .assertion-headline { z-index: 2; } /* letters like g reach into the drawing area */
+.gm .gm-text p { position: absolute; margin: 0; left: calc(50% + (var(--x) - 960) * var(--u) / 19.2); top: calc(var(--y) * var(--u) / 19.2); width: calc(var(--w) * var(--u) / 19.2); font-size: calc(2.5 * var(--u)); line-height: 1.12; letter-spacing: -.018em; }
+.gm .gm-text .gm-plate { box-sizing: border-box; padding: calc(.4 * var(--u)) calc(.7 * var(--u)); background: #fff; border: 2px solid var(--sk-border); border-radius: calc(.7 * var(--u)); }
+.gm .gm-text .pilot-remember { box-sizing: border-box; padding: calc(.5 * var(--u)) calc(.8 * var(--u)); border-left: calc(.24 * var(--u)) solid #81a1c5; border-radius: 0 calc(.55 * var(--u)) calc(.55 * var(--u)) 0; background: #e6eef8; color: var(--sk-navy); }
+@media screen and (min-width: 900px) and (min-height: 500px) and (min-aspect-ratio: 1201/1000) {
+  .pilot.gm > .house-controls { border-width: 1px; border-radius: calc(.6 * var(--u)); padding-block: calc(.5 * var(--u)); }
+}
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .gm .gm-scene, .gm .gm-art, .gm .gm-text p { position: static; width: 100%; height: auto; }
+  .gm .label-list { display: block; font-size: 16px; line-height: 1.35; margin: 8px 0; color: var(--sk-navy); }
+  .gm .gm-text p { font-size: 17px; line-height: 1.35; letter-spacing: 0; margin: 10px 0; }
+}
+/* gm scenes end */

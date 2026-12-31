@@ -1,6 +1,6 @@
 # Kalman Filtering & Sensor Fusion
 
-**Application-first, blog-style, ~40 minutes**
+**Application-first, blog-style,** 
 *(Smoothing, tracking, and combining sensors without heavy math)*
 
 > **Audience**: you’ve used moving averages, maybe FFT/PSD, and now you’re dealing with **noisy sensors** and want **clean estimates** (position, velocity, temperature, angle, etc.) in real time.
@@ -16,7 +16,7 @@
 
 ---
 
-## 0) One-minute motivation: why Kalman exists
+## 0) : why Kalman exists : seperate slides and have its own dedicated animation for each statement
 
 If you’ve ever thought:
 
@@ -35,7 +35,7 @@ And it keeps track of **how confident** it should be in each.
 
 ---
 
-## 1) The problem Kalman solves (in plain language)
+## 1) The problem Kalman solves (in plain language). separate animation for each point
 
 Real-world sensors are messy:
 
@@ -60,7 +60,7 @@ If you only trust a model:
 
 ---
 
-## 2) The core idea in one picture: “predict → update”
+## 2) The core idea in one picture: “predict → update” separate animation for each point
 
 A Kalman filter loops forever:
 
@@ -81,7 +81,7 @@ So far: no equations. Does “predict then correct” feel understandable to a r
 
 ---
 
-## 3) What you need to run a Kalman filter (inputs, not derivations)
+## 3) What you need to run a Kalman filter (inputs, not derivations). different animation for different example in each own dedicated slide
 
 You need four ingredients:
 
@@ -127,7 +127,9 @@ If you remember only one thing:
 
 ---
 
-## 4) A practical intuition: Kalman is an adaptive smoothing filter
+## 4) A practical intuition: Kalman is an adaptive smoothing filter.
+
+## Note:different animation for different example in each own dedicated slide
 
 A moving average has fixed behavior: it always smooths the same way.
 
@@ -150,6 +152,8 @@ This is why it’s so common in:
 
 Sensor fusion is often about **complementary strengths**:
 
+Give two seperate animation each in its own slide
+
 Example: estimating angle for a drone or robot:
 
 * **Gyro**: smooth short-term changes, but drifts long-term
@@ -166,7 +170,9 @@ Kalman fuses them by:
 
 ---
 
-## 6) A concrete “Stop & Try” (5 minutes)
+## 6) A concrete “Stop & Try” 
+
+given an animation
 
 Imagine a factory cart tracked by two sensors:
 
@@ -264,94 +270,15 @@ First ask: **is the model missing a state?** (like bias)
 
 ---
 
-## 9) Minimal Kalman filter example: smoothing + tracking (Python)
 
-This is a **constant-velocity tracker**. It estimates:
 
-* position
-* velocity
-  from noisy position measurements (like a camera or GPS).
 
-No derivations—just a working template.
-
-```python
-import numpy as np
-
-class KalmanCV1D:
-    """
-    1D constant-velocity Kalman filter.
-    State: [position, velocity]
-    Measurement: position
-    """
-    def __init__(self, dt, process_var, meas_var):
-        self.dt = dt
-
-        # State estimate
-        self.x = np.zeros((2, 1))  # [pos, vel]
-
-        # Covariance (uncertainty)
-        self.P = np.eye(2) * 1.0
-
-        # Motion model
-        self.F = np.array([[1.0, dt],
-                           [0.0, 1.0]])
-
-        # Measurement model (we measure position only)
-        self.H = np.array([[1.0, 0.0]])
-
-        # Noise settings
-        # process_var: how much acceleration / unmodeled motion we expect
-        self.Q = np.array([[dt**4/4, dt**3/2],
-                           [dt**3/2, dt**2]]) * process_var
-
-        # meas_var: how noisy the position sensor is
-        self.R = np.array([[meas_var]])
-
-        self.I = np.eye(2)
-
-    def predict(self):
-        self.x = self.F @ self.x
-        self.P = self.F @ self.P @ self.F.T + self.Q
-        return self.x.copy()
-
-    def update(self, z):
-        z = np.array([[z]])  # measurement
-
-        # Innovation (surprise)
-        y = z - (self.H @ self.x)
-
-        # Innovation covariance
-        S = self.H @ self.P @ self.H.T + self.R
-
-        # Kalman gain (how much to trust measurement)
-        K = self.P @ self.H.T @ np.linalg.inv(S)
-
-        # Update state and covariance
-        self.x = self.x + K @ y
-        self.P = (self.I - K @ self.H) @ self.P
-
-        return self.x.copy(), float(y)
-```
-
-### How to use this in class
-
-* Feed in noisy position measurements at `dt`
-* Plot:
-
-    * raw measurements
-    * estimated position
-    * estimated velocity
-    * innovation over time
-
-**What students should observe:**
-
-* estimate is smoother than measurements
-* velocity emerges even if you never measured it directly
-* tuning `process_var` (Q) changes responsiveness
 
 ---
 
 ## 10) Sensor fusion example pattern (what changes from the simple case)
+
+give animation and in its own dedicated slide
 
 In fusion problems, you typically have:
 
@@ -408,32 +335,7 @@ Use when noise is weird (non-Gaussian) or multiple hypotheses exist:
 
 ---
 
-## 12) Common “lab-style” demos (great for a 40-minute lecture)
 
-1. **Noisy temperature sensor smoothing**
-
-* Model: temperature changes slowly
-* Show reduction of jitter without huge lag
-
-2. **Position + velocity from noisy position**
-
-* Constant velocity model
-* Show velocity estimate “appears”
-
-3. **Gyro + accelerometer angle fusion**
-
-* Prediction from gyro integration
-* Correction from accelerometer tilt estimate
-* Show drift correction
-
-4. **Dropout test**
-
-* Remove measurements for 5 seconds
-* Show uncertainty grows and estimate coasts
-
-These demos teach the real lesson:
-
-> Kalman is as much about *uncertainty behavior* as the estimate itself.
 
 ---
 
@@ -447,8 +349,3 @@ These demos teach the real lesson:
 
 ---
 
-## Final check (as you requested)
-
-**Do you think a reader with no strong mathematical background can understand this Kalman filtering & sensor fusion write-up as written?**
-
-If anything feels too abstract (especially **Q/R** or “state”), tell me which section and I’ll rewrite it using a more everyday analogy (thermostat + noisy thermometer, or “dead reckoning + occasional map checks”).

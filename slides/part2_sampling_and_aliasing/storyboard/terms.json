@@ -1,0 +1,263 @@
+[
+ {
+  "term": "time series",
+  "words": [
+   "time series"
+  ]
+ },
+ {
+  "term": "time domain",
+  "words": [
+   "time domain",
+   "time-domain"
+  ]
+ },
+ {
+  "term": "frequency",
+  "words": [
+   "frequency",
+   "frequencies"
+  ]
+ },
+ {
+  "term": "period",
+  "words": [
+   "period"
+  ]
+ },
+ {
+  "term": "sampling interval",
+  "words": [
+   "sampling interval"
+  ]
+ },
+ {
+  "term": "time stamp",
+  "words": [
+   "time stamp",
+   "time stamps",
+   "timestamp",
+   "timestamps"
+  ]
+ },
+ {
+  "term": "uniform sampling",
+  "words": [
+   "uniform sampling",
+   "uniformly sampled"
+  ]
+ },
+ {
+  "term": "non-uniform sampling",
+  "words": [
+   "non-uniform sampling",
+   "non-uniformly sampled"
+  ]
+ },
+ {
+  "term": "channel",
+  "words": [
+   "channel",
+   "channels",
+   "multichannel",
+   "single-channel"
+  ]
+ },
+ {
+  "term": "real-time data",
+  "words": [
+   "real-time data",
+   "real time"
+  ]
+ },
+ {
+  "term": "historical data",
+  "words": [
+   "historical data"
+  ]
+ },
+ {
+  "term": "sensor",
+  "words": [
+   "transducer"
+  ]
+ },
+ {
+  "term": "ADC",
+  "words": [
+   "ADC",
+   "analogue-to-digital converter"
+  ]
+ },
+ {
+  "term": "sampling",
+  "words": [
+   "sample-and-hold"
+  ]
+ },
+ {
+  "term": "quantisation",
+  "words": [
+   "quantisation",
+   "quantised"
+  ]
+ },
+ {
+  "term": "digital encoding",
+  "words": [
+   "digital encoding",
+   "binary code"
+  ]
+ },
+ {
+  "term": "bit depth",
+  "words": [
+   "bit depth"
+  ]
+ },
+ {
+  "term": "ADC resolution",
+  "words": [
+   "ADC resolution",
+   "step size"
+  ]
+ },
+ {
+  "term": "quantisation error",
+  "words": [
+   "quantisation error"
+  ]
+ },
+ {
+  "term": "sampling rate",
+  "words": [
+   "sampling rate",
+   "sampling frequency"
+  ]
+ },
+ {
+  "term": "sample count",
+  "words": [
+   "sample count"
+  ]
+ },
+ {
+  "term": "Nyquist frequency",
+  "words": [
+   "Nyquist frequency"
+  ]
+ },
+ {
+  "term": "sampling theorem",
+  "words": [
+   "sampling theorem"
+  ]
+ },
+ {
+  "term": "undersampling",
+  "words": [
+   "undersampling",
+   "undersampled"
+  ]
+ },
+ {
+  "term": "oversampling",
+  "words": [
+   "oversampling",
+   "oversampled"
+  ]
+ },
+ {
+  "term": "aliasing",
+  "words": [
+   "aliasing",
+   "alias",
+   "aliases"
+  ]
+ },
+ {
+  "term": "folding",
+  "words": [
+   "folding",
+   "folds"
+  ]
+ },
+ {
+  "term": "anti-aliasing filter",
+  "words": [
+   "anti-aliasing filter",
+   "anti-alias filter"
+  ]
+ },
+ {
+  "term": "interpolation",
+  "words": [
+   "interpolation",
+   "interpolated"
+  ]
+ },
+ {
+  "term": "linear interpolation",
+  "words": [
+   "linear interpolation"
+  ]
+ },
+ {
+  "term": "nearest-neighbour interpolation",
+  "words": [
+   "nearest-neighbour interpolation",
+   "nearest neighbour"
+  ]
+ },
+ {
+  "term": "upsampling",
+  "words": [
+   "upsampling",
+   "upsampled"
+  ]
+ },
+ {
+  "term": "downsampling",
+  "words": [
+   "downsampling",
+   "downsampled"
+  ]
+ },
+ {
+  "term": "resampling",
+  "words": [
+   "resampling",
+   "resampled"
+  ]
+ },
+ {
+  "term": "data rate",
+  "words": [
+   "data rate"
+  ]
+ },
+ {
+  "term": "bandwidth",
+  "words": [
+   "communication bandwidth"
+  ]
+ },
+ {
+  "term": "duty cycle",
+  "words": [
+   "duty cycle"
+  ]
+ },
+ {
+  "term": "accuracy",
+  "words": [
+   "measurement accuracy"
+  ]
+ },
+ {
+  "term": "temporal resolution",
+  "words": [
+   "temporal resolution"
+  ]
+ }
+]

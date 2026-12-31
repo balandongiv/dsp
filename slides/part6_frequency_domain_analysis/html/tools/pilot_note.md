@@ -1,0 +1,2 @@
+The lecturer approved what these scenes tell and how they move, but **not the 3D, metallic look**. Redraw them in the flat style. Keep facts, physics, numbers, labels, steps and controls. Use cards and plates, and let each step fill or activate one more part of the same picture. Remove every gradient.
+Also: in `hand-dft` keep the zeros beside the base lines, and leave the four products visible until the next test begins. In `add-eight-hz` replace the grey knob by a flat two-tone sound source, whose second part lights up when the 8 Hz tone is switched on.

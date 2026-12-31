@@ -1,0 +1,75 @@
+body { font-family: Inter, 'Segoe UI', Arial, sans-serif; color: #0f172a; }
+.wayfinding-bar { position: absolute; top: calc(1.1 * var(--u)); left: var(--edge); right: 18%; display: flex; justify-content: space-between; color: #475569; font-size: calc(1.88 * var(--u)); font-weight: 600; line-height: 1.2; }
+.assertion-headline { position: absolute; top: calc(4.4 * var(--u)); left: var(--edge); right: var(--edge); margin: 0; font-size: calc(3.75 * var(--u)); font-weight: 800; line-height: 1.12; letter-spacing: -.02em; }
+
+/* Every teaching slide: words on the left, one running scene on the right. Values in --u (19.2px at 1920x1080). */
+.scene-slide {
+  --motion-ink: #0f2740; --motion-blue: #2257a6; --motion-orange: #b4500b; --motion-amber: #a24a0b; --motion-purple: #6d3fa8;
+  --motion-teal: #0f6f78; --motion-grey: #64748b; --motion-steel: #4d6b84; --motion-grid: #b7cce2; --motion-paper: #ffffff;
+  --motion-line: #3976c7; --motion-mid: #3571d5; --motion-deep: #26367d; --motion-pale: #dceaf9; --motion-sky: #edf5fc; --motion-card: #ffffff; --motion-edge: #d5e0eb; --motion-soft: #fde9d7;
+  --top: calc(13.9 * var(--u)); --foot: calc(44.8 * var(--u)); --strip: calc(3.55 * var(--u));
+}
+.scene-slide .assertion-headline { text-wrap: balance; }
+.scene-words {
+  position: absolute; top: var(--top); left: var(--edge); height: calc(var(--foot) - var(--top));
+  width: calc((100% - 2 * var(--edge)) * var(--share) / 100);
+  display: flex; flex-direction: column; justify-content: space-between; gap: calc(.8 * var(--u));
+  font-size: calc(var(--text) * var(--u)); line-height: 1.18; color: var(--motion-ink);
+}
+.scene-text { display: flex; flex-direction: column; gap: calc(.9 * var(--u)); }
+.scene-text p { margin: 0; text-wrap: pretty; }
+.scene-words sup, .scene-words sub { font-size: .7em; line-height: 0; }
+.is-case .scene-words, .is-picture .scene-words { justify-content: center; }
+.is-case .scene-text { gap: calc(1.6 * var(--u)); }
+.is-tight .scene-words { line-height: 1.12; gap: calc(.35 * var(--u)); }
+.is-tight .scene-text { gap: calc(.6 * var(--u)); }
+.is-case.is-tight .scene-text { gap: calc(1.1 * var(--u)); }
+.scene-remember {
+  margin: 0; padding: calc(.7 * var(--u)) calc(1 * var(--u)); background: #e6eef8;
+  border-left: calc(.35 * var(--u)) solid var(--motion-blue); border-radius: calc(.4 * var(--u)); line-height: 1.15; text-wrap: pretty;
+}
+.scene-remember strong { display: block; color: #173c65; }
+.scene-panel {
+  position: absolute; top: var(--top); right: var(--edge); height: calc(var(--foot) - var(--strip) - var(--top)); box-sizing: border-box;
+  width: calc((100% - 2 * var(--edge)) * (97.5 - var(--share)) / 100);
+  display: flex; flex-direction: column; border: 1px solid #cbd5e1; border-radius: calc(.8 * var(--u)); background: var(--motion-sky);
+}
+.scene-panel canvas { display: block; flex: 1 1 0; width: 100%; min-height: 0; font-size: calc(2.1 * var(--u)); }
+.ref-tiles { position: fixed; z-index: 11; left: calc(19.3% + var(--u)); bottom: calc(1.02 * var(--u)); display: flex; gap: calc(.8 * var(--u)); }
+.ref-tile { position: relative; display: grid; place-items: center; width: calc(3.2 * var(--u)); height: calc(2 * var(--u)); color: #2c4b9d; background: #fff; border: 1px solid #cbd5e1; border-radius: calc(.4 * var(--u)); }
+.ref-tile::before { content: ''; width: calc(1.6 * var(--u)); height: calc(1.6 * var(--u)); background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2'%3E%3Cpath d='M5 4h9l5 5v11H5z M14 4v5h5 M8 13h8 M8 16h8'/%3E%3C/svg%3E") center / contain no-repeat; }
+.ref-tile:is(:hover, :focus-visible)::after { content: attr(data-tip); position: absolute; left: 0; bottom: calc(100% + .5 * var(--u)); width: max-content; max-width: calc(44 * var(--u)); padding: calc(.5 * var(--u)); background: #0f2740; color: #fff; font-size: calc(1.5 * var(--u)); border-radius: calc(.4 * var(--u)); }
+.child-slide:not(.active) .ref-tiles { display: none; }
+@media print { .ref-tiles { position: absolute; } }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .wayfinding-bar, .assertion-headline { position: static; }
+  .wayfinding-bar { font-size: 14px; } .assertion-headline { font-size: 24px; margin: 10px 0 14px; }
+  .scene-words, .scene-panel { position: static; width: auto; height: auto; }
+  .scene-words { display: block; font-size: 17px; line-height: 1.4; margin: 12px 0; }
+  .scene-text { gap: 8px; } .scene-remember { margin-top: 12px; padding: 10px; }
+  .scene-panel canvas { flex: none; height: max(260px, 62vw); max-height: 440px; font-size: 14px; }
+}
+.scene-controls { display: flex; flex-wrap: wrap; align-items: center; gap: calc(1.2 * var(--u)); color: #0f2740; font-size: calc(1.6 * var(--u)); }
+.scene-controls [role="group"] { display: inline-flex; align-items: center; gap: calc(.4 * var(--u)); }
+.scene-controls button { font-size: calc(1.6 * var(--u)) !important; }
+.scene-controls button[aria-pressed="true"] { background: #2257a6; color: #fff; }
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) { .scene-controls, .scene-controls button { font-size: 15px !important; } }
+
+/* gm scenes */
+.gm { --sk-navy: #173b65; --sk-blue-line: #3976c7; --sk-blue-mid: #3571d5; --sk-blue-band: #2c4b9d; --sk-blue-deep: #26367d; --sk-pale: #eaf2fc; --sk-pale-strong: #dceaf9; --sk-pale-border: #9dbde3; --sk-border: #9dbde3; --sk-card: #ffffff; --sk-accent: #ce6519; --sk-accent-soft: #fde9d7; }
+.gm .gm-scene { position: absolute; left: calc(50% - 50 * var(--u) + 108 * var(--u) / 19.2); top: calc(800 * var(--u) / 19.2); width: calc(9 * var(--u)); height: calc(64 * var(--u) / 19.2); } /* the play strip joins this small corner; the drawing reaches the slide edges */
+.gm .gm-art { position: absolute; left: calc(-108 * var(--u) / 19.2); bottom: 0; width: calc(100 * var(--u)); height: calc(628 * var(--u) / 19.2); overflow: hidden; }
+.gm .label-list { display: none; }
+.gm .assertion-headline { z-index: 2; } /* letters like g reach into the drawing area */
+.gm .gm-text p { position: absolute; margin: 0; left: calc(50% + (var(--x) - 960) * var(--u) / 19.2); top: calc(var(--y) * var(--u) / 19.2); width: calc(var(--w) * var(--u) / 19.2); font-size: calc(2.5 * var(--u)); line-height: 1.12; letter-spacing: -.018em; }
+.gm .gm-text .gm-plate { box-sizing: border-box; padding: calc(.4 * var(--u)) calc(.7 * var(--u)); background: #fff; border: 2px solid var(--sk-border); border-radius: calc(.7 * var(--u)); }
+.gm .gm-text .pilot-remember { box-sizing: border-box; padding: calc(.5 * var(--u)) calc(.8 * var(--u)); border-left: calc(.24 * var(--u)) solid #81a1c5; border-radius: 0 calc(.55 * var(--u)) calc(.55 * var(--u)) 0; background: #e6eef8; color: var(--sk-navy); }
+@media screen and (min-width: 900px) and (min-height: 500px) and (min-aspect-ratio: 1201/1000) {
+  .pilot.gm > .house-controls { border-width: 1px; border-radius: calc(.6 * var(--u)); padding-block: calc(.5 * var(--u)); }
+}
+@media screen and (max-width: 899px), screen and (max-height: 499px), screen and (max-aspect-ratio: 6/5) {
+  .gm .gm-scene, .gm .gm-art, .gm .gm-text p { position: static; width: 100%; height: auto; }
+  .gm .label-list { display: block; font-size: 16px; line-height: 1.35; margin: 8px 0; color: var(--sk-navy); }
+  .gm .gm-text p { font-size: 17px; line-height: 1.35; letter-spacing: 0; margin: 10px 0; }
+}
+/* gm scenes end */

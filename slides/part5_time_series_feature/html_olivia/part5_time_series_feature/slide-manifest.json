@@ -1,0 +1,345 @@
+{
+  "schema": "slide-note-manifest",
+  "version": 2,
+  "deck_id": "part5-time-series-feature",
+  "notes_dir": "notes",
+  "slides": [
+    {
+      "order": 1,
+      "slide_id": "cover",
+      "fingerprint": "4be103",
+      "title": "Time-Series Features and Signal Interpretation",
+      "source": "slides/sld1_time_series_features_and_4be1.html",
+      "note": null
+    },
+    {
+      "order": 2,
+      "slide_id": "topic-road-map",
+      "fingerprint": "86b4d4",
+      "title": "Topic road map",
+      "source": "slides/sld2_topic_road_map_86b4.html",
+      "note": null
+    },
+    {
+      "order": 3,
+      "slide_id": "why-features",
+      "fingerprint": "de0b25",
+      "title": "Why should I learn time-series features?",
+      "source": "slides/sld3_why_should_i_learn_time_de0b.html",
+      "note": null
+    },
+    {
+      "order": 4,
+      "slide_id": "turbine-warning",
+      "fingerprint": "c465f3",
+      "title": "The turbine’s vibration number was far above its limit.",
+      "source": "slides/sld4_the_turbine_s_vibration_c465.html",
+      "note": null
+    },
+    {
+      "order": 5,
+      "slide_id": "equal-noise",
+      "fingerprint": "981dd7",
+      "title": "Workers exposed to the same noise level had different hearing outcomes.",
+      "source": "slides/sld5_workers_exposed_to_the_s_981d.html",
+      "note": null
+    },
+    {
+      "order": 6,
+      "slide_id": "cell-lead",
+      "fingerprint": "d91873",
+      "title": "A later calculation marked a faulty cell 240 seconds earlier.",
+      "source": "slides/sld6_a_later_calculation_mark_d918.html",
+      "note": null
+    },
+    {
+      "order": 7,
+      "slide_id": "ai-question",
+      "fingerprint": "9e4c93",
+      "title": "Does AI make this unnecessary?",
+      "source": "slides/sld7_does_ai_make_this_unnece_9e4c.html",
+      "note": null
+    },
+    {
+      "order": 8,
+      "slide_id": "new-bearing-limit",
+      "fingerprint": "3483ec",
+      "title": "A result on known bearings may fail on the next one.",
+      "source": "slides/sld8_a_result_on_known_bearin_3483.html",
+      "note": null
+    },
+    {
+      "order": 9,
+      "slide_id": "outline-windows-and-level",
+      "fingerprint": "42c00b",
+      "title": "Lecture outline: Windows and level",
+      "source": "slides/sld9_lecture_outline_windows_42c0.html",
+      "note": null
+    },
+    {
+      "order": 10,
+      "slide_id": "centres-on-record",
+      "fingerprint": "f7799d",
+      "title": "One changed sample can separate the two centres.",
+      "source": "slides/sld10_one_changed_sample_can_s_f779.html",
+      "note": null
+    },
+    {
+      "order": 11,
+      "slide_id": "window-variance",
+      "fingerprint": "00f523",
+      "title": "Variance is the mean squared distance from the mean.",
+      "source": "slides/sld11_variance_is_the_mean_squ_00f5.html",
+      "note": null
+    },
+    {
+      "order": 12,
+      "slide_id": "window-sd",
+      "fingerprint": "e092b1",
+      "title": "Standard deviation puts spread back in the original unit.",
+      "source": "slides/sld12_standard_deviation_puts_e092.html",
+      "note": null
+    },
+    {
+      "order": 13,
+      "slide_id": "spread-with-offset",
+      "fingerprint": "83cec0",
+      "title": "Lifting the whole record keeps the same spread.",
+      "source": "slides/sld13_lifting_the_whole_record_83ce.html",
+      "note": null
+    },
+    {
+      "order": 14,
+      "slide_id": "peak-span",
+      "fingerprint": "551d76",
+      "title": "Peak-to-peak measures the full span between extremes.",
+      "source": "slides/sld14_peak_to_peak_measures_th_551d.html",
+      "note": null
+    },
+    {
+      "order": 15,
+      "slide_id": "extremes-with-offset",
+      "fingerprint": "a34e8b",
+      "title": "A shift changes the absolute peak but keeps the span.",
+      "source": "slides/sld15_a_shift_changes_the_abso_a34e.html",
+      "note": null
+    },
+    {
+      "order": 16,
+      "slide_id": "root-mean-square",
+      "fingerprint": "6a69e8",
+      "title": "RMS measures the size of swings around zero.",
+      "source": "slides/sld16_rms_measures_the_size_of_6a69.html",
+      "note": null
+    },
+    {
+      "order": 17,
+      "slide_id": "outline-peaks-and-level",
+      "fingerprint": "22b3fa",
+      "title": "Lecture outline: Peaks and level",
+      "source": "slides/sld17_lecture_outline_peaks_an_22b3.html",
+      "note": null
+    },
+    {
+      "order": 18,
+      "slide_id": "outline-shape-of-readings",
+      "fingerprint": "b24cc6",
+      "title": "Lecture outline: Shape of readings",
+      "source": "slides/sld18_lecture_outline_shape_of_b24c.html",
+      "note": null
+    },
+    {
+      "order": 19,
+      "slide_id": "why-skew",
+      "fingerprint": "1e11ef",
+      "title": "Why learn skewness? Equal roughness can hide a different surface.",
+      "source": "slides/sld19_why_learn_skewness_equal_1e11.html",
+      "note": null
+    },
+    {
+      "order": 20,
+      "slide_id": "seesaw-tail",
+      "fingerprint": "0ac45d",
+      "title": "One far-right bag can outweigh several near-left bags.",
+      "source": "slides/sld20_one_far_right_bag_can_ou_0ac4.html",
+      "note": null
+    },
+    {
+      "order": 21,
+      "slide_id": "histogram-definition",
+      "fingerprint": "1f1f85",
+      "title": "A histogram counts samples within value intervals.",
+      "source": "slides/sld21_a_histogram_counts_sampl_1f1f.html",
+      "note": null
+    },
+    {
+      "order": 22,
+      "slide_id": "skew-definition",
+      "fingerprint": "70b678",
+      "title": "Skewness uses signed cubes to reveal directional asymmetry.",
+      "source": "slides/sld22_skewness_uses_signed_cub_70b6.html",
+      "note": null
+    },
+    {
+      "order": 23,
+      "slide_id": "skewness-signal",
+      "fingerprint": "f381e2",
+      "title": "The same level can accompany a longer positive tail.",
+      "source": "slides/sld23_the_same_level_can_accom_f381.html",
+      "note": null
+    },
+    {
+      "order": 24,
+      "slide_id": "why-kurtosis",
+      "fingerprint": "c2e8d1",
+      "title": "Why learn kurtosis? A satellite uses it to flag interference.",
+      "source": "slides/sld24_why_learn_kurtosis_a_sat_c2e8.html",
+      "note": null
+    },
+    {
+      "order": 25,
+      "slide_id": "swell-and-hammer",
+      "fingerprint": "54f992",
+      "title": "An occasional hammer hit can dominate a strong-response display.",
+      "source": "slides/sld25_an_occasional_hammer_hit_54f9.html",
+      "note": null
+    },
+    {
+      "order": 26,
+      "slide_id": "kurtosis-definition",
+      "fingerprint": "b3e080",
+      "title": "Kurtosis averages fourth powers of standardised departures.",
+      "source": "slides/sld26_kurtosis_averages_fourth_b3e0.html",
+      "note": null
+    },
+    {
+      "order": 27,
+      "slide_id": "kurtosis-signal",
+      "fingerprint": "6b653b",
+      "title": "Equal RMS still leaves three different kurtosis values.",
+      "source": "slides/sld27_equal_rms_still_leaves_t_6b65.html",
+      "note": null
+    },
+    {
+      "order": 28,
+      "slide_id": "why-one-spike",
+      "fingerprint": "c7286b",
+      "title": "Why learn about one spike? One added artifact changed beat summaries.",
+      "source": "slides/sld28_why_learn_about_one_spik_c728.html",
+      "note": null
+    },
+    {
+      "order": 29,
+      "slide_id": "one-heavy-item",
+      "fingerprint": "bcf097",
+      "title": "One heavy suitcase can pull the balance down.",
+      "source": "slides/sld29_one_heavy_suitcase_can_p_bcf0.html",
+      "note": null
+    },
+    {
+      "order": 30,
+      "slide_id": "outlier-definition",
+      "fingerprint": "2e2bc6",
+      "title": "An outlier is unusual relative to the other readings or context.",
+      "source": "slides/sld30_an_outlier_is_unusual_re_2e2b.html",
+      "note": null
+    },
+    {
+      "order": 31,
+      "slide_id": "single-glitch-signal",
+      "fingerprint": "c26403",
+      "title": "One glitch can resemble an early fault in summary numbers.",
+      "source": "slides/sld31_one_glitch_can_resemble_c264.html",
+      "note": null
+    },
+    {
+      "order": 32,
+      "slide_id": "why-length",
+      "fingerprint": "dab700",
+      "title": "Why learn window length? A short heartbeat record agreed less well.",
+      "source": "slides/sld32_why_learn_window_length_dab7.html",
+      "note": null
+    },
+    {
+      "order": 33,
+      "slide_id": "window-size-picture",
+      "fingerprint": "162970",
+      "title": "A fixed mark occupies more of a smaller frame.",
+      "source": "slides/sld33_a_fixed_mark_occupies_mo_1629.html",
+      "note": null
+    },
+    {
+      "order": 34,
+      "slide_id": "length-definition",
+      "fingerprint": "ce3dff",
+      "title": "Window duration is sample count divided by sample rate.",
+      "source": "slides/sld34_window_duration_is_sampl_ce3d.html",
+      "note": null
+    },
+    {
+      "order": 35,
+      "slide_id": "length-with-glitch",
+      "fingerprint": "49d031",
+      "title": "Window length can change kurtosis much more than RMS.",
+      "source": "slides/sld35_window_length_can_change_49d0.html",
+      "note": null
+    },
+    {
+      "order": 36,
+      "slide_id": "shape-limits",
+      "fingerprint": "0e3822",
+      "title": "Distribution shape leaves the timing question open.",
+      "source": "slides/sld36_distribution_shape_leave_0e38.html",
+      "note": null
+    },
+    {
+      "order": 37,
+      "slide_id": "outline-fast-changes",
+      "fingerprint": "8a65c8",
+      "title": "Lecture outline: Fast changes",
+      "source": "slides/sld37_lecture_outline_fast_cha_8a65.html",
+      "note": null
+    },
+    {
+      "order": 38,
+      "slide_id": "outline-muscle-activity",
+      "fingerprint": "a49d25",
+      "title": "Lecture outline: Muscle activity",
+      "source": "slides/sld38_lecture_outline_muscle_a_a49d.html",
+      "note": null
+    },
+    {
+      "order": 39,
+      "slide_id": "outline-order-and-repetition",
+      "fingerprint": "51514a",
+      "title": "Lecture outline: Order and repetition",
+      "source": "slides/sld39_lecture_outline_order_an_5151.html",
+      "note": null
+    },
+    {
+      "order": 40,
+      "slide_id": "outline-decisions",
+      "fingerprint": "36a66e",
+      "title": "Lecture outline: Decisions",
+      "source": "slides/sld40_lecture_outline_decision_36a6.html",
+      "note": null
+    },
+    {
+      "order": 41,
+      "slide_id": "outline-limits",
+      "fingerprint": "1c298e",
+      "title": "Lecture outline: Limits",
+      "source": "slides/sld41_lecture_outline_limits_1c29.html",
+      "note": null
+    },
+    {
+      "order": 42,
+      "slide_id": "decision-handover",
+      "fingerprint": "2a7df5",
+      "title": "Keep the number and the evidence needed to act.",
+      "source": "slides/sld42_keep_the_number_and_the_2a7d.html",
+      "note": null
+    }
+  ],
+  "retired_ids": []
+}

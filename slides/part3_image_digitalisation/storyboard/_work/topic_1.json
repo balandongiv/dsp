@@ -1,0 +1,834 @@
+[
+  {
+    "id": "dimensions-outline",
+    "topic": 1,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Signal dimensions",
+    "text": [
+      "One address describes time. Two describe a place in a picture. Depth, time or wavelength can add another address."
+    ],
+    "labels": [],
+    "visual": "Six roadmap cards on the blue panel, with the first card showing a clock, grid and stacked sheets. Set future cards to 40% opacity.",
+    "animation": [
+      "Show the first card at full strength with its clock visible.",
+      "Open the grid and fan the sheets behind it as the take-home line appears. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of signal addresses.",
+    "rationale": "The outline prepares students to count axes by asking what independently varies.",
+    "talk": [
+      "Start with the time axis from Part 2.",
+      "Turn attention to the address of a reading.",
+      "Follow that address when a sheet becomes a stack."
+    ],
+    "plan_refs": [
+      "3.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "find-the-address",
+    "topic": 1,
+    "kind": "goal",
+    "concept": "dimensions",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "The address tells you where to find a reading.",
+    "text": [
+      "Before comparing values, ask what you have to specify to find one."
+    ],
+    "labels": [
+      "Value",
+      "Address"
+    ],
+    "visual": "A number chip lies between a closed clock card, a closed picture card and a closed stack card. Each card has an empty address field.",
+    "animation": [
+      "Put the lone chip on the screen with the three cards closed so the value is visible but cannot be located.",
+      "Slide the chip into the picture card and draw two guides to the address field, leaving the others closed for later. [Text 1]",
+      "Leave the value attached to the guides while the clock card moves to the front for the first case. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of reading addresses.",
+    "rationale": "Starting from a lookup problem gives the dimensions topic a job to do.",
+    "talk": [
+      "A number can be a reading without a useful location.",
+      "A clock address is familiar from Part 2.",
+      "We will compare what you need to locate a reading in several forms of data."
+    ],
+    "plan_refs": [
+      "3.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Write down the coordinates that locate a reading before comparing its value."
+  },
+  {
+    "id": "why-time-series",
+    "topic": 1,
+    "kind": "why",
+    "concept": "time-series",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.25,
+    "headline": "Why learn time series? InSight recorded Mars shaking.",
+    "text": [
+      "InSight detected 1,319 marsquakes.",
+      "Records of ground motion over time helped researchers study the inside of Mars."
+    ],
+    "labels": [
+      "Schematic",
+      "InSight",
+      "Time"
+    ],
+    "visual": "A stationary lander beside an unscaled horizontal time strip and a separate mission count tile.",
+    "animation": [
+      "Show the lander with its seismometer fixed on the ground, and open the time strip below it.",
+      "Sweep a cursor along the strip and attach the mission count above the lander. [Text 1]",
+      "Bracket the time strip and point toward a section drawing of Mars with unlabeled layers. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E34, NASA JPL education account; diagram carries no measured quake waveform.",
+    "rationale": "A motion record makes time an address students already know how to read.",
+    "talk": [
+      "The count is for the mission.",
+      "The ground motion changed as each event passed.",
+      "The time record contributed to the interior studies alongside other methods."
+    ],
+    "plan_refs": [
+      "3.1.1"
+    ],
+    "evidence": [
+      "E34"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "clock-cards",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "time-series",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "The same bell can sound different at different times.",
+    "text": [],
+    "labels": [
+      "Same bell",
+      "Earlier",
+      "Later"
+    ],
+    "visual": "A bell at left, with a horizontal line of clock-face cards to its right and different-size rings above the cards.",
+    "animation": [
+      "Keep the bell on a fixed hook and show three blank clock slots in a left-to-right line.",
+      "Turn over each clock card in order and move a ring of the matching size over that card.",
+      "Clip each ring to its own clock card, then move the line away from the bell as one record. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of readings tied to clock times.",
+    "rationale": "The bell is a fixed measurement location, ring size is the reading and a clock card is its address.",
+    "talk": [
+      "The clock tells us when, while the ring size tells us how much.",
+      "The drawing represents size without sound.",
+      "Measurement times can be much closer together than the clock cards suggest."
+    ],
+    "plan_refs": [
+      "3.1.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A time series keeps a reading and the time at which it was taken."
+  },
+  {
+    "id": "one-time-address",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "time-series",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "A time series gives a value at each recorded time.",
+    "text": [
+      "Here x(t) is displacement in mm at time t in seconds.",
+      "At t = 1 s, x(1) = 4 mm."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (s)",
+      "Displacement (mm)"
+    ],
+    "visual": "Stems at times 0, 1 and 2 s with heights 0, 4 and 2 mm on axes from 0–2 s and 0–4 mm.",
+    "animation": [
+      "Put down the horizontal seconds axis and vertical displacement axis, then set the first stem at zero. [Text 1]",
+      "Raise the stems at 1 and 2 s, each straight up from its own time tick.",
+      "Lift the 1 s tick and its 4 mm height into x(1) = 4 mm, then place a ring back around the stem tip. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic three-sample displacement: 0, 4, 2 mm at 0, 1, 2 s.",
+    "rationale": "Reading a single coordinate recovers the Part 2 habit that the next slide extends.",
+    "talk": [
+      "Recall sampling, sampling interval, quantisation, bit depth and aliasing from Part 2.",
+      "The axis is the address. Amplitude is the value at the address.",
+      "An image replaces the single time address with two space addresses."
+    ],
+    "plan_refs": [
+      "3.1.1",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "One independent time coordinate locates each reading."
+  },
+  {
+    "id": "why-flat-picture",
+    "topic": 1,
+    "kind": "why",
+    "concept": "picture-grid",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn 2-D images? A computer stored a baby picture.",
+    "text": [
+      "NIST describes a 1957 digital image made on a computer.",
+      "A 5 by 5 cm picture became a grid 176 by 176 entries wide and high."
+    ],
+    "labels": [
+      "Schematic",
+      "Original picture format",
+      "Computer grid"
+    ],
+    "visual": "Square paper outline at left and a square lattice at right. Use blank paper with a baby-picture icon and no replica of the original.",
+    "animation": [
+      "Set the square sheet at left and open a square destination at right on the same centre line. [Text 1]",
+      "Sweep a cursor across the grid and down one row, then attach the 176 labels to the two edges. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E53, NIST anniversary page; schematic of the reported dimensions.",
+    "rationale": "The example shows what converting one still picture to two addresses meant in an early computer.",
+    "talk": [
+      "Point across, then down, because each direction has its own count.",
+      "The centimetres describe the picture size.",
+      "The grid size tells how many entries the computer stores in each direction."
+    ],
+    "plan_refs": [
+      "3.1.2"
+    ],
+    "evidence": [
+      "E53"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "stadium-cards",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "picture-grid",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Numbered seats tell each fan where to hold a card.",
+    "text": [],
+    "labels": [
+      "Row 4",
+      "Seat 4"
+    ],
+    "visual": "A stadium block of three rows in perspective above a front view showing the cards as a pale motif with one dark square.",
+    "animation": [
+      "Show numbered entrances beside three rows and four seat positions per row, with the card faces lowered.",
+      "Trace row 4 along its aisle, then move to seat 4 within that row as the fan turns up a dark card.",
+      "Raise the other cards and lower the viewpoint until only the square card faces are visible. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration using a stadium seating plan.",
+    "rationale": "A row and seat are the two addresses, each card is one pixel, and its shade is the stored value.",
+    "talk": [
+      "The two labels take you to one place.",
+      "Two fans may hold the same shade while sitting at different addresses.",
+      "Real sensors gather light and have no people choosing cards."
+    ],
+    "plan_refs": [
+      "3.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "One pixel has two addresses in a still image, and its shade is the value stored there."
+  },
+  {
+    "id": "pixel-address",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "picture-grid",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A pixel is one picture element in a grid.",
+    "text": [
+      "In this picture each pixel holds one shade.",
+      "Row 4, column 4 holds 16."
+    ],
+    "labels": [
+      "Simulation",
+      "Row",
+      "Column"
+    ],
+    "visual": "Running leaf grid numbered 1–8 down and 1–8 across; r4c4 is the dark hole, with a blank address tag to the right.",
+    "animation": [
+      "Bring up the grid lines on the simulated leaf and trace down the left edge, where the row numbers sit. [Text 1]",
+      "Trace across the top edge and slide the fourth column marker down to meet the fourth row guide.",
+      "Move a copy of 16 from the intersection into the address tag and pin the tag at the hole. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf, first recorded on images-as-signals.",
+    "rationale": "Crossing guides distinguish the address of a grid cell from the value written in it.",
+    "talk": [
+      "Use row first throughout this lecture.",
+      "The hole and bench can carry the same shade at different addresses.",
+      "Now imagine several pictures at different depths."
+    ],
+    "plan_refs": [
+      "3.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A two-dimensional image uses row and column coordinates to locate each pixel."
+  },
+  {
+    "id": "leaf-values-in-space",
+    "topic": 1,
+    "kind": "signal",
+    "concept": "picture-grid",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.25,
+    "headline": "Two walks through an image can give different sequences.",
+    "text": [
+      "From the hole, one step right gives 208. One step down gives 176."
+    ],
+    "labels": [
+      "Simulation",
+      "Row walk",
+      "Column walk"
+    ],
+    "visual": "Leaf grid and two short directed guides starting at r4c4. A lower strip shows two empty pairs of code tags.",
+    "animation": [
+      "Light the 16 at the shared starting point and extend one guide horizontally while keeping its row number fixed.",
+      "Extend the other guide vertically while keeping its column number fixed, then transfer both ending codes into their pairs. [Text 1]",
+      "Return the two tags to their separate destinations and show how both are one grid step from the hole. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf at r4c4, r4c5 and r5c4.",
+    "rationale": "The two traversals show two independent ways an image signal can change.",
+    "talk": [
+      "We are walking through a still picture.",
+      "The picture itself is not changing in time.",
+      "A volume adds another direction to this lookup."
+    ],
+    "plan_refs": [
+      "3.1.2",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "An image can change along either spatial axis, even when recorded at one instant."
+  },
+  {
+    "id": "why-volume",
+    "topic": 1,
+    "kind": "why",
+    "concept": "volume",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Why learn volumes? CT screening changed the trial outcome.",
+    "text": [
+      "US lung screening trial deaths per 100,000 person-years were 247 with low-dose CT and 309 with radiography.",
+      "96.4% of positive CT screens were false positives."
+    ],
+    "labels": [
+      "Schematic",
+      "CT",
+      "Radiography",
+      "Death rate"
+    ],
+    "visual": "An unscaled scan stack and flat radiograph at left, with two bars on a shared 0–320 deaths per 100,000 person-years ruler and a false-positive card.",
+    "animation": [
+      "Fan out schematic CT slices beside one radiograph sheet while the two bars wait at the shared zero.",
+      "Extend the bars to 247 and 309, keeping each aligned with its group label and the rate axis. [Text 1]",
+      "Open the separate positive-screen card at 96.4% and keep it apart from the death-rate scale. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E1, NLST abstract and results; schematic modality images and chart of reported rates.",
+    "rationale": "The comparison motivates asking what a stack can represent, with the trial caveats present.",
+    "talk": [
+      "Person-years account for the amount of follow-up.",
+      "False positives are counted among positive CT screens.",
+      "The trial compares modalities. Connecting the result to depth information is our teaching interpretation."
+    ],
+    "plan_refs": [
+      "3.1.3"
+    ],
+    "evidence": [
+      "E1"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "layered-sandwich",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "volume",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Two matching spots can sit in different layers.",
+    "text": [],
+    "labels": [
+      "Top layer",
+      "Lower layer"
+    ],
+    "visual": "A stack of two transparent lunch trays carrying square paper tiles, with a pale tile on the top and dark tile directly underneath.",
+    "animation": [
+      "Look down on the aligned trays and leave their layer tags tucked behind them at first.",
+      "Lift the top tray straight upward, exposing the dark tile that shared its row and column.",
+      "Slide a depth tag beside each tray and trace both positions without moving them sideways. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration with two layers and two tile shades.",
+    "rationale": "A tray is a slice, tile position gives two addresses, layer gives depth and shade is the value.",
+    "talk": [
+      "From above, one mark can hide the other.",
+      "Separate layers preserve both addresses.",
+      "A scanner measures material properties rather than collecting physical trays."
+    ],
+    "plan_refs": [
+      "3.1.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A volume needs a depth address as well as a row and column."
+  },
+  {
+    "id": "voxel-address",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "volume",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "A voxel is one volume element in a 3-D grid.",
+    "text": [
+      "Two layers with 2 rows and 2 columns each give 2 × 2 × 2 = 8 voxels."
+    ],
+    "labels": [
+      "Rows",
+      "Columns",
+      "Layers"
+    ],
+    "visual": "An exploded 2 by 2 by 2 block with a one-cube gap between the upper and lower layers.",
+    "animation": [
+      "Show both layers as separate four-cube sheets and edge-label rows, columns and layers without a total.",
+      "Lift the three 2 tags into the multiplication line in space-axis order, then land the 8 on the restacked cube. [Text 1]",
+      "Outline one front top cube and show a three-part address with one guide per axis. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic 2 by 2 by 2 teaching grid.",
+    "rationale": "Counting alongside one selected address links storage to the idea of depth.",
+    "talk": [
+      "Voxel is short for volume element.",
+      "Physical volume depends on the size of a cell in each direction.",
+      "Successive video images also form a stack, but their third address has different units."
+    ],
+    "plan_refs": [
+      "3.1.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "A voxel stores a value for a small region of space in three dimensions."
+  },
+  {
+    "id": "why-video-time",
+    "topic": 1,
+    "kind": "why",
+    "concept": "frame-sequence",
+    "stage": "Understand",
+    "format": "L",
+    "minutes": 1.5,
+    "headline": "Why learn video over time? A vehicle dropped its tracking history.",
+    "text": [
+      "In the 2018 Tempe crash, the test vehicle detected the pedestrian 5.6 s before impact.",
+      "When the object class changed, the system dropped its earlier tracking history."
+    ],
+    "labels": [
+      "Schematic",
+      "First detection",
+      "Impact time",
+      "Class changed"
+    ],
+    "visual": "A relative time line with endpoints −5.6 s and 0. A separate inset shows the tracking-history rule without a reconstructed sequence.",
+    "animation": [
+      "Extend a bracket from the first detection tick to the impact tick, with no collision image or motion reenactment. [Text 1]",
+      "In the inset, change a generic class tag and disconnect its link to the preceding history strip. [Text 2]",
+      "Hold the bracket and the disconnected strip beside each other without suggesting a single cause."
+    ],
+    "controls": "",
+    "data": "E2, NTSB summary and §1.5.5; schematic timing ruler and tracking rule.",
+    "rationale": "This case gives a concrete reason to keep observations linked across time.",
+    "talk": [
+      "The distracted operator was the probable cause named by NTSB.",
+      "The system used radar, lidar and a camera.",
+      "The link to video is our teaching point about using a sequence of observations."
+    ],
+    "plan_refs": [
+      "3.1.4"
+    ],
+    "evidence": [
+      "E2"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "flipbook-pages",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "frame-sequence",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "A flipbook keeps the pages in time order.",
+    "text": [],
+    "labels": [
+      "Page order",
+      "Moving mark"
+    ],
+    "visual": "Three illustrated flipbook pages with the same square mark at left, centre and right, plus a binding at the top.",
+    "animation": [
+      "Leave the pages fanned below the binding so the position of the square can be seen on each page.",
+      "Flip the pages in order in the same viewing window and follow the square from left to right.",
+      "Swap the last two pages and replay, keeping each drawing intact as the apparent motion changes. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of ordered pictures.",
+    "rationale": "The drawings are frames, the binding order is time and the square position is measured within each frame.",
+    "talk": [
+      "The same pages can imply different motion if ordered wrongly.",
+      "A camera records scene changes directly instead of drawing them.",
+      "A steady flipping speed lets us define the number of frames per second."
+    ],
+    "plan_refs": [
+      "3.1.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Video locates a reading by row, column and time."
+  },
+  {
+    "id": "frames-per-second",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "frame-sequence",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "Frame rate counts frames recorded per second.",
+    "text": [
+      "f = N ÷ T. N is frame count over T seconds.",
+      "4 frames ÷ 2 s = 2 frames/s."
+    ],
+    "labels": [
+      "Simulation",
+      "Time (s)"
+    ],
+    "visual": "Four picture cards above a 0–2 s ruler with the capture marks at 0, 0.5, 1 and 1.5 s. The 2 s endpoint is open.",
+    "animation": [
+      "Sweep the ruler cursor across the two-second window, dropping a picture at each of its four capture marks.",
+      "Copy the card count and window duration to the numerator and denominator respectively. [Text 1]",
+      "Return the 2 frames/s result to the ruler and bracket the half-second spacing between neighbouring cards. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic sequence, four evenly spaced frames in [0, 2) seconds.",
+    "rationale": "The fixed window keeps students from counting one extra picture at the endpoint.",
+    "talk": [
+      "Read the units as frames per second.",
+      "Each frame still has its own two space axes.",
+      "This rate is low so we can inspect the frame positions by eye."
+    ],
+    "plan_refs": [
+      "3.1.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "At 2 frames/s with regular capture, each frame is half a second after the previous one."
+  },
+  {
+    "id": "follow-the-frame-address",
+    "topic": 1,
+    "kind": "signal",
+    "concept": "frame-sequence",
+    "stage": "Explore",
+    "format": "L",
+    "minutes": 1.5,
+    "headline": "One picture address can change across video frames.",
+    "text": [
+      "At 2 frames/s, a fixed location is read every 0.5 s in this sequence.",
+      "The moving mark reaches it in the third frame."
+    ],
+    "labels": [
+      "Simulation",
+      "Frame times (s)",
+      "Fixed location"
+    ],
+    "visual": "Four three-cell picture strips above the 0–2 s ruler. Show a dark mark in cell 1, then 2, then 3, then absent. Mark cell 3 with a thin border.",
+    "animation": [
+      "Advance through frame times 0, 0.5, 1 and 1.5 on the ruler while locking the address border in the same cell. [Text 1]",
+      "Copy the selected cell from each frame into a time-ordered strip and match the dark sample to the third position. [Text 2]",
+      "Hold the fixed location guides on all four frames while tracing the one pulse in the new strip. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic four-frame signal with the dark mark in cells 1, 2, 3 and then absent.",
+    "rationale": "A time trace taken from one address ties image coordinates and frame order together visibly.",
+    "talk": [
+      "The mark changed location across the image.",
+      "At the chosen address the value changed only when the mark arrived.",
+      "Changing frame rate would alter the time between observations."
+    ],
+    "plan_refs": [
+      "3.1.4",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Fix a space address and follow it across frames to extract a time series."
+  },
+  {
+    "id": "why-wavelength",
+    "topic": 1,
+    "kind": "why",
+    "concept": "wavelength-stack",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn wavelength bands? Infrared makes vegetation stand out.",
+    "text": [
+      "USGS explains that vigorous, dense vegetation appears intense red in colour-infrared aerial photos.",
+      "Less vigorous vegetation can appear lighter or shift colour."
+    ],
+    "labels": [
+      "Schematic",
+      "Dense vegetation",
+      "Less vigorous vegetation"
+    ],
+    "visual": "A diagram of a colour-infrared image with two outlined vegetation patches under a camera icon.",
+    "animation": [
+      "Show the outlined camera view and fill one vegetation patch with intense red, keeping the USGS attribution visible. [Text 1]",
+      "Fill the second patch with a lighter red and attach its label directly beside it. [Text 2]",
+      "Hold the two patch appearances as guidance examples without assigning health scores to them."
+    ],
+    "controls": "",
+    "data": "E3, USGS colour-infrared photography explanation; schematic colour swatches.",
+    "rationale": "One mapping from infrared to display colour gives students a reason to look beyond visible wavelengths.",
+    "talk": [
+      "Red is a display choice in this product.",
+      "It uses three broad bands.",
+      "The case illustrates broad bands and does not use a hyperspectral instrument."
+    ],
+    "plan_refs": [
+      "3.1.5"
+    ],
+    "evidence": [
+      "E3"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "coloured-windows",
+    "topic": 1,
+    "kind": "analogy",
+    "concept": "wavelength-stack",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Different windows pass different parts of the light.",
+    "text": [],
+    "labels": [
+      "Wide windows",
+      "Narrow windows"
+    ],
+    "visual": "A paper rainbow behind a shutter board, with three broad slots above and a second row of closely packed narrow slots below.",
+    "animation": [
+      "Keep the rainbow fixed and close both rows of shutters on arrival so their widths remain visible.",
+      "Open the three wide shutters together and leave separated wide patches of the same rainbow visible.",
+      "Open the lower row from left to right and trace the many narrow adjacent patches. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of wavelength ranges using a rainbow strip.",
+    "rationale": "Slot position maps to wavelength, width to a band and each row to a way of dividing the incoming light.",
+    "talk": [
+      "A real band can extend beyond the visible rainbow.",
+      "The slot edges are sharper than real sensor responses.",
+      "Each selected range can have a picture of the same place."
+    ],
+    "plan_refs": [
+      "3.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Separate wavelength ranges can show different features of the same scene."
+  },
+  {
+    "id": "wavelength-range",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "wavelength-stack",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "A spectral band is a selected range of wavelengths.",
+    "text": [
+      "A band from 500 to 550 nm is 50 nm wide.",
+      "Width is the upper edge minus the lower edge."
+    ],
+    "labels": [
+      "Wavelength (nm)",
+      "Example band"
+    ],
+    "visual": "Horizontal 450–600 nm axis with a blue strip over 500–550 nm and an empty bracket above it.",
+    "animation": [
+      "Sweep the axis and lower the blue strip into place with both endpoints directly over their ticks.",
+      "Extend the bracket from 500 to 550 and transfer its endpoints into the subtraction 550 − 500. [Text 1] [Text 2]",
+      "Return the 50 nm width to the bracket and keep the endpoint ticks visible beneath it. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic idealised 500–550 nm band.",
+    "rationale": "Endpoints make the difference between a single wavelength and a recorded range visible.",
+    "talk": [
+      "A nanometre is a unit of wavelength length.",
+      "The slide models a band with clear edges.",
+      "Make one image for each band across the same rows and columns."
+    ],
+    "plan_refs": [
+      "3.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Band width describes the span of wavelengths included in one measurement."
+  },
+  {
+    "id": "multispectral-planes",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "wavelength-stack",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Multispectral data record several separate spectral bands.",
+    "text": [
+      "Three bands give three values at each image position."
+    ],
+    "labels": [
+      "Band A",
+      "Band B",
+      "Band C"
+    ],
+    "visual": "Three aligned square planes above three widely spaced broad strips on a wavelength ruler, with one common image position marked.",
+    "animation": [
+      "Slide the three broad strips to separate positions under the wavelength ruler, then raise one matching plane above each.",
+      "Send a guide through the same position in all planes and put the three readings next to that guide. [Text 1]",
+      "Keep the image positions aligned while the wavelength markers remain separately labelled below. [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic of three broad, separated bands.",
+    "rationale": "Students see that a band adds a value at the same place, with no change in depth or time.",
+    "talk": [
+      "Broad is common, and instruments can choose different bands.",
+      "A band may sit outside visible light.",
+      "Next compare the layout when many narrow bands are packed together."
+    ],
+    "plan_refs": [
+      "3.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Several spectral measurements can share one image position."
+  },
+  {
+    "id": "hyperspectral-planes",
+    "topic": 1,
+    "kind": "definition",
+    "concept": "wavelength-stack",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Hyperspectral data use many narrow, adjacent spectral bands.",
+    "text": [
+      "Each position has a detailed set of readings across wavelength.",
+      "There are often hundreds of bands."
+    ],
+    "labels": [
+      "Wavelength",
+      "Same image position"
+    ],
+    "visual": "A fan of closely spaced image planes tied to narrow adjacent strips on a horizontal wavelength ruler.",
+    "animation": [
+      "Unfold the narrow strips along the wavelength ruler, starting at the short-wavelength side and leaving their edges visible.",
+      "Drop a vertical guide through the same location on the growing stack and move each reading to its wavelength slot. [Text 1]",
+      "Extend an ellipsis between the last shown planes so the drawing does not suggest a fixed band count. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Schematic many-band stack, no instrument measurements.",
+    "rationale": "The dense sequence shows how sampling wavelength changes what can be compared at one place.",
+    "talk": [
+      "There is no universal cutoff illustrated here.",
+      "Narrow, adjacent ranges let us see finer changes across wavelength.",
+      "All planes still share the same two space axes."
+    ],
+    "plan_refs": [
+      "3.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Hyperspectral data preserve finer changes with wavelength by using many narrow bands."
+  },
+  {
+    "id": "address-labels-matter",
+    "topic": 1,
+    "kind": "limits",
+    "concept": "dimensions",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "A stack needs labels to tell you what varies.",
+    "text": [
+      "Slice, time and wavelength can all produce stacks. Their third addresses answer different questions."
+    ],
+    "labels": [
+      "Depth",
+      "Time",
+      "Wavelength"
+    ],
+    "visual": "Three matching unlabelled stacks. Under each one is a concealed ruler, marked respectively in mm, s or nm.",
+    "animation": [
+      "Set down three identical stacks and trace the same row and column through each one without naming the extra axis.",
+      "Slide out the three distinct rulers and connect each ruler to the corresponding stack edge. [Text 1]",
+      "Keep the three different unit labels beside their third axes as all stacks turn to face forward. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of coordinate metadata.",
+    "rationale": "Students need to see why the shape of a stored array alone cannot say which physical quantity varies.",
+    "talk": [
+      "A CT stack varies with position in depth.",
+      "A video stack varies with time.",
+      "A wavelength stack varies with spectral band."
+    ],
+    "plan_refs": [
+      "3.1.3",
+      "3.1.4",
+      "3.1.5",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "The units and labels tell you what an extra axis represents."
+  }
+]

@@ -1,0 +1,976 @@
+[
+  {
+    "topic": 7,
+    "id": "decision-outline",
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Decisions",
+    "text": [
+      "Keep measurement settings with each number. Compare several summaries and inspect the waveform."
+    ],
+    "labels": [],
+    "visual": "House blue panel with bearing card active. Earlier cards full opacity, final card at 40% including its caption.",
+    "animation": [
+      "Lift the bearing card and connect it to the small trace drawn beneath it."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "This topic puts each calculation into a decision chain with a trace review step.",
+    "talk": [
+      "First check what changed in acquisition or preparation.",
+      "Then compare indicators that answer different questions.",
+      "The motor case brings the whole sequence together."
+    ],
+    "plan_refs": [
+      "5.7"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "why-preprocessing",
+    "kind": "why",
+    "concept": "",
+    "stage": "Understand",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn mean removal? Gravity changed activity estimates.",
+    "text": [
+      "Wrist and hip sensors also measured gravity.",
+      "Three measures removing gravity explained 30–36% of variation in daily activity energy. The measure retaining it explained 26%.",
+      "Mean removal can remove a fixed offset."
+    ],
+    "labels": [
+      "Removed gravity",
+      "Kept gravity",
+      "Schematic"
+    ],
+    "visual": "Schematic walker with fixed wrist and hip sensors and a report comparison on a 0–40% ruler. Moves: the walker moves steadily left to right and both sensors rotate with the corresponding limbs.",
+    "animation": [
+      "[Text 1] The wrist swings and the hip rocks as the wearer walks, so students see the attachments change orientation relative to gravity.",
+      "[Text 2] The walker continues while the fixed report values are compared, so students connect the comparison to sensor orientation.",
+      "[Text 3] Another stride rotates the wrist again, so students see why reference level needs attention before summarising motion."
+    ],
+    "controls": "",
+    "data": "E57; study comparison; does not isolate simple mean subtraction",
+    "rationale": "Gravity shows that preparation can change which part of a sensor reading a summary describes.",
+    "talk": [
+      "The wrist and hip are the mounting locations used in the study.",
+      "The explained variation values apply to the reported activity-energy comparison.",
+      "Simple mean subtraction is our classroom link. The study compared gravity-removal measures."
+    ],
+    "plan_refs": [
+      "5.7.1"
+    ],
+    "evidence": [
+      "E57"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "raised-shelf",
+    "kind": "analogy",
+    "concept": "preparation",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "A shelf can lift everything without changing their relative heights.",
+    "text": [
+      "A tilted shelf also changes height differently along the row."
+    ],
+    "labels": [
+      "Level lift",
+      "Tilted shelf"
+    ],
+    "visual": "Four blocks ride a shelf above a fixed floor ruler. Moves: the shelf first rises vertically at a steady lift speed and then tilts slowly about its left end.",
+    "animation": [
+      "[Text 1] The shelf rises with all blocks then tilts, so students see equal shifts in the first motion and different shifts in the second.",
+      "[Remember] The shelf returns level and lowers with the blocks moving together, showing what subtraction of one height can reverse."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Floor maps to zero, uniform lift to constant offset and tilt to a changing baseline. The ordered positions stand for times.",
+    "talk": [
+      "A bubble level tells us whether the shelf is tilted.",
+      "We may not have an independent reference for a changing sensor baseline.",
+      "A slow change can be real motion too."
+    ],
+    "plan_refs": [
+      "5.7.1"
+    ],
+    "evidence": [],
+    "remember": "A constant offset and a changing baseline need different checks."
+  },
+  {
+    "topic": 7,
+    "id": "offset-definition",
+    "kind": "definition",
+    "concept": "preparation",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.6,
+    "headline": "Mean removal subtracts one constant from every sample.",
+    "text": [
+      "Centred sample = sample − window mean.",
+      "For D + 4, subtract 4 m/s². The first value goes from 5 to 1 m/s²."
+    ],
+    "labels": [
+      "Sample index",
+      "Acceleration m/s²",
+      "Mean +4"
+    ],
+    "visual": "D + 4 feeding an eight-sample frame above a centred output on −2 to 6 m/s². Moves: stems feed left one per beat and output copies descend by the completed window mean.",
+    "animation": [
+      "[Text 1] The shifted samples fill the bracket and send a mean to the subtraction, so students locate the constant being removed.",
+      "[Text 2] The first stem copy travels down by that constant as the others follow, so students trace the worked subtraction back to the picture.",
+      "[Remember] Another full frame feeds the same operation so students see every value move the same amount."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and D + 4",
+    "rationale": "The line and samples move together, preserving differences while altering measurements relative to zero.",
+    "talk": [
+      "The window’s mean is estimated from those samples.",
+      "Mean removal is useful when the mean represents a nuisance offset.",
+      "A real steady load or slowly changing baseline deserves separate treatment."
+    ],
+    "plan_refs": [
+      "5.7.1",
+      "LO1",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Mean removal preserves differences between samples and centres their values at zero."
+  },
+  {
+    "topic": 7,
+    "id": "baseline-before-after",
+    "kind": "before_after",
+    "concept": "preparation",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.9,
+    "headline": "Removing an offset changes RMS but leaves SD unchanged.",
+    "text": [
+      "D + 4: mean 4, RMS 4.30 and SD 1.58 m/s².",
+      "Centred D: mean 0, RMS and SD both 1.58 m/s²."
+    ],
+    "labels": [
+      "Before",
+      "Centred",
+      "Acceleration m/s²"
+    ],
+    "visual": "D + 4 and centred D on matched indices and −2 to 6 m/s² scales, with eight-value guides. Moves: stems feed left one per beat and centred copies travel down in lockstep.",
+    "animation": [
+      "[Text 1] The shifted frame fills and its guides measure the mean, RMS and SD, so students compare the two types of distance.",
+      "[Text 2] The centred copies drop in sequence and their new feature values return beside the complete frame, so students see which measurement changed.",
+      "[Remember] Both windows replay together and the spread arrows stay equal, so students connect zero mean with the RMS and SD equality."
+    ],
+    "controls": "",
+    "data": "synthetic: shared D and its +4 variant",
+    "rationale": "The before and after plots let one operation explain which measurements move and which stay.",
+    "talk": [
+      "RMS² equals mean² plus SD².",
+      "Seven zero crossings return here, and peak-to-peak stays four.",
+      "Removing a single constant cannot remove a baseline that bends or drifts."
+    ],
+    "plan_refs": [
+      "5.7.1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Removing a constant changes mean and possibly RMS or crossings while leaving SD and peak-to-peak unchanged."
+  },
+  {
+    "topic": 7,
+    "id": "drift-remains",
+    "kind": "method",
+    "concept": "preparation",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 1.4,
+    "headline": "Subtracting a constant can leave a drifting baseline.",
+    "text": [
+      "A mean-centred baseline can still slope.",
+      "Use a reference to decide whether the slow change belongs to the signal."
+    ],
+    "labels": [
+      "Original baseline",
+      "After centring",
+      "Illustration"
+    ],
+    "visual": "Two unnumbered running strips with an amber sloping baseline and blue zigzag. Moves: both traces scroll left at an even pace while the centred copy shifts down as a whole.",
+    "animation": [
+      "[Text 1] The copy moves downward while the strip advances, so students watch the sloping baseline survive the shift.",
+      "[Text 2] A reference cursor traverses both strips in time alignment so students compare the remaining slope before treating it as drift.",
+      "[Remember] The strips keep running at the same slope, showing why level subtraction alone leaves a trend."
+    ],
+    "controls": "",
+    "data": "illustration: schematic drift and mean removal, no numbers",
+    "rationale": "Students see why a centred record can still be misleading if its baseline changes over time.",
+    "talk": [
+      "The mean can become zero even though a slope persists.",
+      "Removing a slope can erase a genuine process trend.",
+      "Use an independent reference or process knowledge when available."
+    ],
+    "plan_refs": [
+      "5.7.1",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Mean removal corrects a constant baseline shift. It cannot flatten drift."
+  },
+  {
+    "topic": 7,
+    "id": "why-combine",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why combine measures? Gear tests used vibration and oil evidence.",
+    "text": [
+      "NASA Glenn fatigue tests detected gear pitting better by combining two vibration measures with oil particle counts.",
+      "Combining measures lets different observations inform the same check."
+    ],
+    "labels": [
+      "Vibration measures",
+      "Oil particles",
+      "Schematic"
+    ],
+    "visual": "Schematic NASA Glenn gear rig and circulating oil loop beside a fixed report annotation. Moves: the gears counterrotate at a steady pace and oil flows clockwise around the return loop.",
+    "animation": [
+      "[Text 1] Meshing teeth turn as oil circulates, so students see where the two technologies made observations.",
+      "[Text 2] Both flows continue alongside the fixed finding, so students see why combining observations can help assess gear damage."
+    ],
+    "controls": "",
+    "data": "E58; NASA Glenn test rig finding",
+    "rationale": "Independent evidence and several signal descriptors can jointly support a decision.",
+    "talk": [
+      "Two of the inputs were kurtosis-like vibration summaries.",
+      "Oil debris is a different measurement.",
+      "The result is specific to the reported gear tests."
+    ],
+    "plan_refs": [
+      "5.7.2"
+    ],
+    "evidence": [
+      "E58"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "cook-several-tastes",
+    "kind": "analogy",
+    "concept": "combine",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.15,
+    "headline": "A cook checks taste and texture before changing a recipe.",
+    "text": [
+      "Each test answers a separate question."
+    ],
+    "labels": [
+      "Taste",
+      "Texture",
+      "Decision"
+    ],
+    "visual": "Cook at counter with spoon and fork over samples from the same pot. Moves: the spoon lifts to the cook at a steady hand pace while the fork descends slowly into the food.",
+    "animation": [
+      "[Text 1] The cook raises the spoon then presses the fork as the sample deforms, so students see how each action tests a different property.",
+      "[Remember] The fork releases and the cook repeats the two motions, so students understand why the decision uses both observations."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Taste and texture stand for different measurements, and the note tray holds their combined judgment. A motor decision also needs the original signal.",
+    "talk": [
+      "Different tests tell the cook different things.",
+      "Agreement can strengthen a reading, but similar outcomes can have different causes.",
+      "A motor trace gives a record of exactly when a pattern occurred."
+    ],
+    "plan_refs": [
+      "5.7.2"
+    ],
+    "evidence": [],
+    "remember": "Use more than one measure when each reveals a different part of the same problem."
+  },
+  {
+    "topic": 7,
+    "id": "pattern-definition",
+    "kind": "definition",
+    "concept": "combine",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.65,
+    "headline": "A diagnostic pattern compares several features with a healthy baseline.",
+    "text": [
+      "Ratio to healthy = value now ÷ healthy value.",
+      "Early fault: RMS 2.28 ÷ 1.81 = 1.3. K 8.3 ÷ 2.97 = 2.8. Crest factor 7.2 ÷ 3.5, about 2."
+    ],
+    "labels": [
+      "RMS",
+      "K",
+      "Crest factor",
+      "Healthy = 1"
+    ],
+    "visual": "Healthy and early traces feed matched complete windows above ratio bars from 0 to 3, with eight balls in each bearing. Moves: slowed 30 times, both shafts turn clockwise about once every two seconds and their cages turn at 0.42 shaft speed while their recorders feed left together.",
+    "animation": [
+      "[Text 1] Both complete windows send their three features to matched healthy and early positions, so students see the need for a reference per feature.",
+      "At a notch pass the early waveform rings down while the healthy shaft rolls smoothly, so students can relate the traces to their ratios.",
+      "[Text 2] After the full replay the paired values move into the divisions and their results extend three bars from zero, making the different changes visible.",
+      "[Remember] The bearings keep turning through the next replay and the ratios recompute only at a complete frame."
+    ],
+    "controls": "",
+    "data": "synthetic: shared healthy and early-fault motor records",
+    "rationale": "Dividing by the healthy value puts features with different units on one axis, so students see a shape rather than three unrelated numbers.",
+    "talk": [
+      "RMS has a unit; K and crest factor have none. The ratios can share one axis.",
+      "The level hardly moved, while the two impact measures at least doubled.",
+      "These are simulated records. The ratios are no alarm limits."
+    ],
+    "plan_refs": [
+      "5.7.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Read which features moved together, relative to the same machine when healthy."
+  },
+  {
+    "topic": 7,
+    "id": "diagnostic-pattern-first",
+    "kind": "signal",
+    "concept": "combine",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.85,
+    "headline": "Early impacts and one glitch can share a pattern of rising ratios.",
+    "text": [
+      "Healthy: baseline. Early fault: RMS modestly up, K and crest factor up.",
+      "One glitch: RMS nearly steady, K and crest factor up. Check the waveform."
+    ],
+    "labels": [
+      "Healthy",
+      "Early impacts",
+      "One glitch"
+    ],
+    "visual": "Three aligned 1 s windows on ±26 m/s² with healthy, early-impact and glitch recordings. Moves: slowed 30 times, shafts turn clockwise at the same steady pace while new samples advance together at the scope edge.",
+    "animation": [
+      "[Text 1] Both bearing cages keep rolling as repeated notch passes start the early ring-downs, and students compare the completed feature changes with the healthy baseline.",
+      "[Text 2] The glitch recorder draws one tall sample as its unnotched bearing turns normally, so students distinguish the similar pattern of numbers from a repeating event.",
+      "[Remember] The three streams continue across aligned windows, so students can compare persistence in the raw record."
+    ],
+    "controls": "",
+    "data": "synthetic: shared healthy, early and glitch motor records",
+    "rationale": "The visual distinguishes two mechanisms that could look alike in an alarm table.",
+    "talk": [
+      "Healthy here means the simulated baseline.",
+      "Early impacts produce a modest RMS increase relative to the larger K and crest factor changes.",
+      "The repeated events and one isolated spike differ in the waveform."
+    ],
+    "plan_refs": [
+      "5.7.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A combined pattern can guide inspection even when the summary numbers cannot separate two causes."
+  },
+  {
+    "topic": 7,
+    "id": "diagnostic-pattern-last",
+    "kind": "signal",
+    "concept": "combine",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Clipping and late damage can both lower shape indicators.",
+    "text": [
+      "Clipped: K and crest factor fall against the true record.",
+      "Late damage: RMS rises, K returns near 3."
+    ],
+    "labels": [
+      "Clipped versus true",
+      "Late versus early",
+      "Matched axes"
+    ],
+    "visual": "Paired strong and clipped impact scopes and paired early and late scopes, with matched scale within each pair. Moves: slowed 30 times, bearings turn clockwise at the same rate while the four aligned recordings scroll left.",
+    "animation": [
+      "[Text 1] Each ball pass feeds both strong and clipped scopes, and the capped copy meets the rails as students compare the completed feature changes.",
+      "[Text 2] The late bearing’s broad rough track keeps rolling while broadband variation passes its cursor, so students see why K near three can coexist with rising RMS.",
+      "[Remember] The two pairs replay without changing speed, so students compare the different mechanisms behind lower shape values."
+    ],
+    "controls": "",
+    "data": "synthetic: shared strong, clipped, early and late motor simulations",
+    "rationale": "Completes the five-row pattern over two readable parts while preserving what each row compares.",
+    "talk": [
+      "Clipped values are compared with the same strong trace before capping.",
+      "Late values are compared with earlier fault behaviour.",
+      "The next question is whether we can limit comparisons to matching process steps."
+    ],
+    "plan_refs": [
+      "5.7.2",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "When shape indicators fall, check which baseline they are compared with and whether the recorder clipped."
+  },
+  {
+    "topic": 7,
+    "id": "why-step-summary",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why learn step summaries? Wafer models gained from different trace views.",
+    "text": [
+      "In 114,774 wafers, whole-trace measures improved tested size estimates over the fab’s existing measures.",
+      "The combined set performed best.",
+      "A phase summary describes behaviour that a whole-trace measure may hide."
+    ],
+    "labels": [
+      "114,774 wafers",
+      "Existing",
+      "Whole trace",
+      "Combined",
+      "Schematic"
+    ],
+    "visual": "Schematic fab with wafer carrier on a process line and the reported feature comparison beside it. Moves: the carrier travels left to right at constant speed while an unscaled trace cursor sweeps right.",
+    "animation": [
+      "[Text 1] The carrier advances under the process heads while the cursor traverses the strip, so students locate the trace in production.",
+      "[Text 2] The carrier continues and the trace sweeps across another section, so students read the comparison of feature sets as a fixed result.",
+      "[Text 3] The cursor advances across the moving carrier’s schematic recording, so students see why different spans can describe different properties."
+    ],
+    "controls": "",
+    "data": "E7; whole-trace and fab feature comparison; specific step slope is our example",
+    "rationale": "The case supports using multiple trace views and makes the step-based teaching example a complementary choice.",
+    "talk": [
+      "The paper tested automatically generated whole-trace features against the fab’s existing set.",
+      "The reported gain belongs to those tested feature sets.",
+      "A slope within one phase is our teaching link."
+    ],
+    "plan_refs": [
+      "5.7.3"
+    ],
+    "evidence": [
+      "E7"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "recipe-stages",
+    "kind": "analogy",
+    "concept": "recipe",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.05,
+    "headline": "The same soup recipe has different jobs at different stages.",
+    "text": [
+      "Heating, holding and cooling call for different observations."
+    ],
+    "labels": [
+      "Heat",
+      "Hold",
+      "Cool"
+    ],
+    "visual": "One pot moves from hob to resting stand and cooling rack. Moves: steam rises briskly during heating, steadies during holding and thins gradually on the rack.",
+    "animation": [
+      "[Text 1] Bubbles rise while the pot heats, then steam streams more evenly during holding and weakens on the cooling rack, so students distinguish the three phases.",
+      "[Remember] The pot makes the route again and the steam changes with its position, so students see why the same observation can mean different things by phase."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Recipe stages map to machine phases, the arrows stand for trends and the shifted pot maps to one product’s progression.",
+    "talk": [
+      "A single average for the whole recipe can miss the heating speed.",
+      "Known process boundaries help give a number a purpose.",
+      "A real controller may begin and end each step at logged times."
+    ],
+    "plan_refs": [
+      "5.7.3"
+    ],
+    "evidence": [],
+    "remember": "Summarise each process step according to what should happen during that step."
+  },
+  {
+    "topic": 7,
+    "id": "step-summary-definition",
+    "kind": "definition",
+    "concept": "recipe",
+    "stage": "Understand",
+    "format": "S",
+    "minutes": 1.65,
+    "headline": "A step summary describes one named phase of a process.",
+    "text": [
+      "For a ramp, slope = change ÷ elapsed time.",
+      "From 2 to 6 m/s² in 2 s: slope = 2 m/s³."
+    ],
+    "labels": [
+      "Step start",
+      "Step end",
+      "Acceleration m/s²",
+      "Time s"
+    ],
+    "visual": "Three-phase teaching trace on 0–6 s and 0–7 m/s² with the ramp bounded separately. Moves: a bright point draws the trace left to right at a steady time rate while the ramp window bracket tracks the phase.",
+    "animation": [
+      "The point climbs through the first phase and levels on the hold, so students identify the interval described by one summary.",
+      "[Text 1] The two ramp endpoints send their height difference and elapsed time into the division while the point draws the hold.",
+      "[Text 2] The worked slope returns as a guide along the ramp while the point moves down the cooling phase.",
+      "[Remember] The point replays through the three phases and the slope attaches only to the selected ramp."
+    ],
+    "controls": "",
+    "data": "synthetic: assigned three-phase acceleration process",
+    "rationale": "Boundary-tied arithmetic gives each result meaning within its process phase.",
+    "talk": [
+      "Here the ramp is linear, so endpoint slope suffices.",
+      "For a noisy or nonlinear ramp, choose and state an appropriate estimator.",
+      "For a stable hold, mean or spread may be more useful."
+    ],
+    "plan_refs": [
+      "5.7.3",
+      "LO1"
+    ],
+    "evidence": [],
+    "remember": "Choose a summary whose meaning matches the process phase, such as a slope for a ramp."
+  },
+  {
+    "topic": 7,
+    "id": "recipe-signal",
+    "kind": "signal",
+    "concept": "recipe",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "A slower ramp can hide behind the same hold level.",
+    "text": [
+      "Hold mean: 6 m/s² in both runs.",
+      "Rise: 2 m/s³ over 2 s or 1 m/s³ over 4 s."
+    ],
+    "labels": [
+      "Time s",
+      "Acceleration m/s²",
+      "Hold stage"
+    ],
+    "visual": "Two 0–8 s traces at 0–7 m/s², with ramp and hold windows and live phase feature values. Moves: paired cursors draw steadily right while their slopes climb at different rates.",
+    "animation": [
+      "[Text 1] Both running points settle at the same held height and their hold windows calculate the same mean, so students see why that summary agrees.",
+      "[Text 2] The two ramps redraw on replay and send their changes and durations into separate slope calculations, so students see what differs.",
+      "[Remember] Both cursors resume the replay with the phase windows updating, so students can compare timing independently of level."
+    ],
+    "controls": "",
+    "data": "synthetic: two invented process recipes",
+    "rationale": "This isolates a difference in ramp time that a hold average would conceal.",
+    "talk": [
+      "Both holds stay at the same value for two seconds.",
+      "Only the elapsed time of the rise changes here.",
+      "Keeping the boundaries makes such comparisons interpretable across runs."
+    ],
+    "plan_refs": [
+      "5.7.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A hold summary alone can miss a change elsewhere in the recipe."
+  },
+  {
+    "topic": 7,
+    "id": "why-on-sensor",
+    "kind": "why",
+    "concept": "",
+    "stage": "Innovate",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why use features on a sensor? One chip can wake its host.",
+    "text": [
+      "An ST motion sensor calculates several window statistics inside the chip.",
+      "A decision tree can wake the processor.",
+      "A feature lets the sensor make a compact decision from a window."
+    ],
+    "labels": [
+      "Motion sensor",
+      "Decision tree",
+      "Host processor",
+      "Schematic"
+    ],
+    "visual": "Schematic sensor board moving with a vibrating mount beside the fixed application-note diagram. Moves: the mount oscillates about its centre at a steady illustrative pace and an unscaled cursor advances right.",
+    "animation": [
+      "[Text 1] The sensor rides the mount as the cursor crosses a schematic window, so students locate where the chip gets its samples.",
+      "[Text 2] The mount keeps oscillating while the block diagram shows the available route to the processor, so students see how a chip can act on a summary.",
+      "[Text 3] The trace continues as the mount moves, showing why a small decision can start close to the sensor."
+    ],
+    "controls": "",
+    "data": "E3; AN5392 feature table and application note",
+    "rationale": "The named device shows why small summaries are useful even when the whole record cannot move to a larger processor.",
+    "talk": [
+      "The note lists mean, variance, energy, peak-to-peak and crossings among available measures.",
+      "The feature block runs inside the chip.",
+      "The application note gives no recognition accuracy here."
+    ],
+    "plan_refs": [
+      "5.7.5"
+    ],
+    "evidence": [
+      "E3"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "concise-handover",
+    "kind": "analogy",
+    "concept": "on-device",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.1,
+    "headline": "A short handover note can prompt a call.",
+    "text": [
+      "The receiver keeps a larger record for follow-up."
+    ],
+    "labels": [
+      "Short note",
+      "Large notebook",
+      "Call"
+    ],
+    "visual": "Two workers at a shared station, a notebook and a desk phone. Moves: one worker walks to the desk at a steady pace while the receiver flips through the larger notebook.",
+    "animation": [
+      "[Text 1] The worker walks up with the short handover and the receiver lifts the handset, so students see the small input can prompt action.",
+      "[Remember] The receiver turns pages in the larger notebook while staying at the desk, so students see where follow-up detail comes from."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "The notebook is a waveform and the card its computed summaries. The phone maps to waking another processor.",
+    "talk": [
+      "The card is smaller than the full notebook.",
+      "It carries selected details only.",
+      "A real embedded system must decide when it can keep or retrieve raw samples."
+    ],
+    "plan_refs": [
+      "5.7.5"
+    ],
+    "evidence": [],
+    "remember": "A compact description can trigger a larger system to inspect the original evidence."
+  },
+  {
+    "topic": 7,
+    "id": "on-device-rule",
+    "kind": "definition",
+    "concept": "on-device",
+    "stage": "Innovate",
+    "format": "S",
+    "minutes": 1.55,
+    "headline": "A decision tree routes a feature through a sequence of comparisons.",
+    "text": [
+      "Teaching rule: RMS above 2 m/s² takes the review branch.",
+      "RMS 2.28 m/s² takes that branch."
+    ],
+    "labels": [
+      "Feature input",
+      "Review",
+      "Routine"
+    ],
+    "visual": "Running early-fault scope, complete-frame RMS and one comparison gate branching to routine or review. Moves: new samples feed left steadily and the gate pointer pivots with each completed window value.",
+    "animation": [
+      "Incoming samples advance into the frame and their summary moves toward the gate, so students see what the tree compares.",
+      "[Text 1] A pointer rises past the teaching threshold and sweeps into the review branch, so students follow the comparison path.",
+      "[Text 2] The completed early RMS travels into the gate as the trace replays, and the pointer repeats the worked route.",
+      "[Remember] The scope keeps feeding and the gate accepts the next complete summary, so students connect the branch with the chosen feature and threshold."
+    ],
+    "controls": "",
+    "data": "synthetic: illustrative one-threshold tree with shared early RMS, not a validated alarm",
+    "rationale": "A visible node gives a concrete definition of a decision tree without assigning chip accuracy.",
+    "talk": [
+      "A real tree can repeat the comparisons on different measurements.",
+      "This threshold is only a teaching number.",
+      "Review means get more evidence, not declare a fault."
+    ],
+    "plan_refs": [
+      "5.7.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A tree turns measured values into a sequence of comparisons whose thresholds need validation."
+  },
+  {
+    "topic": 7,
+    "id": "embedded-signal",
+    "kind": "signal",
+    "concept": "on-device",
+    "stage": "Innovate",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "On-device summaries can select a window for review.",
+    "text": [
+      "Healthy RMS 1.81 follows routine. Early-fault RMS 2.28 triggers review under the teaching rule."
+    ],
+    "labels": [
+      "Acceleration m/s²",
+      "Time s",
+      "Decision input"
+    ],
+    "visual": "Healthy and early recordings on identical 1 s and ±18 m/s² scopes above the teaching gate, with eight balls per bearing. Moves: slowed 30 times, both shafts turn clockwise about once in two seconds, each cage advances at 0.42 shaft speed and both scopes feed left in lockstep.",
+    "animation": [
+      "[Text 1] The healthy bearing rolls without a notch and balls passing the early notch start a ring-down every 200 samples, after which full-window RMS sends each result down its teaching branch.",
+      "[Remember] Both streams advance past the matched windows as the next ring-down begins at a notch pass, so students see how an event affects the input to the teaching rule."
+    ],
+    "controls": "",
+    "data": "synthetic: shared motor records and illustrative gate",
+    "rationale": "The signal-to-decision chain shows what information is reduced and what still needs access.",
+    "talk": [
+      "The two results differ under the invented threshold.",
+      "The real sensor example used several statistics.",
+      "When a rule triggers, retain enough raw signal for later investigation if the system allows."
+    ],
+    "plan_refs": [
+      "5.7.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A compact on-device result can trigger inspection without establishing a diagnosis."
+  },
+  {
+    "topic": 7,
+    "id": "why-motor-case",
+    "kind": "why",
+    "concept": "",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.15,
+    "headline": "Why compare motor traces? A test rig records known conditions.",
+    "text": [
+      "Ottawa researchers recorded vibration and sound for a healthy electric motor and seven kinds of motor faults on one rig.",
+      "Known conditions let us compare traces before interpreting a new recording."
+    ],
+    "labels": [
+      "One test rig",
+      "Seven fault kinds",
+      "Schematic"
+    ],
+    "visual": "Schematic Ottawa test-rig outline with an unscaled pair of recording cursors and fixed dataset description. Moves: the test motor shaft turns clockwise at a steady illustrated pace as both cursors sweep right.",
+    "animation": [
+      "[Text 1] The test shaft turns while the two recording cursors advance, so students identify the dataset as captured vibration and sound.",
+      "[Text 2] The shaft continues to turn beside the fixed condition names, so students see how recordings with known conditions support comparison."
+    ],
+    "controls": "",
+    "data": "E43; dataset description only",
+    "rationale": "Known conditions give a basis for comparison, which our subsequent motor example illustrates using separate simulated data.",
+    "talk": [
+      "The recordings include multiple loads and speed conditions.",
+      "The dataset reports no diagnosis or derived results here.",
+      "The following motor comparison uses teaching simulations, not those recordings."
+    ],
+    "plan_refs": [
+      "5.7.4"
+    ],
+    "evidence": [
+      "E43"
+    ],
+    "remember": ""
+  },
+  {
+    "topic": 7,
+    "id": "bearing-mechanism",
+    "kind": "analogy",
+    "concept": "motor-decision",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.55,
+    "headline": "A wheel passing a notch makes one repeated disturbance.",
+    "text": [
+      "Each wheel reaches the same fixed notch in turn."
+    ],
+    "labels": [
+      "Fixed notch",
+      "Moving wheels",
+      "Schematic"
+    ],
+    "visual": "Eight model wheels on circular track with a fixed notch at six o’clock, before the scope is introduced. Moves: the wheel carrier turns clockwise steadily and each wheel rolls briefly down and up at the fixed notch.",
+    "animation": [
+      "[Text 1] One wheel rolls into and climbs out of the notch, and the next wheel approaches on the same path, so students see the disturbance recur in one place.",
+      "[Remember] The carrier keeps turning until the next wheel repeats the motion, showing why spacing follows wheel passes."
+    ],
+    "controls": "",
+    "data": "illustration: wheel-on-track model for the bearing cross-section",
+    "rationale": "The moving wheels map to rolling elements, the fixed track to the outer race and each notch passage to a possible impulsive disturbance.",
+    "talk": [
+      "The same notch can produce several impacts as wheels pass it.",
+      "A real bearing transfers force through its housing to the sensor.",
+      "Impacts might have other sources, even if they repeat."
+    ],
+    "plan_refs": [
+      "5.7.4"
+    ],
+    "evidence": [],
+    "remember": "Repeated encounters with one defect can generate repeated short impacts."
+  },
+  {
+    "topic": 7,
+    "id": "matched-motor-comparison",
+    "kind": "definition",
+    "concept": "motor-decision",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.75,
+    "headline": "A fair motor comparison holds the window and clock constant.",
+    "text": [
+      "Compare RMS, K and crest factor over 10,000 samples at 10 kHz.",
+      "Example: 10,000 ÷ 10,000/s = 1 s per record."
+    ],
+    "labels": [
+      "Same window",
+      "Same sample rate",
+      "Three summaries"
+    ],
+    "visual": "Three aligned recorders and window brackets under a shared sample clock. Moves: healthy, early and clipped samples feed left in lockstep at one shared slowed display cadence.",
+    "animation": [
+      "[Text 1] The three streams fill equivalent trailing frames together, so students see what makes the comparison fair.",
+      "[Text 2] As the next samples feed, the filled frames send their count and rate into the duration division and the result lands on their common time bounds.",
+      "[Remember] The traces restart together with the same rate and bracket lengths, so students see how stop and start are matched."
+    ],
+    "controls": "",
+    "data": "synthetic: acquisition settings for shared motor cases",
+    "rationale": "This definition of the comparison setup keeps window choices from masquerading as differences in motor behaviour.",
+    "talk": [
+      "Use the same sample rate and duration for all three simulated cases.",
+      "RMS uses m/s². K and crest factor have no unit.",
+      "A capped recorder changes the observed values even at matched settings."
+    ],
+    "plan_refs": [
+      "5.7.4",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Matched windows and sample clocks make feature comparisons easier to interpret."
+  },
+  {
+    "topic": 7,
+    "id": "motor-numbers-first",
+    "kind": "signal",
+    "concept": "motor-decision",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.8,
+    "headline": "The three motor records suggest different first impressions.",
+    "text": [
+      "RMS / K / crest factor",
+      "Healthy: 1.81 / 2.97 / 3.5. Early fault: 2.28 / 8.3 / 7.2.",
+      "Clipped strong impacts: 2.36 / 3.7 / 2.5."
+    ],
+    "labels": [
+      "RMS in m/s²",
+      "Simulated records"
+    ],
+    "visual": "Three rolling recorders with complete-window feature readouts in front and low-contrast waveforms behind. Moves: all traces feed steadily left in sync while their complete-window summaries track the selection.",
+    "animation": [
+      "[Text 1] Each trace feeds its bracket and sends RMS, K and crest factor into the three readout positions, so students identify which features are compared.",
+      "[Text 2] The healthy and early traces continue in parallel and their full frames return distinct values, so students compare peak prominence and level.",
+      "[Text 3] The capped samples keep travelling through the third scope and its full frame returns the lower shape values.",
+      "[Remember] All three recorders replay at the same pace, so students can hold their first impressions until they inspect the raw shapes."
+    ],
+    "controls": "",
+    "data": "synthetic: shared healthy, early and clipped strong-impact simulation",
+    "rationale": "Showing numbers before waveform creates a real comparison to revisit in the next scene.",
+    "talk": [
+      "The early result suggests sparse shocks relative to baseline.",
+      "The clipped result has the lowest crest factor of these three.",
+      "The decision still requires the raw trace and the sensor’s range."
+    ],
+    "plan_refs": [
+      "5.7.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Three numbers can guide attention but cannot resolve whether a low ratio reflects missing peaks."
+  },
+  {
+    "topic": 7,
+    "id": "motor-waveform-reveal",
+    "kind": "signal",
+    "concept": "motor-decision",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 2.3,
+    "headline": "The waveform reveals repeated impacts and capped samples.",
+    "text": [
+      "Early: repeated ring-downs. Clipped: samples hit ±6 m/s² rails.",
+      "Before clipping: RMS 4.37, K 30.0, crest factor 9.0."
+    ],
+    "labels": [
+      "Time s",
+      "Acceleration m/s²",
+      "Rails ±6 m/s²",
+      "Simulated"
+    ],
+    "visual": "Fixed outer race at left with eight steel balls, dashed cage and shaft. At right three aligned 0–1 s scopes on ±18 m/s² and a matched true/capped ±40 m/s² inset. Moves: slowed 30 times, the shaft turns clockwise once in about two seconds, the cage at 0.42 shaft speed, and all scopes feed left in sample lockstep.",
+    "animation": [
+      "The unnotched bearing rolls at the same pace as the later cases while its recorder feeds new points, so students see the baseline motion.",
+      "[Text 1] Align the first notch pass to sample 50; each succeeding ball reaches six o’clock 200 samples later and starts the ring-down, with the clipped view meeting its rails. Students see the same event timing.",
+      "[Text 2] The matched inset feeds a full-height ring-down and its capped copy together, and true-record features return beside the plot after the complete frame.",
+      "[Remember] The cage keeps rolling and the next notch pass sends both waveforms forward, so students connect repeated contact and rail flattening."
+    ],
+    "controls": "Case selector: healthy, early fault, clipped strong impacts; start healthy",
+    "data": "synthetic: shared healthy, early, strong and clipped signals; schematic bearing driven by simulation event indices",
+    "rationale": "The mechanism gives meaning to repeat timing, and matched views identify the measurement ceiling as an effect distinct from mild vibration.",
+    "talk": [
+      "The movement illustrates an outer-race spall. Synchronise to the simulated events rather than infer a real shaft speed.",
+      "The first panel gives a baseline. The second shows repeated bursts.",
+      "The third contains much stronger simulated impacts than its observed peaks disclose."
+    ],
+    "plan_refs": [
+      "5.7.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Check repeated burst timing and rail plateaus before interpreting a motor’s feature pattern."
+  },
+  {
+    "topic": 7,
+    "id": "motor-decision",
+    "kind": "limits",
+    "concept": "motor-decision",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.7,
+    "headline": "Choose a different next step for each simulated record.",
+    "text": [
+      "Healthy: continue routine monitoring.",
+      "Early impacts: inspect and confirm the repeated events.",
+      "Clipped: remeasure with suitable range."
+    ],
+    "labels": [
+      "Same settings",
+      "Next measurement",
+      "Cause still open"
+    ],
+    "visual": "Three matched replay strips with eight-ball cross-sections and a separate next-measurement note beside each. Moves: slowed 30 times, the shafts turn clockwise at the same steady rate and the traces scroll left together.",
+    "animation": [
+      "[Text 1] The healthy shaft and cage roll smoothly as its scope feeds without repeated impacts, so students can link this example to routine monitoring.",
+      "[Text 2] The early cage sends a ball across the fixed notch and the oscilloscope draws the matching ring-down, so students see what to inspect.",
+      "[Text 3] The clipped cage sends the next ball across the notch as its waveform meets the rails, so students see what range limits their reading.",
+      "[Remember] All three streams continue and the late-arriving peaks carry their case context, so students distinguish review, inspection and remeasurement."
+    ],
+    "controls": "",
+    "data": "synthetic: decisions for the simulated teaching examples",
+    "rationale": "The visible actions are proportional to the evidence and finish the case without asserting a fault location or severity.",
+    "talk": [
+      "A repeated burst justifies investigation, not a confirmed fault source or remaining life estimate.",
+      "The capped record cannot recover its unseen peaks.",
+      "Take a valid new record before comparing the capped example with the others."
+    ],
+    "plan_refs": [
+      "5.7.4",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "A feature pattern starts an investigation. A valid measurement and independent context support the diagnosis."
+  }
+]

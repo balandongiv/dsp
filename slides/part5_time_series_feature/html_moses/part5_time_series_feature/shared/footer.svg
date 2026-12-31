@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="house-footer-art" viewBox="0 510 1002 42" preserveAspectRatio="none" aria-hidden="true"><defs>
+<linearGradient id="bottom-bottomBlue" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="52%" stop-color="#3264c1"/><stop offset="100%" stop-color="#3571d5"/>
+</linearGradient>
+<linearGradient id="bottom-leftTab" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="#26367d"/><stop offset="100%" stop-color="#304a9c"/>
+</linearGradient>
+<linearGradient id="bottom-lowerHighlight" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0%" stop-color="#3571d5"/><stop offset="100%" stop-color="#a1b8e2"/>
+</linearGradient>
+</defs>
+<path d="M0 513 H145 Q158 513 166 524 L193 543 H835 L848 552 H0 Z" fill="url(#bottom-bottomBlue)"/>
+<path d="M0 513 H145 Q156 513 164 522 V552 H0 Z" fill="url(#bottom-leftTab)"/>
+<path d="M193 543 H835 L848 552 H193 Z" fill="url(#bottom-lowerHighlight)" opacity=".2"/>
+<path d="M965 543 H1002 V552 H975 Z" fill="#3571d5"/></svg>

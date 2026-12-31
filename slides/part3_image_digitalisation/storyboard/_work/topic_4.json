@@ -1,0 +1,843 @@
+[
+  {
+    "id": "quality-outline",
+    "topic": 4,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Understand",
+    "format": "",
+    "minutes": 1,
+    "headline": "Image quality",
+    "text": [
+      "Match detail to the task. Keep meaningful shade differences. Count the storage cost of the choice."
+    ],
+    "labels": [],
+    "visual": "Six cards on the blue route panel. Show the quality card with a detail bracket, shade ruler and file block. Future two cards at 40%.",
+    "animation": [
+      "Show the route with the first four cards at full opacity, then lift the bracket, ruler and file from the fourth card. [Text 1]"
+    ],
+    "controls": "",
+    "data": "Illustration of the three quality choices.",
+    "rationale": "The outline shifts the lecture from how a camera works to whether the results suit a job.",
+    "talk": [
+      "We already have a way to calculate object distance per pixel.",
+      "Now identify the smallest feature the job needs.",
+      "Space and intensity do not have the same limits."
+    ],
+    "plan_refs": [
+      "3.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": ""
+  },
+  {
+    "id": "why-feature-scale",
+    "topic": 4,
+    "kind": "why",
+    "concept": "tile-detail",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn spatial resolution? Small buildings can disappear.",
+    "text": [
+      "USGS explains that a 30 m pixel represents a 30 × 30 m ground square.",
+      "At this scale a football field can be seen, while small buildings cannot."
+    ],
+    "labels": [
+      "Schematic",
+      "30 m cell",
+      "Football field",
+      "Small building"
+    ],
+    "visual": "A 30 m grid drawn over schematic outlines of a field and small building, with no invented building dimensions.",
+    "animation": [
+      "Place the labelled 30 m square on the ground diagram and repeat it across the two schematic outlines. [Text 1]",
+      "Trace the visible sequence of cells across the field and outline the building location separately beneath the grid. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E5, USGS image selection guide, page 3; schematic feature outlines.",
+    "rationale": "A map scale has a practical purpose only when it is compared with the feature size.",
+    "talk": [
+      "The source is comparing features at one ground sampling scale.",
+      "No fixed building dimensions are given here.",
+      "For the leaf we can count the exact number of samples across the target."
+    ],
+    "plan_refs": [
+      "3.4.1"
+    ],
+    "evidence": [
+      "E5"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "choose-scale-for-hole",
+    "topic": 4,
+    "kind": "apply",
+    "concept": "tile-detail",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "Choose enough samples across the feature the job needs.",
+    "text": [
+      "Across a 16 mm view, 8 columns give 2 mm/pixel.",
+      "The simulated 2 mm hole spans 2 ÷ 2 = 1 pixel. With 16 columns it spans 2 pixels."
+    ],
+    "labels": [
+      "Simulation",
+      "View width",
+      "Hole width"
+    ],
+    "visual": "A fixed 16 mm ruler and schematic 2 mm hole width, with stacked eight- and sixteen-column outlines. Draw the second as a proposed capture grid.",
+    "animation": [
+      "Mark the 16 mm view on the upper grid and move width and column count into its 16 ÷ 8 calculation. [Text 1]",
+      "Fit the hole bracket to one upper cell, then double the proposed lower column count while keeping the field width fixed.",
+      "Move the two hole-width and scale values into their quotients and mark one upper and two lower cells. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf with a modelled 2 mm hole and hypothetical finer acquisition across the same view.",
+    "rationale": "Students make a task choice by counting positions across a target instead of comparing image dimensions in isolation.",
+    "talk": [
+      "The hole is one cell wide in the running image.",
+      "The lower grid is a planning estimate for a new capture.",
+      "Alignment and blur matter, so test the choice on actual features."
+    ],
+    "plan_refs": [
+      "3.4.1",
+      "LO2",
+      "LO3"
+    ],
+    "evidence": [],
+    "remember": "Work from the smallest feature you must find and the width of the scene."
+  },
+  {
+    "id": "why-small-shade-step",
+    "topic": 4,
+    "kind": "why",
+    "concept": "grey-pots",
+    "stage": "Explore",
+    "format": "V",
+    "minutes": 1.5,
+    "headline": "Why learn intensity resolution? A narrower display revealed strokes.",
+    "text": [
+      "In a 30-person study, two readers found 57% of acute strokes with standard CT display and 71% with an adjustable narrow range.",
+      "The same recorded data were displayed differently."
+    ],
+    "labels": [
+      "Schematic",
+      "Standard display",
+      "Narrow range",
+      "Detection sensitivity"
+    ],
+    "visual": "Two vertical bars on a shared 0–100% vertical axis, with one neutral CT stack icon above both to indicate the data source.",
+    "animation": [
+      "Keep one schematic CT stack above the empty comparative axis and align the two display labels at the baseline.",
+      "Raise the two bars to 57% and 71% and reveal the figures at their tops. [Text 1]",
+      "Connect both bars to the same fixed stack and keep the different display settings indicated below. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E50, 1999 study abstract; results for two readers and 30 people, with 21 patients and 9 controls.",
+    "rationale": "The example shows that mapping a narrower useful range can make smaller differences visible on a display.",
+    "talk": [
+      "Sensitivity refers to finding acute strokes in this study.",
+      "The acquisition did not change.",
+      "We use an ideal uniform coding example next to calculate the step between bins."
+    ],
+    "plan_refs": [
+      "3.4.2"
+    ],
+    "evidence": [
+      "E50"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "visible-code-step",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "grey-pots",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.75,
+    "headline": "Intensity resolution describes the smallest level step we can encode.",
+    "text": [
+      "Step Δ = R ÷ 2ᵇ. R is the input range width and b is bit depth.",
+      "With R = 256 and b = 2, Δ = 64."
+    ],
+    "labels": [
+      "Uniform bins",
+      "Input code"
+    ],
+    "visual": "A 0–256 shade ruler with a short 144-to-176 bracket inside the [128,192) bin.",
+    "animation": [
+      "Lay a range bracket from 0 to 256 and show four equal slots as the two-bit label attaches to the ruler.",
+      "Lift the range width and bit count into their equation positions, naming each in place. [Text 1]",
+      "Return 64 to one bin span and slide 144 and 176 together into that bin. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic uniform [0,256) coding convention for the leaf.",
+    "rationale": "One formula connects the number of choices to the span each choice covers.",
+    "talk": [
+      "Note that 256 is the excluded top of the input interval.",
+      "For 8 bits the step is 1 on the same input scale.",
+      "A difference smaller than one step can still straddle a boundary."
+    ],
+    "plan_refs": [
+      "3.4.2",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "A smaller uniform step can preserve finer intensity differences when the input span stays fixed."
+  },
+  {
+    "id": "why-large-blocks",
+    "topic": 4,
+    "kind": "why",
+    "concept": "tile-detail",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn pixelation? Blocks did not reliably hide identity.",
+    "text": [
+      "In a 2016 study, a network identified the correct person in 57% of mosaiced photos among 530 known celebrities.",
+      "The test used 16 × 16 windows."
+    ],
+    "labels": [
+      "Schematic",
+      "Mosaiced input",
+      "Study result"
+    ],
+    "visual": "An anonymous face-shaped tile silhouette at left and a result card beside it. Use no actual face or identity sequence.",
+    "animation": [
+      "Show the tiled silhouette as a schematic input and move the 57% study card into the space beside it. [Text 1]",
+      "Bracket one block and attach the reported 16 × 16 window size to the input depiction. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E44, FaceScrub study reported in the introduction; tiled face is schematic.",
+    "rationale": "The observed result shows a practical limit of relying on large visible blocks to hide all usable cues.",
+    "talk": [
+      "The choices were limited to 530 known people.",
+      "The number applies to that test condition.",
+      "We now isolate how blockiness arises without changing the shade scale."
+    ],
+    "plan_refs": [
+      "3.4.3"
+    ],
+    "evidence": [
+      "E44"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "large-visible-tiles",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "tile-detail",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Pixelation is visible blockiness when few pixels are shown large.",
+    "text": [
+      "Here one sample square is drawn as a 2 × 2 block on screen. Its shade is unchanged."
+    ],
+    "labels": [
+      "Simulation",
+      "Source sample",
+      "Same shade"
+    ],
+    "visual": "Odd-site 4 by 4 leaf on top, with an enlarged 8 by 8 display under it, each source square outlined.",
+    "animation": [
+      "Show the compact grid and transfer one source square into the magnifier at the matching position below.",
+      "Repeat that square across two rows and two columns, keeping the fill identical and the outline crisp. [Text 1]",
+      "Apply the same repetition to the full image and hold the borders that reveal its sixteen source squares. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic odd-site leaf shown twice as wide and high by repetition.",
+    "rationale": "The same shades and coarser source grid isolate blockiness from differences in how values are coded.",
+    "talk": [
+      "The larger display has no new detail.",
+      "Colour depth did not change in this example.",
+      "More points at acquisition would be a different action."
+    ],
+    "plan_refs": [
+      "3.4.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Making the same stored pixels larger can reveal their square boundaries without adding detail."
+  },
+  {
+    "id": "why-detector-specks",
+    "topic": 4,
+    "kind": "why",
+    "concept": "speckled-window",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn image noise? Curiosity recorded streaks and specks.",
+    "text": [
+      "On 20 May 2024 solar particles struck Curiosity’s navigation-camera detector, producing streaks and specks.",
+      "NASA also notes that processing can make grain more visible."
+    ],
+    "labels": [
+      "Schematic",
+      "Detector event",
+      "Separate processing effect"
+    ],
+    "visual": "A Mars scene contour above a detector pane and a separately labelled box illustrating grain from processing.",
+    "animation": [
+      "Keep the schematic Mars background still and move a few particle symbols toward the detector pane.",
+      "Reveal streak and speck symbols on that pane and keep the background outlines fixed. [Text 1]",
+      "Draw attention to the separate grain inset while retaining its own label and leaving the detector event unchanged. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E12, NASA photojournal page; schematic artifacts, no reenacted video.",
+    "rationale": "Separating two visible effects prevents misreading all texture in the imagery as ground detail.",
+    "talk": [
+      "The rover navigation camera was looking at a mostly unchanged scene.",
+      "Particle strikes made streaks and specks.",
+      "The grain mentioned by NASA is a separate processing-related effect."
+    ],
+    "plan_refs": [
+      "3.4.4"
+    ],
+    "evidence": [
+      "E12"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "speckled-glass",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "speckled-window",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "A marked window can put specks over a steady view.",
+    "text": [],
+    "labels": [
+      "Steady view",
+      "Marks on glass"
+    ],
+    "visual": "A drawn landscape behind a clear sliding pane with a few opaque specks well separated from the landscape lines.",
+    "animation": [
+      "Show the bare view first and leave the marked pane parked off the edge of the viewing area.",
+      "Slide the pane in front of the view and track a speck across a stationary corner of the landscape.",
+      "Stop the pane with its speck still on the view and trace the landscape edge beneath it. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of a disturbance added to the view.",
+    "rationale": "Landscape is wanted scene detail, the pane is the observation path and the moving specks are unwanted changes.",
+    "talk": [
+      "A sensor can produce varying readouts even with no dirty glass.",
+      "Here moving the pane makes the origin visible.",
+      "A single recorded picture may mix the two without showing what caused each mark."
+    ],
+    "plan_refs": [
+      "3.4.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Visible changes in a picture can come from the measurement rather than the scene."
+  },
+  {
+    "id": "unwanted-image-variation",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "speckled-window",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "Image noise is unwanted variation in recorded picture values.",
+    "text": [
+      "Example: a steady value of 16 is recorded as 20.",
+      "Additive example: 16 + 4 = 20."
+    ],
+    "labels": [
+      "Simulated change",
+      "Intended value",
+      "Recorded value"
+    ],
+    "visual": "Zoom to one bench cell from the leaf and show small aligned level rulers for intended and recorded values.",
+    "animation": [
+      "Mark the original leaf bench cell at 16 and copy its level marker to the first ruler without changing the background.",
+      "Add a 4-unit arrow to the lower ruler and move its recorded marker to 20. [Text 1]",
+      "Lift both segments into the addition, then point the 20 result back to the changed cell. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic temporary version of a bench cell in the running leaf, +4 code units.",
+    "rationale": "A one-cell change defines noise without relying on any later statistics vocabulary.",
+    "talk": [
+      "A detector can add or subtract from what we hoped to measure.",
+      "This is an additive toy example, not a universal noise model.",
+      "Weak differences are harder to interpret when the readings also vary."
+    ],
+    "plan_refs": [
+      "3.4.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Check whether changes come from the scene or from the sensor and processing chain."
+  },
+  {
+    "id": "why-separate-shades",
+    "topic": 4,
+    "kind": "why",
+    "concept": "rubber-scale",
+    "stage": "Explore",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn contrast? Processing made Mars tracks easier to see.",
+    "text": [
+      "NASA processed a Curiosity image for contrast, sharpness and lens distortion.",
+      "The processed view made textures and wheel tracks clearer."
+    ],
+    "labels": [
+      "Schematic",
+      "Dust-muted view",
+      "Processed view"
+    ],
+    "visual": "Two schematic ground cutouts with matching outlines below one shared rover icon; attach three edit tags to the second.",
+    "animation": [
+      "Set the 7 November 2024 image date above both panels and draw all three processing tags toward the second panel. [Text 1]",
+      "Reveal wheel-track outlines in the schematic processed panel and leave all three edit tags attached together. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E41, MARDI image description; schematic comparison of reported visibility.",
+    "rationale": "The case makes separability visible while keeping a combined processing result tied to all its steps.",
+    "talk": [
+      "The dusty lens muted details in the source image.",
+      "NASA describes several processing steps together.",
+      "The contrast calculation next is a separate simulation in which we can change just one thing."
+    ],
+    "plan_refs": [
+      "3.4.5"
+    ],
+    "evidence": [
+      "E41"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "marked-rubber-band",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "rubber-scale",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.5,
+    "headline": "Stretching a rubber band moves its marks farther apart.",
+    "text": [],
+    "labels": [
+      "Fixed middle",
+      "Marks",
+      "End stops"
+    ],
+    "visual": "A rubber band with four numbered marks on a tabletop ruler, anchored at a middle mark with visible end stops.",
+    "animation": [
+      "Show the band resting slack but straight, with its small colour marks crowded around the anchored middle position.",
+      "Pull both ends outward equally and follow two neighbouring marks as the distance between them grows.",
+      "Stop a mark at the edge of the ruler while a different mark can still move, then hold the final spacings. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of expanding differences about a reference.",
+    "rationale": "Marks are code values, the anchor is the chosen centre, stretching is gain and the end stops are code limits.",
+    "talk": [
+      "Rubber can stretch unevenly.",
+      "Our arithmetic uses the same multiplier for every distance before clipping.",
+      "The stops stand for the range of numbers the image can store."
+    ],
+    "plan_refs": [
+      "3.4.5",
+      "3.5.4",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Increasing contrast can spread levels apart until the storage limits stop them."
+  },
+  {
+    "id": "contrast-around-centre",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "rubber-scale",
+    "stage": "Understand",
+    "format": "H",
+    "minutes": 2,
+    "headline": "Contrast is the difference between image levels.",
+    "text": [
+      "Multiply distances from centre c by gain g, then add c.",
+      "With c = 128 and g = 2, 144 becomes 128 + 2 × (144 − 128) = 160.",
+      "Clip results to 0–255."
+    ],
+    "labels": [
+      "Simulation",
+      "Centre c",
+      "Gain g"
+    ],
+    "visual": "Paired 0–255 rulers with a fixed 128 pin and highlighted 144 and 176 marks on the upper ruler.",
+    "animation": [
+      "Anchor both rulers at 128 and show the two same-side distances to the fixed centre. [Text 1]",
+      "Lift centre, gain and first input into the formula, then move the first mark from 144 to 160 below. [Text 2]",
+      "Move the second to 224, carry 208 toward 288 and cap it at 255. [Text 3] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf; gain 2 around code 128 with clipping.",
+    "rationale": "The pivot clarifies how multiplication of differences changes contrast instead of merely adding a constant.",
+    "talk": [
+      "The pair starts 32 units apart and ends 64 apart before any clipping of that pair.",
+      "Below the centre a positive gain greater than one lowers the output.",
+      "Values outside the stored range stop at the nearest endpoint."
+    ],
+    "plan_refs": [
+      "3.4.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Gain spreads levels around a centre. Extreme results clip at the stored limits."
+  },
+  {
+    "id": "leaf-contrast-comparison",
+    "topic": 4,
+    "kind": "before_after",
+    "concept": "rubber-scale",
+    "stage": "Explore",
+    "format": "G",
+    "minutes": 1.5,
+    "headline": "Gain doubles the gap between two unclipped leaf levels.",
+    "text": [
+      "The codes 144 and 176 begin 32 apart.",
+      "After gain 2 about 128 they become 160 and 224, which are 64 apart."
+    ],
+    "labels": [
+      "Simulation",
+      "Original",
+      "Gain 2"
+    ],
+    "visual": "Two identical-size leaf grids beside aligned 0–255 shade rulers. Outline one 144 cell and a neighbouring 176 cell in both grids.",
+    "animation": [
+      "Show the two copies and stretch a bracket from 144 to 176 on the original ruler, returning it to the corresponding original cells. [Text 1]",
+      "Apply the gain around fixed 128, move the two markers to 160 and 224, then drop the 64 bracket beside their corresponding output shades. [Text 2]",
+      "Show 16 and 208 clipping separately at 0 and 255 while the middle bracket stays labelled. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf with gain 2 around 128 and clipping to 0–255.",
+    "rationale": "The same image seen before and after makes the arithmetic a visible change of separability, while showing which codes clip.",
+    "talk": [
+      "There are four distinct source levels.",
+      "Here the middle pair doubles its difference because neither endpoint of that pair clips.",
+      "16 and 208 do clip, so the same rule need not apply to all pairs."
+    ],
+    "plan_refs": [
+      "3.4.5",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Gain multiplies differences between levels that stay within the allowed range."
+  },
+  {
+    "id": "why-image-lightness",
+    "topic": 4,
+    "kind": "why",
+    "concept": "shade-lift",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "Why learn brightness? Crash results differed on unlit roads.",
+    "text": [
+      "IIHS found a 27% lower pedestrian crash rate overall for equipped vehicles.",
+      "On unlit roads at night it found no difference in crash risk."
+    ],
+    "labels": [
+      "Schematic",
+      "All conditions",
+      "Unlit roads at night"
+    ],
+    "visual": "A neutral road icon with two condition cards below it and no individual pedestrian or vehicle trace.",
+    "animation": [
+      "Open the overall card and bracket the reported difference between equipped and unequipped vehicles. [Text 1]",
+      "Reveal the unlit-roads card beside it and align the two risk markers without assigning a numeric rate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E13, IIHS US police-reported crash analysis, 2022; schematic comparisons.",
+    "rationale": "Lighting is a reason to ask whether useful levels reach the image, without treating a crash analysis as a camera test.",
+    "talk": [
+      "The link to image brightness is our teaching link.",
+      "The analysis does not establish camera brightness as the cause.",
+      "Real illumination and adding an offset to a stored image are distinct actions."
+    ],
+    "plan_refs": [
+      "3.4.6"
+    ],
+    "evidence": [
+      "E13"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "sliding-tone-cards",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "shade-lift",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "Nudging a card rack shifts all its cards together.",
+    "text": [],
+    "labels": [
+      "Move together",
+      "End stop"
+    ],
+    "visual": "A horizontal slot rack with three shade cards and a mechanical stop on the far right.",
+    "animation": [
+      "Show three cards clipped into the rack at uneven spacing and draw the same-length guide arrow from each card.",
+      "Push the rack right until the first card reaches the end stop, keeping other distances unchanged on the way.",
+      "Let the other cards follow their guide arrows while the stopped card stays at the endpoint. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of common offset with an upper limit.",
+    "rationale": "Rack travel is the common brightness offset, card positions are codes and the stop is the greatest allowed code.",
+    "talk": [
+      "The rack is an aid for looking at equal shifts.",
+      "In the calculation each result can clip independently.",
+      "The offset alone does not create differences between the codes that do not clip."
+    ],
+    "plan_refs": [
+      "3.4.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Adding the same amount moves levels together until they reach a limit."
+  },
+  {
+    "id": "brightness-offset",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "shade-lift",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.75,
+    "headline": "Brightness adjustment adds the same amount to each image value.",
+    "text": [
+      "y = x + a. x is the input, a the added amount and y the result before clipping.",
+      "176 + 64 = 240. Clip results to 0–255."
+    ],
+    "labels": [
+      "Simulation",
+      "Input",
+      "Adjusted"
+    ],
+    "visual": "Two leaf panels with a common 0–255 ruler. Mark 176 and 208 before the operation and leave output tags blank.",
+    "animation": [
+      "Place identical copies of the leaf above and below the ruler, marking the starting values of two squares.",
+      "Carry 176 and the common +64 arrow into the formula and return the 240 tag to its output cell. [Text 1] [Text 2]",
+      "Push the 208 group past the top of the range on the ruler, then hold its recorded results at 255. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf; +64 shifts levels 16, 144, 176, 208 to 80, 208, 240, 255 respectively.",
+    "rationale": "The moving ruler and matching image let students distinguish a common shift from a spread change.",
+    "talk": [
+      "The four original 208 sites clip.",
+      "With a negative offset some values can clip at zero.",
+      "Compare the separation of uncut marks before and after the adjustment."
+    ],
+    "plan_refs": [
+      "3.4.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Unclipped levels keep the same separation after a brightness offset."
+  },
+  {
+    "id": "leaf-offset-comparison",
+    "topic": 4,
+    "kind": "before_after",
+    "concept": "shade-lift",
+    "stage": "Explore",
+    "format": "H",
+    "minutes": 1.5,
+    "headline": "An equal shift keeps gaps until a shade clips.",
+    "text": [
+      "144 and 176 move to 208 and 240, still 32 apart.",
+      "208 would reach 272, so the output stops at 255."
+    ],
+    "labels": [
+      "Simulation",
+      "Original",
+      "Offset +64"
+    ],
+    "visual": "Aligned 0–255 shade rulers and two equal leaf views. Include a short beyond-scale extension on the calculation ruler only.",
+    "animation": [
+      "Place 144 and 176 on the first ruler and transfer them with matching 64-unit arrows to their new positions. [Text 1]",
+      "Guide the 208 marker to 272 on the calculation extension, then return it to the actual output boundary. [Text 2]",
+      "Fill the adjusted cells in the second view, highlighting the four capped cells separately from the unclipped pair. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic running leaf, +64 with clipping to 0–255.",
+    "rationale": "The visible equal shifts contrast with the changed spacing in the gain example and show how clipping creates an exception.",
+    "talk": [
+      "The dark bench rises from 16 to 80.",
+      "Both middle codes shift by 64, so their gap stays unchanged.",
+      "The brightest four cells reach the endpoint and lose information about the excess."
+    ],
+    "plan_refs": [
+      "3.4.6",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Brightness offsets preserve unclipped gaps, while clipping can change them."
+  },
+  {
+    "id": "why-file-volume",
+    "topic": 4,
+    "kind": "why",
+    "concept": "file-blocks",
+    "stage": "Explore",
+    "format": "S",
+    "minutes": 1.25,
+    "headline": "Why learn image storage? A satellite can send fewer values.",
+    "text": [
+      "NASA describes reducing EPIC image file size by factors of 4, 16 or 64 when 2 × 2, 4 × 4 or 8 × 8 grids become single values."
+    ],
+    "labels": [
+      "Schematic",
+      "Grouped sites",
+      "One output"
+    ],
+    "visual": "Three schematic source blocks at left with dimensions on their edges, each connected to one square at right.",
+    "animation": [
+      "Bring the three labelled blocks onto the same left edge and keep one output square waiting opposite each.",
+      "Close the blocks into their corresponding single output squares and attach the reported reduction factors beside the respective arrows. [Text 1]"
+    ],
+    "controls": "",
+    "data": "E24, archived EPIC description; schematic of the documented regrouping.",
+    "rationale": "The transmission trade-off gives students a physical reason to calculate the file payload.",
+    "talk": [
+      "The description covers averaging or decimating.",
+      "EPIC mostly uses 2 by 2 averaging.",
+      "The next calculation holds the per-pixel code width constant so only the grid size changes."
+    ],
+    "plan_refs": [
+      "3.4.7"
+    ],
+    "evidence": [
+      "E24"
+    ],
+    "remember": ""
+  },
+  {
+    "id": "crate-of-packets",
+    "topic": 4,
+    "kind": "analogy",
+    "concept": "file-blocks",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.25,
+    "headline": "Twice as many rows and columns need four times the slots.",
+    "text": [],
+    "labels": [
+      "Before",
+      "Double rows",
+      "Double columns"
+    ],
+    "visual": "A shallow crate tray with two rows and two columns of identical packets. Three matching empty trays wait beside it.",
+    "animation": [
+      "Show the full original tray with every packet identical in size and label the two directions as it faces the audience.",
+      "Stack an identical tray below to double the rows, and then copy both trays side by side to double the columns.",
+      "Outline all four original-size areas as the complete larger arrangement rests on the table. [Remember]"
+    ],
+    "controls": "",
+    "data": "Illustration of a grid count and fixed packet size.",
+    "rationale": "Each slot is a pixel, packets represent its stored values and tray area counts how many positions need storage.",
+    "talk": [
+      "Real files contain headers and can use compression.",
+      "The packets here all cost the same.",
+      "For a colour image each slot holds more than one packet."
+    ],
+    "plan_refs": [
+      "3.4.7",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Doubling both image dimensions quadruples the number of positions to store."
+  },
+  {
+    "id": "raw-image-size",
+    "topic": 4,
+    "kind": "definition",
+    "concept": "file-blocks",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 2,
+    "headline": "Uncompressed size grows with positions, channels and bits.",
+    "text": [
+      "S = W × H × C × b. S is bits, W width, H height, C channels, b bits per channel.",
+      "Leaf: 8 × 8 × 1 × 8 = 512 bits. 512 ÷ 8 = 64 bytes."
+    ],
+    "labels": [
+      "Simulation"
+    ],
+    "visual": "The leaf grid with width and height brackets, a one-channel card and an eight-bit packet beside an empty calculation strip.",
+    "animation": [
+      "Lift the edge counts, channel count and packet width from their own locations into four empty multiplication slots. [Text 1]",
+      "Unroll the 512-bit payload and group bits in eights along the strip, then land the 64-byte tag. [Text 2]",
+      "Place a double-width, double-height outline underneath and mark four original-size quadrants with their equal payloads. [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic single-channel 8 by 8 leaf. Calculation excludes headers and compression.",
+    "rationale": "The moving factors keep channels and per-channel bit depth separate from spatial dimensions.",
+    "talk": [
+      "For the same dimensions and bit depth a three-channel image has triple the raw payload.",
+      "Doubling width and height would give 256 bytes for the one-channel payload.",
+      "An actual file can include headers or compression."
+    ],
+    "plan_refs": [
+      "3.4.7",
+      "LO1",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "With channels and bit depth fixed, doubling both dimensions quadruples raw storage."
+  },
+  {
+    "id": "detail-capture-limit",
+    "topic": 4,
+    "kind": "limits",
+    "concept": "tile-detail",
+    "stage": "Evaluate",
+    "format": "I",
+    "minutes": 1.25,
+    "headline": "A larger display cannot bring back a missed feature.",
+    "text": [
+      "Odd-row and odd-column sampling misses the hole’s address.",
+      "Enlarging those samples repeats the values that survived."
+    ],
+    "labels": [
+      "Simulation",
+      "Original hole",
+      "Coarse display"
+    ],
+    "visual": "Aligned original leaf and enlarged odd-site version. The original row 4 and column 4 meet where the coarser display has no source sample.",
+    "animation": [
+      "Show the original leaf and cross its fourth row and column in a separate thin overlay.",
+      "Move the odd-site sample dots to the right grid and reveal that none occupies the original hole address. [Text 1]",
+      "Grow the right grid to the same display width and keep every source-to-output mapping visible. [Text 2] [Remember]"
+    ],
+    "controls": "",
+    "data": "Synthetic leaf and its odd-site selection.",
+    "rationale": "The hole links the topic’s chosen scale and enlarged display to an identifiable lost address.",
+    "talk": [
+      "With a different grid origin the hole might have been sampled.",
+      "Enlarging adds no new detail.",
+      "If a feature matters, improve acquisition or verify that the existing data can support the job."
+    ],
+    "plan_refs": [
+      "3.4.1",
+      "3.4.3",
+      "LO2"
+    ],
+    "evidence": [],
+    "remember": "Test the capture scale against the feature before trusting a larger-looking image."
+  }
+]

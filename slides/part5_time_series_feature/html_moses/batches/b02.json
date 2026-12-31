@@ -1,0 +1,328 @@
+[
+ {
+  "topic": 0,
+  "id": "cover",
+  "kind": "cover",
+  "concept": "",
+  "stage": "",
+  "format": "",
+  "minutes": 1,
+  "headline": "Time-Series Features and Signal Interpretation",
+  "text": [],
+  "labels": [
+   "Signal",
+   "Decision"
+  ],
+  "visual": "A strip of schematic dots and an empty tag on a pale background.",
+  "animation": [
+   "Bring the tag beside the strip and keep every dot visible."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "The cover puts the record and the decision in the same frame.",
+  "talk": [
+   "A sensor leaves a long record.",
+   "A person needs a way to read it.",
+   "We will keep returning from the number to the samples."
+  ],
+  "plan_refs": [],
+  "evidence": [],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "why-features",
+  "kind": "why",
+  "concept": "",
+  "stage": "Understand",
+  "format": "I",
+  "minutes": 1.5,
+  "headline": "Why should I learn time-series features?",
+  "text": [
+   "A feature turns thousands of samples into one number that a person, a standard or a small chip can act on.",
+   "Each number hides something.",
+   "The waveform keeps the timing that one feature leaves out."
+  ],
+  "labels": [
+   "Record",
+   "One number",
+   "Schematic"
+  ],
+  "visual": "A turbine wheel and factory machine run in separate schematic vignettes above an unscaled recorder, with the current window bracket beside its feature readout. Moves: the wheel and machine drive rotate steadily as the schematic samples feed from right to left at an even pace.",
+  "animation": [
+   "[Text 1] The turbine wheel revolves while a trailing bracket follows the newest samples, so students see a record condensed to one reading.",
+   "[Text 2] The factory drive continues turning as earlier samples clear the bracket, so students see how a single reading drops the order of past samples.",
+   "[Text 3] The bracket keeps advancing through the waveform while the cursor retraces a past interval, so students can compare the summary with its source."
+  ],
+  "controls": "",
+  "data": "E50 and E51; schematic concept drawing",
+  "rationale": "The same act of compression sets up the operating limit and the equal-level comparison.",
+  "talk": [
+   "Ask what a number makes easier to see.",
+   "The turbine case shows an available number.",
+   "The noise case shows information that a level leaves behind.",
+   "The running vignettes are schematic. Connecting the cases to one-number compression is our teaching link."
+  ],
+  "plan_refs": [
+   "5.1",
+   "5.3"
+  ],
+  "evidence": [
+   "E50",
+   "E51"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "turbine-warning",
+  "kind": "why",
+  "concept": "",
+  "stage": "Evaluate",
+  "format": "V",
+  "minutes": 1.75,
+  "headline": "The turbine’s vibration number was far above its limit.",
+  "text": [
+   "August 2009, Unit 2: bearing vibration reached 840 µm peak-to-peak at failure. The stated maximum was 160 µm.",
+   "Report: vibration above the limit. Weak step: nobody acted on the number (5.1).",
+   "Compare the vibration feature with its limit before deciding how to act."
+  ],
+  "labels": [
+   "160 µm maximum",
+   "840 µm at failure",
+   "Schematic"
+  ],
+  "visual": "Unit 2 at left, with a fixed comparison of the reported amplitude and its stated maximum at right. Moves: the schematic turbine turns clockwise at a steady presentation speed throughout the comparison.",
+  "animation": [
+   "[Text 1] The turbine turns evenly while the two fixed report marks stay at their stated heights, so students compare peak-to-peak amplitude with the maximum.",
+   "[Text 2] The runners keep revolving at the same speed under the fixed report values, so students see why a threshold needs a decision.",
+   "[Text 3] The turbine completes another even revolution beside the fixed marks as students read the rationale for comparing against a limit."
+  ],
+  "controls": "",
+  "data": "E50; reported log value and stated limit",
+  "rationale": "Students see a decision that could use the number and a recorded failure to act on it.",
+  "talk": [
+   "The plant was Sayano-Shushenskaya.",
+   "The new monitoring system was running but had not been accepted for continuous operation.",
+   "Fatigue of the cover bolts was the physical cause.",
+   "Would one number always tell us enough?"
+  ],
+  "plan_refs": [
+   "5.1.5"
+  ],
+  "evidence": [
+   "E50"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "equal-noise",
+  "kind": "why",
+  "concept": "",
+  "stage": "Evaluate",
+  "format": "G",
+  "minutes": 2,
+  "headline": "Workers exposed to the same noise level had different hearing outcomes.",
+  "text": [
+   "Among 341 factory workers, hearing loss was more frequent in complex noise at the same exposure level.",
+   "Report: impacts at equal level. Missing from level alone: distribution shape (5.1, 5.3).",
+   "Distribution shape can reveal impacts that the overall level hides."
+  ],
+  "labels": [
+   "Steady noise",
+   "Noise with impacts",
+   "Schematic"
+  ],
+  "visual": "Two schematic production machines beside walking workers. The exposure comparison is static and carries no reconstructed recordings. Moves: workers walk left to right at a steady pace while both machine drives rotate at constant speed.",
+  "animation": [
+   "[Text 1] The workers walk past the two spinning machines while exposure stays matched in the report comparison, so students distinguish exposure level from outcome.",
+   "[Text 2] The workers continue along the production line as both drives keep turning, and students recall that impacts can differ at equal exposure.",
+   "[Text 3] The workers keep walking as the drives turn, and students connect the reported difference with the need for a shape feature."
+  ],
+  "controls": "",
+  "data": "E51; group association in a Chinese factory-worker study",
+  "rationale": "The shared bracket makes clear how the same level can support the wrong comparison.",
+  "talk": [
+   "There were 178 workers in complex noise and 163 in steady noise.",
+   "The association does not establish causality.",
+   "We will return to this comparison when we interpret kurtosis.",
+   "How early might a different summary mark a change?"
+  ],
+  "plan_refs": [
+   "5.1.6",
+   "5.3.2"
+  ],
+  "evidence": [
+   "E51"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "cell-lead",
+  "kind": "why",
+  "concept": "",
+  "stage": "Apply",
+  "format": "H",
+  "minutes": 1.5,
+  "headline": "A later calculation marked a faulty cell 240 seconds earlier.",
+  "text": [
+   "On data from one electric-vehicle accident, a feature marked cell 25 before a clear voltage drop.",
+   "Report: 240 s calculated afterwards on recorded data (5.6).",
+   "An order or irregularity feature can help review what a level trace alone leaves unclear."
+  ],
+  "labels": [
+   "Cell 25",
+   "Clear voltage drop",
+   "Schematic"
+  ],
+  "visual": "Schematic cell 25 beside two fixed retrospective annotations. The cursor sits on an unnumbered timeline. Moves: the cursor sweeps left to right at an even display speed beneath the two reported annotations.",
+  "animation": [
+   "[Text 1] The retrospective cursor sweeps past the two paired annotations as students identify the cell and the voltage reference.",
+   "[Text 2] It traverses the interval again at the same display speed, so students read the comparison as an analysis of saved data.",
+   "[Text 3] The cursor continues beyond both annotations as students see how a retrospective feature can put readings in context."
+  ],
+  "controls": "",
+  "data": "E52; retrospective comparison of two points on recorded data",
+  "rationale": "This example assigns the lead time to an analysis of a record rather than to a warning system in service.",
+  "talk": [
+   "The feature used cell voltage and temperature.",
+   "One accident supplies this example.",
+   "The calculation was retrospective.",
+   "Could a pretrained model take over the job?"
+  ],
+  "plan_refs": [
+   "5.6.1"
+  ],
+  "evidence": [
+   "E52"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "ai-question",
+  "kind": "why",
+  "concept": "",
+  "stage": "Evaluate",
+  "format": "V",
+  "minutes": 2.25,
+  "headline": "Does AI make this unnecessary?",
+  "text": [
+   "Pretrained models often forecast well with little tuning.",
+   "In simulated engines, a small neural network ranked degradation risk better than MOMENT.",
+   "Reports: results depend on the task (5.7).",
+   "Use features when the task benefits from a readable summary."
+  ],
+  "labels": [
+   "Forecasting",
+   "Risk ranking",
+   "Schematic"
+  ],
+  "visual": "Unscaled schematic inputs for forecasting and simulated engine ranking flank the fixed report comparison, with AUROC marks at 0.957 and 0.731. Moves: an unscaled input trace scrolls left evenly while a schematic engine rotor turns clockwise at constant speed.",
+  "animation": [
+   "[Text 1] Fresh samples enter the forecasting strip at the right, so students recognise the input to a forecast.",
+   "[Text 2] The engine rotor carries its keyway past the same point as the risk-ranking comparison is read, so students distinguish this task from forecasting.",
+   "[Text 3] The trace keeps scrolling alongside the turning engine, so students connect the model choice to what each task asks.",
+   "[Text 4] The rotor keeps turning as samples continue feeding through the two views, so students can place a readable summary in the task they need."
+  ],
+  "controls": "",
+  "data": "E8 and E53; two separate comparisons",
+  "rationale": "Keeping tasks on separate panels prevents the engine result from becoming a claim about handcrafted features.",
+  "talk": [
+   "Forecasting predicts future readings.",
+   "The small network in the engine test is a fitted neural network.",
+   "Neither study covers all tasks.",
+   "What if the next machine is different?"
+  ],
+  "plan_refs": [
+   "5.7.5"
+  ],
+  "evidence": [
+   "E53",
+   "E8"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "new-bearing-limit",
+  "kind": "why",
+  "concept": "",
+  "stage": "Evaluate",
+  "format": "S",
+  "minutes": 1.5,
+  "headline": "A result on known bearings may fail on the next one.",
+  "text": [
+   "Related bearing recordings can appear in both training and test, making reported results look better.",
+   "Study: separate by bearing to test transfer (5.8).",
+   "A bearing-level split tests whether the result transfers to a different bearing."
+  ],
+  "labels": [
+   "Training",
+   "Test",
+   "Same bearing",
+   "Schematic"
+  ],
+  "visual": "Two schematic test bearings with visible identity marks and a static split diagram. The same colour denotes the same physical bearing across recordings. Moves: both shafts revolve clockwise at a steady schematic speed while each unscaled recorder feeds to the left.",
+  "animation": [
+   "[Text 1] One bearing turns as two recorder lanes consume its schematic signal, so students see how recordings can share one physical origin.",
+   "[Text 2] A second bearing revolves while its own stream feeds the held-out lane, so students see the meaning of a split by bearing.",
+   "[Text 3] Both shafts turn in their respective streams as students track which bearing is genuinely new to the test."
+  ],
+  "controls": "",
+  "data": "E54; schematic illustration of reported leakage and proposed split",
+  "rationale": "The two IDs show how a test can look independent while reusing recordings from the same machine.",
+  "talk": [
+   "Cutting one record into two piles can leave related data in both.",
+   "The abstract proposes separating bearings.",
+   "Now we start with the most basic choice: which samples to use."
+  ],
+  "plan_refs": [
+   "5.8.3"
+  ],
+  "evidence": [
+   "E54"
+  ],
+  "remember": ""
+ },
+ {
+  "topic": 0,
+  "id": "decision-handover",
+  "kind": "close",
+  "concept": "",
+  "stage": "Evaluate",
+  "format": "S",
+  "minutes": 1.25,
+  "headline": "Keep the number and the evidence needed to act.",
+  "text": [
+   "Record the number, its window and the waveform that explains it."
+  ],
+  "labels": [
+   "Number",
+   "Window settings",
+   "Original waveform"
+  ],
+  "visual": "A running trace with a trailing window bracket, its feature readout and a retained copy of the selected waveform. Moves: new samples enter at the right at a steady cadence while the retained trace is replayed left to right by its cursor.",
+  "animation": [
+   "[Text 1] A large reading travels across the recorder and into the selected window, so students can follow the number back to its samples.",
+   "The replay cursor retraces the saved waveform while the live recorder keeps feeding, so students see what must accompany the number."
+  ],
+  "controls": "",
+  "data": "illustration",
+  "rationale": "The final image resolves the opening question in terms of what students would hand over with a measurement.",
+  "talk": [
+   "A feature earns its place by supporting a decision.",
+   "Keep what the calculation discards when it matters for that decision.",
+   "For a bearing, hand over enough evidence for someone to inspect the same event."
+  ],
+  "plan_refs": [
+   "LO1",
+   "LO2",
+   "LO3"
+  ],
+  "evidence": [],
+  "remember": ""
+ }
+]

@@ -1,0 +1,148 @@
+[
+  {
+    "slide": "column-workshop",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Sharing blocks preserves the total. The mean is the height each stack gets when all stacks are equal.",
+      "text": [],
+      "animation": [
+        "Start with the eight sorted stacks on the bench.",
+        "Light the shortest and tallest stacks from below.",
+        "Place a diamond halfway between the tops of the middle pair. Pin it to the side ruler.",
+        "Move spare blocks from the tall stacks into the short stacks. Draw a blue line across the equal tops, leaving the diamond below it.",
+        "Restore the original outlines and draw distances from the blue line. [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "record-extremes",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Extremes tell us whether any reading crossed a limit, but they cannot tell us how often.",
+      "text": [
+        "Minimum = smallest reading = 2 mm/s.",
+        "Maximum = largest reading = 9 mm/s."
+      ],
+      "animation": [
+        "On arrival all eight columns are visible on the same vertical scale, without either endpoint marked.",
+        "Send a ruler from zero up to the first column top it meets, then place the 2 callout next to it. [Text 1]",
+        "Bring a ruler down from 10 to the first column top it meets and attach the 9 callout there. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "record-mean",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Every reading contributes to the mean. The mean can lie between readings even if no sensor recorded that value.",
+      "animation": [
+        "Start with eight separate block columns and an empty tray above the equation line under the plot.",
+        "Drop copies of the blocks into the tray and carry the count 40 down to the numerator.",
+        "Send one tag from each column to the denominator, where the eight tags compress into the number 8. [Text 1]",
+        "Draw the five-unit level and move excess blocks from columns seven and eight into the four short columns. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "record-median",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "With an even number of readings, the median can fall between two measured values.",
+      "animation": [
+        "Start in the order 7, 4, 9, 2, 5, 4, 5, 4 with the markers still attached to their columns.",
+        "Each column glides into its ascending position, with tied values retaining their order relative to each other.",
+        "Pull brackets from the ends inward until the fourth and fifth columns remain under one open brace. [Text 1]",
+        "Carry their top heights to the worked line, then return 4.5 as a diamond between both heights. [Text 2] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "record-sd",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "SD uses squared distances from the mean, so readings on opposite sides cannot cancel.",
+      "text": [
+        "Departure = reading − mean.",
+        "The eight squared departures total 32.",
+        "SD = √(mean of squared departures) = √(32 ÷ 8) = 2 mm/s."
+      ],
+      "animation": [
+        "Lower the dashed mean line to 5 and extend signed vertical arrows from that line to each column top. [Text 1]",
+        "Move copies of the arrows below the plot and turn each into a square with the arrow length as side.",
+        "Slide the eight square areas into the first total box to make 32, then divide by eight in the next box. [Text 2]",
+        "Turn the mean area of four back into a side of two and mark that distance beside the vertical axis. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "squared-departures",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Doubling a departure makes its square four times as large. A single distant reading can dominate SD.",
+      "text": [
+        "Departures are −3, −1, −1, −1, 0, 0, 2, 4.",
+        "Squares are 9, 1, 1, 1, 0, 0, 4, 16.",
+        "16 is half of 32."
+      ],
+      "animation": [
+        "Keep the eight sorted columns and the dashed mean line at 5 visible, with two empty rows of tiles below.",
+        "Lower the signed differences −3, −1, −1, −1, 0, 0, 2 and 4 into their slots, one under each column. Keep every sign in view. [Text 1]",
+        "Grow a square from each distance, so −3 becomes nine cells and 4 becomes sixteen. Leave an empty outline for each zero. [Text 2]",
+        "Bracket the 16 cells of the last reading, then all 32 cells, to show that one reading supplies half of the total. [Text 3] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "eight-reading-goal",
+    "new_scene": true,
+    "why": "Each number comes from a distinct operation on the same columns, so students can reconstruct the summary without matching four cards.",
+    "new_row": {
+      "remember": "Centre and spread describe different features. Two records with the same mean can have different SDs.",
+      "text": [
+        "Minimum 2, maximum 9 mm/s.",
+        "Mean 5 mm/s.",
+        "Median 4.5 mm/s.",
+        "SD 2 mm/s."
+      ],
+      "visual": "Eight blue columns (2, 4, 4, 4, 5, 5, 7, 9) on a vertical 0–10 mm/s ruler. Keep original outlines fixed and one empty margin at right.",
+      "labels": [
+        "Example",
+        "Extremes",
+        "Mean",
+        "Median",
+        "SD"
+      ],
+      "controls": "",
+      "animation": [
+        "Close amber horizontal guides from 0 and 10 until the first contacts at 2 and 9. Pin both ticks to the ruler. [Text 1]",
+        "Pour the excess above 5 into the short columns until the tops align. Leave a blue tick at 5 and restore the fills. [Text 2]",
+        "Dim pairs from opposite ends. Slide a purple diamond halfway between the remaining tops at 4 and 5, then onto 4.5 on the ruler. [Text 3]",
+        "Restore all fills. Fold the eight squared departures into one mean square of area 4 in the margin. Rotate its side upright from 5 to 7 as the SD bracket. Keep all ticks. [Text 4] [Remember]"
+      ]
+    }
+  },
+  {
+    "slide": "one-column-moves",
+    "new_scene": false,
+    "why": "",
+    "new_row": {
+      "remember": "Increasing the largest reading leaves the median unchanged because the middle positions stay fixed.",
+      "text": [
+        "Replace 9 with 25 mm/s. The mean rises from 5 to 7.",
+        "SD rises from 2 to 6.93.",
+        "The median stays at 4.5."
+      ],
+      "animation": [
+        "Hold both copies at their original heights while matching their two centre markers and the spread bracket visually.",
+        "Raise only the lower eighth column to 25, then slide its blue mean line from 5 to 7. [Text 1]",
+        "Hold the median diamond between columns four and five while stretching the spread bracket from 2 to 6.93. [Text 2] [Text 3] [Remember]"
+      ]
+    }
+  }
+]

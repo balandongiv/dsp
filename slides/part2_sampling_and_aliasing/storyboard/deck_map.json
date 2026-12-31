@@ -1,0 +1,270 @@
+[
+  {
+    "deck_slide": 1,
+    "title": "Sampling, Sampling Frequency & Aliasing",
+    "to": [
+      "cover"
+    ],
+    "note": "Keeps the motor-to-record cover investigation and gives it the new lecture title."
+  },
+  {
+    "deck_slide": 2,
+    "title": "Why Should I Learn Sampling & Aliasing? (Real-World Uses)",
+    "to": [
+      "cover",
+      "rate-slider"
+    ],
+    "note": "Retains the cover's physical measurement theme and the 180 Hz demonstration at 150–1,000 readings/s. The four unsourced cases give way to documented opening cases."
+  },
+  {
+    "deck_slide": 3,
+    "title": "The Blinking-Eye Bird Mystery: 20 Hz vs. 180 Hz!",
+    "to": [
+      "blinking-birds"
+    ],
+    "note": "Retains both birds, their 180 and 20 wing beats/s, 5 ms flashes, the slow-motion reveal and coincident height dots."
+  },
+  {
+    "deck_slide": 4,
+    "title": "Motor Housing Vibration: Separating the Hum, the Rattle & the ADC Output",
+    "to": [
+      "motor-goal",
+      "motor-filter"
+    ],
+    "note": "Retains the 100 Hz hum, 1,800 Hz rattle, 0–400 Hz aim, four tracks and 1,000–20,000 control. The deck's amplitudes 0.62 and 0.38 are kept."
+  },
+  {
+    "deck_slide": 5,
+    "title": "Audio & Acoustic Capture: How Slow Clocks Invent Fake Rumble",
+    "to": [
+      "whistle-apply"
+    ],
+    "note": "Retains the 3,500 Hz whistle, 4,000–40,000 clock and apparent 500 Hz at the low end. Adds the filter and bit-depth decisions."
+  },
+  {
+    "deck_slide": 6,
+    "title": "Solar PV Inverter Ripple: Fast Switching vs. Slow Energy Loggers",
+    "to": [
+      "solar"
+    ],
+    "note": "Retains cloud drift, ripple, bus sum and slow logger. Distinguishes sparse sample dots from a minute average."
+  },
+  {
+    "deck_slide": 7,
+    "title": "Spinning Wheels & MCUs: The Wagon-Wheel Illusion!",
+    "to": [
+      "wagon-wheel"
+    ],
+    "note": "Retains the 22 turn/s wheel and 24–240 frame/s clock, with apparent −2 turns/s at 24 frames/s."
+  },
+  {
+    "deck_slide": 8,
+    "title": "The 4-Stage Acquisition Chain (Where Does Protection Belong?)",
+    "to": [
+      "acquisition"
+    ],
+    "note": "Retains probe, conditioning, conversion and file. Introduces the stations before the detailed clock and filter lessons."
+  },
+  {
+    "deck_slide": 9,
+    "title": "Quick Refresher: Frequency ( f ) vs. Period ( T )",
+    "to": [
+      "rope-cycle",
+      "cycle-measures"
+    ],
+    "note": "Retains the jumping-rope analogy and the reciprocal example of 10 ms giving 100 Hz."
+  },
+  {
+    "deck_slide": 10,
+    "title": "Sampling Frequency ( f s ) & Sampling Interval ( T s )",
+    "to": [
+      "sample-gap",
+      "sample-rate"
+    ],
+    "note": "Retains the indexed sample time and reciprocal clock gap, taught after their corresponding vocabulary."
+  },
+  {
+    "deck_slide": 11,
+    "title": "How Many Numbers Get Stored? Sample Count N = f s · D",
+    "to": [
+      "sample-count",
+      "storage"
+    ],
+    "note": "Retains 1,000 readings/s for 2 s giving 2,000 per channel and extends the example into a byte calculation."
+  },
+  {
+    "deck_slide": 12,
+    "title": "Does Recording Longer Fix a Too-Slow Sample Rate?",
+    "to": [
+      "longer-record"
+    ],
+    "note": "Retains 180 Hz at a 200-reading/s clock, extending the record from 0.05 to 0.25 s at fixed spacing."
+  },
+  {
+    "deck_slide": 13,
+    "title": "The Nyquist Frequency ( f N = f s / 2 ): Your Speed Limit!",
+    "to": [
+      "nyquist"
+    ],
+    "note": "Retains the half-rate definition and the audio example, with caveats about actual usable band."
+  },
+  {
+    "deck_slide": 14,
+    "title": "Why Strictly f s > 2B ? (The Zero-Crossing Trap!)",
+    "to": [
+      "swing-flash",
+      "band-rule",
+      "equality"
+    ],
+    "note": "Retains the centre-crossing analogy, strict inequality and phase slider for an edge sine that can give all zero readings."
+  },
+  {
+    "deck_slide": 15,
+    "title": "Band Limitation & Why Real Filters Need Transition Room",
+    "to": [
+      "transition-room"
+    ],
+    "note": "Retains the 400 Hz target and the clock-dependent room for a real filter to change response."
+  },
+  {
+    "deck_slide": 16,
+    "title": "Quick Check: Intervals, Sample Count & Nyquist",
+    "to": [],
+    "note": "Drops the quiz format. The interval, half-rate, count and equality answers remain in the corresponding teaching slides."
+  },
+  {
+    "deck_slide": 17,
+    "title": "What Is Aliasing? (The Imposter Frequency!)",
+    "to": [
+      "aliasing"
+    ],
+    "note": "Retains the idea of a false low frequency with the faster and slower paths supported by the same dots."
+  },
+  {
+    "deck_slide": 18,
+    "title": "Why Do 180 Hz and 20 Hz Give Identical Numbers at f s = 200 Hz ?",
+    "to": [
+      "aliasing",
+      "cosine-proof"
+    ],
+    "note": "Retains identical samples of 180 and 20 Hz cosines at 200 readings/s and the clock-face derivation. Clarifies the sine sign."
+  },
+  {
+    "deck_slide": 19,
+    "title": "Predicting Any Alias: The Accordion Folding Rule!",
+    "to": [
+      "folding"
+    ],
+    "note": "Retains the accordion ruler and nearest clock multiple to compute apparent frequency."
+  },
+  {
+    "deck_slide": 20,
+    "title": "3 Classic Aliasing Calculations (Step by Step)",
+    "to": [
+      "folding-calculations"
+    ],
+    "note": "Retains all four worked frequencies and clock settings, including the two motor runs."
+  },
+  {
+    "deck_slide": 21,
+    "title": "Irreversible Ambiguity: Why Software CANNOT Undo ADC Aliasing!",
+    "to": [
+      "software-limit",
+      "grid-limits"
+    ],
+    "note": "Retains the irreversibility of original sampling ambiguity and distinguishes analogue input protection from later digital prefiltering."
+  },
+  {
+    "deck_slide": 22,
+    "title": "Reducing an Existing Recording's Rate (Downsampling)",
+    "to": [
+      "filtered-reduction",
+      "grid-limits"
+    ],
+    "note": "Retains the 10 Hz plus 180 Hz example, reduction from 1,000 to 200 readings/s, and the placement of the digital prefilter before reduction."
+  },
+  {
+    "deck_slide": 23,
+    "title": "The Analogue Antialias Filter: Bouncer at the Door!",
+    "to": [
+      "filter-definition",
+      "motor-filter"
+    ],
+    "note": "Retains input-filter placement, the 0–400 Hz goal, and control of attenuation for the 1,800 Hz rattle."
+  },
+  {
+    "deck_slide": 24,
+    "title": "Motor Vibration Spec: 800 Hz vs. 1000 Hz vs. 5000 Hz",
+    "to": [
+      "motor-apply"
+    ],
+    "note": "Retains the 800, 1,000 and 5,000 readings/s motor choices and adds bit-depth reasoning."
+  },
+  {
+    "deck_slide": 25,
+    "title": "Motor Housing Oscillation: Acquisition vs. Fault Diagnosis",
+    "to": [
+      "diagnosis-limits"
+    ],
+    "note": "Retains calibration, mounting, filter response, operating load and reference evidence as inputs to diagnosis."
+  },
+  {
+    "deck_slide": 26,
+    "title": "Solar PV Inverter Ripple & Dynamic Acoustic Acquisition",
+    "to": [
+      "solar",
+      "whistle-apply"
+    ],
+    "note": "Retains the limitations on claims from minute averages and uncalibrated acoustic counts within the lecturer's talking points."
+  },
+  {
+    "deck_slide": 27,
+    "title": "You Are the Industrial Physicist: Make the Call!",
+    "to": [],
+    "note": "Drops the quiz format. The defensible clock, file ambiguity, logger limits and filtered reduction remain in their teaching scenes."
+  },
+  {
+    "deck_slide": 28,
+    "title": "How Part 2 Connects to Your Elective Subjects",
+    "to": [],
+    "note": "Drops the elective comparison as directed. The links to later parts sit in lecturer notes at the appropriate teaching slides."
+  },
+  {
+    "deck_slide": 29,
+    "title": "5 Common Sampling Misconceptions — Busted!",
+    "to": [
+      "record-limits",
+      "equality",
+      "longer-record",
+      "software-limit",
+      "diagnosis-limits"
+    ],
+    "note": "Distributes the five warnings across the matching lessons and their Remember lines."
+  },
+  {
+    "deck_slide": 30,
+    "title": "Exam-Ready Master Cheat Sheet (Formulas & Units)",
+    "to": [
+      "sample-gap",
+      "sample-rate",
+      "sample-count",
+      "nyquist",
+      "band-rule",
+      "folding",
+      "filter-definition"
+    ],
+    "note": "Distributes the formula sheet across the lessons that derive its equations and explain where protection goes."
+  },
+  {
+    "deck_slide": 31,
+    "title": "In-Class Exit Ticket: 3 Rapid Prompts (Include Units!)",
+    "to": [],
+    "note": "Drops the exit quiz. The 0.5 ms gap and 100 Hz apparent frequency are taught in worked examples, and filter placement appears in the two-clock lesson."
+  },
+  {
+    "deck_slide": 32,
+    "title": "Final Mastery Quiz (CLOs 1, 2 & 4)",
+    "to": [],
+    "note": "Drops the mastery quiz. Its correct outcomes appear in the cycle, count, folding, equality and duration lessons."
+  }
+]

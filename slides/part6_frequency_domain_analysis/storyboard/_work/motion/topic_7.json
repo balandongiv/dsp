@@ -1,0 +1,365 @@
+[
+  {
+    "id": "outline-when",
+    "topic": 7,
+    "kind": "outline",
+    "concept": "",
+    "stage": "Evaluate",
+    "format": "D",
+    "minutes": 0.8,
+    "headline": "Keep track of when",
+    "text": [],
+    "labels": [],
+    "visual": "House panel final card shows timeline to frequency plot, all cards at full opacity.",
+    "animation": [
+      "Reveal the final card's timing drawing while holding the previous application card visible."
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Use a direct counterexample to make the need for time information unavoidable.",
+    "talk": [
+      "One of the earlier examples has two events.",
+      "Now we reverse their order and compare the plots.",
+      "We finish with a picture that could keep both facts."
+    ],
+    "plan_refs": [
+      "6.7"
+    ],
+    "evidence": []
+  },
+  {
+    "id": "why-detector-time",
+    "topic": 7,
+    "kind": "why",
+    "concept": "event-order",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.4,
+    "headline": "Why locate an event in time? A detector glitch preceded a merger.",
+    "text": [
+      "Livingston recorded a short instrumental burst 1.1 s before the 2017 neutron-star merger.",
+      "Locating the burst in time keeps it separate from the event the team was studying."
+    ],
+    "labels": [
+      "Schematic",
+      "Instrument burst",
+      "Merger"
+    ],
+    "visual": "Event timeline labelled 17 August 2017; merger at zero, instrument marker at −1.1 s, no waveform. Moves: A schematic chronology cursor moves left to right in three screen seconds, crossing the two report timestamps without inventing any detector waveform.",
+    "animation": [
+      "Move the chronology cursor toward the merger origin; draw a time ruler behind it rather than a measurement trace.",
+      "Rewind to the instrument event, then sweep forward to the merger and extend the 1.1-second bracket between the documented markers. [Text 1]",
+      "Carry the cursor through the instrument marker again and stop it at the merger without replaying a cleanup or a detection. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E49",
+    "rationale": "The time offset matters to deciding how to treat a short instrumental event.",
+    "talk": [
+      "The saturation was shorter than five milliseconds.",
+      "The team used time-series and time-frequency pictures.",
+      "We link that treatment to information missing from a single full-record magnitude view."
+    ],
+    "plan_refs": [
+      "6.7.1"
+    ],
+    "evidence": [
+      "E49"
+    ]
+  },
+  {
+    "id": "reverse-delivery",
+    "topic": 7,
+    "kind": "analogy",
+    "concept": "event-order",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.2,
+    "headline": "A final inventory can hide the order of deliveries.",
+    "text": [],
+    "labels": [
+      "First delivery",
+      "Second delivery",
+      "Inventory"
+    ],
+    "visual": "Two delivery rows: blue then orange above, orange then blue below; identical count tally at right. Moves: Crates enter their time slots from the left one per screen second, then move to the identical count trays despite their different delivery sequence.",
+    "animation": [
+      "Slide a blue crate into the first row's earlier slot and an orange crate into the later slot one screen second after it.",
+      "Reverse those moves in the lower row, then draw both rows into identical colour-count inventories. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Delivery order represents time order, colours represent event types, and the final counts represent a magnitude summary.",
+    "talk": [
+      "Both deliveries can be identified in the final count.",
+      "Nothing in the count alone tells which arrived first.",
+      "A spectrum is a correspondence of magnitudes, not literally a crate count."
+    ],
+    "plan_refs": [
+      "6.7.1"
+    ],
+    "evidence": [],
+    "remember": "A summary of which components occur can lose when they occurred."
+  },
+  {
+    "id": "reversed-order-spectra",
+    "topic": 7,
+    "kind": "goal",
+    "concept": "event-order",
+    "stage": "Evaluate",
+    "format": "G",
+    "minutes": 1.8,
+    "headline": "Reversing the record leaves the magnitude spectrum unchanged.",
+    "text": [
+      "5 Hz then 20 Hz, or the reverse: both line heights are 0.5 units."
+    ],
+    "labels": [
+      "Time (s)",
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Slowed playback"
+    ],
+    "visual": "L, 0–2 s and −1 to 1 time plots, 0–25 Hz and 0–1 unit spectrum. Blue and orange segments; all computed stems shown. Moves: Leading points traverse the two seconds in four screen seconds per pass; direction of input sample order switches, but the output stems rise back to the same heights.",
+    "animation": [
+      "Draw the slow blue segment and fast orange segment under one moving point, then grow the two original stems from their bases.",
+      "Reverse the samples into the lower time plot and overlay its magnitude stems on the unchanged spectrum. [Text 1] [Remember]"
+    ],
+    "controls": "Reverse record selector, starts original. Both traces stay available under the same scale.",
+    "data": "synthetic: L, 200 samples/s; exact time reversal",
+    "rationale": "An exact magnitude match makes the loss of time ordering testable.",
+    "talk": [
+      "We reverse the complete list of samples, including their local alignment.",
+      "The magnitudes of every line agree to numerical precision.",
+      "Phase can change. The statement here is about magnitude."
+    ],
+    "plan_refs": [
+      "6.7.1"
+    ],
+    "evidence": [],
+    "remember": "A whole-record magnitude spectrum cannot tell whether the 5 Hz event came first."
+  },
+  {
+    "id": "why-wind-speed-change",
+    "topic": 7,
+    "kind": "why",
+    "concept": "changing-rate",
+    "stage": "Apply",
+    "format": "I",
+    "minutes": 1.2,
+    "headline": "Why check for changes? A speeding turbine can smear FFT peaks.",
+    "text": [
+      "A wind-energy study says changing shaft speed spreads gearbox features over several bins. It resampled by shaft position.",
+      "When speed changes within a record, gearbox features no longer stay at single rates."
+    ],
+    "labels": [
+      "Schematic",
+      "Changing shaft speed",
+      "Smeared peak"
+    ],
+    "visual": "Schematic turbine-to-gearbox view and an unnumbered output ruler. Moves: the marked shaft speeds up clockwise over three screen seconds, while a schematic trace sweeps right with progressively shorter cycles and the unnumbered output peak spreads across neighbouring marks.",
+    "animation": [
+      "Move the shaft-position markers progressively closer as a schematic indication of changing speed during one record.",
+      "Sweep the schematic output cursor across several affected bins as their peaks rise, and slide the paper's resampling note alongside. [Text 1]",
+      "Follow the schematic shaft markers as their intervals shrink and let the output bins spread without assigning a rate. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E50",
+    "rationale": "The study shows a failure of interpreting one spectrum as a fixed operating condition.",
+    "talk": [
+      "The paper's passage provides no error rate.",
+      "The shaft position gives the study a useful reference.",
+      "We will focus on why the whole-record summary spreads the rates."
+    ],
+    "plan_refs": [
+      "6.7.2"
+    ],
+    "evidence": [
+      "E50"
+    ]
+  },
+  {
+    "id": "rising-rate",
+    "topic": 7,
+    "kind": "limits",
+    "concept": "changing-rate",
+    "stage": "Evaluate",
+    "format": "H",
+    "minutes": 1.6,
+    "headline": "A changing rate can make one component spread across frequencies.",
+    "text": [
+      "The simulated signal speeds up from 5 to 20 Hz. The whole-record spectrum spreads over a band."
+    ],
+    "labels": [
+      "Time (s)",
+      "Reading (units)",
+      "Frequency (Hz)",
+      "Amplitude (units)",
+      "Slowed playback"
+    ],
+    "visual": "A 5–20 Hz continuous-phase linear sweep, 200 samples/s for 2 s. Time plot 0–2 s, ±1 unit; amplitude spectrum 0–25 Hz, 0–0.4 units. Moves: Move the trace front right over four screen seconds for the two-second record; its cycle transitions accelerate while the time cursor moves uniformly.",
+    "animation": [
+      "Move a time cursor along the trace and draw shorter wave cycles towards the right, leaving earlier cycles visible.",
+      "Draw the full-record amplitude spectrum and mark the swept interval above its spread of lines. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: L-related linear sweep, draft_values.py",
+    "rationale": "One visibly changing oscillator prevents interpreting the broad plot as simultaneous steady tones.",
+    "talk": [
+      "The instantaneous rate rises over the record.",
+      "The full-record plot summarises the contribution across rates.",
+      "It cannot show the direction of the change from the magnitude alone."
+    ],
+    "plan_refs": [
+      "6.7.2"
+    ],
+    "evidence": [],
+    "remember": "A broad band in a whole-record spectrum can come from a single component whose frequency changes."
+  },
+  {
+    "id": "why-redoubt",
+    "topic": 7,
+    "kind": "why",
+    "concept": "track-rate",
+    "stage": "Apply",
+    "format": "H",
+    "minutes": 1.3,
+    "headline": "Why keep time and frequency together? A volcano's tremor sped up.",
+    "text": [
+      "Redoubt's tremor went from below 1 Hz to 30 Hz in under 10 minutes before six nearly consecutive explosions.",
+      "Keeping the time axis shows the direction of the changing tremor rate."
+    ],
+    "labels": [
+      "Schematic",
+      "Below 1 Hz",
+      "30 Hz"
+    ],
+    "visual": "Schematic time-frequency path linking the reported endpoints; no measured intermediate contour. Moves: A point moves up and right along the schematic reported path in three screen seconds, with no claim about speed between endpoints.",
+    "animation": [
+      "Move the point rightward from the reported start below 1 Hz, drawing a thin line behind it.",
+      "Advance the point upward toward 30 Hz, then let the cursor cross into the indicated quiet interval and stop. [Text 1]",
+      "Trace the rising path again from left to right and let the forward-moving pointer distinguish the start, end and quiet interval. [Text 2]"
+    ],
+    "controls": "",
+    "data": "E51",
+    "rationale": "The path and event annotation are clear only when time survives the analysis.",
+    "talk": [
+      "The examples include 10 to 60 seconds of relative quiet afterward.",
+      "These pictures were analysed retrospectively.",
+      "The report does not establish a warning system."
+    ],
+    "plan_refs": [
+      "6.7.3"
+    ],
+    "evidence": [
+      "E51"
+    ]
+  },
+  {
+    "id": "pegboard-calendar",
+    "topic": 7,
+    "kind": "analogy",
+    "concept": "track-rate",
+    "stage": "Understand",
+    "format": "M",
+    "minutes": 1.3,
+    "headline": "A board can keep a label's type and its time together.",
+    "text": [],
+    "labels": [
+      "Earlier",
+      "Later",
+      "Blue type",
+      "Orange type"
+    ],
+    "visual": "Two-by-two board with time columns and category rows, sliding blue and orange tiles. Moves: Tiles slide one column per screen second, taking a short detour around each other when switching the earlier and later times.",
+    "animation": [
+      "Slide the blue tile into the earlier column and orange tile into the later one while keeping their row labels fixed.",
+      "Move the two tiles past each other into opposite time columns and keep them at their original row levels. [Remember]"
+    ],
+    "controls": "",
+    "data": "illustration",
+    "rationale": "Columns model time, rows model frequency and tiles mark component presence.",
+    "talk": [
+      "A tile position preserves two facts at once.",
+      "Real displays also show strength with brightness or shading.",
+      "The board explains how to read the picture rather than how it is made."
+    ],
+    "plan_refs": [
+      "6.7.3"
+    ],
+    "evidence": [],
+    "remember": "Time-frequency analysis keeps both the rate of a component and when it appeared."
+  },
+  {
+    "id": "time-frequency-idea",
+    "topic": 7,
+    "kind": "definition",
+    "concept": "track-rate",
+    "stage": "Understand",
+    "format": "V",
+    "minutes": 1.4,
+    "headline": "Time-frequency analysis describes rates together with when they occur.",
+    "text": [
+      "In this example, 5 Hz belongs to the first second and 20 Hz to the second."
+    ],
+    "labels": [
+      "Time (s)",
+      "Frequency (Hz)",
+      "Component present",
+      "Schematic"
+    ],
+    "visual": "Clean two-axis presence drawing of L on 0–2 s, 0–25 Hz, with medium blue at 5 and orange at 20. Moves: A tip sweeps from 0 to 2 seconds in four screen seconds, extending the blue horizontal mark and then the orange mark at their separate known heights.",
+    "animation": [
+      "Move the time tip along the lower ruler and raise a guide at the current time toward the marked rates.",
+      "Advance the blue mark through the first second and the orange mark through the second while the moving guide stays aligned vertically. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: L, schematic map from known segment labels",
+    "rationale": "Simultaneous axes fix the ambiguity of the earlier magnitude overlay.",
+    "talk": [
+      "We already know the two segments from the simulation.",
+      "The drawing shows what a joint description should retain.",
+      "Part 11 will explain methods for obtaining that picture from a measurement."
+    ],
+    "plan_refs": [
+      "6.7.3"
+    ],
+    "evidence": [],
+    "remember": "A joint description answers which frequencies are present and when they occur."
+  },
+  {
+    "id": "spectrogram-picture",
+    "topic": 7,
+    "kind": "definition",
+    "concept": "track-rate",
+    "stage": "Understand",
+    "format": "G",
+    "minutes": 1.4,
+    "headline": "A spectrogram uses shading to show frequency strength over time.",
+    "text": [
+      "Time runs left to right. Higher rows mean higher frequencies. Darker marks mean stronger content."
+    ],
+    "labels": [
+      "Time (s)",
+      "Frequency (Hz)",
+      "Strength",
+      "Schematic"
+    ],
+    "visual": "Schematic L spectrogram-like panel 0–2 s and 0–25 Hz with labelled tonal tracks and grayscale key; blue and orange edge markers. Moves: The sweep front travels left to right over four screen seconds, depositing strength shading behind it at the current known frequency.",
+    "animation": [
+      "Sweep the cursor towards one second, rolling shading behind it across the 5 Hz row while the orange row remains empty.",
+      "Move the cursor into the second interval, leaving the blue track in place and depositing orange-track shading behind the advancing front. [Text 1] [Remember]"
+    ],
+    "controls": "",
+    "data": "synthetic: L; schematic display of known components, no computed spectrogram",
+    "rationale": "Students practise reading all three quantities without opening a new processing method.",
+    "talk": [
+      "The axes tell us when and which rate.",
+      "The shade key gives strength and must be read for each display convention.",
+      "Our idealised tracks omit edge transitions. Later examples will show what measured pictures look like."
+    ],
+    "plan_refs": [
+      "6.7.3"
+    ],
+    "evidence": [],
+    "remember": "Read time, frequency and the shading key together to interpret the picture."
+  }
+]

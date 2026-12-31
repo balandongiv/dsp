@@ -1,0 +1,1 @@
+Send the complete drawing `scene.svg` from your answer again, unchanged, but as plain text inside a JavaScript code block, because the SVG preview cannot be saved. First line exactly `FILE: scene.svg.js`, then the line ``const ART = ` ``, then the whole `<svg …>…</svg>`, then `` `; ``. No SVG, XML or HTML block, no preview, no other file.
