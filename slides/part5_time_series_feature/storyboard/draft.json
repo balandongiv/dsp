@@ -2335,7 +2335,7 @@
    "minutes": 2.2,
    "headline": "At a fixed sensor rail, strong impacts can look mild.",
    "text": [
-    "Before: RMS 4.37 m/s², crest factor 9.0.",
+    "Before: RMS 4.36 m/s², crest factor 9.0.",
     "At ±6 m/s²: RMS 2.36 m/s², crest factor 2.5."
    ],
    "labels": [
@@ -5675,7 +5675,7 @@
    "headline": "The waveform reveals repeated impacts and capped samples.",
    "text": [
     "Early: repeated ring-downs. Clipped: samples hit ±6 m/s² rails.",
-    "Before clipping: RMS 4.37, K 30.0, crest factor 9.0."
+    "Before clipping: RMS 4.36, K 30.0, crest factor 9.0."
    ],
    "labels": [
     "Time s",

@@ -625,7 +625,7 @@ Talk: You know clipping from Part 4. Here we apply it inside a feature window. |
 
 ## 59. `motor-clipping` topic 2, before_after, 2.2 min (ends at 86.35)
 **At a fixed sensor rail, strong impacts can look mild.**
-Text: Before: RMS 4.37 m/s², crest factor 9.0. / At ±6 m/s²: RMS 2.36 m/s², crest factor 2.5.
+Text: Before: RMS 4.36 m/s², crest factor 9.0. / At ±6 m/s²: RMS 2.36 m/s², crest factor 2.5.
 Labels: Before / After / Acceleration m/s² / Time in s
 Remember: A falling crest factor can result from a measurement ceiling. Check for repeated samples at a rail.
 Screen: Synchronised strong simulated motor and capped copy on 0–1 s and ±40 m/s², with matched impact insets. Eight-ball bearing shows a fixed notch at six o’clock. Moves: slowed 30 times, the shaft turns clockwise about once in two seconds, the cage at 0.42 shaft speed and the recorder scrolls left in sample lockstep.
@@ -1559,7 +1559,7 @@ Talk: The early result suggests sparse shocks relative to baseline. | The clippe
 
 ## 146. `motor-waveform-reveal` topic 7, signal, 2.3 min (ends at 209.3)
 **The waveform reveals repeated impacts and capped samples.**
-Text: Early: repeated ring-downs. Clipped: samples hit ±6 m/s² rails. / Before clipping: RMS 4.37, K 30.0, crest factor 9.0.
+Text: Early: repeated ring-downs. Clipped: samples hit ±6 m/s² rails. / Before clipping: RMS 4.36, K 30.0, crest factor 9.0.
 Labels: Time s / Acceleration m/s² / Rails ±6 m/s² / Simulated
 Remember: Check repeated burst timing and rail plateaus before interpreting a motor’s feature pattern.
 Screen: Fixed outer race at left with eight steel balls, dashed cage and shaft. At right three aligned 0–1 s scopes on ±18 m/s² and a matched true/capped ±40 m/s² inset. Moves: slowed 30 times, the shaft turns clockwise once in about two seconds, the cage at 0.42 shaft speed, and all scopes feed left in sample lockstep.

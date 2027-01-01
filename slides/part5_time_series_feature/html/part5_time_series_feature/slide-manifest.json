@@ -270,466 +270,1066 @@
     },
     {
       "order": 34,
-      "slide_id": "small-and-big-parcels",
-      "fingerprint": "59b334",
-      "title": "A nearly empty parcel can change a combined score.",
-      "source": "slides/sld34_a_nearly_empty_parcel_ca_59b3.html",
+      "slide_id": "same-rms",
+      "fingerprint": "7be94e",
+      "title": "The same RMS can hide very different peaks.",
+      "source": "slides/sld34_the_same_rms_can_hide_ve_7be9.html",
       "note": null
     },
     {
       "order": 35,
-      "slide_id": "why-robust",
-      "fingerprint": "75cefd",
-      "title": "Why learn robust spread? Spikes can contaminate a noise estimate.",
-      "source": "slides/sld35_why_learn_robust_spread_75ce.html",
+      "slide_id": "why-muscle-magnitudes",
+      "fingerprint": "fdc56c",
+      "title": "Why learn magnitude summaries? A prosthesis study used two.",
+      "source": "slides/sld35_why_learn_magnitude_summ_fdc5.html",
       "note": null
     },
     {
       "order": 36,
-      "slide_id": "outline-peaks-and-level",
-      "fingerprint": "22b3fa",
-      "title": "Lecture outline: Peaks and level",
-      "source": "slides/sld36_lecture_outline_peaks_an_22b3.html",
+      "slide_id": "small-and-big-parcels",
+      "fingerprint": "59b334",
+      "title": "A nearly empty parcel can change a combined score.",
+      "source": "slides/sld36_a_nearly_empty_parcel_ca_59b3.html",
       "note": null
     },
     {
       "order": 37,
-      "slide_id": "why-crest",
-      "fingerprint": "111b2a",
-      "title": "Why learn crest factor? A bearing’s peak can grow faster than its level.",
-      "source": "slides/sld37_why_learn_crest_factor_a_111b.html",
+      "slide_id": "mav-definition",
+      "fingerprint": "dab177",
+      "title": "Mean absolute value averages the magnitudes.",
+      "source": "slides/sld37_mean_absolute_value_aver_dab1.html",
       "note": null
     },
     {
       "order": 38,
-      "slide_id": "why-clipping",
-      "fingerprint": "9f1960",
-      "title": "Why learn clipping? Two sensors saw the Anchorage quake differently.",
-      "source": "slides/sld38_why_learn_clipping_two_s_9f19.html",
+      "slide_id": "log-detector-definition",
+      "fingerprint": "0e2b24",
+      "title": "The log detector averages on a log scale.",
+      "source": "slides/sld38_the_log_detector_average_0e2b.html",
       "note": null
     },
     {
       "order": 39,
-      "slide_id": "doorway-limit",
-      "fingerprint": "c41b14",
-      "title": "A low doorway hides the tops of tall hats.",
-      "source": "slides/sld39_a_low_doorway_hides_the_c41b.html",
+      "slide_id": "magnitudes-on-record",
+      "fingerprint": "7ebb30",
+      "title": "Equal RMS can give different mean magnitudes.",
+      "source": "slides/sld39_equal_rms_can_give_diffe_7ebb.html",
       "note": null
     },
     {
       "order": 40,
-      "slide_id": "outline-shape-of-readings",
-      "fingerprint": "b24cc6",
-      "title": "Lecture outline: Shape of readings",
-      "source": "slides/sld40_lecture_outline_shape_of_b24c.html",
+      "slide_id": "why-robust",
+      "fingerprint": "75cefd",
+      "title": "Why learn robust spread? Spikes can contaminate a noise estimate.",
+      "source": "slides/sld40_why_learn_robust_spread_75ce.html",
       "note": null
     },
     {
       "order": 41,
-      "slide_id": "why-skew",
-      "fingerprint": "1e11ef",
-      "title": "Why learn skewness? Equal roughness can hide a different surface.",
-      "source": "slides/sld41_why_learn_skewness_equal_1e11.html",
+      "slide_id": "parcel-middle",
+      "fingerprint": "0dc31c",
+      "title": "An oversized parcel can leave the middle of the belt unchanged.",
+      "source": "slides/sld41_an_oversized_parcel_can_0dc3.html",
       "note": null
     },
     {
       "order": 42,
-      "slide_id": "seesaw-tail",
-      "fingerprint": "0ac45d",
-      "title": "One far-right bag can outweigh several near-left bags.",
-      "source": "slides/sld42_one_far_right_bag_can_ou_0ac4.html",
+      "slide_id": "mad-definition",
+      "fingerprint": "1cc46d",
+      "title": "MAD is the median distance from the median.",
+      "source": "slides/sld42_mad_is_the_median_distan_1cc4.html",
       "note": null
     },
     {
       "order": 43,
-      "slide_id": "histogram-definition",
-      "fingerprint": "1f1f85",
-      "title": "A histogram counts samples within value intervals.",
-      "source": "slides/sld43_a_histogram_counts_sampl_1f1f.html",
+      "slide_id": "iqr-definition",
+      "fingerprint": "e57d27",
+      "title": "IQR spans the middle half of the ordered values.",
+      "source": "slides/sld43_iqr_spans_the_middle_hal_e57d.html",
       "note": null
     },
     {
       "order": 44,
-      "slide_id": "skew-definition",
-      "fingerprint": "70b678",
-      "title": "Skewness uses signed cubes to reveal directional asymmetry.",
-      "source": "slides/sld44_skewness_uses_signed_cub_70b6.html",
+      "slide_id": "robust-before-after",
+      "fingerprint": "138393",
+      "title": "One large sample can leave both robust spreads unchanged.",
+      "source": "slides/sld44_one_large_sample_can_lea_1383.html",
       "note": null
     },
     {
       "order": 45,
-      "slide_id": "skewness-signal",
-      "fingerprint": "f381e2",
-      "title": "The same level can accompany a longer positive tail.",
-      "source": "slides/sld45_the_same_level_can_accom_f381.html",
+      "slide_id": "rare-event-limit",
+      "fingerprint": "101b77",
+      "title": "Typical spread cannot settle the cause of a large reading.",
+      "source": "slides/sld45_typical_spread_cannot_se_101b.html",
       "note": null
     },
     {
       "order": 46,
-      "slide_id": "why-kurtosis",
-      "fingerprint": "c2e8d1",
-      "title": "Why learn kurtosis? A satellite uses it to flag interference.",
-      "source": "slides/sld46_why_learn_kurtosis_a_sat_c2e8.html",
+      "slide_id": "outline-peaks-and-level",
+      "fingerprint": "22b3fa",
+      "title": "Lecture outline: Peaks and level",
+      "source": "slides/sld46_lecture_outline_peaks_an_22b3.html",
       "note": null
     },
     {
       "order": 47,
-      "slide_id": "swell-and-hammer",
-      "fingerprint": "54f992",
-      "title": "An occasional hammer hit can dominate a strong-response display.",
-      "source": "slides/sld47_an_occasional_hammer_hit_54f9.html",
+      "slide_id": "why-crest",
+      "fingerprint": "111b2a",
+      "title": "Why learn crest factor? A bearing’s peak can grow faster than its level.",
+      "source": "slides/sld47_why_learn_crest_factor_a_111b.html",
       "note": null
     },
     {
       "order": 48,
-      "slide_id": "kurtosis-definition",
-      "fingerprint": "b3e080",
-      "title": "Kurtosis averages fourth powers of standardised departures.",
-      "source": "slides/sld48_kurtosis_averages_fourth_b3e0.html",
+      "slide_id": "group-height",
+      "fingerprint": "856a37",
+      "title": "The tallest person can stand out by different amounts.",
+      "source": "slides/sld48_the_tallest_person_can_s_856a.html",
       "note": null
     },
     {
       "order": 49,
-      "slide_id": "kurtosis-signal",
-      "fingerprint": "6b653b",
-      "title": "Equal RMS still leaves three different kurtosis values.",
-      "source": "slides/sld49_equal_rms_still_leaves_t_6b65.html",
+      "slide_id": "crest-definition",
+      "fingerprint": "f49fcb",
+      "title": "Crest factor divides absolute peak by RMS.",
+      "source": "slides/sld49_crest_factor_divides_abs_f49f.html",
       "note": null
     },
     {
       "order": 50,
-      "slide_id": "why-one-spike",
-      "fingerprint": "c7286b",
-      "title": "Why learn about one spike? One added artifact changed beat summaries.",
-      "source": "slides/sld50_why_learn_about_one_spik_c728.html",
+      "slide_id": "crest-signal",
+      "fingerprint": "9a4a43",
+      "title": "The same crest factor can conceal different sample patterns.",
+      "source": "slides/sld50_the_same_crest_factor_ca_9a4a.html",
       "note": null
     },
     {
       "order": 51,
-      "slide_id": "one-heavy-item",
-      "fingerprint": "bcf097",
-      "title": "One heavy suitcase can pull the balance down.",
-      "source": "slides/sld51_one_heavy_suitcase_can_p_bcf0.html",
+      "slide_id": "why-other-ratios",
+      "fingerprint": "dc0b43",
+      "title": "Why learn other ratios? One motor study compared their responses.",
+      "source": "slides/sld51_why_learn_other_ratios_o_dc0b.html",
       "note": null
     },
     {
       "order": 52,
-      "slide_id": "outlier-definition",
-      "fingerprint": "2e2bc6",
-      "title": "An outlier is unusual relative to the other readings or context.",
-      "source": "slides/sld52_an_outlier_is_unusual_re_2e2b.html",
+      "slide_id": "shape-definition",
+      "fingerprint": "358db5",
+      "title": "Shape factor divides RMS by mean absolute value.",
+      "source": "slides/sld52_shape_factor_divides_rms_358d.html",
       "note": null
     },
     {
       "order": 53,
-      "slide_id": "single-glitch-signal",
-      "fingerprint": "c26403",
-      "title": "One glitch can resemble an early fault in summary numbers.",
-      "source": "slides/sld53_one_glitch_can_resemble_c264.html",
+      "slide_id": "impulse-definition",
+      "fingerprint": "6eed94",
+      "title": "Impulse factor divides absolute peak by mean absolute value.",
+      "source": "slides/sld53_impulse_factor_divides_a_6eed.html",
       "note": null
     },
     {
       "order": 54,
-      "slide_id": "why-length",
-      "fingerprint": "dab700",
-      "title": "Why learn window length? A short heartbeat record agreed less well.",
-      "source": "slides/sld54_why_learn_window_length_dab7.html",
+      "slide_id": "clearance-definition",
+      "fingerprint": "8fac6f",
+      "title": "Clearance factor uses a smaller reference for sparse impacts.",
+      "source": "slides/sld54_clearance_factor_uses_a_8fac.html",
       "note": null
     },
     {
       "order": 55,
-      "slide_id": "window-size-picture",
-      "fingerprint": "162970",
-      "title": "A fixed mark occupies more of a smaller frame.",
-      "source": "slides/sld55_a_fixed_mark_occupies_mo_1629.html",
+      "slide_id": "ratios-signal",
+      "fingerprint": "312466",
+      "title": "The denominator changes how strongly the ratios separate records.",
+      "source": "slides/sld55_the_denominator_changes_3124.html",
       "note": null
     },
     {
       "order": 56,
-      "slide_id": "length-definition",
-      "fingerprint": "ce3dff",
-      "title": "Window duration is sample count divided by sample rate.",
-      "source": "slides/sld56_window_duration_is_sampl_ce3d.html",
+      "slide_id": "why-clipping",
+      "fingerprint": "9f1960",
+      "title": "Why learn clipping? Two sensors saw the Anchorage quake differently.",
+      "source": "slides/sld56_why_learn_clipping_two_s_9f19.html",
       "note": null
     },
     {
       "order": 57,
-      "slide_id": "length-with-glitch",
-      "fingerprint": "49d031",
-      "title": "Window length can change kurtosis much more than RMS.",
-      "source": "slides/sld57_window_length_can_change_49d0.html",
+      "slide_id": "doorway-limit",
+      "fingerprint": "c41b14",
+      "title": "A low doorway hides the tops of tall hats.",
+      "source": "slides/sld57_a_low_doorway_hides_the_c41b.html",
       "note": null
     },
     {
       "order": 58,
-      "slide_id": "shape-limits",
-      "fingerprint": "0e3822",
-      "title": "Distribution shape leaves the timing question open.",
-      "source": "slides/sld58_distribution_shape_leave_0e38.html",
+      "slide_id": "clipping-definition",
+      "fingerprint": "b0ae22",
+      "title": "Clipping replaces readings above or below a rail with that rail.",
+      "source": "slides/sld58_clipping_replaces_readin_b0ae.html",
       "note": null
     },
     {
       "order": 59,
-      "slide_id": "outline-fast-changes",
-      "fingerprint": "8a65c8",
-      "title": "Lecture outline: Fast changes",
-      "source": "slides/sld59_lecture_outline_fast_cha_8a65.html",
+      "slide_id": "motor-clipping",
+      "fingerprint": "950683",
+      "title": "At a fixed sensor rail, strong impacts can look mild.",
+      "source": "slides/sld59_at_a_fixed_sensor_rail_s_9506.html",
       "note": null
     },
     {
       "order": 60,
-      "slide_id": "why-crossings",
-      "fingerprint": "b8ba8c",
-      "title": "Why learn zero crossings? A voice detector used them with direction.",
-      "source": "slides/sld60_why_learn_zero_crossings_b8ba.html",
+      "slide_id": "peak-diagnosis-limit",
+      "fingerprint": "9dd450",
+      "title": "A flat top asks for an instrument check first.",
+      "source": "slides/sld60_a_flat_top_asks_for_an_i_9dd4.html",
       "note": null
     },
     {
       "order": 61,
-      "slide_id": "swing-middle",
-      "fingerprint": "7abcf8",
-      "title": "A swing can pass its middle more often without going higher.",
-      "source": "slides/sld61_a_swing_can_pass_its_mid_7abc.html",
+      "slide_id": "outline-shape-of-readings",
+      "fingerprint": "b24cc6",
+      "title": "Lecture outline: Shape of readings",
+      "source": "slides/sld61_lecture_outline_shape_of_b24c.html",
       "note": null
     },
     {
       "order": 62,
-      "slide_id": "why-tkeo",
-      "fingerprint": "e16e98",
-      "title": "Why learn TKEO? It improved muscle-onset timing in a gait test.",
-      "source": "slides/sld62_why_learn_tkeo_it_improv_e16e.html",
+      "slide_id": "why-skew",
+      "fingerprint": "1e11ef",
+      "title": "Why learn skewness? Equal roughness can hide a different surface.",
+      "source": "slides/sld62_why_learn_skewness_equal_1e11.html",
       "note": null
     },
     {
       "order": 63,
-      "slide_id": "why-hjorth",
-      "fingerprint": "bf4d34",
-      "title": "Why learn Hjorth parameters? A seizure study used three per channel.",
-      "source": "slides/sld63_why_learn_hjorth_paramet_bf4d.html",
+      "slide_id": "seesaw-tail",
+      "fingerprint": "0ac45d",
+      "title": "One far-right bag can outweigh several near-left bags.",
+      "source": "slides/sld63_one_far_right_bag_can_ou_0ac4.html",
       "note": null
     },
     {
       "order": 64,
-      "slide_id": "outline-muscle-activity",
-      "fingerprint": "a49d25",
-      "title": "Lecture outline: Muscle activity",
-      "source": "slides/sld64_lecture_outline_muscle_a_a49d.html",
+      "slide_id": "histogram-definition",
+      "fingerprint": "1f1f85",
+      "title": "A histogram counts samples within value intervals.",
+      "source": "slides/sld64_a_histogram_counts_sampl_1f1f.html",
       "note": null
     },
     {
       "order": 65,
-      "slide_id": "why-waveform-length",
-      "fingerprint": "187cf5",
-      "title": "Why learn waveform length? It followed breathing effort in a study.",
-      "source": "slides/sld65_why_learn_waveform_lengt_187c.html",
+      "slide_id": "skew-definition",
+      "fingerprint": "70b678",
+      "title": "Skewness uses signed cubes to reveal directional asymmetry.",
+      "source": "slides/sld65_skewness_uses_signed_cub_70b6.html",
       "note": null
     },
     {
       "order": 66,
-      "slide_id": "pencil-route",
-      "fingerprint": "09229a",
-      "title": "A pencil can record distance, turns and large moves.",
-      "source": "slides/sld66_a_pencil_can_record_dist_0922.html",
+      "slide_id": "skewness-signal",
+      "fingerprint": "f381e2",
+      "title": "The same level can accompany a longer positive tail.",
+      "source": "slides/sld66_the_same_level_can_accom_f381.html",
       "note": null
     },
     {
       "order": 67,
-      "slide_id": "why-turns",
-      "fingerprint": "5361aa",
-      "title": "Why learn slope sign changes? A study used them for typing.",
-      "source": "slides/sld67_why_learn_slope_sign_cha_5361.html",
+      "slide_id": "why-kurtosis",
+      "fingerprint": "c2e8d1",
+      "title": "Why learn kurtosis? A satellite uses it to flag interference.",
+      "source": "slides/sld67_why_learn_kurtosis_a_sat_c2e8.html",
       "note": null
     },
     {
       "order": 68,
-      "slide_id": "why-large-steps",
-      "fingerprint": "907eaf",
-      "title": "Why learn Willison amplitude? It helped with fewer muscle channels.",
-      "source": "slides/sld68_why_learn_willison_ampli_907e.html",
+      "slide_id": "swell-and-hammer",
+      "fingerprint": "54f992",
+      "title": "An occasional hammer hit can dominate a strong-response display.",
+      "source": "slides/sld68_an_occasional_hammer_hit_54f9.html",
       "note": null
     },
     {
       "order": 69,
-      "slide_id": "outline-order-and-repetition",
-      "fingerprint": "51514a",
-      "title": "Lecture outline: Order and repetition",
-      "source": "slides/sld69_lecture_outline_order_an_5151.html",
+      "slide_id": "kurtosis-definition",
+      "fingerprint": "b3e080",
+      "title": "Kurtosis averages fourth powers of standardised departures.",
+      "source": "slides/sld69_kurtosis_averages_fourth_b3e0.html",
       "note": null
     },
     {
       "order": 70,
-      "slide_id": "why-shannon",
-      "fingerprint": "c2e15d",
-      "title": "Why learn Shannon entropy? A battery study used it in a warning system.",
-      "source": "slides/sld70_why_learn_shannon_entrop_c2e1.html",
+      "slide_id": "kurtosis-signal",
+      "fingerprint": "6b653b",
+      "title": "Equal RMS still leaves three different kurtosis values.",
+      "source": "slides/sld70_equal_rms_still_leaves_t_6b65.html",
       "note": null
     },
     {
       "order": 71,
-      "slide_id": "why-pattern-entropy",
-      "fingerprint": "d263f2",
-      "title": "Why learn permutation entropy? An arc detector used pattern information.",
-      "source": "slides/sld71_why_learn_permutation_en_d263.html",
+      "slide_id": "why-one-spike",
+      "fingerprint": "c7286b",
+      "title": "Why learn about one spike? One added artifact changed beat summaries.",
+      "source": "slides/sld71_why_learn_about_one_spik_c728.html",
       "note": null
     },
     {
       "order": 72,
-      "slide_id": "drum-orders",
-      "fingerprint": "37f9c2",
-      "title": "The same drum strengths can play in different orders.",
-      "source": "slides/sld72_the_same_drum_strengths_37f9.html",
+      "slide_id": "one-heavy-item",
+      "fingerprint": "bcf097",
+      "title": "One heavy suitcase can pull the balance down.",
+      "source": "slides/sld72_one_heavy_suitcase_can_p_bcf0.html",
       "note": null
     },
     {
       "order": 73,
-      "slide_id": "why-repetition",
-      "fingerprint": "bc68da",
-      "title": "Why learn autocorrelation? A waist sensor described walking regularity.",
-      "source": "slides/sld73_why_learn_autocorrelatio_bc68.html",
+      "slide_id": "outlier-definition",
+      "fingerprint": "2e2bc6",
+      "title": "An outlier is unusual relative to the other readings or context.",
+      "source": "slides/sld73_an_outlier_is_unusual_re_2e2b.html",
       "note": null
     },
     {
       "order": 74,
-      "slide_id": "stencil-repeat",
-      "fingerprint": "d25c47",
-      "title": "A shifted stencil lines up once per repeat.",
-      "source": "slides/sld74_a_shifted_stencil_lines_d25c.html",
+      "slide_id": "single-glitch-signal",
+      "fingerprint": "c26403",
+      "title": "One glitch can resemble an early fault in summary numbers.",
+      "source": "slides/sld74_one_glitch_can_resemble_c264.html",
       "note": null
     },
     {
       "order": 75,
-      "slide_id": "outline-decisions",
-      "fingerprint": "36a66e",
-      "title": "Lecture outline: Decisions",
-      "source": "slides/sld75_lecture_outline_decision_36a6.html",
+      "slide_id": "why-length",
+      "fingerprint": "dab700",
+      "title": "Why learn window length? A short heartbeat record agreed less well.",
+      "source": "slides/sld75_why_learn_window_length_dab7.html",
       "note": null
     },
     {
       "order": 76,
-      "slide_id": "why-preprocessing",
-      "fingerprint": "b6a820",
-      "title": "Why learn mean removal? Gravity changed activity estimates.",
-      "source": "slides/sld76_why_learn_mean_removal_g_b6a8.html",
+      "slide_id": "window-size-picture",
+      "fingerprint": "162970",
+      "title": "A fixed mark occupies more of a smaller frame.",
+      "source": "slides/sld76_a_fixed_mark_occupies_mo_1629.html",
       "note": null
     },
     {
       "order": 77,
-      "slide_id": "raised-shelf",
-      "fingerprint": "0c9895",
-      "title": "A shelf can lift everything without changing their relative heights.",
-      "source": "slides/sld77_a_shelf_can_lift_everyth_0c98.html",
+      "slide_id": "length-definition",
+      "fingerprint": "ce3dff",
+      "title": "Window duration is sample count divided by sample rate.",
+      "source": "slides/sld77_window_duration_is_sampl_ce3d.html",
       "note": null
     },
     {
       "order": 78,
-      "slide_id": "why-combine",
-      "fingerprint": "738433",
-      "title": "Why combine measures? Gear tests used vibration and oil evidence.",
-      "source": "slides/sld78_why_combine_measures_gea_7384.html",
+      "slide_id": "length-with-glitch",
+      "fingerprint": "49d031",
+      "title": "Window length can change kurtosis much more than RMS.",
+      "source": "slides/sld78_window_length_can_change_49d0.html",
       "note": null
     },
     {
       "order": 79,
-      "slide_id": "cook-several-tastes",
-      "fingerprint": "564b43",
-      "title": "A cook checks taste and texture before changing a recipe.",
-      "source": "slides/sld79_a_cook_checks_taste_and_564b.html",
+      "slide_id": "shape-limits",
+      "fingerprint": "0e3822",
+      "title": "Distribution shape leaves the timing question open.",
+      "source": "slides/sld79_distribution_shape_leave_0e38.html",
       "note": null
     },
     {
       "order": 80,
-      "slide_id": "why-step-summary",
-      "fingerprint": "6c89b4",
-      "title": "Why learn step summaries? Wafer models gained from different trace views.",
-      "source": "slides/sld80_why_learn_step_summaries_6c89.html",
+      "slide_id": "outline-fast-changes",
+      "fingerprint": "8a65c8",
+      "title": "Lecture outline: Fast changes",
+      "source": "slides/sld80_lecture_outline_fast_cha_8a65.html",
       "note": null
     },
     {
       "order": 81,
-      "slide_id": "recipe-stages",
-      "fingerprint": "345d38",
-      "title": "The same soup recipe has different jobs at different stages.",
-      "source": "slides/sld81_the_same_soup_recipe_has_345d.html",
+      "slide_id": "why-crossings",
+      "fingerprint": "b8ba8c",
+      "title": "Why learn zero crossings? A voice detector used them with direction.",
+      "source": "slides/sld81_why_learn_zero_crossings_b8ba.html",
       "note": null
     },
     {
       "order": 82,
-      "slide_id": "why-on-sensor",
-      "fingerprint": "a483c8",
-      "title": "Why use features on a sensor? One chip can wake its host.",
-      "source": "slides/sld82_why_use_features_on_a_se_a483.html",
+      "slide_id": "swing-middle",
+      "fingerprint": "7abcf8",
+      "title": "A swing can pass its middle more often without going higher.",
+      "source": "slides/sld82_a_swing_can_pass_its_mid_7abc.html",
       "note": null
     },
     {
       "order": 83,
-      "slide_id": "why-motor-case",
-      "fingerprint": "6cbf8c",
-      "title": "Why compare motor traces? A test rig records known conditions.",
-      "source": "slides/sld83_why_compare_motor_traces_6cbf.html",
+      "slide_id": "crossing-definition",
+      "fingerprint": "c4644d",
+      "title": "Zero-crossing rate counts changes of sign per chosen interval.",
+      "source": "slides/sld83_zero_crossing_rate_count_c464.html",
       "note": null
     },
     {
       "order": 84,
-      "slide_id": "outline-limits",
-      "fingerprint": "1c298e",
-      "title": "Lecture outline: Limits",
-      "source": "slides/sld84_lecture_outline_limits_1c29.html",
+      "slide_id": "offset-crossings",
+      "fingerprint": "8c95cf",
+      "title": "A positive offset can remove all counted zero crossings.",
+      "source": "slides/sld84_a_positive_offset_can_re_8c95.html",
       "note": null
     },
     {
       "order": 85,
-      "slide_id": "occasional-to-steady",
-      "fingerprint": "9503c2",
-      "title": "One loud knock can stand out more than constant rumbling.",
-      "source": "slides/sld85_one_loud_knock_can_stand_9503.html",
+      "slide_id": "why-tkeo",
+      "fingerprint": "e16e98",
+      "title": "Why learn TKEO? It improved muscle-onset timing in a gait test.",
+      "source": "slides/sld85_why_learn_tkeo_it_improv_e16e.html",
       "note": null
     },
     {
       "order": 86,
-      "slide_id": "why-order-blind",
-      "fingerprint": "4b4fb8",
-      "title": "Why learn order blindness? Shuffled heartbeats kept the same histogram.",
-      "source": "slides/sld86_why_learn_order_blindnes_4b4f.html",
+      "slide_id": "struck-bell",
+      "fingerprint": "7c7e60",
+      "title": "A bell jumps into motion and gradually settles.",
+      "source": "slides/sld86_a_bell_jumps_into_motion_7c7e.html",
       "note": null
     },
     {
       "order": 87,
-      "slide_id": "mixed-up-sentence",
-      "fingerprint": "b71d8c",
-      "title": "The same words can tell a different story in a different order.",
-      "source": "slides/sld87_the_same_words_can_tell_b71d.html",
+      "slide_id": "tkeo-definition",
+      "fingerprint": "cec482",
+      "title": "TKEO compares one squared sample with its neighbours’ product.",
+      "source": "slides/sld87_tkeo_compares_one_square_cec4.html",
       "note": null
     },
     {
       "order": 88,
-      "slide_id": "road-surface",
-      "fingerprint": "105e66",
-      "title": "The same cart can shake more on a rougher floor.",
-      "source": "slides/sld88_the_same_cart_can_shake_105e.html",
+      "slide_id": "tkeo-signal",
+      "fingerprint": "096153",
+      "title": "A local score separates two impacts from a smooth swing.",
+      "source": "slides/sld88_a_local_score_separates_0961.html",
       "note": null
     },
     {
       "order": 89,
-      "slide_id": "why-averaging",
-      "fingerprint": "b7b247",
-      "title": "Why check averaging? Long sunlight averages understated fast changes.",
-      "source": "slides/sld89_why_check_averaging_long_b7b2.html",
+      "slide_id": "why-hjorth",
+      "fingerprint": "bf4d34",
+      "title": "Why learn Hjorth parameters? A seizure study used three per channel.",
+      "source": "slides/sld89_why_learn_hjorth_paramet_bf4d.html",
       "note": null
     },
     {
       "order": 90,
-      "slide_id": "stamp-on-stack",
-      "fingerprint": "42861d",
-      "title": "One dark page can disappear into the impression of a thick stack.",
-      "source": "slides/sld90_one_dark_page_can_disapp_4286.html",
+      "slide_id": "hjorth-activity-definition",
+      "fingerprint": "b8b1d6",
+      "title": "Hjorth activity measures the variance of the signal.",
+      "source": "slides/sld90_hjorth_activity_measures_b8b1.html",
       "note": null
     },
     {
       "order": 91,
+      "slide_id": "hjorth-mobility-definition",
+      "fingerprint": "0c9c22",
+      "title": "Hjorth mobility compares the spread of steps with signal spread.",
+      "source": "slides/sld91_hjorth_mobility_compares_0c9c.html",
+      "note": null
+    },
+    {
+      "order": 92,
+      "slide_id": "hjorth-complexity-definition",
+      "fingerprint": "78f08b",
+      "title": "Hjorth complexity compares the mobility of steps with signal mobility.",
+      "source": "slides/sld92_hjorth_complexity_compar_78f0.html",
+      "note": null
+    },
+    {
+      "order": 93,
+      "slide_id": "hjorth-signal",
+      "fingerprint": "38faa8",
+      "title": "Faster and mixed swings change different Hjorth parameters.",
+      "source": "slides/sld93_faster_and_mixed_swings_38fa.html",
+      "note": null
+    },
+    {
+      "order": 94,
+      "slide_id": "speed-limit",
+      "fingerprint": "3bad93",
+      "title": "Different sample clocks can change comparisons of fast motion.",
+      "source": "slides/sld94_different_sample_clocks_3bad.html",
+      "note": null
+    },
+    {
+      "order": 95,
+      "slide_id": "outline-muscle-activity",
+      "fingerprint": "a49d25",
+      "title": "Lecture outline: Muscle activity",
+      "source": "slides/sld95_lecture_outline_muscle_a_a49d.html",
+      "note": null
+    },
+    {
+      "order": 96,
+      "slide_id": "why-waveform-length",
+      "fingerprint": "187cf5",
+      "title": "Why learn waveform length? It followed breathing effort in a study.",
+      "source": "slides/sld96_why_learn_waveform_lengt_187c.html",
+      "note": null
+    },
+    {
+      "order": 97,
+      "slide_id": "pencil-route",
+      "fingerprint": "09229a",
+      "title": "A pencil can record distance, turns and large moves.",
+      "source": "slides/sld97_a_pencil_can_record_dist_0922.html",
+      "note": null
+    },
+    {
+      "order": 98,
+      "slide_id": "waveform-length-definition",
+      "fingerprint": "47c8fe",
+      "title": "Waveform length adds the magnitudes of adjacent differences.",
+      "source": "slides/sld98_waveform_length_adds_the_47c8.html",
+      "note": null
+    },
+    {
+      "order": 99,
+      "slide_id": "waveform-length-signal",
+      "fingerprint": "68bac1",
+      "title": "A constant shift leaves the path length unchanged.",
+      "source": "slides/sld99_a_constant_shift_leaves_68ba.html",
+      "note": null
+    },
+    {
+      "order": 100,
+      "slide_id": "why-turns",
+      "fingerprint": "5361aa",
+      "title": "Why learn slope sign changes? A study used them for typing.",
+      "source": "slides/sld100_why_learn_slope_sign_cha_5361.html",
+      "note": null
+    },
+    {
+      "order": 101,
+      "slide_id": "slope-change-definition",
+      "fingerprint": "b7a9a5",
+      "title": "Slope sign changes count reversals in successive differences.",
+      "source": "slides/sld101_slope_sign_changes_count_b7a9.html",
+      "note": null
+    },
+    {
+      "order": 102,
+      "slide_id": "deadband-definition",
+      "fingerprint": "6be524",
+      "title": "A deadband ignores steps below a chosen magnitude.",
+      "source": "slides/sld102_a_deadband_ignores_steps_6be5.html",
+      "note": null
+    },
+    {
+      "order": 103,
+      "slide_id": "turns-signal",
+      "fingerprint": "d17d72",
+      "title": "Small reversals can disappear as the threshold rises.",
+      "source": "slides/sld103_small_reversals_can_disa_d17d.html",
+      "note": null
+    },
+    {
+      "order": 104,
+      "slide_id": "why-large-steps",
+      "fingerprint": "907eaf",
+      "title": "Why learn Willison amplitude? It helped with fewer muscle channels.",
+      "source": "slides/sld104_why_learn_willison_ampli_907e.html",
+      "note": null
+    },
+    {
+      "order": 105,
+      "slide_id": "willison-definition",
+      "fingerprint": "626917",
+      "title": "Willison amplitude counts steps at or above a threshold.",
+      "source": "slides/sld105_willison_amplitude_count_6269.html",
+      "note": null
+    },
+    {
+      "order": 106,
+      "slide_id": "willison-signal",
+      "fingerprint": "46d0e1",
+      "title": "One step count can change while the path stays fixed.",
+      "source": "slides/sld106_one_step_count_can_chang_46d0.html",
+      "note": null
+    },
+    {
+      "order": 107,
+      "slide_id": "muscle-limits",
+      "fingerprint": "484348",
+      "title": "A large count can come from movement or measurement noise.",
+      "source": "slides/sld107_a_large_count_can_come_f_4843.html",
+      "note": null
+    },
+    {
+      "order": 108,
+      "slide_id": "outline-order-and-repetition",
+      "fingerprint": "51514a",
+      "title": "Lecture outline: Order and repetition",
+      "source": "slides/sld108_lecture_outline_order_an_5151.html",
+      "note": null
+    },
+    {
+      "order": 109,
+      "slide_id": "why-shannon",
+      "fingerprint": "c2e15d",
+      "title": "Why learn Shannon entropy? A battery study used it in a warning system.",
+      "source": "slides/sld109_why_learn_shannon_entrop_c2e1.html",
+      "note": null
+    },
+    {
+      "order": 110,
+      "slide_id": "cups-and-balls",
+      "fingerprint": "54ca5e",
+      "title": "Four equally filled cups make the next label harder to guess.",
+      "source": "slides/sld110_four_equally_filled_cups_54ca.html",
+      "note": null
+    },
+    {
+      "order": 111,
+      "slide_id": "shannon-definition",
+      "fingerprint": "89f73f",
+      "title": "Shannon entropy measures how uncertain the next value bin is.",
+      "source": "slides/sld111_shannon_entropy_measures_89f7.html",
+      "note": null
+    },
+    {
+      "order": 112,
+      "slide_id": "shannon-signal",
+      "fingerprint": "0e745d",
+      "title": "Uneven bin counts give less uncertainty than equal counts.",
+      "source": "slides/sld112_uneven_bin_counts_give_l_0e74.html",
+      "note": null
+    },
+    {
+      "order": 113,
+      "slide_id": "why-pattern-entropy",
+      "fingerprint": "d263f2",
+      "title": "Why learn permutation entropy? An arc detector used pattern information.",
+      "source": "slides/sld113_why_learn_permutation_en_d263.html",
+      "note": null
+    },
+    {
+      "order": 114,
+      "slide_id": "drum-orders",
+      "fingerprint": "37f9c2",
+      "title": "The same drum strengths can play in different orders.",
+      "source": "slides/sld114_the_same_drum_strengths_37f9.html",
+      "note": null
+    },
+    {
+      "order": 115,
+      "slide_id": "permutation-definition",
+      "fingerprint": "83e4ac",
+      "title": "Permutation entropy measures uncertainty in short rank patterns.",
+      "source": "slides/sld115_permutation_entropy_meas_83e4.html",
+      "note": null
+    },
+    {
+      "order": 116,
+      "slide_id": "permutation-signal",
+      "fingerprint": "027e44",
+      "title": "Three observed rank patterns make the order less predictable.",
+      "source": "slides/sld116_three_observed_rank_patt_027e.html",
+      "note": null
+    },
+    {
+      "order": 117,
+      "slide_id": "why-repetition",
+      "fingerprint": "bc68da",
+      "title": "Why learn autocorrelation? A waist sensor described walking regularity.",
+      "source": "slides/sld117_why_learn_autocorrelatio_bc68.html",
+      "note": null
+    },
+    {
+      "order": 118,
+      "slide_id": "stencil-repeat",
+      "fingerprint": "d25c47",
+      "title": "A shifted stencil lines up once per repeat.",
+      "source": "slides/sld118_a_shifted_stencil_lines_d25c.html",
+      "note": null
+    },
+    {
+      "order": 119,
+      "slide_id": "lag-definition",
+      "fingerprint": "ff6c56",
+      "title": "Lag is the amount by which a copy is shifted.",
+      "source": "slides/sld119_lag_is_the_amount_by_whi_ff6c.html",
+      "note": null
+    },
+    {
+      "order": 120,
+      "slide_id": "autocorrelation-definition",
+      "fingerprint": "9d66ef",
+      "title": "Autocorrelation compares a signal with a shifted copy of itself.",
+      "source": "slides/sld120_autocorrelation_compares_9d66.html",
+      "note": null
+    },
+    {
+      "order": 121,
+      "slide_id": "autocorrelation-signal",
+      "fingerprint": "879da8",
+      "title": "A repeating trace lines up at its repeat spacing.",
+      "source": "slides/sld121_a_repeating_trace_lines_879d.html",
+      "note": null
+    },
+    {
+      "order": 122,
+      "slide_id": "order-limits",
+      "fingerprint": "942852",
+      "title": "The same record can answer three different questions about order.",
+      "source": "slides/sld122_the_same_record_can_answ_9428.html",
+      "note": null
+    },
+    {
+      "order": 123,
+      "slide_id": "outline-decisions",
+      "fingerprint": "36a66e",
+      "title": "Lecture outline: Decisions",
+      "source": "slides/sld123_lecture_outline_decision_36a6.html",
+      "note": null
+    },
+    {
+      "order": 124,
+      "slide_id": "why-preprocessing",
+      "fingerprint": "b6a820",
+      "title": "Why learn mean removal? Gravity changed activity estimates.",
+      "source": "slides/sld124_why_learn_mean_removal_g_b6a8.html",
+      "note": null
+    },
+    {
+      "order": 125,
+      "slide_id": "raised-shelf",
+      "fingerprint": "0c9895",
+      "title": "A shelf can lift everything without changing their relative heights.",
+      "source": "slides/sld125_a_shelf_can_lift_everyth_0c98.html",
+      "note": null
+    },
+    {
+      "order": 126,
+      "slide_id": "offset-definition",
+      "fingerprint": "2ab900",
+      "title": "Mean removal subtracts one constant from every sample.",
+      "source": "slides/sld126_mean_removal_subtracts_o_2ab9.html",
+      "note": null
+    },
+    {
+      "order": 127,
+      "slide_id": "baseline-before-after",
+      "fingerprint": "6ac8f5",
+      "title": "Removing an offset changes RMS but leaves SD unchanged.",
+      "source": "slides/sld127_removing_an_offset_chang_6ac8.html",
+      "note": null
+    },
+    {
+      "order": 128,
+      "slide_id": "drift-remains",
+      "fingerprint": "bb80d5",
+      "title": "Subtracting a constant can leave a drifting baseline.",
+      "source": "slides/sld128_subtracting_a_constant_c_bb80.html",
+      "note": null
+    },
+    {
+      "order": 129,
+      "slide_id": "why-combine",
+      "fingerprint": "738433",
+      "title": "Why combine measures? Gear tests used vibration and oil evidence.",
+      "source": "slides/sld129_why_combine_measures_gea_7384.html",
+      "note": null
+    },
+    {
+      "order": 130,
+      "slide_id": "cook-several-tastes",
+      "fingerprint": "564b43",
+      "title": "A cook checks taste and texture before changing a recipe.",
+      "source": "slides/sld130_a_cook_checks_taste_and_564b.html",
+      "note": null
+    },
+    {
+      "order": 131,
+      "slide_id": "pattern-definition",
+      "fingerprint": "8fea55",
+      "title": "A diagnostic pattern compares several features with a healthy baseline.",
+      "source": "slides/sld131_a_diagnostic_pattern_com_8fea.html",
+      "note": null
+    },
+    {
+      "order": 132,
+      "slide_id": "diagnostic-pattern-first",
+      "fingerprint": "62e963",
+      "title": "Early impacts and one glitch can share a pattern of rising ratios.",
+      "source": "slides/sld132_early_impacts_and_one_gl_62e9.html",
+      "note": null
+    },
+    {
+      "order": 133,
+      "slide_id": "diagnostic-pattern-last",
+      "fingerprint": "cfd906",
+      "title": "Clipping and late damage can both lower shape indicators.",
+      "source": "slides/sld133_clipping_and_late_damage_cfd9.html",
+      "note": null
+    },
+    {
+      "order": 134,
+      "slide_id": "why-step-summary",
+      "fingerprint": "6c89b4",
+      "title": "Why learn step summaries? Wafer models gained from different trace views.",
+      "source": "slides/sld134_why_learn_step_summaries_6c89.html",
+      "note": null
+    },
+    {
+      "order": 135,
+      "slide_id": "recipe-stages",
+      "fingerprint": "345d38",
+      "title": "The same soup recipe has different jobs at different stages.",
+      "source": "slides/sld135_the_same_soup_recipe_has_345d.html",
+      "note": null
+    },
+    {
+      "order": 136,
+      "slide_id": "step-summary-definition",
+      "fingerprint": "337a65",
+      "title": "A step summary describes one named phase of a process.",
+      "source": "slides/sld136_a_step_summary_describes_337a.html",
+      "note": null
+    },
+    {
+      "order": 137,
+      "slide_id": "recipe-signal",
+      "fingerprint": "831ea4",
+      "title": "A slower ramp can hide behind the same hold level.",
+      "source": "slides/sld137_a_slower_ramp_can_hide_b_831e.html",
+      "note": null
+    },
+    {
+      "order": 138,
+      "slide_id": "why-on-sensor",
+      "fingerprint": "a483c8",
+      "title": "Why use features on a sensor? One chip can wake its host.",
+      "source": "slides/sld138_why_use_features_on_a_se_a483.html",
+      "note": null
+    },
+    {
+      "order": 139,
+      "slide_id": "concise-handover",
+      "fingerprint": "5c9bb8",
+      "title": "A short handover note can prompt a call.",
+      "source": "slides/sld139_a_short_handover_note_ca_5c9b.html",
+      "note": null
+    },
+    {
+      "order": 140,
+      "slide_id": "on-device-rule",
+      "fingerprint": "5b0f16",
+      "title": "A decision tree routes a feature through a sequence of comparisons.",
+      "source": "slides/sld140_a_decision_tree_routes_a_5b0f.html",
+      "note": null
+    },
+    {
+      "order": 141,
+      "slide_id": "embedded-signal",
+      "fingerprint": "36a31a",
+      "title": "On-device summaries can select a window for review.",
+      "source": "slides/sld141_on_device_summaries_can_36a3.html",
+      "note": null
+    },
+    {
+      "order": 142,
+      "slide_id": "why-motor-case",
+      "fingerprint": "6cbf8c",
+      "title": "Why compare motor traces? A test rig records known conditions.",
+      "source": "slides/sld142_why_compare_motor_traces_6cbf.html",
+      "note": null
+    },
+    {
+      "order": 143,
+      "slide_id": "bearing-mechanism",
+      "fingerprint": "50ea84",
+      "title": "A wheel passing a notch makes one repeated disturbance.",
+      "source": "slides/sld143_a_wheel_passing_a_notch_50ea.html",
+      "note": null
+    },
+    {
+      "order": 144,
+      "slide_id": "matched-motor-comparison",
+      "fingerprint": "ef68cd",
+      "title": "A fair motor comparison holds the window and clock constant.",
+      "source": "slides/sld144_a_fair_motor_comparison_ef68.html",
+      "note": null
+    },
+    {
+      "order": 145,
+      "slide_id": "motor-numbers-first",
+      "fingerprint": "ef88b4",
+      "title": "The three motor records suggest different first impressions.",
+      "source": "slides/sld145_the_three_motor_records_ef88.html",
+      "note": null
+    },
+    {
+      "order": 146,
+      "slide_id": "motor-waveform-reveal",
+      "fingerprint": "44cc45",
+      "title": "The waveform reveals repeated impacts and capped samples.",
+      "source": "slides/sld146_the_waveform_reveals_rep_44cc.html",
+      "note": null
+    },
+    {
+      "order": 147,
+      "slide_id": "motor-decision",
+      "fingerprint": "ff636b",
+      "title": "Choose a different next step for each simulated record.",
+      "source": "slides/sld147_choose_a_different_next_ff63.html",
+      "note": null
+    },
+    {
+      "order": 148,
+      "slide_id": "outline-limits",
+      "fingerprint": "1c298e",
+      "title": "Lecture outline: Limits",
+      "source": "slides/sld148_lecture_outline_limits_1c29.html",
+      "note": null
+    },
+    {
+      "order": 149,
+      "slide_id": "why-late-damage",
+      "fingerprint": "a33e07",
+      "title": "Why learn about late damage? A falling number need not mean recovery.",
+      "source": "slides/sld149_why_learn_about_late_dam_a33e.html",
+      "note": null
+    },
+    {
+      "order": 150,
+      "slide_id": "occasional-to-steady",
+      "fingerprint": "9503c2",
+      "title": "One loud knock can stand out more than constant rumbling.",
+      "source": "slides/sld150_one_loud_knock_can_stand_9503.html",
+      "note": null
+    },
+    {
+      "order": 151,
+      "slide_id": "relative-peak-definition",
+      "fingerprint": "fb930d",
+      "title": "A peak can grow while its ratio to RMS falls.",
+      "source": "slides/sld151_a_peak_can_grow_while_it_fb93.html",
+      "note": null
+    },
+    {
+      "order": 152,
+      "slide_id": "late-vibration-signal",
+      "fingerprint": "1179a0",
+      "title": "A late vibration record can have high RMS and K near three.",
+      "source": "slides/sld152_a_late_vibration_record_1179.html",
+      "note": null
+    },
+    {
+      "order": 153,
+      "slide_id": "why-order-blind",
+      "fingerprint": "4b4fb8",
+      "title": "Why learn order blindness? Shuffled heartbeats kept the same histogram.",
+      "source": "slides/sld153_why_learn_order_blindnes_4b4f.html",
+      "note": null
+    },
+    {
+      "order": 154,
+      "slide_id": "mixed-up-sentence",
+      "fingerprint": "b71d8c",
+      "title": "The same words can tell a different story in a different order.",
+      "source": "slides/sld154_the_same_words_can_tell_b71d.html",
+      "note": null
+    },
+    {
+      "order": 155,
+      "slide_id": "order-blind-definition",
+      "fingerprint": "cb1c65",
+      "title": "An order-blind measure survives every rearrangement of the samples.",
+      "source": "slides/sld155_an_order_blind_measure_s_cb1c.html",
+      "note": null
+    },
+    {
+      "order": 156,
+      "slide_id": "shuffle-motor",
+      "fingerprint": "ff82e6",
+      "title": "A shuffled motor trace keeps the same three summary numbers.",
+      "source": "slides/sld156_a_shuffled_motor_trace_k_ff82.html",
+      "note": null
+    },
+    {
+      "order": 157,
+      "slide_id": "why-new-load",
+      "fingerprint": "52d041",
+      "title": "Why check the load? A model’s reported lead disappeared after a change.",
+      "source": "slides/sld157_why_check_the_load_a_mod_52d0.html",
+      "note": null
+    },
+    {
+      "order": 158,
+      "slide_id": "road-surface",
+      "fingerprint": "105e66",
+      "title": "The same cart can shake more on a rougher floor.",
+      "source": "slides/sld158_the_same_cart_can_shake_105e.html",
+      "note": null
+    },
+    {
+      "order": 159,
+      "slide_id": "condition-definition",
+      "fingerprint": "4b4e3f",
+      "title": "Comparable measurements share a stated operating condition.",
+      "source": "slides/sld159_comparable_measurements_4b4e.html",
+      "note": null
+    },
+    {
+      "order": 160,
+      "slide_id": "condition-shift-signal",
+      "fingerprint": "3dfcce",
+      "title": "A changed amplitude can move RMS without any new impacts.",
+      "source": "slides/sld160_a_changed_amplitude_can_3dfc.html",
+      "note": null
+    },
+    {
+      "order": 161,
+      "slide_id": "why-averaging",
+      "fingerprint": "b7b247",
+      "title": "Why check averaging? Long sunlight averages understated fast changes.",
+      "source": "slides/sld161_why_check_averaging_long_b7b2.html",
+      "note": null
+    },
+    {
+      "order": 162,
+      "slide_id": "stamp-on-stack",
+      "fingerprint": "42861d",
+      "title": "One dark page can disappear into the impression of a thick stack.",
+      "source": "slides/sld162_one_dark_page_can_disapp_4286.html",
+      "note": null
+    },
+    {
+      "order": 163,
+      "slide_id": "short-event-definition",
+      "fingerprint": "fc39df",
+      "title": "A short event’s contribution shrinks in a longer average.",
+      "source": "slides/sld163_a_short_event_s_contribu_fc39.html",
+      "note": null
+    },
+    {
+      "order": 164,
+      "slide_id": "noise-hides-event",
+      "fingerprint": "39e351",
+      "title": "A weak event can blend into background variation.",
+      "source": "slides/sld164_a_weak_event_can_blend_i_39e3.html",
+      "note": null
+    },
+    {
+      "order": 165,
+      "slide_id": "visibility-limit",
+      "fingerprint": "1bd84b",
+      "title": "Keep the time detail your decision needs.",
+      "source": "slides/sld165_keep_the_time_detail_you_1bd8.html",
+      "note": null
+    },
+    {
+      "order": 166,
       "slide_id": "decision-handover",
       "fingerprint": "2a7df5",
       "title": "Keep the number and the evidence needed to act.",
-      "source": "slides/sld91_keep_the_number_and_the_2a7d.html",
+      "source": "slides/sld166_keep_the_number_and_the_2a7d.html",
       "note": null
     }
   ],

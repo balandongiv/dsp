@@ -1201,3 +1201,228 @@ globalThis.WindowExamples = (() => {
   Object.assign(kit, {b04s: {ease, recordScene, windowPoints, drawStem, dashed, axis, measure}});
 })();
 /* b04s end */
+
+/* b05s start */
+(() => {
+  'use strict';
+
+  const kit = typeof module === 'object' && module.exports ? module.exports : window.MotionKit;
+  const blend = (a, b, t) => a + (b - a) * t;
+  const smooth = value => {
+    const t = kit.clamp(value, 0, 1);
+    return t * t * (3 - 2 * t);
+  };
+
+  function record(id, draw) {
+    let sheet;
+    let step;
+    let previous = 0;
+    let starts;
+    let top;
+    let viewHeight;
+    Scene.register(id, {
+      setup({panel}) {
+        sheet = kit.surface(panel.querySelector('[data-scene]'));
+        starts = new Map();
+        const style = getComputedStyle(panel.closest('.pilot'));
+        top = Number(style.getPropertyValue('--b05s-start')) || 0;
+        const bottom = Number(style.getPropertyValue('--b05s-end')) || 640;
+        viewHeight = bottom - top;
+        previous = 0;
+      },
+      step(next, api) {
+        if (!api.stepStarted || next < previous) starts.clear();
+        for (let i = 1; i <= next; i++) {
+          if (!starts.has(i)) starts.set(i, api.stepStarted);
+        }
+        step = next;
+        previous = next;
+      },
+      draw(api, time) {
+        if (!sheet.measure()) return;
+        const {ctx, art, w, h, canvas} = sheet;
+        const scale = Math.min(w / 1704, h / viewHeight);
+        const dx = (w - scale * 1704) / 2;
+        const dy = (h - scale * viewHeight) / 2 - top * scale;
+        const panel = {...sheet, w: 1704, h: 640};
+        const settled = api.reading() || api.instantStep;
+        const age = n => step < n ? -1 : settled ? 12 + time : time - starts.get(n);
+        const line = (x, y, x2, y2, color = art.navy, width = 5) => {
+          ctx.strokeStyle = color;
+          ctx.lineWidth = width;
+          kit.line(ctx, x, y, x2, y2);
+        };
+        const dash = (x, y, x2, y2, color, width = 5) => {
+          ctx.save();
+          ctx.setLineDash([16, 12]);
+          line(x, y, x2, y2, color, width);
+          ctx.restore();
+        };
+        const dot = (x, y, color = art.line, r = 9) => {
+          kit.circle(ctx, x, y, r, {fill: color});
+        };
+        const label = (value, x, y, options = {}) => {
+          const {size = 40, align = 'center', ...style} = options;
+          kit.label(panel, String(value), x, y, {size, align, ...style});
+        };
+        const stem = (x, base, y, active = false) => {
+          const ink = active ? art.accent : art.blue || art.line;
+          line(x, base, x, y, ink, 6);
+          dot(x, y, ink, active ? 11 : 8);
+        };
+        const card = (x, y, width, height, fill = art.card) => {
+          kit.rounded(ctx, x, y, width, height, 12, fill, art.border);
+        };
+        const protect = (...rects) => {
+          const regions = JSON.stringify(rects.map(([l, t, r, b]) => [
+            (dx + l * scale) / w, (dy + t * scale) / h, (dx + r * scale) / w, (dy + b * scale) / h,
+          ]));
+          if (canvas.dataset.importantRegions !== regions) canvas.dataset.importantRegions = regions;
+        };
+        ctx.save();
+        ctx.translate(dx, dy);
+        ctx.scale(scale, scale);
+        ctx.lineCap = 'round';
+        draw({ctx, art, step, time, age, settled, line, dash, dot, label, stem, card, protect});
+        ctx.restore();
+      },
+      dispose() {
+        sheet = starts = null;
+      },
+    });
+  }
+
+  function sampleSlots(count, left, right, time, visit, beat = .33) {
+    const width = (right - left) / count;
+    const elapsed = time / beat;
+    const phase = elapsed % count;
+    for (let i = 0; i < count; i++) {
+      const x = left + (i + .5) * width;
+      visit(i, x, Math.min(1, Math.max(0, elapsed - i)), Math.abs(phase - i - .5) < .5);
+    }
+    return left + phase * width;
+  }
+
+  function ticks(scene, values, y, x, end) {
+    for (const v of values) {
+      scene.line(x, y(v), end, y(v), v ? scene.art.border : scene.art.navy, v ? 3 : 5);
+      scene.label(String(v).replace('-', '−'), x - 25, y(v), {align: 'right'});
+    }
+    scene.line(x, y(values[0]), x, y(values.at(-1)));
+  }
+
+  function bracket(scene, x, a, b, ink = scene.art.accent) {
+    scene.line(x, a, x, b, ink);
+    scene.line(x - 14, a, x + 14, a, ink);
+    scene.line(x - 14, b, x + 14, b, ink);
+  }
+
+  function quartile(sorted, p) {
+    const rank = p * (sorted.length - 1);
+    const index = Math.floor(rank);
+    return blend(sorted[index], sorted[Math.ceil(rank)], rank - index);
+  }
+
+  function robust(values) {
+    const sorted = values.toSorted((a, b) => a - b);
+    const median = quartile(sorted, .5);
+    const distances = values.map(v => Math.abs(v - median));
+    const ranked = distances.toSorted((a, b) => a - b);
+    const lower = quartile(sorted, .25);
+    const upper = quartile(sorted, .75);
+    return {median, distances, ranked, lower, upper, mad: quartile(ranked, .5), iqr: upper - lower};
+  }
+
+  kit.b05s = {record, sampleSlots, ticks, bracket, smooth, blend, robust, quartile};
+})();
+/* b05s end */
+
+/* b07s start */
+(() => {
+  'use strict';
+  const kit = typeof module === 'object' && module.exports ? module.exports : window.MotionKit;
+  const unit = v => kit.clamp(v, 0, 1);
+  const mix = (a, b, t) => a + (b - a) * unit(t);
+
+  function crossings(samples) {
+    let previous = 0;
+    const cuts = [];
+    samples.forEach((value, i) => {
+      if (!value) return;
+      if (previous * value < 0) cuts.push(i);
+      previous = value;
+    });
+    return cuts;
+  }
+
+  function scores(samples) {
+    return samples.map((v, i) => i && i < samples.length - 1
+      ? v * v - samples[i - 1] * samples[i + 1] : null);
+  }
+
+  function hjorth(samples) {
+    const diff = values => values.slice(1).map((v, i) => v - values[i]);
+    const steps = diff(samples);
+    const sd = values => kit.features(values).sd;
+    const mobility = sd(steps) / sd(samples);
+    return [mobility, sd(diff(steps)) / sd(steps) / mobility];
+  }
+
+  function scene(id, width, height, phoneHeight, draw) {
+    let sheet;
+    let stage;
+    Scene.register(id, {
+      setup(api) {
+        sheet = kit.surface(api.panel.querySelector('[data-scene]'));
+      },
+      step(n) {
+        stage = n;
+      },
+      draw(api, t) {
+        if (!sheet.measure()) return;
+        const {ctx, art, w, h} = sheet;
+        const phone = api.reading();
+        const W = phone ? 850 : width;
+        const H = phone ? phoneHeight : height;
+        const scale = Math.min(w / W, h / H);
+        const dx = (w - W * scale) / 2;
+        const dy = (h - H * scale) / 2;
+        sheet.canvas.dataset.importantRegions = JSON.stringify([[dx / w, dy / h, 1 - dx / w, 1 - dy / h]]);
+        const time = t + (phone || api.instantStep ? 5 : 0);
+        const age = phone || api.instantStep ? 5 : t - api.stepStarted;
+        const label = (value, x, y, size = 40, align = 'center') => {
+          ctx.save();
+          ctx.setTransform(sheet.canvas.width / w, 0, 0, sheet.canvas.height / h, 0, 0);
+          kit.label(sheet, String(value), dx + x * scale, dy + y * scale,
+            {size: Math.max(phone ? 13 : 0, size * scale), align});
+          ctx.restore();
+        };
+        const line = (x, y, u, v, ink = art.navy, weight = 5) => {
+          ctx.strokeStyle = ink;
+          ctx.lineWidth = weight;
+          kit.line(ctx, x, y, u, v);
+        };
+        const dot = (x, y, ink = art.mid, radius = 10) => {
+          ctx.fillStyle = ink;
+          kit.dot(ctx, x, y, radius);
+        };
+        const box = (x, y, a, b, fill = art.pale, ink = art.line) => {
+          ctx.lineWidth = 4;
+          kit.rounded(ctx, x, y, a, b, 10, fill, ink);
+        };
+        ctx.save();
+        ctx.translate(dx, dy);
+        ctx.scale(scale, scale);
+        ctx.lineCap = ctx.lineJoin = 'round';
+        draw({ctx, art, W, H, phone, time, age, stage, label, line, dot, box});
+        ctx.restore();
+      },
+      dispose() {
+        sheet = null;
+      },
+    });
+  }
+
+  kit.b07s = {scene, crossings, scores, hjorth, mix, unit};
+})();
+/* b07s end */
